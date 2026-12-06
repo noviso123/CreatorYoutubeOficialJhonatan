@@ -2,11 +2,11 @@
 
 Sistema automatizado multi-canal para criação, renderização em 1080p (GPU Intel Quick Sync + FFmpeg + OpenCV), agendamento e publicação no YouTube.
 
-> **Resolução real do pipeline:** 1920×1080 para vídeos longos e 1080×1920 para Shorts. Não há saída 4K (3840×2160) no pipeline atual — a menção anterior a "renderização 4K" foi removida em 2026-12-05 (ver `docs/consolidacao-3d.md` e `_validacao-inventario-erros.md` §6.1).
+> **Resolução real do pipeline:** 1920×1080 para vídeos longos e 1080×1920 para Shorts. Não há saída 4K (3840×2160) no pipeline atual — a menção anterior a "renderização 4K" foi removida em 2026-12-05 (ver `docs/consolidacao-3d.md`).
 
 ## Estrutura do Projeto
 
-- `robots/` — Núcleo de automação em Python (interface `app_gui.py`, orquestrador `agendador_grade_completa.py`, renderizadores `shorts_maker.py` / `shorts_regras.py`, motor de novela 2D `novela_2d.py`, render 3D canônico Three.js + Playwright `render_threejs_mp4.py` / `render_3d_bridge.py`, upload `youtube.js`, otimização SEO `otimizar_seo_local_canais.js`). Módulos do caminho Blender arquivados em `robots/_arquivo/` (ver `docs/consolidacao-3d.md`).
+- `robots/` — Núcleo de automação em Python (interface `app_gui.py`, orquestrador `agendador_grade_completa.py`, renderizadores `shorts_maker.py` / `shorts_regras.py`, motor de novela 2D `novela_2d.py`, render 3D canônico Three.js + Playwright `render_threejs_mp4.py` / `render_3d_bridge.py`, upload `youtube.js`, otimização SEO `otimizar_seo_local_canais.js`).
 - `robots/agentes/` — 8 agentes determinísticos locais + orquestrador (`OrquestradorCentral`, `executar_pipeline_harmonizado`): radar, roteiro, estratégia, mídia, áudio, visual, thumbnail e publicação gerados com regras, templates e bancos locais, sem API nem IA (ver `docs/agentes-sem-api.md`).
 - `native_go/` — Fontes em Go para checagem rápida de cota e OAuth2 (`main.go`, `launcher.go`). O binário `youtube_fast.exe` **não** está no disco — é preciso compilar (`go build`) antes de usar.
 - `content/` — Configurações dos canais (`canais.json`), histórico e cache de playlists.

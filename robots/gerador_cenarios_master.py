@@ -5,8 +5,8 @@ integrando:
 - Maquetes 3D Three.js WebGL (Playwright Headless com iluminação 3 pontos, piso reflexivo e materiais PBR)
 - Cenários Arquiteturais 3D em Perspectiva (cenarios_3d.py)
 - Cenários Canônicos Detalhados (renderizador_2d_canonico.py)
-- Cenários de Alta Complexidade 2D (antes em cenarios_completos_2d.py — arquivado
-  em robots/_arquivo/cenarios/ em 2026-12-05; ver docs/consolidacao-3d.md)
+- Cenários de Alta Complexidade 2D (antes em cenarios_completos_2d.py — removido
+  na limpeza de 2026-12-06; ver docs/consolidacao-3d.md)
 
 Garante que NENHUMA cena fique sem cenário de fundo completo.
 """

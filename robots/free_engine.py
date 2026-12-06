@@ -1019,7 +1019,7 @@ def download_and_validate_image(url: str, dest_path: str, topic_term: str = "", 
     )
     # Wikimedia exige User-Agent identificável (política de robôs); UA de navegador falso gera HTTP 429
     if "wikimedia.org" in low_url:
-        req = urllib.request.Request(url_req, headers={"User-Agent": "video-maker-free/2.0 (https://github.com/filipedeschamps/video-maker; jhonatan.satiro youtube)"})
+        req = urllib.request.Request(url_req, headers={"User-Agent": "CreatorYoutube/1.0 (https://github.com/noviso123/CreatorYoutubeOficialJhonatan; jhonatan.satiro youtube)"})
     raw_bytes = b""
     for attempt in range(5):
         try:
@@ -7265,7 +7265,7 @@ def build_global_unique_media_pool(
                 print(f"> [video-robot] [Unique Video B-Roll] Downloading clip ({origem_clip}): {v_info.get('title') or v_url}", flush=True)
                 req = urllib.request.Request(
                     v_url,
-                    headers={"User-Agent": "video-maker-free/2.0 (https://github.com/filipedeschamps/video-maker; jhonatan.satiro youtube)"},
+                    headers={"User-Agent": "CreatorYoutube/1.0 (https://github.com/noviso123/CreatorYoutubeOficialJhonatan; jhonatan.satiro youtube)"},
                 )
                 max_bytes = 18_000_000
                 downloaded = bytearray()

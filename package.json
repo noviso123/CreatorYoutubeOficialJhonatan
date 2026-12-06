@@ -1,7 +1,7 @@
 {
   "author": "",
   "bugs": {
-    "url": "https://github.com/noviso123/CreatorYoutube/issues"
+    "url": "https://github.com/noviso123/CreatorYoutubeOficialJhonatan/issues"
   },
   "dependencies": {
     "express": "^5.3.0",
@@ -11,12 +11,12 @@
   "engines": {
     "node": ">=18"
   },
-  "homepage": "https://github.com/noviso123/CreatorYoutube#readme",
+  "homepage": "https://github.com/noviso123/CreatorYoutubeOficialJhonatan#readme",
   "license": "MIT",
   "name": "creator-youtube",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/noviso123/CreatorYoutube.git"
+    "url": "git+https://github.com/noviso123/CreatorYoutubeOficialJhonatan.git"
   },
   "scripts": {
     "connect": "node conectar_youtube.js",

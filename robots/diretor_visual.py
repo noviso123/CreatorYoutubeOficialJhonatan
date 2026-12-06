@@ -167,7 +167,7 @@ def _sanitizar_query_visual(
 
 
 def _fallback_plano_deterministico(tema: str, cenas_norm: list[dict[str, Any]], canal_id: str) -> dict[str, Any]:
-    """Fallback rápido e 100% determinístico caso a chamada ao LLM falhe ou esteja indisponível."""
+    """Fallback rápido e 100% determinístico (regras locais, sem chamada externa)."""
     forbid_tema, prefer_tema, default_q = _regras_anti_homonimo_para_texto(tema)
     forbid_tema = list(dict.fromkeys(forbid_tema + GLOBAL_FORBID_UI))
     # Movimento de Ken Burns varia por cena (nunca um trecho parado >3 s) e o

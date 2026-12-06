@@ -46,7 +46,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 HIST = CONTENT / "historico-temas.json"
 FUSO = dt.timezone(dt.timedelta(hours=-3))
-UA = "video-maker-shorts/3.0 (https://github.com/filipedeschamps/video-maker; jhonatan.satiro youtube)"
+UA = "CreatorYoutube-shorts/1.0 (https://github.com/noviso123/CreatorYoutubeOficialJhonatan; jhonatan.satiro youtube)"
 CANAL = "@jhonatan.satiro"
 
 
