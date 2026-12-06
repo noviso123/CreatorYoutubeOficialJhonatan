@@ -317,13 +317,13 @@ def _avancar(p, u, dist: float):
 # Olho por estilo: (rx, ry, raio da íris, cor da íris, cílios?, rugas?)
 OLHOS_ESTILO_V3: dict[str, dict] = {
     # Luna: olhos redondos e grandes, cílios longos, íris castanha.
-    "luna": {"rx": 22, "ry": 29, "iris": 11, "cor_iris": (74, 47, 26, 255),
+    "luna": {"rx": 19, "ry": 24, "iris": 10, "cor_iris": (74, 47, 26, 255),
              "cilios": True, "rugas": False, "linha": 5},
     # Rafael: olhos estreitos e duros, pálpebra grossa, íris quase preta.
-    "rafael": {"rx": 23, "ry": 19, "iris": 11, "cor_iris": (28, 20, 16, 255),
+    "rafael": {"rx": 20, "ry": 17, "iris": 10, "cor_iris": (28, 20, 16, 255),
                "cilios": False, "rugas": False, "linha": 6},
     # Dona Célia: olhos menores e redondos, pés-de-galinha, íris avelã.
-    "dona_celia": {"rx": 19, "ry": 23, "iris": 11, "cor_iris": (96, 70, 46, 255),
+    "dona_celia": {"rx": 17, "ry": 20, "iris": 9, "cor_iris": (96, 70, 46, 255),
                    "cilios": False, "rugas": True, "linha": 4},
 }
 
@@ -332,7 +332,7 @@ BOCA_ESCALA_V3 = {"luna": 1.15, "rafael": 0.95, "dona_celia": 0.9}
 
 
 def _olhos3(estilo: str, variante: str, tam: tuple[int, int],
-            olhar_dx: float = 0.0) -> Image.Image:
+            olhar_dx: float = 0.0, olho_escala: float = 1.0) -> Image.Image:
     """Olhos v3 no canvas da cabeça. Centros em LAYOUT_V3[estilo]
     ["rosto"]["olho_e"/"olho_d"]. Variantes: aberto, fechado, arco,
     caido, arregalado, bravo. olhar_dx (-1..1) desloca a íris: o
@@ -342,7 +342,8 @@ def _olhos3(estilo: str, variante: str, tam: tuple[int, int],
     img = Image.new("RGBA", tam, (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     esc = 1.08 if variante == "arregalado" else 1.0
-    rx, ry = p["rx"] * esc, p["ry"] * esc
+    rx, ry = p["rx"] * esc * olho_escala, p["ry"] * esc * olho_escala
+    ri_base = p["iris"] * olho_escala
     for cx, cy in (rosto["olho_e"], rosto["olho_d"]):
         if variante == "fechado":
             d.arc([cx - p["rx"], cy - 6, cx + p["rx"], cy + 22], 10, 170,
@@ -366,7 +367,7 @@ def _olhos3(estilo: str, variante: str, tam: tuple[int, int],
         # íris + pupila + brilhos (menor quando arregalado = susto)
         # ix: centro da íris (desloca com o olhar; o branco fica parado)
         ix = cx + olhar_dx * rx * 0.4
-        ri = p["iris"] * (0.85 if variante == "arregalado" else 1.0)
+        ri = ri_base * (0.85 if variante == "arregalado" else 1.0)
         d.ellipse([ix - ri, cy - ri * 1.1, ix + ri, cy + ri * 1.1],
                   fill=p["cor_iris"])
         # sombra cel no topo da íris (a pálpebra cobre a luz)
@@ -417,7 +418,8 @@ def _olhos3(estilo: str, variante: str, tam: tuple[int, int],
     return img
 
 
-def _sobr3(estilo: str, variante: str, tam: tuple[int, int]) -> Image.Image:
+def _sobr3(estilo: str, variante: str, tam: tuple[int, int],
+         tilt: float = 0.0) -> Image.Image:
     """Sobrancelhas v3 no canvas da cabeça. Luna: fina e arqueada.
     Rafael: grossa e reta, quase junta. Célia: fina, curta e grisalha.
     Variantes: normal, levantada, franzida."""
@@ -431,6 +433,7 @@ def _sobr3(estilo: str, variante: str, tam: tuple[int, int]) -> Image.Image:
     else:
         larg, comp, cor = 4, 22, (110, 110, 110, 255)
     for cx, cy in (rosto["sobr_e"], rosto["sobr_d"]):
+        cy = cy + tilt  # microexpressão: sobe (-) ou desce (+) a sobrancelha
         lado = 1 if cx > tam[0] // 2 else -1
         if variante == "franzida":
             # V para dentro: ponta interna desce
@@ -450,11 +453,15 @@ def _sobr3(estilo: str, variante: str, tam: tuple[int, int]) -> Image.Image:
     return img
 
 
-def _boca3(estilo: str, variante: str, tam: tuple[int, int]) -> Image.Image:
+def _boca3(estilo: str, variante: str, tam: tuple[int, int],
+         escala: float = 1.0) -> Image.Image:
     """Boca v3 no canvas da cabeça, no centro de LAYOUT_V3[estilo]
     ["rosto"]["boca"]. Variantes: neutra, sorriso, sorriso_aberto,
-    o_peq, o_grande, reta, choro, dentes."""
-    s = BOCA_ESCALA_V3[estilo]
+    o_peq, o_grande, reta, choro, dentes + formas de fonema (§8):
+    a_grande, dentes_abertos, dentes_inf, bico, sorriso_estreito,
+    sussurro, suspiro, hesitacao. `escala` multiplica o tamanho
+    (microexpressão: a mesma emoção com a boca maior ou menor)."""
+    s = BOCA_ESCALA_V3[estilo] * escala
     cx, cy = LAYOUT_V3[estilo]["rosto"]["boca"]
     img = Image.new("RGBA", tam, (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
@@ -486,10 +493,49 @@ def _boca3(estilo: str, variante: str, tam: tuple[int, int]) -> Image.Image:
         d.line([(cx - larg + 5, cy), (cx + larg - 5, cy)], fill=TRAÇO, width=5)
     elif variante == "choro":
         d.arc([cx - larg, cy - 4, cx + larg, cy + 32], 180, 360, fill=TRAÇO, width=5)
-    elif variante == "dentes":  # careta de raiva: dentes cerrados
-        d.rounded_rectangle([cx - larg, cy - 12, cx + larg, cy + 12], radius=6,
+    elif variante == "a_grande":  # vogal "a": boca bem aberta
+        d.ellipse([cx - 18 * s, cy - 16 * s, cx + 18 * s, cy + 16 * s],
+                  fill=(110, 22, 22, 255), outline=TRAÇO, width=4)
+        d.ellipse([cx - 11 * s, cy + 3, cx + 11 * s, cy + 14 * s],
+                  fill=(230, 110, 110, 255))
+    elif variante == "dentes_abertos":  # s/t/d/n/l: dentes com abertura
+        ld = int(larg * 0.7)  # boca de dentes é mais estreita que o sorriso
+        d.rounded_rectangle([cx - ld, cy - 12, cx + ld, cy + 12], radius=6,
                             fill=BRANCO, outline=TRAÇO, width=4)
-        for x in (cx - larg // 2, cx, cx + larg // 2):
+        d.line([(cx - ld, cy), (cx + ld, cy)], fill=TRAÇO, width=3)
+        for x in (cx - ld // 2, cx, cx + ld // 2):
+            d.line([(x, cy - 12), (x, cy - 2)], fill=TRAÇO, width=2)
+            d.line([(x, cy + 2), (x, cy + 12)], fill=TRAÇO, width=2)
+    elif variante == "dentes_inf":  # f/v: lábio inferior + dentes de cima
+        ld = int(larg * 0.7)
+        d.rounded_rectangle([cx - ld, cy - 12, cx + ld, cy + 2], radius=5,
+                            fill=BRANCO, outline=TRAÇO, width=4)
+        d.arc([cx - ld + 4, cy - 2, cx + ld - 4, cy + 16], 0, 180,
+              fill=(200, 110, 110, 255), width=4)
+    elif variante == "bico":  # u: lábios franzidos
+        d.ellipse([cx - 7 * s, cy - 7 * s, cx + 7 * s, cy + 7 * s],
+                  fill=(150, 60, 60, 255), outline=TRAÇO, width=4)
+    elif variante == "sorriso_estreito":  # i: sorriso fino lateral
+        d.arc([cx - larg * 0.7, cy - 10, cx + larg * 0.7, cy + 14], 0, 180,
+              fill=TRAÇO, width=4)
+    elif variante == "sussurro":  # sussurro: abertura pequena
+        d.ellipse([cx - 8 * s, cy - 6 * s, cx + 8 * s, cy + 6 * s],
+                  fill=(110, 22, 22, 255), outline=TRAÇO, width=3)
+    elif variante == "suspiro":  # suspiro: boca aberta + ar saindo
+        d.ellipse([cx - 14 * s, cy - 15 * s, cx + 14 * s, cy + 15 * s],
+                  fill=(110, 22, 22, 255), outline=TRAÇO, width=4)
+        d.line([(cx + 20 * s, cy - 6), (cx + 34 * s, cy - 10)], fill=TRAÇO, width=3)
+        d.line([(cx + 20 * s, cy + 2), (cx + 34 * s, cy + 4)], fill=TRAÇO, width=3)
+    elif variante == "hesitacao":  # hesitação: meio-aberta, trêmula
+        d.arc([cx - larg // 2, cy - 8, cx + larg // 2, cy + 12], 0, 180,
+              fill=TRAÇO, width=4)
+        d.line([(cx - larg // 2, cy + 2), (cx + larg // 2, cy + 2)],
+               fill=TRAÇO, width=3)
+    elif variante == "dentes":  # careta de raiva: dentes cerrados
+        ld = int(larg * 0.7)
+        d.rounded_rectangle([cx - ld, cy - 12, cx + ld, cy + 12], radius=6,
+                            fill=BRANCO, outline=TRAÇO, width=4)
+        for x in (cx - ld // 2, cx, cx + ld // 2):
             d.line([(x, cy - 12), (x, cy + 12)], fill=TRAÇO, width=3)
     else:  # neutra: sorrisinho pequeno
         d.arc([cx - larg + 9, cy - 12, cx + larg - 9, cy + 20], 0, 180,
@@ -546,12 +592,12 @@ LAYOUT_V3: dict[str, dict] = {
         "cabeca_tam": (280, 260), "cabeca_xy": (460, 0),
         "rosto": {"cx": 140, "cy": 90, "rx": 58, "ry": 58,
                   "olho_e": (103, 92), "olho_d": (177, 92),
-                  "sobr_e": (105, 62), "sobr_d": (175, 62),
-                  "nariz": (140, 116), "boca": (140, 130),
+                  "sobr_e": (105, 66), "sobr_d": (175, 66),
+                  "nariz": (140, 110), "boca": (140, 134),
                   "orelha_e": (80, 92), "orelha_d": (200, 92)},
-        "torso_xy": (450, 185), "torso_tam": (300, 345),
-        "ombro_f": (742, 205), "ombro_t": (458, 205),
-        "quadril_f": (660, 530), "quadril_t": (540, 530),
+        "torso_xy": (472, 175), "torso_tam": (255, 355),
+        "ombro_f": (720, 195), "ombro_t": (480, 195),
+        "quadril_f": (648, 530), "quadril_t": (552, 530),
         "braco_sup": 185, "braco_ant": 165,
         "perna_coxa": 195, "perna_canela": 170,
         "antebraco": "manga", "perna_cor": "calca", "sapato": "sapatilha",
@@ -561,12 +607,12 @@ LAYOUT_V3: dict[str, dict] = {
         "cabeca_tam": (300, 280), "cabeca_xy": (450, 0),
         "rosto": {"cx": 150, "cy": 96, "rx": 64, "ry": 64,
                   "olho_e": (113, 98), "olho_d": (187, 98),
-                  "sobr_e": (113, 66), "sobr_d": (187, 66),
-                  "nariz": (150, 124), "boca": (150, 138),
+                  "sobr_e": (113, 70), "sobr_d": (187, 70),
+                  "nariz": (150, 118), "boca": (150, 140),
                   "orelha_e": (84, 98), "orelha_d": (216, 98)},
-        "torso_xy": (430, 200), "torso_tam": (340, 400),
-        "ombro_f": (762, 220), "ombro_t": (438, 220),
-        "quadril_f": (670, 600), "quadril_t": (530, 600),
+        "torso_xy": (455, 190), "torso_tam": (290, 410),
+        "ombro_f": (738, 210), "ombro_t": (462, 210),
+        "quadril_f": (655, 600), "quadril_t": (545, 600),
         "braco_sup": 205, "braco_ant": 185,
         "perna_coxa": 225, "perna_canela": 190,
         "antebraco": "manga", "perna_cor": "calca", "sapato": "bico",
@@ -577,12 +623,12 @@ LAYOUT_V3: dict[str, dict] = {
         "cabeca_tam": (290, 270), "cabeca_xy": (455, 0),
         "rosto": {"cx": 145, "cy": 93, "rx": 60, "ry": 61,
                   "olho_e": (108, 95), "olho_d": (182, 95),
-                  "sobr_e": (108, 64), "sobr_d": (182, 64),
-                  "nariz": (145, 120), "boca": (145, 134),
+                  "sobr_e": (108, 68), "sobr_d": (182, 68),
+                  "nariz": (145, 114), "boca": (145, 136),
                   "orelha_e": (83, 95), "orelha_d": (207, 95)},
-        "torso_xy": (440, 190), "torso_tam": (320, 370),
-        "ombro_f": (752, 210), "ombro_t": (448, 210),
-        "quadril_f": (665, 560), "quadril_t": (535, 560),
+        "torso_xy": (462, 180), "torso_tam": (275, 380),
+        "ombro_f": (730, 200), "ombro_t": (470, 200),
+        "quadril_f": (650, 560), "quadril_t": (550, 560),
         "braco_sup": 190, "braco_ant": 170,
         "perna_coxa": 205, "perna_canela": 180,
         "antebraco": "pele", "perna_cor": "pele", "sapato": "salto",
@@ -656,19 +702,19 @@ def _cabeca_base_v3(estilo: str, pele, cabelo, variante_roupa: str = "",
     _nariz3(d, estilo)
     if estilo == "luna":
         d.ellipse([rosto["cx"] - 52, rosto["cy"] + 34, rosto["cx"] - 28, rosto["cy"] + 48],
-                  fill=(255, 110, 110, 90))
+                  fill=(255, 110, 110, 60))
         d.ellipse([rosto["cx"] + 28, rosto["cy"] + 34, rosto["cx"] + 52, rosto["cy"] + 48],
-                  fill=(255, 110, 110, 90))
+                  fill=(255, 110, 110, 60))
     elif estilo == "rafael":
         d.ellipse([rosto["cx"] - 54, rosto["cy"] + 36, rosto["cx"] - 34, rosto["cy"] + 48],
-                  fill=(255, 120, 120, 60))
+                  fill=(255, 120, 120, 45))
         d.ellipse([rosto["cx"] + 34, rosto["cy"] + 36, rosto["cx"] + 54, rosto["cy"] + 48],
                   fill=(255, 120, 120, 60))
     else:
         d.ellipse([rosto["cx"] - 52, rosto["cy"] + 32, rosto["cx"] - 28, rosto["cy"] + 46],
-                  fill=(255, 120, 120, 110))
+                  fill=(255, 120, 120, 70))
         d.ellipse([rosto["cx"] + 28, rosto["cy"] + 32, rosto["cx"] + 52, rosto["cy"] + 46],
-                  fill=(255, 120, 120, 110))
+                  fill=(255, 120, 120, 70))
         # linhas de expressão: testa e cantos da boca
         d.arc([rosto["cx"] - 26, rosto["cy"] - 52, rosto["cx"] + 26, rosto["cy"] - 34],
               180, 360, fill=_escurecer(pele, 0.8), width=2)
@@ -693,24 +739,33 @@ def _cabeca_base_v3(estilo: str, pele, cabelo, variante_roupa: str = "",
     return img
 
 
+def _franja_ziguezague(d, cabelo, cx, cy, rx, ry, pontas_y=24, n_dentes=3):
+    """Franja anime: arco no topo + borda inferior em zigue-zague (mechas
+    LARGAS). As pontas ficam em cy-ry+pontas_y, sempre ACIMA dos olhos.
+    (Na v3.2 as mechas eram longas e estreitas e viravam "presas" sobre
+    os olhos e uma cortina no meio da testa — defeito visto no close.)"""
+    pts = []
+    for i in range(13):
+        t = math.pi + math.pi * i / 12.0
+        pts.append((cx + (rx + 6) * math.cos(t), cy - ry + 2 + 20 * math.sin(t)))
+    borda = []
+    for j in range(2 * n_dentes + 1):
+        x = cx + rx - j * (2 * rx) / (2 * n_dentes)
+        y = cy - ry + pontas_y if j % 2 == 1 else cy - ry + 2
+        borda.append((x, y))
+    d.polygon(pts + borda, fill=cabelo)
+    d.line(borda, fill=TRAÇO, width=3, joint="curve")
+
+
 def _franja_luna_v3(d, cabelo, rosto, variante_roupa: str = "") -> None:
     """Franja anime com 4 mechas pontudas + mechas laterais longas que
     emolduram o rosto e caem até o peito. Na presidência, grampo dourado."""
     cx, cy, rx, ry = rosto["cx"], rosto["cy"], rosto["rx"], rosto["ry"]
     claro = _clarear(cabelo, 1.25)
     escuro = _escurecer(cabelo, 0.7)
-    # massa da franja (topo da cabeça, cobrindo a testa) — curta, para as
-    # mechas pontudas aparecerem ABAIXO da borda (na v3.0 a franja era um
-    # "capacete" liso e as mechas sumiam dentro dela)
-    d.pieslice([cx - rx - 6, cy - ry - 14, cx + rx + 6, cy - ry + 28], 180, 360,
-               fill=cabelo)
-    # mechas pontudas da franja (pontas curvas para baixo, com contorno)
-    pontas = [(-0.78, 0.30), (-0.38, 0.52), (0.05, 0.56), (0.45, 0.50), (0.8, 0.28)]
-    for fx, fy in pontas:
-        px = cx + rx * fx
-        py = cy - ry * 0.35 + ry * fy
-        d.polygon([(px - 13, py - 26), (px + 13, py - 26), (px + 4, py + 14),
-                   (px - 6, py + 6)], fill=cabelo, outline=TRAÇO, width=2)
+    # massa da franja (topo da cabeça, cobrindo a testa) — zigue-zague
+    # com mechas largas; as pontas ficam acima dos olhos (v3.3)
+    _franja_ziguezague(d, cabelo, cx, cy, rx, ry, pontas_y=24, n_dentes=3)
     d.line([(cx - rx + 8, cy - ry + 6), (cx - rx + 20, cy - ry - 4)],
            fill=claro, width=4)
     d.line([(cx, cy - ry - 8), (cx + 2, cy - ry + 14)], fill=claro, width=4)
@@ -734,20 +789,14 @@ def _franja_rafael_v3(d, cabelo, rosto) -> None:
     volume só no topo, nuca curta, risca lateral marcada."""
     cx, cy, rx, ry = rosto["cx"], rosto["cy"], rosto["rx"], rosto["ry"]
     claro = _clarear(cabelo, 1.6)
-    d.pieslice([cx - rx - 6, cy - ry - 16, cx + rx + 6, cy - ry + 28], 180, 360,
-               fill=cabelo)
-    # mechas pontudas da franja (o penteado repartido, não um "capacete")
-    for fx, fy in ((-0.62, 0.34), (-0.2, 0.48), (0.22, 0.44), (0.6, 0.3)):
-        px = cx + rx * fx
-        py = cy - ry * 0.3 + ry * fy
-        d.polygon([(px - 12, py - 22), (px + 12, py - 22), (px + 3, py + 12),
-                   (px - 6, py + 5)], fill=cabelo, outline=TRAÇO, width=2)
+    # franja em zigue-zague raso (cabelo curto penteado para o lado)
+    _franja_ziguezague(d, cabelo, cx, cy, rx, ry, pontas_y=18, n_dentes=3)
     # costeletas curtas
     d.rectangle([cx - rx - 2, cy - 6, cx - rx + 10, cy + 34], fill=cabelo)
     d.rectangle([cx + rx - 10, cy - 6, cx + rx + 2, cy + 34], fill=cabelo)
     # fios claros DENTRO do cabelo (nunca abaixo da linha do cabelo)
-    for x0, y0, x1, y1 in ((cx - 32, 40, cx - 22, 62), (cx - 6, 34, cx + 2, 60),
-                           (cx + 20, 40, cx + 28, 62)):
+    for x0, y0, x1, y1 in ((cx - 32, 34, cx - 22, 48), (cx - 6, 28, cx + 2, 46),
+                           (cx + 20, 34, cx + 28, 48)):
         d.line([(x0, y0), (x1, y1)], fill=claro, width=4)
     d.line([(cx - rx + 14, cy - ry - 2), (cx + rx - 10, cy - ry + 6)],
            fill=claro, width=3)
@@ -768,16 +817,25 @@ def _franja_celia_v3(d, cabelo, rosto) -> None:
     d.arc([cx - 26, cy - ry + 2, cx + 26, cy - ry + 20], 0, 180, fill=escuro, width=4)
     d.ellipse([cx - 6, cy - ry - 16, cx + 6, cy - ry - 4],
               fill=_hx("#F2E8D5"), outline=TRAÇO, width=2)
-    # massa puxada (fina, rente à cabeça)
-    d.pieslice([cx - rx - 4, cy - ry - 10, cx + rx + 4, cy - ry + 30], 180, 360,
-               fill=cabelo)
+    # massa puxada (fina, rente à cabeça) — linha do cabelo CURVA
+    # (na v3.3 era um pieslice de borda reta: parecia um "prato" cinza)
+    pts = []
+    for i in range(13):
+        t = math.pi + math.pi * i / 12.0
+        pts.append((cx + (rx + 2) * math.cos(t), cy - ry + 10 + 26 * math.sin(t)))
+    pts += [(cx + rx + 2, cy - ry + 18), (cx + rx * 0.5, cy - ry + 12),
+            (cx, cy - ry + 6), (cx - rx * 0.5, cy - ry + 12),
+            (cx - rx - 2, cy - ry + 18)]
+    d.polygon(pts, fill=cabelo, outline=TRAÇO, width=3)
     d.line([(cx - rx + 10, cy - ry + 2), (cx - rx + 34, cy - ry - 6)],
            fill=claro, width=3)
     d.line([(cx + rx - 10, cy - ry + 2), (cx + rx - 34, cy - ry - 6)],
            fill=claro, width=3)
-    # fios soltos nas têmporas
-    d.line([(cx - rx + 2, cy - 6), (cx - rx - 2, cy + 34)], fill=cabelo, width=4)
-    d.line([(cx + rx - 2, cy - 6), (cx + rx + 2, cy + 34)], fill=cabelo, width=4)
+    # fios soltos nas têmporas (afiados, curtos)
+    d.polygon([(cx - rx + 4, cy - 6), (cx - rx - 2, cy - 6),
+               (cx - rx - 4, cy + 22), (cx - rx + 1, cy + 22)], fill=cabelo)
+    d.polygon([(cx + rx - 4, cy - 6), (cx + rx + 2, cy - 6),
+               (cx + rx + 4, cy + 22), (cx + rx - 1, cy + 22)], fill=cabelo)
 
 
 def _cabelo_tras_v3(estilo: str, cabelo, tam: tuple[int, int],
@@ -814,7 +872,7 @@ def _cabelo_tras_v3(estilo: str, cabelo, tam: tuple[int, int],
                        (cx - rx + 2, cy + ry + 110), (cx - rx - 26, cy + ry + 110)],
                       fill=cabelo)
     elif estilo == "rafael":
-        d.rounded_rectangle([cx - rx - 10, cy - ry - 14, cx + rx + 10,
+        d.rounded_rectangle([cx - rx - 10, cy - ry - 18, cx + rx + 10,
                              cy + ry + 30], radius=50, fill=cabelo)
         d.line([(cx - rx + 6, cy - ry - 4), (cx - rx + 2, cy + ry + 10)],
                fill=_clarear(cabelo, 1.6), width=3)
@@ -975,11 +1033,16 @@ def _tronco_curvo(w: int, h: int, cintura: float = 0.86) -> list:
     """Polígono do tronco com cintura: ombros largos, afina na cintura,
     abre no quadril. (0,0) é o topo do tronco."""
     cx = w // 2
-    perfil = [(0.00, 0.96), (0.18, 0.97), (0.36, 0.93), (0.55, cintura),
+    # topo com trapézio: o centro (pescoço) fica mais alto que os ombros,
+    # como no anime — o pescoço não emerge de uma linha reta (v3.1).
+    hw = (w / 2) * 0.96
+    topo = [(cx - hw, 14), (cx - hw * 0.5, 6), (cx, 0),
+            (cx + hw * 0.5, 6), (cx + hw, 14)]
+    perfil = [(0.18, 0.97), (0.36, 0.93), (0.55, cintura),
               (0.78, 0.93), (1.00, 0.97)]
     esq = [(cx - (w / 2) * f, y * h) for y, f in perfil]
-    dir_ = [(cx + (w / 2) * f, y * h) for y, f in reversed(perfil)]
-    return esq + dir_
+    dir_baixo = [(cx + (w / 2) * f, y * h) for y, f in perfil]
+    return topo + dir_baixo + list(reversed(esq))
 
 
 def _base_blusa_v3(d, img, roupa, w, h, cintura: float = 0.86) -> None:
@@ -989,13 +1052,16 @@ def _base_blusa_v3(d, img, roupa, w, h, cintura: float = 0.86) -> None:
     d.polygon(pts, fill=roupa, outline=TRAÇO, width=5)
     # sombra cel no lado direito + luz no esquerdo, SEGUINDO a curva do
     # tronco (na v3.0 era um painel reto que lia como uma "placa" separada)
-    metade = len(pts) // 2
-    dir_pts = pts[metade:]  # lado direito, de baixo para cima
-    esq_pts = pts[:metade]  # lado esquerdo, de cima para baixo
-    sombra_pts = dir_pts + [(cx + (x - cx) * 0.45, y) for x, y in reversed(dir_pts)]
+    # lado direito = pontos depois do topo (ordem: topo, direita descendo,
+    # esquerda subindo). A sombra é mais larga embaixo (diagonal orgânica).
+    dir_pts = [pt for pt in pts[5:] if pt[0] >= cx]
+    esq_pts = [pt for pt in pts[5:] if pt[0] < cx]
+    sombra_pts = dir_pts + [(cx + (x - cx) * (0.55 - 0.25 * (y / h)), y)
+                            for x, y in reversed(dir_pts)]
     d.polygon(sombra_pts, fill=_escurecer(roupa, 0.72))
-    luz_pts = esq_pts + [(cx + (x - cx) * 0.45, y) for x, y in reversed(esq_pts)]
-    d.polygon(luz_pts, fill=_clarear(roupa, 1.18))
+    luz_pts = esq_pts + [(cx + (x - cx) * (0.80 - 0.15 * (y / h)), y)
+                         for x, y in reversed(esq_pts)]
+    d.polygon(luz_pts, fill=_clarear(roupa, 1.10))
     # o contorno externo por cima (a sombra/luz cobrem parte dele)
     d.line(pts + [pts[0]], fill=TRAÇO, width=5, joint="curve")
 
@@ -1051,11 +1117,11 @@ def _torso_luna_uniforme_v3(d, img, roupa, w, h) -> None:
     esc = _escurecer(roupa, 0.68)
     _dobras(d, esc, [[(cx - 62, h * 0.42), (cx - 54, h * 0.68), (cx - 60, h * 0.92)],
                      [(cx + 62, h * 0.42), (cx + 54, h * 0.68), (cx + 60, h * 0.92)]])
-    # gola branca (duas abas)
-    d.polygon([(cx, 12), (cx - 30, 52), (cx - 8, 74), (cx, 56)], fill=BRANCO,
-              outline=TRAÇO, width=3)
-    d.polygon([(cx, 12), (cx + 30, 52), (cx + 8, 74), (cx, 56)], fill=BRANCO,
-              outline=TRAÇO, width=3)
+    # gola branca (duas abas largas e planas)
+    d.polygon([(cx - 4, 10), (cx - 38, 34), (cx - 28, 68), (cx - 6, 46)],
+              fill=BRANCO, outline=TRAÇO, width=3)
+    d.polygon([(cx + 4, 10), (cx + 38, 34), (cx + 28, 68), (cx + 6, 46)],
+              fill=BRANCO, outline=TRAÇO, width=3)
     # avental branco: alças + babador + saia do avental + bolso + laço
     d.line([(cx - 48, 16), (cx - 34, 96)], fill=_hx("#F2F2F2"), width=12)
     d.line([(cx + 48, 16), (cx + 34, 96)], fill=_hx("#F2F2F2"), width=12)
@@ -1115,10 +1181,10 @@ def _torso_rafael_v3(d, img, roupa, w, h) -> None:
     # camisa branca em V largo + gravata
     d.polygon([(cx, 16), (cx - 38, 70), (cx, 140), (cx + 38, 70)], fill=BRANCO,
               outline=TRAÇO, width=3)
-    d.polygon([(cx, 64), (cx - 18, 92), (cx, 106), (cx + 18, 92)], fill=_hx("#1F1A16"),
-              outline=TRAÇO, width=2)
-    d.polygon([(cx, 98), (cx - 16, 135), (cx, 255), (cx + 16, 135)],
+    d.polygon([(cx - 14, 68), (cx + 14, 68), (cx + 10, 96), (cx - 10, 96)],
               fill=_hx("#1F1A16"), outline=TRAÇO, width=2)
+    d.polygon([(cx - 10, 96), (cx + 10, 96), (cx + 14, 238), (cx, 256),
+               (cx - 14, 238)], fill=_hx("#1F1A16"), outline=TRAÇO, width=2)
     # lapelas do terno
     d.polygon([(cx, 16), (cx - 38, 70), (cx - 8, 140), (cx, 104)], fill=esc,
               outline=TRAÇO, width=3)
@@ -1144,9 +1210,11 @@ def _torso_celia_v3(d, img, roupa, w, h) -> None:
     esc = _escurecer(roupa, 0.68)
     _dobras(d, esc, [[(cx - 58, h * 0.42), (cx - 52, h * 0.74)],
                      [(cx + 58, h * 0.42), (cx + 52, h * 0.74)]])
-    # gola redonda branca
-    d.polygon([(cx, 12), (cx - 28, 48), (cx, 70), (cx + 28, 48)], fill=BRANCO,
-              outline=TRAÇO, width=3)
+    # gola redonda branca (duas abas)
+    d.polygon([(cx - 4, 10), (cx - 36, 34), (cx - 26, 64), (cx - 6, 44)],
+              fill=BRANCO, outline=TRAÇO, width=3)
+    d.polygon([(cx + 4, 10), (cx + 36, 34), (cx + 26, 64), (cx + 6, 44)],
+              fill=BRANCO, outline=TRAÇO, width=3)
     # botões de pérola
     for y in (0.34, 0.5, 0.66):
         d.ellipse([cx - 8, h * y, cx + 8, h * y + 16], fill=_hx("#F2E8D5"),
@@ -1188,9 +1256,10 @@ def _torso_lado_v3(d, img, estilo, roupa, w, h) -> None:
                    (cx + larg * peito - 2, h * 0.62), (cx + larg * peito - 16, h * 0.34)],
                   fill=_hx("#1F1A16"), outline=TRAÇO, width=2)
     if estilo == "luna":
-        # borda do avental na frente
-        d.line([(cx + larg * peito - 6, h * 0.3), (cx + larg * peito - 2, h - 12)],
-               fill=_hx("#F2F2F2"), width=8)
+        # borda do avental na frente (só um trecho no peito; na v3.4 a
+        # linha ia até a base e parecia um fio solto ao lado do tronco)
+        d.line([(cx + larg * peito - 6, h * 0.28), (cx + larg * peito - 2, h * 0.5)],
+               fill=_hx("#F2F2F2"), width=5)
 
 
 def _torso_costas_v3(d, img, estilo, roupa, w, h) -> None:
@@ -1198,9 +1267,9 @@ def _torso_costas_v3(d, img, estilo, roupa, w, h) -> None:
     cx = w // 2
     pts = _tronco_curvo(w, h, 0.88)
     d.polygon(pts, fill=roupa, outline=TRAÇO, width=5)
-    metade = len(pts) // 2
-    dir_pts = pts[metade:]
-    sombra_pts = dir_pts + [(cx + (x - cx) * 0.45, y) for x, y in reversed(dir_pts)]
+    dir_pts = [pt for pt in pts[5:] if pt[0] >= cx]
+    sombra_pts = dir_pts + [(cx + (x - cx) * (0.55 - 0.25 * (y / h)), y)
+                            for x, y in reversed(dir_pts)]
     d.polygon(sombra_pts, fill=_escurecer(roupa, 0.72))
     d.line(pts + [pts[0]], fill=TRAÇO, width=5, joint="curve")
     # costura central + gola de trás
@@ -1331,8 +1400,8 @@ def _sapato_v3(d: ImageDraw.ImageDraw, pe, facing: int, sapato: str,
     elif sapato == "salto":  # Dona Célia: salto baixo
         d.rounded_rectangle([px - 20, py - 10, px + 20 + dx, py + 14], radius=10,
                             fill=_hx("#2E7D4F"), outline=TRAÇO, width=4)
-        d.polygon([(px + 8 * facing, py + 12), (px + 20 * facing, py + 12),
-                   (px + 18 * facing, py + 28), (px + 6 * facing, py + 28)],
+        d.polygon([(px - 4 * facing, py + 12), (px + 10 * facing, py + 12),
+                   (px + 8 * facing, py + 34), (px - 6 * facing, py + 34)],
                   fill=_hx("#2E7D4F"), outline=TRAÇO, width=3)
         d.line([(px - 20, py + 8), (px + 20 + dx, py + 8)], fill=TRAÇO, width=3)
     else:  # Luna: sapatilha branca com lacinho
@@ -1676,13 +1745,19 @@ class Chibi:
     # -- cabeça -------------------------------------------------------------
     def cabeca(self, expressao: str, boca_estado: int, piscar: bool,
                falando: bool = False, dano: int = 0, vista: str = "frente",
-               olhar_dx: float = 0.0) -> Image.Image:
+               olhar_dx: float = 0.0, variacao: int = 0,
+               boca_fonema: str | None = None) -> Image.Image:
         """Compõe a cabeça com olhos/boca/sobrancelha da expressão.
 
         boca_estado: 0 fechada, 1 meio, 2 aberta (só vale quando falando).
         dano: 0–3, ferimentos progressivos (só v3). vista: "frente" |
         "lado" (perfil) | "costas" (só cabelo). olhar_dx (-1..1) desloca
-        a íris: o personagem olha para o lado sem mexer a cabeça."""
+        a íris: o personagem olha para o lado sem mexer a cabeça.
+        variacao (0–3, só v3/frente): microexpressão — a mesma emoção
+        com sobrancelha/boca/olhos levemente diferentes (nunca a mesma
+        cara estática). boca_fonema: forma de boca por fonema (ex.:
+        "a_grande", "bico", "sussurro") — quando falando, substitui o
+        envelope; use boca_em() para calcular a forma no instante t."""
         if not self.v3:
             olhos_v, boca_v, sobr_v = EXPRESSOES.get(expressao, EXPRESSOES["neutro"])
             if falando:
@@ -1746,7 +1821,18 @@ class Chibi:
                 d.arc([ex - 16, ey - 34, ex + 16, ey - 12], 200, 340, fill=TRAÇO, width=4)
             else:
                 d.line([(ex - 16, ey - 22), (ex + 16, ey - 22)], fill=TRAÇO, width=4)
-            # boca de perfil (na ponta dos lábios)
+            # boca de perfil (na ponta dos lábios) — formas de fonema
+            # caem no desenho mais próximo do perfil
+            if boca_v in ("a_grande", "suspiro"):
+                boca_v = "o_grande"
+            elif boca_v in ("sussurro", "bico"):
+                boca_v = "o_peq"
+            elif boca_v in ("dentes_abertos", "dentes_inf"):
+                boca_v = "dentes"
+            elif boca_v == "sorriso_estreito":
+                boca_v = "sorriso"
+            elif boca_v == "hesitacao":
+                boca_v = "neutra"
             bx, by = rosto["cx"] + rosto["rx"] * 0.62, rosto["cy"] + rosto["ry"] * 0.45
             if boca_v in ("o_peq", "o_grande"):
                 r = 6 if boca_v == "o_peq" else 9
@@ -1772,19 +1858,28 @@ class Chibi:
         olhos_v, boca_v, sobr_v = EXPRESSOES_V3.get(expressao, EXPRESSOES_V3["neutro"])
         if falando:
             boca_v = BOCA_FALA_V3[max(0, min(2, boca_estado))]
+            if boca_fonema:
+                boca_v = boca_fonema  # fonema manda sobre o envelope
         if piscar:
             olhos_v = "fechado"
         img = self._cache["cabeca_frente"].copy()
         d = ImageDraw.Draw(img)
         tam_cab = tuple(self.layout["cabeca_tam"])
-        img.paste(self._cache[f"sobr3_{sobr_v}"], (0, 0), self._cache[f"sobr3_{sobr_v}"])
-        if olhar_dx:
-            olhos_img = _olhos3(self.id, olhos_v, tam_cab, olhar_dx=olhar_dx)
+        olho_esc, sobr_tilt, boca_esc = _variacao_delta(expressao, variacao)
+        if variacao or boca_fonema or olhar_dx:
+            # microexpressão / fonema: camadas frescas, não o cache
+            sobr_img = _sobr3(self.id, sobr_v, tam_cab, tilt=sobr_tilt)
+            img.paste(sobr_img, (0, 0), sobr_img)
+            olhos_img = _olhos3(self.id, olhos_v, tam_cab, olhar_dx=olhar_dx,
+                                olho_escala=olho_esc)
             img.paste(olhos_img, (0, 0), olhos_img)
+            boca_img = _boca3(self.id, boca_v, tam_cab, escala=boca_esc)
+            img.paste(boca_img, (0, 0), boca_img)
         else:
+            img.paste(self._cache[f"sobr3_{sobr_v}"], (0, 0), self._cache[f"sobr3_{sobr_v}"])
             img.paste(self._cache[f"olhos3_{olhos_v}"], (0, 0),
                       self._cache[f"olhos3_{olhos_v}"])
-        img.paste(self._cache[f"boca3_{boca_v}"], (0, 0), self._cache[f"boca3_{boca_v}"])
+            img.paste(self._cache[f"boca3_{boca_v}"], (0, 0), self._cache[f"boca3_{boca_v}"])
         if dano > 0:
             _ferimento_rosto_v3(d, max(0, min(3, int(dano))), self.id)
         if expressao in ("choro", "triste", "dor"):
@@ -1792,12 +1887,12 @@ class Chibi:
                 d.ellipse([ox - 6, oy + 26, ox + 6, oy + 44], fill=(120, 180, 255, 220))
                 d.line([(ox, oy + 42), (ox, oy + 56)], fill=(120, 180, 255, 220), width=4)
         if expressao in ("medo", "surpreso", "surpresa", "dor"):
-            d.ellipse([rosto["cx"] + rosto["rx"] - 16, rosto["cy"] - 30,
-                       rosto["cx"] + rosto["rx"] + 2, rosto["cy"] - 10],
+            d.ellipse([rosto["cx"] + rosto["rx"] - 6, rosto["cy"] - 48,
+                       rosto["cx"] + rosto["rx"] + 6, rosto["cy"] - 32],
                       fill=(140, 200, 255, 230))  # gota de suor (têmpora)
-            d.line([(rosto["cx"] + rosto["rx"] - 7, rosto["cy"] - 12),
-                    (rosto["cx"] + rosto["rx"] - 7, rosto["cy"] + 2)],
-                   fill=(140, 200, 255, 230), width=4)
+            d.line([(rosto["cx"] + rosto["rx"], rosto["cy"] - 34),
+                    (rosto["cx"] + rosto["rx"], rosto["cy"] - 24)],
+                   fill=(140, 200, 255, 230), width=2)
         return img
 
     # -- braços/pernas v3 -----------------------------------------------------
@@ -1922,7 +2017,9 @@ class Chibi:
                squash_x: float = 1.0, squash_y: float = 1.0,
                inclinacao: float = 0.0, dano: int = 0,
                vista: str = "frente", olhar_dx: float = 0.0,
-               cabelo_dx: float = 0.0, cabelo_dy: float = 0.0) -> Image.Image:
+               cabelo_dx: float = 0.0, cabelo_dy: float = 0.0,
+               variacao: int = 0, boca_fonema: str | None = None,
+               rotacao: float = 0.0) -> Image.Image:
         """Compõe o personagem inteiro no canvas (pés em y=ALT).
 
         Ângulos em graus a partir da vertical para baixo; positivo = para
@@ -1935,7 +2032,11 @@ class Chibi:
         dano (0–3, ferimentos progressivos no rosto e nos braços),
         vista ("frente" | "lado" | "costas" — lado/costas são para a folha
         de design, com pose neutra), olhar_dx (-1..1, direção do olhar),
-        cabelo_dx/dy (movimento secundário do cabelo de trás).
+        cabelo_dx/dy (movimento secundário do cabelo de trás),
+        variacao (0–3, microexpressão — ver cabeca()), boca_fonema
+        (forma de boca por fonema — ver cabeca()), rotacao (graus,
+        corpo inteiro ao redor do centro: 90 = deitado, cabeça para a
+        esquerda; 360 = giro completo — deitar/girar usam isso).
         As âncoras das mãos ficam em self.ultimas_ancoras."""
         if not self.v3:
             img = self._base_sem_bracos.copy() if self._base_sem_bracos is not None else Image.new("RGBA", (self.LARG, self.ALT), (0, 0, 0, 0))
@@ -1956,6 +2057,35 @@ class Chibi:
                 img = img.resize((nw, nh), Image.BILINEAR)
             if facing < 0:
                 img = img.transpose(Image.FLIP_LEFT_RIGHT)
+            # v1 também devolve as âncoras (antes o ramo v1 nunca as
+            # atualizava e camada_mao() quebrava com KeyError nos 4
+            # personagens v1 — defeito pré-existente do v2, sem regressão
+            # de desenho: só preenche o estado que faltava).
+            pts = self.ancoras(braco_f, braco_t)
+            maos = {
+                "mao_f": (_avancar((275, 380), _dir(braco_f), 285),
+                          _dir(braco_f), "aberta", 1),
+                "mao_t": (_avancar((125, 380), _dir(braco_t), 285),
+                          _dir(braco_t), "aberta", -1),
+            }
+            if escala != 1.0:
+                for k in pts:
+                    x, y, a = pts[k]
+                    pts[k] = (x * escala, y * escala, a)
+                for k in maos:
+                    p, u, e, l = maos[k]
+                    maos[k] = ((p[0] * escala, p[1] * escala), u, e, l)
+            if facing < 0:
+                W = img.size[0]
+                for k in pts:
+                    x, y, a = pts[k]
+                    pts[k] = (W - 1 - x, y, -a)
+                for k in maos:
+                    p, u, e, l = maos[k]
+                    maos[k] = ((W - 1 - p[0], p[1]), (-u[0], u[1]), e, -l)
+            self.ultimas_ancoras = pts
+            self._ultima_mao = maos
+            self._ultimo_tamanho = img.size
             return img
         # --- v3 ---
         lay = self.layout
@@ -2005,11 +2135,11 @@ class Chibi:
             # ficavam flutuando longe do corpo, nas posições de frente)
             cx_tronco = tx + lay["torso_tam"][0] // 2
             y_ombro = ty + 18
-            punho_t, u_t, palma_t = self._braco_v3(d, (cx_tronco - 26, y_ombro),
-                                                   0.0, 0.0, "aberta",
+            punho_t, u_t, palma_t = self._braco_v3(d, (cx_tronco - 34, y_ombro),
+                                                   -6.0, 0.0, "aberta",
                                                    escuro=True, lado=-1)
-            punho_f, u_f, palma_f = self._braco_v3(d, (cx_tronco + 26, y_ombro),
-                                                   0.0, 0.0, "aberta",
+            punho_f, u_f, palma_f = self._braco_v3(d, (cx_tronco + 34, y_ombro),
+                                                   6.0, 0.0, "aberta",
                                                    escuro=False, lado=1)
         else:
             punho_t, u_t, palma_t = self._braco_v3(d, lay["ombro_t"], 0.0, 0.0,
@@ -2021,7 +2151,8 @@ class Chibi:
         _ferimento_braco(d, punho_f, u_f, dano)
         # Cabeça com tilt ao redor do pescoço e bob vertical.
         cab = self.cabeca(expressao, boca_estado, piscar, falando=falando,
-                          dano=dano, vista=vista, olhar_dx=olhar_dx)
+                          dano=dano, vista=vista, olhar_dx=olhar_dx,
+                          variacao=variacao, boca_fonema=boca_fonema)
         rosto = lay["rosto"]
         pescoco = (rosto["cx"], rosto["cy"] + rosto["ry"])
         if abs(cabeca_tilt) > 0.5:
@@ -2105,6 +2236,28 @@ class Chibi:
                 a2 = math.degrees(math.atan2(u[0], u[1])) + inclinacao
                 maos[k] = (p2, _dir(a2), e, l)
             W, H = img.size
+        if abs(rotacao) > 0.5:
+            # Rotação do corpo inteiro ao redor do centro da imagem
+            # (o centro do corpo coincide com o centro do canvas nos 3).
+            # PIL rotate(θ): ponto (x,y) -> (cx+(x-cx)cosθ+(y-cy)sinθ,
+            # cy-(x-cx)sinθ+(y-cy)cosθ); θ=90 leva a cabeça para a esquerda.
+            th = math.radians(rotacao)
+            cos_t, sin_t = math.cos(th), math.sin(th)
+            cx_c, cy_c = W / 2.0, H / 2.0
+            img = img.rotate(rotacao, resample=Image.BILINEAR,
+                             center=(cx_c, cy_c))
+            for k in pts:
+                x, y, a = pts[k]
+                dx, dy = x - cx_c, y - cy_c
+                pts[k] = (cx_c + dx * cos_t + dy * sin_t,
+                          cy_c - dx * sin_t + dy * cos_t, a + rotacao)
+            for k in maos:
+                p, u, e, l = maos[k]
+                dx, dy = p[0] - cx_c, p[1] - cy_c
+                p2 = (cx_c + dx * cos_t + dy * sin_t,
+                      cy_c - dx * sin_t + dy * cos_t)
+                a2 = math.degrees(math.atan2(u[0], u[1])) + rotacao
+                maos[k] = (p2, _dir(a2), e, l)
         if facing < 0:
             img = img.transpose(Image.FLIP_LEFT_RIGHT)
             for k in pts:
@@ -2166,6 +2319,8 @@ EXPRESSOES_V3.update({
     "sorriso": ("arco", "sorriso", "normal"),
     "suspeita": ("aberto", "reta", "franzida"),
     "determinacao": ("bravo", "reta", "franzida"),
+    "entusiasmo": ("arregalado", "sorriso_aberto", "levantada"),
+    "frustracao": ("caido", "reta", "franzida"),
 })
 
 
@@ -2363,8 +2518,10 @@ def acao_completa(nome: str, t: float, duracao: float = 1.0) -> dict:
     """Kwargs de compor() (+ extras com '_') para a ação completa nomeada,
     no instante t (s) de uma ação de `duracao` (s). Ações: andar, correr,
     parar, sentar, levantar, virar, cair, tropecar, pular, empurrar,
-    puxar, impacto, respirar. Cada uma tem preparação, execução, impacto,
-    reação e recuperação (prompt mestre §2/§4)."""
+    puxar, impacto, respirar, deitar, girar, inclinar, carregar. Cada uma
+    tem preparação, execução, impacto, reação e recuperação (prompt
+    mestre §2/§4). "andar" genérico usa o ciclo padrão; para o andar
+    PRÓPRIO de cada personagem use ciclo_andar(pid, t) (§1)."""
     if nome not in ACAO_COMPLETA:
         raise KeyError(f"ação completa desconhecida: {nome!r} "
                        f"(opções: {sorted(ACAO_COMPLETA)})")
@@ -2459,3 +2616,597 @@ def resumo_identidade(personagem_id: str) -> dict:
         "roupa_tipo": spec["roupa_tipo"], "acessorio": spec["acessorio"],
         "tracos_distintivos": tracos,
     }
+
+
+# ===========================================================================
+# Prompt mestre 2D DEFINITIVO (versão ampliada, 06/12/2026 ~12:12) — §1/§2/
+# §3/§4/§8/§11. Substitui a versão anterior do prompt. Tudo 2D, quadro a
+# quadro / rigging 2D, 100% determinístico e off-line: NENHUMA API externa,
+# nenhum modelo 3D, nenhum serviço de geração. (O prompt mestre 3D foi
+# descartado pelo usuário; o único padrão é docs/prompt-mestre-2d.md.)
+#
+# O que esta versão acrescenta ao rig v3:
+# - §1 identidade COMPORTAMENTAL: PERFIL_COMPORTAMENTAL + ciclo_andar() +
+#   postura_repouso() + gesto() — cada personagem anda, fica em pé e
+#   gesticula do seu jeito. A Luna humilhada NÃO se move como o Rafael
+#   arrogante nem como a Dona Célia autoritária.
+# - §2 animação ampliada: deitar, girar, inclinar, carregar (além de
+#   virar, que já existia) — com peso, continuidade e naturalidade.
+# - §3 expressões ampliadas: entusiasmo e frustração + microexpressão
+#   (variacao 0–3: a mesma emoção nunca é a mesma cara estática).
+# - §4 física com consequência EMOCIONAL: estado_apos_evento() — a
+#   postura e o comportamento DEPOIS do evento intenso, com recuperação
+#   gradual (t_recuperacao 0..1).
+# - §8 dublagem por fonema: BOCA_FONEMA + boca_para_fonema() +
+#   fonema_para_boca() + sequencia_labial() + boca_em() — o render
+#   aciona a forma de boca pelo som, além de sussurro, hesitação e
+#   suspiro. (O v2 usava só o envelope RMS: BOCA_FALA_V3 continua
+#   valendo como fallback.)
+# - §10/§11 storyboard: STORYBOARD_C0_C6 + pose_cena() — a pose-chave
+#   de cada personagem em cada cena do piloto, com legenda.
+# ===========================================================================
+
+def _variacao_delta(expressao: str, variacao: int) -> tuple[float, float, float]:
+    """Microexpressão (§3): a mesma emoção nunca é a mesma cara estática.
+    variacao 0 = base; 1 = sobrancelha mais levantada + boca maior;
+    2 = olhos mais estreitos + sobrancelha mais baixa + boca menor;
+    3 = intensidade máxima (olhos maiores + boca maior + sobrancelha
+    mais marcada). Devolve (olho_escala, sobr_tilt, boca_escala).
+    `sobr_tilt` negativo = sobrancelha levantada."""
+    v = max(0, min(3, int(variacao)))
+    return ((1.0, 0.0, 1.0), (1.0, -5.0, 1.12), (0.92, 5.0, 0.9),
+            (1.06, 8.0, 1.2))[v]
+
+
+# ---------------------------------------------------------------------------
+# §8 — sincronização labial por fonema (visemas do português brasileiro).
+# Mapeamento grafema -> classe articulatória -> forma de boca do rig.
+# É uma aproximação determinística (não é um fonetizador real): serve
+# para o render acionar a boca a partir do texto da fala + duração,
+# com precisão de fonema em vez de só abrir/fechar pelo envelope.
+# ---------------------------------------------------------------------------
+BOCA_FONEMA: dict[str, str] = {
+    "a": "a_grande", "e": "o_grande", "i": "sorriso_estreito",
+    "o": "o_peq", "u": "bico", "bilabial": "reta",
+    "labiodental": "dentes_inf", "alveolar": "dentes_abertos",
+    "fricativa": "o_peq", "vibrante": "o_grande", "pausa": "neutra",
+    "sussurro": "sussurro", "suspiro": "suspiro", "hesitacao": "hesitacao",
+}
+
+_VOGAL: dict[str, str] = {
+    "a": "a", "á": "a", "à": "a", "ã": "a", "â": "a",
+    "e": "e", "é": "e", "ê": "e", "i": "i", "í": "i",
+    "o": "o", "ó": "o", "ô": "o", "õ": "o", "u": "u", "ú": "u", "ü": "u",
+}
+
+_CONSOANTE: dict[str, str] = {
+    "m": "bilabial", "b": "bilabial", "p": "bilabial",
+    "f": "labiodental", "v": "labiodental",
+    "s": "alveolar", "z": "alveolar", "c": "alveolar", "ç": "alveolar",
+    "t": "alveolar", "d": "alveolar", "n": "alveolar", "l": "alveolar",
+    "x": "fricativa", "j": "fricativa", "g": "fricativa",
+    "r": "vibrante",
+}
+
+
+def boca_para_fonema(fonema: str) -> str:
+    """Forma de boca do rig para um fonema/classe ("a", "bilabial",
+    "sussurro", ...). Desconhecido -> "neutra" (boca fechada)."""
+    f = (fonema or "").strip().lower()
+    if f in BOCA_FONEMA:
+        return BOCA_FONEMA[f]
+    if f in _VOGAL:
+        return BOCA_FONEMA[_VOGAL[f]]
+    if f in _CONSOANTE:
+        return BOCA_FONEMA[_CONSOANTE[f]]
+    return "neutra"
+
+
+def fonema_para_boca(texto: str) -> list[tuple[str, str, str]]:
+    """Texto -> lista de (letra, classe, forma_de_boca). "ch" vira um só
+    fonema fricativo; "h" mudo e outros caracteres não abrem a boca."""
+    out: list[tuple[str, str, str]] = []
+    txt = (texto or "").lower()
+    i = 0
+    while i < len(txt):
+        if txt[i:i + 2] == "ch":
+            out.append(("ch", "fricativa", BOCA_FONEMA["fricativa"]))
+            i += 2
+            continue
+        ch = txt[i]
+        if ch in _VOGAL:
+            out.append((ch, _VOGAL[ch], BOCA_FONEMA[_VOGAL[ch]]))
+        elif ch in _CONSOANTE:
+            out.append((ch, _CONSOANTE[ch], BOCA_FONEMA[_CONSOANTE[ch]]))
+        elif ch in " \t\n.,;:!?…":
+            out.append((ch, "pausa", BOCA_FONEMA["pausa"]))
+        i += 1
+    return out
+
+
+def sequencia_labial(texto: str, duracao_s: float) -> list[tuple[float, float, str]]:
+    """Texto + duração -> [(t0, t1, forma_de_boca), ...]: a boca de cada
+    fonema, com o tempo distribuído pelo peso do som (vogal dura mais
+    que consoante; pausa é mais curta). Determinístico."""
+    seq = fonema_para_boca(texto)
+    if not seq:
+        return []
+    pesos = [1.5 if cl in ("a", "e", "i", "o", "u") else
+             0.8 if cl == "pausa" else 1.0 for (_, cl, _) in seq]
+    total = sum(pesos) or 1.0
+    dur = max(0.1, float(duracao_s))
+    t = 0.0
+    out: list[tuple[float, float, str]] = []
+    for (_, _, boca), peso in zip(seq, pesos):
+        dt = max(0.01, dur * peso / total)
+        out.append((round(t, 3), round(t + dt, 3), boca))
+        t += dt
+    return out
+
+
+def boca_em(texto: str, duracao_s: float, t: float) -> str:
+    """Forma de boca no instante t (s) da fala `texto` de `duracao_s`.
+    É a função que o render chama por quadro para o lip-sync por fonema.
+    Fora da fala (t >= duracao) -> a última forma (geralmente "neutra")."""
+    seq = sequencia_labial(texto, duracao_s)
+    if not seq:
+        return "neutra"
+    for (t0, t1, boca) in seq:
+        if t < t1:
+            return boca
+    return seq[-1][2]
+
+
+# ---------------------------------------------------------------------------
+# §1 — identidade COMPORTAMENTAL: como cada um fica em pé, anda, gesticula
+# e reage. Não é só roupa e cor: é postura, ritmo e maneirismo.
+# ---------------------------------------------------------------------------
+PERFIL_COMPORTAMENTAL: dict[str, dict] = {
+    "luna": {
+        "descricao": "Faxineira jovem, humilhada no escritório e dona do "
+                     "prédio na presidência. Contida quando humilhada, "
+                     "firme e calma quando revelada.",
+        "postura": "ombros caídos, cabeça levemente baixa, mãos juntas "
+                   "na frente do corpo",
+        "andar": {"perna_amp": 16.0, "braco_amp": 8.0, "bob": 2.0,
+                  "cabeca_tilt": -6.0, "inclinacao": -2.0, "cadencia": 1.25},
+        "gestos": ["encolher_ombros", "olhar_chao", "ajustar_avental",
+                   "segurar_balde_duas_maos", "recolher"],
+        "maneirismos": ["olha para o chão quando envergonhada",
+                        "ajusta o avental com as duas mãos",
+                        "passos curtos e rápidos",
+                        "segura o balde com as duas mãos",
+                        "encolhe os ombros quando gritam com ela"],
+        "reacao_humilhacao": "encolhe, cabeça baixa, recolhe em silêncio",
+        "reacao_revelacao": "ereta, queixo alto, voz calma e firme",
+    },
+    "rafael": {
+        "descricao": "Gerente arrogante do escritório. Peito estufado, "
+                     "queixo alto, gestos largos — até congelar na "
+                     "presidência e desabar na demissão.",
+        "postura": "peito estufado, queixo alto, passos longos e lentos",
+        "andar": {"perna_amp": 30.0, "braco_amp": 18.0, "bob": 3.0,
+                  "cabeca_tilt": 6.0, "inclinacao": 3.0, "cadencia": 0.85},
+        "gestos": ["apontar", "cruzar_bracos", "ajustar_gravata", "rir",
+                   "congelar"],
+        "maneirismos": ["aponta com o dedo quando grita",
+                        "ajusta a gravata antes de falar",
+                        "ri com a cabeça para trás",
+                        "congela inteiro quando é surpreendido",
+                        "anda devagar, como quem é dono do lugar"],
+        "reacao_humilhacao": "grita e aponta; não aceita ser contrariado",
+        "reacao_revelacao": "congela, olhos arregalados, boca entreaberta",
+    },
+    "dona_celia": {
+        "descricao": "Senhora madura, autoridade silenciosa. Viu a "
+                     "humilhação, chamou o Rafael e revelou a verdade "
+                     "com calma. Postura ereta, gestos medidos.",
+        "postura": "ereta, passos firmes e medidos, mãos na cintura ou "
+                   "juntas na frente",
+        "andar": {"perna_amp": 22.0, "braco_amp": 10.0, "bob": 1.5,
+                  "cabeca_tilt": 0.0, "inclinacao": 0.0, "cadencia": 1.0},
+        "gestos": ["mao_cintura", "aceno_autoridade", "mostrar_documento",
+                   "consolar"],
+        "maneirismos": ["mão na cintura quando decide",
+                        "acena com autoridade, sem pressa",
+                        "fala devagar e olhando nos olhos",
+                        "consola com a mão no ombro"],
+        "reacao_humilhacao": "observa em silêncio; depois consola a Luna",
+        "reacao_revelacao": "ainda mais autoritária: mostra a escritura",
+    },
+}
+
+
+def perfil_comportamental(personagem_id: str) -> dict:
+    """Perfil comportamental completo do personagem (cópia)."""
+    if personagem_id not in PERFIL_COMPORTAMENTAL:
+        raise KeyError(f"sem perfil comportamental: {personagem_id!r} "
+                       f"(opções: {sorted(PERFIL_COMPORTAMENTAL)})")
+    return dict(PERFIL_COMPORTAMENTAL[personagem_id])
+
+
+def ciclo_andar(personagem_id: str, t: float, duracao: float = 1.0) -> dict:
+    """Ciclo de andar PRÓPRIO do personagem (§1): kwargs de compor() no
+    instante t (s) de um passo de `duracao` (s). Luna: passos curtos e
+    rápidos, cabeça baixa; Rafael: passos longos e lentos, queixo alto;
+    Célia: passos firmes e medidos. (O _acao_andar genérico é o ciclo
+    padrão, sem personalidade.)"""
+    perfil = PERFIL_COMPORTAMENTAL[personagem_id]["andar"]
+    ph = 2.0 * math.pi * ((t * perfil["cadencia"] / max(0.1, duracao)) % 1.0)
+    s = math.sin(ph)
+    pa, ba = perfil["perna_amp"], perfil["braco_amp"]
+    return {"perna_f": pa * s, "perna_t": -pa * s,
+            "joelho_f": 0.6 * pa * max(0.0, math.sin(ph)),
+            "joelho_t": 0.6 * pa * max(0.0, -math.sin(ph)),
+            "braco_f": ba * math.sin(ph + math.pi), "braco_t": ba * s,
+            "bob_y": perfil["bob"] * abs(s),
+            "squash_y": 1.0 - 0.02 * abs(s),
+            "cabeca_tilt": perfil["cabeca_tilt"],
+            "inclinacao": perfil["inclinacao"],
+            "cabelo_dy": 2.0 * s, "expressao": "neutro"}
+
+
+def postura_repouso(personagem_id: str) -> dict:
+    """Postura de repouso do personagem (§1): kwargs de compor() para
+    ele parado, do jeito dele — não é a pose neutra genérica."""
+    posturas = {
+        "luna": {"cabeca_tilt": -6.0, "inclinacao": -2.0, "braco_f": 6.0,
+                 "braco_t": 6.0, "cotovelo_f": 20.0, "cotovelo_t": 20.0,
+                 "expressao": "neutro"},
+        "rafael": {"cabeca_tilt": 6.0, "inclinacao": 3.0, "braco_f": -8.0,
+                   "braco_t": -8.0, "cotovelo_f": 10.0, "cotovelo_t": 10.0,
+                   "expressao": "neutro"},
+        "dona_celia": {"cabeca_tilt": 0.0, "inclinacao": 0.0, "braco_f": 4.0,
+                       "braco_t": 4.0, "cotovelo_f": 15.0, "cotovelo_t": 15.0,
+                       "expressao": "neutro"},
+    }
+    if personagem_id not in posturas:
+        raise KeyError(f"sem postura de repouso: {personagem_id!r}")
+    return dict(posturas[personagem_id])
+
+
+# Gestos próprios por personagem (§1): nome -> kwargs de compor().
+GESTOS: dict[str, dict[str, dict]] = {
+    "luna": {
+        "encolher_ombros": {"expressao": "vergonha", "cabeca_tilt": 8.0,
+                            "squash_y": 0.97, "braco_f": 8.0, "braco_t": 8.0,
+                            "cotovelo_f": 30.0, "cotovelo_t": 30.0},
+        "olhar_chao": {"expressao": "triste", "cabeca_tilt": 14.0,
+                       "inclinacao": -3.0},
+        "ajustar_avental": {"expressao": "neutro", "braco_f": 45.0,
+                            "cotovelo_f": -70.0, "mao_f": "fechada",
+                            "braco_t": 20.0, "cotovelo_t": -50.0},
+        "segurar_balde_duas_maos": {"expressao": "neutro", "braco_f": 15.0,
+                                    "cotovelo_f": 8.0, "mao_f": "segurando",
+                                    "braco_t": 12.0, "cotovelo_t": 10.0,
+                                    "mao_t": "segurando"},
+        "recolher": {"expressao": "triste", "squash_y": 0.90, "bob_y": 12.0,
+                     "perna_f": 35.0, "joelho_f": -30.0, "perna_t": 20.0,
+                     "joelho_t": -15.0, "braco_f": 30.0, "cotovelo_f": 10.0,
+                     "mao_f": "segurando", "cabeca_tilt": 12.0,
+                     "inclinacao": 6.0},
+    },
+    "rafael": {
+        "apontar": {"expressao": "bravo", "braco_f": 85.0, "cotovelo_f": 5.0,
+                    "mao_f": "aberta", "braco_t": 10.0, "cabeca_tilt": -4.0,
+                    "inclinacao": 4.0},
+        "cruzar_bracos": {"expressao": "suspeita", "braco_f": 35.0,
+                          "cotovelo_f": -105.0, "mao_f": "fechada",
+                          "braco_t": 30.0, "cotovelo_t": 100.0,
+                          "mao_t": "fechada", "cabeca_tilt": 4.0},
+        "ajustar_gravata": {"expressao": "neutro", "braco_f": 60.0,
+                            "cotovelo_f": -100.0, "mao_f": "fechada",
+                            "cabeca_tilt": -4.0},
+        "rir": {"expressao": "triunfo", "cabeca_tilt": -10.0, "braco_f": 20.0,
+                "cotovelo_f": 20.0, "squash_y": 1.03},
+        "congelar": {"expressao": "choque", "braco_f": 0.0, "braco_t": 0.0,
+                     "cotovelo_f": 0.0, "cotovelo_t": 0.0, "cabeca_tilt": 0.0,
+                     "inclinacao": 0.0, "squash_y": 1.0},
+    },
+    "dona_celia": {
+        "mao_cintura": {"expressao": "determinacao", "braco_f": 30.0,
+                        "cotovelo_f": -95.0, "mao_f": "fechada",
+                        "braco_t": 8.0, "cabeca_tilt": -3.0},
+        "aceno_autoridade": {"expressao": "determinacao", "braco_f": 70.0,
+                             "cotovelo_f": 20.0, "mao_f": "aberta",
+                             "cabeca_tilt": -4.0},
+        "mostrar_documento": {"expressao": "determinacao", "braco_f": 80.0,
+                              "cotovelo_f": 10.0, "mao_f": "segurando",
+                              "braco_t": 15.0, "cabeca_tilt": -2.0},
+        "consolar": {"expressao": "preocupacao", "braco_f": 40.0,
+                     "cotovelo_f": 30.0, "mao_f": "aberta",
+                     "cabeca_tilt": 6.0, "inclinacao": 2.0},
+    },
+}
+
+
+def gesto(personagem_id: str, nome: str) -> dict:
+    """Kwargs de compor() para o gesto próprio nomeado (cópia)."""
+    if personagem_id not in GESTOS or nome not in GESTOS[personagem_id]:
+        opcoes = sorted(GESTOS.get(personagem_id, {}))
+        raise KeyError(f"gesto desconhecido: {personagem_id!r}/{nome!r} "
+                       f"(opções: {opcoes})")
+    return dict(GESTOS[personagem_id][nome])
+
+
+# ---------------------------------------------------------------------------
+# §2 — ações ampliadas: deitar, girar, inclinar, carregar (5 fases cada).
+# ---------------------------------------------------------------------------
+def _acao_deitar(t: float, dur: float) -> dict:
+    k = min(1.0, t / dur)
+    if k < 0.25:  # preparação: agacha (antecipação do peso)
+        q = _suavizar(k / 0.25)
+        return {"squash_y": 1.0 - 0.08 * q, "bob_y": 8.0 * q,
+                "perna_f": 25.0 * q, "joelho_f": 45.0 * q,
+                "perna_t": 15.0 * q, "joelho_t": 35.0 * q,
+                "expressao": "neutro"}
+    if k < 0.55:  # execução: o corpo vai ao chão (rotação 0 -> 90°)
+        q = _ease_out((k - 0.25) / 0.30)
+        return {"rotacao": 90.0 * q, "squash_y": 0.92, "bob_y": 8.0,
+                "perna_f": 25.0, "perna_t": 15.0,
+                "braco_f": 30.0 * q, "braco_t": 25.0 * q,
+                "expressao": "surpreso"}
+    if k < 0.65:  # impacto: poeira + tremor
+        return {"rotacao": 90.0, "squash_y": 0.88, "perna_f": 25.0,
+                "perna_t": 15.0, "braco_f": 30.0, "braco_t": 25.0,
+                "expressao": "dor", "_poeira": 1.0, "tremor": 2.0}
+    # reação + recuperação: fica deitado, poeira assentando
+    q = _suavizar((k - 0.65) / 0.35)
+    return {"rotacao": 90.0, "squash_y": 0.88 + 0.04 * q,
+            "perna_f": 25.0, "perna_t": 15.0, "braco_f": 30.0,
+            "braco_t": 25.0, "expressao": "dor", "_poeira": 1.0 - q}
+
+
+def _acao_girar(t: float, dur: float) -> dict:
+    # Giro completo 360°: o corpo afina de lado (squash_x) no meio do giro.
+    k = min(1.0, t / dur)
+    giro = 360.0 * k
+    afina = math.sin(2.0 * math.pi * k) ** 2  # 1 nos quartos (de lado)
+    return {"rotacao": giro, "squash_x": 1.0 - 0.45 * afina,
+            "cabelo_dx": 6.0 * math.sin(2.0 * math.pi * k),
+            "expressao": "triunfo" if k > 0.9 else "surpreso",
+            "_linhas": 1.0 if 0.1 < k < 0.9 else 0.0}
+
+
+def _acao_inclinar(t: float, dur: float) -> dict:
+    # Inclinar o corpo para frente e voltar: peso deslocado, cabeça
+    # compensa no sentido contrário (equilíbrio), _dx move o corpo.
+    k = min(1.0, t / dur)
+    if k < 0.40:
+        q = _suavizar(k / 0.40)
+        inc = 14.0 * q
+    elif k < 0.60:
+        inc = 14.0
+    else:
+        inc = 14.0 * (1.0 - _suavizar((k - 0.60) / 0.40))
+    return {"inclinacao": inc, "cabeca_tilt": -0.4 * inc,
+            "_dx": 30.0 * (inc / 14.0), "expressao": "neutro"}
+
+
+def _acao_carregar(t: float, dur: float) -> dict:
+    # Carregar objeto com as duas mãos: passo curto e lento, corpo
+    # inclinado para frente pelo peso, braços estendidos segurando.
+    ph = 2.0 * math.pi * ((t / dur) % 1.0)
+    s = math.sin(ph)
+    return {"perna_f": 12.0 * s, "perna_t": -12.0 * s,
+            "joelho_f": 8.0 * max(0.0, math.sin(ph)),
+            "joelho_t": 8.0 * max(0.0, -math.sin(ph)),
+            "braco_f": 55.0, "cotovelo_f": 25.0, "mao_f": "segurando",
+            "braco_t": 50.0, "cotovelo_t": 30.0, "mao_t": "segurando",
+            "inclinacao": 5.0, "bob_y": 1.5 * abs(s),
+            "cabelo_dy": 1.5 * s, "expressao": "determinacao"}
+
+
+ACAO_COMPLETA.update({
+    "deitar": _acao_deitar, "girar": _acao_girar,
+    "inclinar": _acao_inclinar, "carregar": _acao_carregar,
+})
+
+
+# ---------------------------------------------------------------------------
+# §4 — física com consequência EMOCIONAL: o estado do personagem DEPOIS
+# do evento intenso. A postura fica alterada (a Luna humilhada não volta
+# a andar como antes; o Rafael congelado não gesticula como antes) e só
+# volta ao normal com t_recuperacao -> 1 (a expressão de recuperação é
+# o passo do meio: choque -> frustração -> neutro).
+# ---------------------------------------------------------------------------
+ESTADOS_APOS_EVENTO: dict[tuple[str, str], dict] = {
+    ("luna", "humilhacao"): {
+        "compor": {"cabeca_tilt": 12.0, "inclinacao": -4.0, "squash_y": 0.97,
+                   "braco_f": 6.0, "braco_t": 6.0, "cotovelo_f": 25.0,
+                   "cotovelo_t": 25.0},
+        "cabeca": {"expressao": "vergonha", "olhar_dx": -0.3, "variacao": 1},
+        "recuperacao": "triste",
+        "descricao": "Depois da humilhação, a Luna fica encolhida: ombros "
+                     "caídos, cabeça baixa, olhar desviado. A postura só "
+                     "volta ao normal quando t_recuperacao chega a 1.",
+    },
+    ("rafael", "congelamento"): {
+        "compor": {"cabeca_tilt": 0.0, "inclinacao": 0.0, "braco_f": 0.0,
+                   "braco_t": 0.0, "squash_y": 1.0},
+        "cabeca": {"expressao": "choque", "variacao": 2},
+        "recuperacao": "frustracao",
+        "descricao": "Depois de ver a Luna na presidência, o Rafael "
+                     "congela: corpo rígido, olhos arregalados, boca "
+                     "entreaberta. Na recuperação ele passa pela "
+                     "frustração antes de voltar ao neutro.",
+    },
+    ("rafael", "demissao"): {
+        "compor": {"cabeca_tilt": 10.0, "inclinacao": -3.0, "squash_y": 0.98,
+                   "braco_f": 4.0, "braco_t": 4.0},
+        "cabeca": {"expressao": "frustracao", "variacao": 1},
+        "recuperacao": "triste",
+        "descricao": "Depois da demissão, o Rafael fica cabisbaixo e sem "
+                     "reação: cabeça baixa, ombros caídos, sem os gestos "
+                     "de antes.",
+    },
+    ("luna", "revelacao"): {
+        "compor": {"cabeca_tilt": -4.0, "inclinacao": 2.0, "braco_f": -6.0,
+                   "braco_t": -6.0},
+        "cabeca": {"expressao": "triunfo", "variacao": 0},
+        "recuperacao": "determinacao",
+        "descricao": "Na presidência, a Luna fica ereta e firme: queixo "
+                     "alto, postura aberta, voz calma. É o oposto da Luna "
+                     "humilhada do escritório.",
+    },
+    ("dona_celia", "revelacao"): {
+        "compor": {"cabeca_tilt": -3.0, "inclinacao": 2.0},
+        "cabeca": {"expressao": "determinacao", "variacao": 0},
+        "recuperacao": "determinacao",
+        "descricao": "Na revelação, a Dona Célia fica ainda mais "
+                     "autoritária: ereta, olhar firme, gestos de comando.",
+    },
+}
+
+ESTADOS_APOS_EVENTO_GENERICOS: dict[str, dict] = {
+    "queda": {
+        "compor": {"cabeca_tilt": 12.0, "inclinacao": -6.0, "squash_y": 0.96,
+                   "braco_f": 20.0, "braco_t": 15.0},
+        "cabeca": {"expressao": "dor", "variacao": 1},
+        "recuperacao": "triste",
+        "descricao": "Depois da queda, o personagem fica curvado e com dor; "
+                     "a recuperação é lenta.",
+    },
+    "impacto": {
+        "compor": {"cabeca_tilt": 10.0, "inclinacao": -8.0, "squash_y": 0.97},
+        "cabeca": {"expressao": "dor", "variacao": 2},
+        "recuperacao": "neutro",
+        "descricao": "Depois do impacto, o personagem protege o corpo e "
+                     "recua; volta ao neutro com a recuperação.",
+    },
+    "susto": {
+        "compor": {"cabeca_tilt": 0.0, "inclinacao": -2.0, "squash_y": 1.0},
+        "cabeca": {"expressao": "choque", "variacao": 1},
+        "recuperacao": "neutro",
+        "descricao": "Depois do susto, o personagem fica parado e "
+                     "arregalado por um instante.",
+    },
+}
+
+
+def estado_apos_evento(personagem_id: str, evento: str,
+                       t_recuperacao: float = 0.0) -> dict:
+    """Estado emocional/comportamental DEPOIS de um evento intenso (§4).
+    Devolve {"compor": {...}, "cabeca": {...}, "descricao": ...} — os
+    kwargs de compor() já misturados com o neutro por t_recuperacao
+    (0 = no auge do estado; 1 = totalmente recuperado). A "cabeca" traz
+    expressao/olhar_dx/variacao para compor()."""
+    t = max(0.0, min(1.0, float(t_recuperacao)))
+    base = ESTADOS_APOS_EVENTO.get((personagem_id, evento))
+    if base is None:
+        base = ESTADOS_APOS_EVENTO_GENERICOS.get(evento)
+    if base is None:
+        opcoes = sorted({e for (_, e) in ESTADOS_APOS_EVENTO}
+                        | set(ESTADOS_APOS_EVENTO_GENERICOS))
+        raise KeyError(f"evento desconhecido: {evento!r} (opções: {opcoes})")
+    compor: dict = {}
+    for k, v in base["compor"].items():
+        neutro = 1.0 if k == "squash_y" else 0.0
+        compor[k] = v + (neutro - v) * t
+    cabeca = dict(base["cabeca"])
+    if t >= 1.0:
+        cabeca["expressao"] = "neutro"
+    elif t >= 0.6:
+        cabeca["expressao"] = base.get("recuperacao", "neutro")
+    return {"compor": compor, "cabeca": cabeca,
+            "descricao": base["descricao"]}
+
+
+# ---------------------------------------------------------------------------
+# §10/§11 — storyboard do piloto: a pose-chave de cada personagem em cada
+# cena C0–C6 (ancorado em piloto_drama_2026-12-06/correcao_v2:
+# plano_animacao_2d.json + falas_timing.json + roteiro_drama.txt).
+# tipo: "gesto" (GESTOS), "pose" (POSE_SEGURAR), "luta" (POSE_LUTA),
+# "acao" (ciclo_andar no instante t), "estado" (estado_apos_evento).
+# pose_cena() devolve None quando o personagem não está na cena.
+# ---------------------------------------------------------------------------
+STORYBOARD_C0_C6: dict[int, dict[str, dict]] = {
+    0: {
+        "luna": {"tipo": "pose", "ref": "balde", "expressao": "neutro",
+                 "legenda": "C0 — Luna limpa o escritório com o balde."},
+    },
+    1: {
+        "rafael": {"tipo": "gesto", "ref": "apontar", "expressao": "bravo",
+                   "legenda": "C1 — Rafael grita: 'Faxineira não entra na "
+                              "sala de reunião!'"},
+        "luna": {"tipo": "gesto", "ref": "encolher_ombros",
+                 "expressao": "vergonha",
+                 "legenda": "C1 — Luna encolhe, cabeça baixa, sem responder."},
+    },
+    2: {
+        "luna": {"tipo": "gesto", "ref": "recolher", "expressao": "triste",
+                 "legenda": "C2 — Luna recolhe tudo em silêncio."},
+        "dona_celia": {"tipo": "gesto", "ref": "consolar",
+                       "expressao": "preocupacao",
+                       "legenda": "C2 — Célia: 'Eu vi tudo, querida.'"},
+    },
+    3: {
+        "dona_celia": {"tipo": "gesto", "ref": "aceno_autoridade",
+                       "expressao": "determinacao",
+                       "legenda": "C3 — Célia chama Rafael à presidência."},
+        "rafael": {"tipo": "acao", "ref": "andar", "t": 0.12,
+                   "expressao": "entusiasmo",
+                   "legenda": "C3 — Rafael: 'Finalmente, a minha promoção!'"},
+    },
+    4: {
+        "rafael": {"tipo": "gesto", "ref": "ajustar_gravata",
+                   "expressao": "entusiasmo",
+                   "legenda": "C4 — Rafael entra sorrindo: 'Bom dia! Vim "
+                              "assinar a minha promoção!'"},
+        "dona_celia": {"tipo": "gesto", "ref": "mao_cintura",
+                       "expressao": "determinacao",
+                       "legenda": "C4 — Célia: 'Sente-se, Rafael. A reunião "
+                                  "já começou.'"},
+    },
+    5: {
+        "dona_celia": {"tipo": "gesto", "ref": "mostrar_documento",
+                       "expressao": "determinacao",
+                       "legenda": "C5 — Célia mostra a escritura do prédio."},
+        "luna": {"tipo": "estado", "ref": "revelacao",
+                 "expressao": "determinacao", "variante": "presidencia",
+                 "legenda": "C5 — Luna, de terno: 'Hoje a reunião é sobre "
+                            "a sua demissão.'"},
+        "rafael": {"tipo": "gesto", "ref": "congelar", "expressao": "choque",
+                   "legenda": "C5 — Rafael congela ao ver a Luna na "
+                              "presidência."},
+    },
+    6: {
+        "luna": {"tipo": "luta", "ref": "comemoracao", "expressao": "triunfo",
+                 "variante": "presidencia",
+                 "legenda": "C6 — Luna: 'Comenta PARTE 2 para ver a "
+                            "reviravolta!'"},
+        "rafael": {"tipo": "estado", "ref": "demissao",
+                   "expressao": "frustracao",
+                   "legenda": "C6 — Rafael derrotado, cabeça baixa."},
+    },
+}
+
+
+def pose_cena(personagem_id: str, cena: int) -> dict | None:
+    """Pose-chave do personagem na cena C0–C6 do piloto (§11).
+    Devolve {"compor": {...}, "legenda": ..., "variante": ...} ou None
+    quando o personagem não está na cena. Os kwargs de "compor" já
+    incluem a expressão da cena."""
+    cena = int(cena)
+    if cena not in STORYBOARD_C0_C6:
+        raise KeyError(f"cena desconhecida: {cena} (opções: 0–6)")
+    item = STORYBOARD_C0_C6[cena].get(personagem_id)
+    if item is None:
+        return None
+    tipo, ref = item["tipo"], item.get("ref", "")
+    if tipo == "gesto":
+        kw = gesto(personagem_id, ref)
+    elif tipo == "pose":
+        kw = pose_para(ref)
+    elif tipo == "luta":
+        kw = pose_luta(ref)
+    elif tipo == "acao":
+        kw = ciclo_andar(personagem_id, item.get("t", 0.25))
+    elif tipo == "estado":
+        kw = estado_apos_evento(personagem_id, ref)["compor"]
+    else:
+        kw = {}
+    kw = dict(kw)
+    kw["expressao"] = item.get("expressao", kw.get("expressao", "neutro"))
+    return {"compor": kw, "legenda": item["legenda"],
+            "variante": item.get("variante", "")}

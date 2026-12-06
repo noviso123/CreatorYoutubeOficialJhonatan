@@ -56,7 +56,10 @@ TRAÇO = (30, 20, 16)
 # de variante só acontece por decisão narrativa explícita na cena.
 PALETAS = {
     "escritorio_corporativo": [
-        {"parede": "#E8D9B8", "parede2": "#D9C49A", "chao": "#8A6A44", "detalhe": "#7A1F2B"},
+        # identidade do escritório (§6): o lugar da humilhação — paredes
+        # cinza-azuladas frias, piso acinzentado, luz fluorescente fria.
+        # (variante 0 = padrão do piloto; C0-C3 usam a mesma paleta.)
+        {"parede": "#C7D0D6", "parede2": "#A9B6BE", "chao": "#6E6258", "detalhe": "#7A1F2B"},
         {"parede": "#EFD9C0", "parede2": "#E0BE96", "chao": "#7A5A3A", "detalhe": "#3A6EA5"},
         {"parede": "#DCE8D0", "parede2": "#C2D4AE", "chao": "#6A5A44", "detalhe": "#2E7D4F"},
     ],
@@ -176,7 +179,7 @@ def _desenhar_sol(d: ImageDraw.ImageDraw, cx: int, cy: int, r: int, cor: tuple,
             [cx - r - 18, cy - r - 18, cx + r + 18, cy + r + 18], fill=(*cor, 60)))
     else:
         d.ellipse([cx - r - 18, cy - r - 18, cx + r + 18, cy + r + 18],
-                  fill=(*cor, 60) if len(cor) == 3 else cor)
+                  fill=_mistura(cor, (255, 255, 255), 0.45))
     if raios:
         for i in range(12):
             ang = math.radians(i * 30 + t * 6.0)  # gira devagar
@@ -428,14 +431,17 @@ def _grama_primeiro_plano(d: ImageDraw.ImageDraw, y0: int, y1: int, t: float,
     d.rectangle([0, y0, W, y1], fill=cor)
     for i in range(n):
         x = int(20 + _rand(seed, i) * (W - 40))
+        # duas fileiras: base do quadro e meio da faixa (textura no meio)
+        base_y = y1 if i % 2 == 0 else y0 + 150
         h = 26 + int(_rand(seed, i + 30) * 34)
         dx = int(6 * math.sin(t * 1.6 + i))
-        d.line([(x, y1), (x + dx, y1 - h)], fill=_claro(cor, 35), width=5)
-        d.line([(x + 8, y1), (x + 8 + dx, y1 - h + 12)], fill=_claro(cor, 18), width=4)
-    # flores no primeiro plano
-    for i in range(7):
+        d.line([(x, base_y), (x + dx, base_y - h)], fill=_claro(cor, 35), width=5)
+        d.line([(x + 8, base_y), (x + 8 + dx, base_y - h + 12)],
+               fill=_claro(cor, 18), width=4)
+    # flores no primeiro plano (espalhadas pela faixa, não só embaixo)
+    for i in range(12):
         x = int(60 + _rand(seed, i + 70) * (W - 120))
-        y = y1 - 12 - int(_rand(seed, i + 90) * 26)
+        y = y0 + 30 + int(_rand(seed, i + 90) * (y1 - y0 - 60))
         for dx, dy in ((-7, 0), (7, 0), (0, -7), (0, 7)):
             d.ellipse([x + dx - 5, y + dy - 5, x + dx + 5, y + dy + 5],
                       fill=(255, 220, 90) if i % 2 == 0 else (255, 150, 180))
@@ -445,16 +451,20 @@ def _grama_primeiro_plano(d: ImageDraw.ImageDraw, y0: int, y1: int, t: float,
 def _montanhas(d: ImageDraw.ImageDraw, y_horiz: int, t: float = 0.0) -> None:
     """Montanhas em 2 planos com perspectiva atmosférica: longe pálida e
     azulada (com neve), perto verde escura."""
-    # plano de fundo (longe, pálido)
+    # plano de fundo (longe, pálido) + sombreamento cel na encosta direita
     d.polygon([(0, y_horiz), (220, y_horiz - 300), (430, y_horiz)], fill=(140, 165, 185))
+    d.polygon([(220, y_horiz - 300), (430, y_horiz), (220, y_horiz)], fill=(118, 144, 164))
     d.polygon([(200, y_horiz - 280), (220, y_horiz - 300), (245, y_horiz - 272)],
               fill=(245, 248, 252))
     d.polygon([(380, y_horiz), (640, y_horiz - 350), (900, y_horiz)], fill=(125, 150, 175))
+    d.polygon([(640, y_horiz - 350), (900, y_horiz), (640, y_horiz)], fill=(104, 128, 154))
     d.polygon([(610, y_horiz - 322), (640, y_horiz - 350), (672, y_horiz - 318)],
               fill=(245, 248, 252))
     # plano próximo (perto, verde escuro, com textura de mata)
     d.polygon([(0, y_horiz), (300, y_horiz - 210), (620, y_horiz)], fill=(62, 96, 66))
+    d.polygon([(300, y_horiz - 210), (620, y_horiz), (300, y_horiz)], fill=(50, 80, 54))
     d.polygon([(520, y_horiz), (780, y_horiz - 240), (1080, y_horiz)], fill=(52, 84, 58))
+    d.polygon([(780, y_horiz - 240), (1080, y_horiz), (780, y_horiz)], fill=(42, 70, 48))
     for i in range(12):
         x = int(40 + _rand(47, i) * 1000)
         y = y_horiz - 30 - int(_rand(47, i + 20) * 130)
@@ -568,23 +578,26 @@ def _parede_paineis(d: ImageDraw.ImageDraw, img: Image.Image, y_horiz: int,
 
 
 def _feixe_luz_janela(tela: Image.Image, jan: tuple, y_chao: int, t: float,
-                      cor: tuple = (255, 235, 170), alfa: int = 18) -> None:
+                      cor: tuple = (255, 235, 170), alfa: int = 18,
+                      fator: float = 1.0) -> None:
     """Volume de luz da janela: feixe em leque da janela até o piso +
-    poeira flutuando dentro dele (função de t)."""
+    poeira flutuando dentro dele (função de t). ``fator`` modula a força
+    do feixe (clima emocional: 0.7 na humilhação, 1.5 na revelação)."""
     x0, _y0, x1, y1 = jan
     # o feixe abre para o lado oposto à janela (luz entra em ângulo);
     # alfa baixo: o feixe é volume de luz, não uma placa clara no chão
     dx = 170 if x0 < W // 2 else -170
     _mesclar(tela, lambda dd: dd.polygon(
         [(x0, y1), (x1, y1), (x1 + dx, y_chao), (x0 + dx, y_chao)],
-        fill=(*cor, alfa)))
-    d = ImageDraw.Draw(tela, "RGBA")
-    for i in range(8):
-        x = int(x0 + 40 + _rand(9, i) * (x1 - x0 - 80) + dx * 0.5
-                + 14 * math.sin(t * 0.6 + i * 2.0))
-        y = int(y1 + 40 + _rand(9, i + 20) * (y_chao - y1 - 80)
-                + 10 * math.cos(t * 0.5 + i))
-        d.ellipse([x - 3, y - 3, x + 3, y + 3], fill=(255, 240, 200, 130))
+        fill=(*cor, int(alfa * fator))))
+    def _poeira(dd):
+        for i in range(8):
+            x = int(x0 + 40 + _rand(9, i) * (x1 - x0 - 80) + dx * 0.5
+                    + 14 * math.sin(t * 0.6 + i * 2.0))
+            y = int(y1 + 40 + _rand(9, i + 20) * (y_chao - y1 - 80)
+                    + 10 * math.cos(t * 0.5 + i))
+            dd.ellipse([x - 3, y - 3, x + 3, y + 3], fill=(255, 240, 200, 130))
+    _mesclar(tela, _poeira)
 
 
 def _luz_viva(tela: Image.Image, t: float, intensidade: float = 14.0,
@@ -596,6 +609,37 @@ def _luz_viva(tela: Image.Image, t: float, intensidade: float = 14.0,
     cor = (255, 220, 150, max(0, alfa)) if quente else (170, 200, 255, max(0, alfa))
     d.rectangle([0, 0, W, H], fill=cor)
     tela.alpha_composite(overlay)
+
+# ---------------------------------------------------------------------------
+# Clima emocional da cena (prompt mestre definitivo, §5/§6/§9): a luz e a
+# atmosfera do cenário acompanham o arco emocional — a cena da humilhação
+# NÃO tem a mesma luz da cena da revelação. Estado opcional
+# ``clima_emocional`` (não confundir com ``clima`` do octógono):
+# neutro | opressivo | tensao | amanhecer | revelacao.
+# O véu é uniforme e NÃO muda a geometria do cômodo (continuidade §10).
+# ---------------------------------------------------------------------------
+CLIMAS_EMOCIONAIS = {
+    # clima -> (véu RGBA sobre o quadro, fator do feixe de luz da janela)
+    "neutro": (None, 1.0),
+    "opressivo": ((72, 96, 132, 30), 0.7),    # humilhação: luz fria e dura
+    "tensao": ((96, 106, 126, 20), 0.85),     # silêncio pesado, suspense
+    "amanhecer": ((255, 226, 178, 16), 1.0),  # manhã seguinte: pálido, calmo
+    "revelacao": ((255, 205, 118, 24), 1.5),  # virada: dourado e quente
+}
+
+
+def _clima_emocional(estado: dict) -> tuple:
+    """(véu RGBA ou None, fator do feixe) do clima emocional do estado."""
+    return CLIMAS_EMOCIONAIS.get(str(estado.get("clima_emocional", "neutro")),
+                                 (None, 1.0))
+
+
+def _veu_clima_emocional(tela: Image.Image, estado: dict) -> None:
+    """Véu atmosférico do clima emocional (mesclado de verdade)."""
+    veu, _fator = _clima_emocional(estado)
+    if veu is not None:
+        _mesclar(tela, lambda dd: dd.rectangle([0, 0, W, H], fill=veu))
+
 
 # ---------------------------------------------------------------------------
 # Janela anime: céu vivo + skyline em 2 planos + vidro + cortinas
@@ -718,6 +762,9 @@ def _janela_animada(d: ImageDraw.ImageDraw, x0: int, y0: int, x1: int, y1: int,
         _passaros(dc, (0, 0, lw, lh), t)
     if vista == "cidade":
         _skyline(dc, 0, int(lh * 0.45), lw, lh, t, hora_dia)
+    elif vista == "cidade_alta":
+        # vista de cima (dona do prédio): prédios baixos, muito céu
+        _skyline(dc, 0, int(lh * 0.62), lw, lh, t, hora_dia)
     elif vista == "jardim":
         # jardim visto da janela: árvores + cerca
         _desenhar_arvore(dc, int(lw * 0.22), lh, t, fase=0.0, escala=0.55)
@@ -745,6 +792,8 @@ def _janela_animada(d: ImageDraw.ImageDraw, x0: int, y0: int, x1: int, y1: int,
             _desenhar_nuvens(d, (x0, y0, x1, y1), t, seed=7)
         if vista == "cidade":
             _skyline(d, x0, int(y0 + (y1 - y0) * 0.45), x1, y1, t, hora_dia)
+        elif vista == "cidade_alta":
+            _skyline(d, x0, int(y0 + (y1 - y0) * 0.62), x1, y1, t, hora_dia)
     # esquadrias com profundidade (moldura externa em contorno — NUNCA
     # preencher por cima do céu já colado; o fill aqui cobria a janela)
     d.rectangle([x0 - 10, y0 - 10, x1 + 10, y1 + 10], outline=(96, 66, 40), width=14)
@@ -768,12 +817,18 @@ def _janela_animada(d: ImageDraw.ImageDraw, x0: int, y0: int, x1: int, y1: int,
 # luminária, porta, mesa da presidência
 # ---------------------------------------------------------------------------
 def _cadeira_escritorio(d: ImageDraw.ImageDraw, x: int, y_chao: int,
-                        cor: tuple = (50, 60, 80), escala: float = 1.0) -> None:
+                        cor: tuple = (50, 60, 80), escala: float = 1.0,
+                        tela: Image.Image | None = None) -> None:
     """Cadeira de escritório anime: base de 5 rodízios, pistão, assento,
     encosto com apoio lombar e braços."""
     e = escala
-    # sombra de contato
-    d.ellipse([x - 95 * e, y_chao - 8, x + 95 * e, y_chao + 18], fill=(0, 0, 0, 60))
+    # sombra de contato (mesclada de verdade — alfa via ImageDraw direto
+    # substituiria o pixel e viraria preto chapado no RGB final)
+    if tela is not None:
+        _mesclar(tela, lambda dd: dd.ellipse(
+            [x - 95 * e, y_chao - 8, x + 95 * e, y_chao + 18], fill=(0, 0, 0, 60)))
+    else:
+        d.ellipse([x - 95 * e, y_chao - 8, x + 95 * e, y_chao + 18], fill=(0, 0, 0, 60))
     # base de 5 rodízios
     for ang in (-70, -25, 25, 70, 180):
         a = math.radians(ang)
@@ -823,15 +878,20 @@ def _monitor(d: ImageDraw.ImageDraw, x0: int, y_base: int, larg: int = 150,
            (x0 + larg - 14, y_base - 100)]
     d.line(pts, fill=(255, 255, 255), width=4)
     d.polygon([(x0 + 14, y_base - 58), (x0 + 30, y_base - 58), (x0 + 14, y_base - 78)],
-              fill=(255, 255, 255, 90))
+              fill=(255, 255, 255))
 
 
 def _mesa_escritorio(d: ImageDraw.ImageDraw, x0: int, y: int, x1: int,
-                     cor: tuple, t: float = 0.0, com_monitor: bool = True) -> None:
+                     cor: tuple, t: float = 0.0, com_monitor: bool = True,
+                     tela: Image.Image | None = None) -> None:
     """Estação de trabalho anime: tampo de madeira com veios e brilho,
     pernas, monitor com gráfico, teclado, papéis, caneca e luminária de
     mesa. Sombra projetada no piso."""
-    d.ellipse([x0 - 10, y + 128, x1 + 10, y + 158], fill=(0, 0, 0, 55))
+    if tela is not None:
+        _mesclar(tela, lambda dd: dd.ellipse(
+            [x0 - 10, y + 128, x1 + 10, y + 158], fill=(0, 0, 0, 55)))
+    else:
+        d.ellipse([x0 - 10, y + 128, x1 + 10, y + 158], fill=(0, 0, 0, 55))
     # tampo com veio da madeira + brilho
     d.rectangle([x0, y, x1, y + 26], fill=cor, outline=TRAÇO, width=5)
     d.rectangle([x0 + 6, y + 4, x1 - 6, y + 11], fill=_claro(cor, 35))
@@ -945,7 +1005,8 @@ def _tapete_anime(d: ImageDraw.ImageDraw, cx: int, cy: int, rx: int, ry: int,
 
 
 def _luminaria_mesa(d: ImageDraw.ImageDraw, x: int, y_base: int, t: float,
-                    cor_cupula: tuple = (255, 220, 140)) -> None:
+                    cor_cupula: tuple = (255, 220, 140),
+                    tela: Image.Image | None = None) -> None:
     """Luminária de mesa anime: base, haste, cúpula com luz quente e
     halo pulsando devagar + poça de luz na mesa."""
     brilho = 200 + int(35 * math.sin(t * 0.8))
@@ -956,8 +1017,13 @@ def _luminaria_mesa(d: ImageDraw.ImageDraw, x: int, y_base: int, t: float,
                (x - 26, y_base - 128)], fill=cor_cupula, outline=TRAÇO, width=4)
     d.ellipse([x - 26, y_base - 132, x + 26, y_base - 118], fill=(255, brilho, 120),
               outline=TRAÇO, width=3)
-    d.ellipse([x - 60, y_base - 150, x + 60, y_base - 100],
-              outline=(255, 220, 120, 90), width=5)
+    if tela is not None:
+        _mesclar(tela, lambda dd: dd.ellipse(
+            [x - 60, y_base - 150, x + 60, y_base - 100],
+            outline=(255, 220, 120, 90), width=5))
+    else:
+        d.ellipse([x - 60, y_base - 150, x + 60, y_base - 100],
+                  outline=(255, 220, 120, 90), width=5)
 
 
 def _porta_anime(d: ImageDraw.ImageDraw, x0: int, y0: int, x1: int, y1: int,
@@ -985,11 +1051,16 @@ def _porta_anime(d: ImageDraw.ImageDraw, x0: int, y0: int, x1: int, y1: int,
 
 
 def _mesa_presidencia(d: ImageDraw.ImageDraw, x0: int, y: int, x1: int,
-                      cor: tuple = (70, 45, 25), t: float = 0.0) -> None:
+                      cor: tuple = (70, 45, 25), t: float = 0.0,
+                      tela: Image.Image | None = None) -> None:
     """Mesa da presidência anime: tampo grosso de madeira nobre com filete
     de latão, gaveteiros com puxadores dourados, mata-borrão de couro,
     telefone, porta-canetas, papéis e plaquinha PRESIDÊNCIA."""
-    d.ellipse([x0 - 10, y + 128, x1 + 10, y + 158], fill=(0, 0, 0, 60))
+    if tela is not None:
+        _mesclar(tela, lambda dd: dd.ellipse(
+            [x0 - 10, y + 128, x1 + 10, y + 158], fill=(0, 0, 0, 60)))
+    else:
+        d.ellipse([x0 - 10, y + 128, x1 + 10, y + 158], fill=(0, 0, 0, 60))
     # tampo grosso com filete de latão + brilho da madeira
     d.rectangle([x0, y, x1, y + 34], fill=cor, outline=TRAÇO, width=6)
     d.rectangle([x0 + 8, y + 5, x1 - 8, y + 13], fill=_claro(cor, 32))
@@ -1086,6 +1157,48 @@ def compor_camadas(fundo: Image.Image, meio: Image.Image,
     out = _centro(fundo).copy()
     out.alpha_composite(_centro(meio))
     out.alpha_composite(_centro(primeiro_plano))
+    return out
+
+
+def enquadrar(camadas_dict: dict, dx: float = 0.0, dy: float = 0.0,
+              zoom: float = 1.0, rot: float = 0.0,
+              parallax: tuple = (0.0, 0.5, 1.0)) -> Image.Image:
+    """Reenquadramento dramático (§7) a partir das camadas com overscan:
+    travelling (``dx``/``dy`` em px), zoom in (``zoom`` > 1), tilt holandês
+    (``rot`` em graus, |rot| <= 8 — acima disso o overscan não cobre os
+    cantos) e parallax por plano (fundo/meio/primeiro_plano com fatores
+    diferentes). Devolve RGBA 1080x1920.
+
+    Uso: ``enquadrar(cenario.camadas(t), dx=60, zoom=1.2, rot=4)``.
+    Os personagens são colados entre "meio" e "primeiro_plano" pelo
+    render — para manter o enquadramento, aplique o MESMO (dx, dy, zoom,
+    rot) à camada de personagens (fator de parallax 0.5, igual ao meio).
+
+    Limitação honesta: isto é reenquadramento 2D do MESMO desenho — um
+    ângulo realmente diferente do cômodo (ex.: contra-plongée mostrando
+    o teto) exigiria desenhar uma variante nova do cenário, que ainda
+    não existe."""
+    ov = int(camadas_dict.get("overscan_px", OVERSCAN))
+    planos = [camadas_dict["fundo"], camadas_dict["meio"],
+              camadas_dict["primeiro_plano"]]
+    zoom = max(1.0, float(zoom))
+    rot = max(-8.0, min(8.0, float(rot)))
+    saidas = []
+    for plano, fator in zip(planos, parallax):
+        im = plano
+        if rot:
+            im = im.rotate(rot, resample=Image.BILINEAR,
+                           center=(im.width / 2, im.height / 2))
+        # janela central com parallax: fundo quase parado, frente acompanha
+        cx = im.width / 2 + dx * float(fator)
+        cy = im.height / 2 + dy * float(fator)
+        ww, hh = W / zoom, H / zoom
+        rec = im.crop((int(cx - ww / 2), int(cy - hh / 2),
+                       int(cx + ww / 2), int(cy + hh / 2)))
+        saidas.append(rec.resize((W, H), Image.BILINEAR))
+    out = saidas[0].copy()
+    out.alpha_composite(saidas[1])
+    out.alpha_composite(saidas[2])
     return out
 
 
@@ -1193,6 +1306,18 @@ class CenarioAnimado:
         fn = getattr(self, f"_anim_frente_{self.nome}", None)
         if fn is not None:
             fn(d, frente, t)
+        # tremor: o MESMO deslocamento do frame() em cada plano (senão os
+        # dois caminhos divergem na batida/nocaute)
+        tremor = self.params(t).get("tremor", 0.0)
+        if tremor and tremor > 0.4:
+            dx = int(tremor * math.sin(t * 37.0))
+            dy = int(tremor * 0.7 * math.sin(t * 29.0 + 1.0))
+            fundo = fundo.transform((W, H), Image.AFFINE, (1, 0, -dx, 0, 1, -dy),
+                                    resample=Image.BILINEAR)
+            meio = meio.transform((W, H), Image.AFFINE, (1, 0, -dx, 0, 1, -dy),
+                                  resample=Image.BILINEAR)
+            frente = frente.transform((W, H), Image.AFFINE, (1, 0, -dx, 0, 1, -dy),
+                                      resample=Image.BILINEAR)
         return {"fundo": _overscan(fundo), "meio": _overscan(meio),
                 "primeiro_plano": _overscan(frente), "overscan_px": OVERSCAN}
 
@@ -1233,6 +1358,10 @@ class CenarioAnimado:
                 ev.append({"elemento": "nocaute", "intensidade": 1.0})
         if self.nome in ("escritorio_corporativo", "sala_presidencia"):
             ev.append({"elemento": "ambiente_interno", "intensidade": 0.15})
+            clima_e = str(self.estado.get("clima_emocional", "neutro"))
+            if clima_e != "neutro":
+                # a trilha varia com a emoção (§9): o som acompanha o clima
+                ev.append({"elemento": "clima_emocional", "clima": clima_e})
         return ev
 
     def params(self, t: float) -> dict:
@@ -1265,9 +1394,11 @@ class CenarioAnimado:
         _desenhar_nuvens(d, (0, 100, W, 800), t, seed=3, velocidade=10.0)
         _passaros(d, (0, 120, W, 600), t)
         _montanhas(d, 1250, t)
-        d.rectangle([0, 1250, W, 1290], fill=(70, 115, 55))
 
     def _anim_meio_generico(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
+        # faixa verde da borda do campo (no meio: o campo opaco a cobriria
+        # se ficasse no fundo)
+        d.rectangle([0, 1250, W, 1290], fill=(70, 115, 55))
         _desenhar_arvore(d, 150, 1450, t, fase=0.0)
         _desenhar_arvore(d, 930, 1470, t, fase=2.1, escala=0.85)
 
@@ -1285,9 +1416,9 @@ class CenarioAnimado:
         d.line([(0, 120), (W, 120)], fill=TRAÇO, width=4)
         # luminárias de teto (painéis fluorescentes com brilho)
         for lx0 in (140, 480, 820):
-            d.rounded_rectangle([lx0, 24, lx0 + 180, 84], radius=10, fill=(250, 250, 240),
+            d.rounded_rectangle([lx0, 24, lx0 + 180, 84], radius=10, fill=(240, 244, 248),
                                 outline=TRAÇO, width=4)
-            d.rounded_rectangle([lx0 + 12, 34, lx0 + 168, 74], radius=8, fill=(255, 252, 220))
+            d.rounded_rectangle([lx0 + 12, 34, lx0 + 168, 74], radius=8, fill=(232, 242, 250))
         # porta de reunião (direita) — geometria do piloto preservada
         _porta_anime(d, 760, 300, 1010, 1080)
         # quadro de avisos / pôster entre o relógio e a porta
@@ -1304,11 +1435,12 @@ class CenarioAnimado:
         # piso de madeira em perspectiva (VP no centro do horizonte)
         _piso_madeira(d, img, 1080, 540, chao, luz_x0=70, luz_x1=620)
         # estações de trabalho (sombras já dentro das mesas)
-        _mesa_escritorio(d, 90, 1150, 500, (110, 75, 45), t=0.0)
-        _mesa_escritorio(d, 620, 1150, 1000, (110, 75, 45), t=0.0, com_monitor=False)
+        _mesa_escritorio(d, 90, 1150, 500, (110, 75, 45), t=0.0, tela=img)
+        _mesa_escritorio(d, 620, 1150, 1000, (110, 75, 45), t=0.0, com_monitor=False,
+                         tela=img)
         # cadeiras atrás das mesas
-        _cadeira_escritorio(d, 300, 1520, cor=(50, 60, 80), escala=0.95)
-        _cadeira_escritorio(d, 810, 1540, cor=(122, 31, 43), escala=0.95)
+        _cadeira_escritorio(d, 300, 1520, cor=(50, 60, 80), escala=0.95, tela=img)
+        _cadeira_escritorio(d, 810, 1540, cor=(122, 31, 43), escala=0.95, tela=img)
         # vasos das plantas (folhas são camada móvel)
         for x, yc in ((80, 1500), (1010, 1560)):
             d.polygon([(x - 45, yc - 30), (x + 45, yc - 30), (x + 30, yc + 55), (x - 30, yc + 55)],
@@ -1319,7 +1451,7 @@ class CenarioAnimado:
     def _anim_fundo_escritorio_corporativo(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         # janela VIVA com cidade (luz da esquerda)
         _janela_animada(d, 70, 300, 620, 900, t, hora_dia=self.hora_dia, img=tela,
-                        vista="cidade", cor_cortina=(232, 214, 180))
+                        vista="cidade", cor_cortina=(206, 213, 219))
         _relogio_parede(d, 700, 340, 40, t, hora_inicial=self.hora_dia)
 
     def _anim_meio_escritorio_corporativo(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
@@ -1329,8 +1461,11 @@ class CenarioAnimado:
         _monitor(d, 145, 1150, larg=150, t=t)
 
     def _anim_frente_escritorio_corporativo(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
-        _feixe_luz_janela(tela, (70, 300, 620, 900), 1750, t)
-        _luz_viva(tela, t, intensidade=10.0, quente=True)
+        _veu, fator = _clima_emocional(self.estado)
+        _feixe_luz_janela(tela, (70, 300, 620, 900), 1750, t, fator=fator)
+        # ambiente frio de escritório: fluorescente, não luz quente
+        _luz_viva(tela, t, intensidade=10.0, quente=False)
+        _veu_clima_emocional(tela, self.estado)
 
     # -- sala da presidência (piloto) ------------------------------------------
     def _base_fundo_sala_presidencia(self, d: ImageDraw.ImageDraw, img: Image.Image) -> None:
@@ -1367,18 +1502,19 @@ class CenarioAnimado:
             d.ellipse([520, yy, 560, yy + 20], fill=(60, 25, 25))
         d.rectangle([440, 1010, 640, 1022], fill=(201, 162, 39))
         # mesa da presidência com telefone, papéis e luminária
-        _mesa_presidencia(d, 180, 1180, 900, (70, 45, 25), t=0.0)
-        _luminaria_mesa(d, 790, 1180, 0.0)
-        # vaso da planta (folhas são camada móvel)
-        d.polygon([(90 - 45, 1560 - 30), (90 + 45, 1560 - 30), (90 + 30, 1560 + 55),
-                   (90 - 30, 1560 + 55)], fill=(150, 60, 50), outline=TRAÇO, width=4)
-        d.rectangle([90 - 50, 1560 - 48, 90 + 50, 1560 - 26], fill=(175, 85, 70),
-                    outline=TRAÇO, width=4)
+        _mesa_presidencia(d, 180, 1180, 900, (70, 45, 25), t=0.0, tela=img)
+        _luminaria_mesa(d, 790, 1180, 0.0, tela=img)
+        # vasos das plantas (folhas são camada móvel)
+        for x in (90, 1010):
+            d.polygon([(x - 45, 1560 - 30), (x + 45, 1560 - 30), (x + 30, 1560 + 55),
+                       (x - 30, 1560 + 55)], fill=(150, 60, 50), outline=TRAÇO, width=4)
+            d.rectangle([x - 50, 1560 - 48, x + 50, 1560 - 26], fill=(175, 85, 70),
+                        outline=TRAÇO, width=4)
 
     def _anim_fundo_sala_presidencia(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         # janela panorâmica VIVA (luz da direita)
         _janela_animada(d, 640, 220, 1000, 700, t, hora_dia=self.hora_dia, img=tela,
-                        vista="cidade", cor_cortina=(150, 40, 50))
+                        vista="cidade_alta", cor_cortina=(150, 40, 50))
         # lustre brilhando
         brilho = 200 + int(40 * math.sin(t * 0.8))
         for dx in (-40, 0, 40):
@@ -1386,12 +1522,15 @@ class CenarioAnimado:
                       fill=(255, brilho, 120), outline=TRAÇO, width=3)
 
     def _anim_meio_sala_presidencia(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
-        _luminaria_mesa(d, 790, 1180, t)
+        _luminaria_mesa(d, 790, 1180, t, tela=tela)
         _planta(d, 90, 1560, t, fase=0.7)
+        _planta(d, 1010, 1560, t, fase=2.1)
 
     def _anim_frente_sala_presidencia(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
-        _feixe_luz_janela(tela, (640, 220, 1000, 700), 1750, t)
+        _veu, fator = _clima_emocional(self.estado)
+        _feixe_luz_janela(tela, (640, 220, 1000, 700), 1750, t, fator=fator)
         _luz_viva(tela, t, intensidade=12.0, quente=True)
+        _veu_clima_emocional(tela, self.estado)
 
     # -- externos: dia / pôr do sol / noite ------------------------------------
     def _base_fundo_dia(self, d: ImageDraw.ImageDraw, img: Image.Image) -> None:
@@ -1412,13 +1551,40 @@ class CenarioAnimado:
         _montanhas(d, 1250, t)
 
     def _anim_meio_dia(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
-        # campo com caminho de terra + lago com reflexo
+        # campo com caminho de terra + lagoa com reflexo
         d.rectangle([0, 1250, W, 1560], fill=(90, 140, 70))
         d.polygon([(480, 1250), (600, 1250), (760, 1560), (320, 1560)],
                   fill=(170, 140, 95))
         d.polygon([(480, 1250), (600, 1250), (640, 1380), (440, 1380)],
                   fill=(150, 120, 80))
-        _desenhar_agua(d, (80, 1380, 1000, 1560), t)
+        # textura do campo: tufos de grama + flores espalhadas
+        for i in range(46):
+            x = int(30 + _rand(61, i) * 1020)
+            y = int(1280 + _rand(61, i + 40) * 250)
+            bal = int(3 * math.sin(t * 1.4 + i))
+            cor_t = (110, 165, 85) if i % 2 == 0 else (70, 115, 55)
+            for dx in (-6, 0, 6):
+                d.line([(x + dx, y), (x + dx + bal, y - 12)], fill=cor_t, width=3)
+        for i in range(10):
+            x = int(60 + _rand(61, i + 80) * 960)
+            y = int(1300 + _rand(61, i + 100) * 220)
+            for dx, dy in ((-5, 0), (5, 0), (0, -5), (0, 5)):
+                d.ellipse([x + dx - 4, y + dy - 4, x + dx + 4, y + dy + 4],
+                          fill=(255, 220, 90) if i % 2 == 0 else (255, 150, 180))
+            d.ellipse([x - 3, y - 3, x + 3, y + 3], fill=(255, 140, 40))
+        # lagoa elíptica com margem de areia (o caminho termina na margem;
+        # as árvores ficam no campo, fora d'água)
+        cx, cy, rx, ry = 240, 1510, 190, 80
+        d.ellipse([cx - rx - 14, cy - ry - 10, cx + rx + 14, cy + ry + 10],
+                  fill=(170, 150, 110))
+        d.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=(70, 130, 180),
+                  outline=(40, 90, 140), width=3)
+        for j, wy in enumerate((1470, 1500, 1530, 1560)):
+            k = math.sqrt(max(0.0, 1 - ((wy - cy) / ry) ** 2))
+            x0l, x1l = int(cx - rx * k * 0.85), int(cx + rx * k * 0.85)
+            d.line([(x0l, wy), (x1l, wy)], fill=(200, 225, 245), width=3)
+            d.line([(x0l + 30, wy + 8), (x1l - 40, wy + 8)],
+                   fill=(255, 240, 180) if j % 2 == 0 else (200, 225, 245), width=2)
         _desenhar_arvore(d, 150, 1400, t, fase=0.0)
         _desenhar_arvore(d, 930, 1420, t, fase=2.1, escala=0.85)
 
@@ -1509,7 +1675,8 @@ class CenarioAnimado:
         fx = int(540 + 260 * math.sin(t * 0.7))
         fy = int(1500 + 60 * math.sin(t * 1.3))
         brilho = 150 + int(105 * abs(math.sin(t * 2.0)))
-        d.ellipse([fx - 8, fy - 8, fx + 8, fy + 8], fill=(200, 255, 120, brilho))
+        _mesclar(tela, lambda dd: dd.ellipse(
+            [fx - 8, fy - 8, fx + 8, fy + 8], fill=(200, 255, 120, brilho)))
 
     def _anim_frente_noite(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         _grama_primeiro_plano(d, 1560, 1920, t, cor=(14, 20, 18), n=26)
@@ -1536,14 +1703,16 @@ class CenarioAnimado:
     def _anim_frente_chuva(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         _desenhar_chuva(d, (0, 200, W, 1750), t, intensidade=110, vento=50.0)
         # chão molhado: poças com ondulação + reflexos que tremem
-        for i in range(10):
-            x = int(80 + _rand(27, i) * 920)
-            y = int(1330 + _rand(27, i + 40) * 380)
-            larg = 40 + int(20 * math.sin(t * 2.0 + i))
-            d.ellipse([x - larg, y - 6, x + larg, y + 6], fill=(150, 165, 180, 70))
-            r_onda = int(8 + 10 * ((t * 1.5 + i * 0.37) % 1.0))
-            d.ellipse([x - r_onda, y - r_onda // 3, x + r_onda, y + r_onda // 3],
-                      outline=(210, 225, 240), width=2)
+        def _pocas(dd):
+            for i in range(10):
+                x = int(80 + _rand(27, i) * 920)
+                y = int(1330 + _rand(27, i + 40) * 380)
+                larg = 40 + int(20 * math.sin(t * 2.0 + i))
+                dd.ellipse([x - larg, y - 6, x + larg, y + 6], fill=(150, 165, 180, 70))
+                r_onda = int(8 + 10 * ((t * 1.5 + i * 0.37) % 1.0))
+                dd.ellipse([x - r_onda, y - r_onda // 3, x + r_onda, y + r_onda // 3],
+                           outline=(210, 225, 240), width=2)
+        _mesclar(tela, _pocas)
         _grama_primeiro_plano(d, 1560, 1920, t, cor=(30, 42, 34), n=26)
 
     def _base_fundo_tempestade(self, d: ImageDraw.ImageDraw, img: Image.Image) -> None:
@@ -1776,7 +1945,8 @@ def _vidro_lateral(d: ImageDraw.ImageDraw, box: tuple) -> None:
 
 
 def _desenhar_exterior_veiculo(d: ImageDraw.ImageDraw, modelo: str, t: float,
-                               params: dict, box: tuple) -> None:
+                               params: dict, box: tuple,
+                               img: Image.Image | None = None) -> None:
     """Exterior do veículo em vista lateral, fiel ao modelo, em padrão
     anime: lataria com cel (faixa de luz no topo, sombra embaixo), vidros
     com reflexo, farol com brilho, grade, para-choque, espelho, maçanetas
@@ -1803,8 +1973,13 @@ def _desenhar_exterior_veiculo(d: ImageDraw.ImageDraw, modelo: str, t: float,
         return y_chao + dy + int(math.tan(math.radians(pitch)) * (x - cx) * 0.15)
 
     # sombra projetada no chão (deforma junto na batida)
-    d.ellipse([x0 + 10, y_chao - 6, x1 - 10 + int(deform * -40), y_chao + 22],
-              fill=(0, 0, 0, 70))
+    if img is not None:
+        _mesclar(img, lambda dd: dd.ellipse(
+            [x0 + 10, y_chao - 6, x1 - 10 + int(deform * -40), y_chao + 22],
+            fill=(0, 0, 0, 70)))
+    else:
+        d.ellipse([x0 + 10, y_chao - 6, x1 - 10 + int(deform * -40), y_chao + 22],
+                  fill=(0, 0, 0, 70))
 
     if tipo == "moto":
         # duas rodas + tanque + guidão (sem carroceria)
@@ -2153,27 +2328,33 @@ def _retrovisor_carro(d: ImageDraw.ImageDraw) -> None:
 def _carro_para_brisa(d: ImageDraw.ImageDraw, tela: Image.Image, t: float,
                       p: dict, hora_dia: float, estado: dict) -> None:
     """Para-brisa VIVO (plano de fundo do carro): céu + estrada em
-    movimento + postes/árvores passando + chuva opcional."""
+    movimento + postes/árvores passando + chuva opcional.
+
+    O conteúdo é desenhado numa camada e RECORTADO ao retângulo da
+    janela com máscara — sem isso as nuvens transbordavam para as
+    colunas do interior (artefato da v2)."""
     vel = p["velocidade_kmh"]
     vel_px = vel * 3.5
     x0, y0, x1, y1 = _JANELA_CARRO
+    camada = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    dc = ImageDraw.Draw(camada, "RGBA")
     topo, base, cor_sol = _ceu_por_hora(hora_dia)
     faixa = Image.new("RGB", (1, max(1, y1 - y0)))
     faixa.putdata([_mistura(topo, base, y / max(1, y1 - y0 - 1)) for y in range(max(1, y1 - y0))])
-    tela.paste(faixa.resize((x1 - x0, y1 - y0)), (x0, y0))
+    camada.paste(faixa.resize((x1 - x0, y1 - y0)), (x0, y0))
     if hora_dia < 5.5 or hora_dia >= 19.0:
-        _desenhar_estrelas(d, (x0, y0, x1, y1), t, seed=11, n=12)
+        _desenhar_estrelas(dc, (x0, y0, x1, y1), t, seed=11, n=12)
     else:
         sx, sy = _pos_sol(hora_dia, (x0, y0, x1, y1))
-        _desenhar_sol(d, sx, sy, 40, cor_sol, t, tela=tela)
-        _desenhar_nuvens(d, (x0, y0, x1, y1), t, seed=7, velocidade=20.0)
+        _desenhar_sol(dc, sx, sy, 40, cor_sol, t, tela=camada)
+        _desenhar_nuvens(dc, (x0, y0, x1, y1), t, seed=7, velocidade=20.0)
     # estrada em perspectiva: faixas que descem com a velocidade
     curva = p.get("curva", 0.0)
     # acostamento verde nas laterais do para-brisa
-    d.polygon([(x0, y1), (x0, 380), (470 + curva, 380), (60, y1)], fill=(70, 120, 70))
-    d.polygon([(x1, y1), (x1, 380), (610 + curva, 380), (1020, y1)], fill=(70, 120, 70))
-    d.polygon([(470 + curva, 380), (610 + curva, 380), (1020, y1), (60, y1)],
-              fill=(88, 88, 96))
+    dc.polygon([(x0, y1), (x0, 380), (470 + curva, 380), (60, y1)], fill=(70, 120, 70))
+    dc.polygon([(x1, y1), (x1, 380), (610 + curva, 380), (1020, y1)], fill=(70, 120, 70))
+    dc.polygon([(470 + curva, 380), (610 + curva, 380), (1020, y1), (60, y1)],
+               fill=(88, 88, 96))
     for i in range(5):
         yy = 380 + int(((i * 95 + t * vel_px) % 475))
         if yy > 700:  # nunca desenhar faixa fora do para-brisa
@@ -2181,27 +2362,39 @@ def _carro_para_brisa(d: ImageDraw.ImageDraw, tela: Image.Image, t: float,
         k = (yy - 380) / 340.0
         larg = int(6 + 26 * k)
         xc = 540 + int(curva * k)
-        d.rectangle([xc - larg // 2, yy, xc + larg // 2, yy + int(18 + 40 * k)],
-                    fill=(240, 220, 90))
+        dc.rectangle([xc - larg // 2, yy, xc + larg // 2, yy + int(18 + 40 * k)],
+                     fill=(240, 220, 90))
     # postes/árvores passando nas laterais
     for i in range(6):
         yy = 380 + int(((i * 130 + t * vel_px * 1.4) % 560))
         k = (yy - 380) / 340.0
         for xx in (150, 930):
             h = int(30 + 90 * k)
-            d.line([(xx, yy), (xx, yy - h)], fill=(50, 60, 50), width=int(3 + 6 * k))
+            dc.line([(xx, yy), (xx, yy - h)], fill=(50, 60, 50), width=int(3 + 6 * k))
+    # chuva no para-brisa (se o estado pedir)
+    if estado.get("chuva_no_carro"):
+        _desenhar_chuva(dc, (x0, y0, x1, y1), t, intensidade=40, vento=20.0)
+    # recorte à janela + composição na tela
+    mascara = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(mascara).rectangle([x0, y0, x1, y1], fill=255)
+    from PIL import ImageChops
+    camada.putalpha(ImageChops.multiply(camada.split()[3], mascara))
+    tela.alpha_composite(camada)
+    # moldura + divisor + retrovisor por cima do céu
     d.rectangle([x0, y0, x1, y1], outline=TRAÇO, width=8)
     d.line([((x0 + x1) // 2, y0), ((x0 + x1) // 2, y1)], fill=TRAÇO, width=5)
-    # --- vidros laterais: paisagem deslizando (só na faixa do vidro, acima dos bancos) ---
+    _retrovisor_carro(d)
+
+
+def _carro_vidros_laterais(d: ImageDraw.ImageDraw, t: float, vel: float) -> None:
+    """Vidros laterais: paisagem deslizando (só na faixa do vidro, acima
+    dos bancos). Fica no plano do meio — na camada de fundo ficaria
+    escondida atrás do interior opaco."""
+    vel_px = vel * 3.5
     for i in range(8):
         xx = int(60 + ((_rand(51, i) * 960 + t * vel_px * 1.2) % 960))
         yy = 770 + int(_rand(51, i + 20) * 100)
         d.ellipse([xx - 16, yy - 26, xx + 16, yy + 26], fill=(70, 130, 80))
-    # chuva no para-brisa (se o estado pedir)
-    if estado.get("chuva_no_carro"):
-        _desenhar_chuva(d, (x0, y0, x1, y1), t, intensidade=40, vento=20.0)
-    # retrovisor por cima do céu (não some mais)
-    _retrovisor_carro(d)
 
 
 # -- métodos do carro dentro de CenarioAnimado (em 3 planos) ---------------
@@ -2226,6 +2419,9 @@ def _carro_base_meio(self, d: ImageDraw.ImageDraw, img: Image.Image) -> None:
     # --- interior: teto, colunas, bancos, piso (o para-brisa é animado) ---
     interior = _hx(spec.get("cor_interior", "#3A3A40"))
     img.paste(Image.new("RGB", (W, H), interior), (0, 0))
+    # furo do para-brisa: o céu do plano de fundo aparece só na janela
+    d.rectangle([_JANELA_CARRO[0], _JANELA_CARRO[1], _JANELA_CARRO[2], _JANELA_CARRO[3]],
+                fill=(0, 0, 0, 0))
     d.rectangle([0, 0, W, 150], fill=_esc(interior))  # teto
     d.rectangle([0, 40, W, 52], fill=_claro(interior, 12))  # friso do teto
     # luz de cortesia no teto
@@ -2262,10 +2458,12 @@ def _carro_anim_fundo(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float)
 
 
 def _carro_anim_meio(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
-    """Meio animado do carro: só a vista exterior tem (rua + veículo)."""
-    if str(self.estado.get("vista", "interior")) != "exterior":
-        return None
-    _carro_anim_exterior(self, d, tela, t, self.params(t))
+    """Meio animado do carro: vista exterior (rua + veículo) ou interior
+    (paisagem dos vidros laterais)."""
+    if str(self.estado.get("vista", "interior")) == "exterior":
+        _carro_anim_exterior(self, d, tela, t, self.params(t))
+    else:
+        _carro_vidros_laterais(d, t, self.params(t)["velocidade_kmh"])
 
 
 def _carro_anim_exterior(self, d: ImageDraw.ImageDraw, tela: Image.Image,
@@ -2289,7 +2487,7 @@ def _carro_anim_exterior(self, d: ImageDraw.ImageDraw, tela: Image.Image,
                 if (wx + wy) % 3 == 0:
                     d.rectangle([wx, wy, wx + 12, wy + 16], fill=(200, 225, 245))
     _desenhar_exterior_veiculo(d, str(self.estado.get("modelo", "sedan")), t, p,
-                               (90, 1560, 990))
+                               (90, 1560, 990), img=tela)
     if p.get("freio"):
         d.ellipse([60, 1560, 130, 1580], fill=(255, 60, 40))  # luz de freio
     if p.get("buzina"):
@@ -2356,7 +2554,8 @@ def _carro_primeiro_plano(self, tela: Image.Image, t: float,
             d.text((490, 1360), f"{int(p['velocidade_kmh'])}", fill=(255, 255, 255))
     # luzes do painel ao ligar
     if p.get("luzes_painel") is False:
-        d.rectangle([40, 1240, 1040, 1580], fill=(0, 0, 0, 90))
+        _mesclar(tela, lambda dd: dd.rectangle([40, 1240, 1040, 1580],
+                                               fill=(0, 0, 0, 90)))
     # --- console + alavanca de câmbio (manual) ---
     d.rounded_rectangle([520, 1420, 700, 1640], radius=24, fill=_esc(interior),
                         outline=TRAÇO, width=5)
@@ -2653,10 +2852,12 @@ def _octogono_anim_frente(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: fl
     xc_luz = 540 + int(math.sin(t * 0.7 + 2.1) * 200)
     _mesclar(tela, lambda dd: dd.ellipse(
         [xc_luz - 260, 1150, xc_luz + 260, 1450], fill=(255, 240, 180, 22)))
-    # flash de nocaute
+    # flash de nocaute (véu mesclado — outline com alfa via ImageDraw
+    # viraria amarelo chapado no RGB final)
     if p["clima"] == "nocaute":
         brilho = int(30 + 25 * math.sin(t * 6.0))
-        d.rectangle([0, 0, W, H], outline=(255, 220, 0, brilho), width=18)
+        _mesclar(tela, lambda dd: dd.rectangle(
+            [0, 0, W, H], outline=(255, 220, 0, brilho), width=18))
 
 
 def _desenhar_arbitro(d: ImageDraw.ImageDraw, x: int, y: int, t: float,
