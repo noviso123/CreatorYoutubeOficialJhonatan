@@ -1,0 +1,579 @@
+{
+  "canal_ativo": "drama-shorts-play",
+  "canais": {
+    "jhonatansatiro1": {
+      "id": "jhonatansatiro1",
+      "nome": "Jhonatan Satiro",
+      "apresentador": "Jhonatan Satiro",
+      "handle": "@jhonatansatiro1",
+      "youtube_channel_id": "UC1nR6shitKTG9oK4K-14SRA",
+      "nicho": "Mistérios, Curiosidades Ocultas, Enigmas Reais & Tecnologias Proibidas",
+      "temas_foco": [
+        "Mistérios não resolvidos e conspirações reais da história e do governo",
+        "Tecnologias proibidas, projetos militares secretos e experimentos de IA que foram abafados",
+        "Enigmas cognitivos reais, testes visuais de QI hipnóticos e desafios de atenção (100%+ retenção)",
+        "Segredos sombrios das Big Techs, patentes ocultas e arquivos desclassificados",
+        "Fatos chocantes que 99% das pessoas desconhecem sobre a mente e o mundo"
+      ],
+      "modo_nicho": "nichado",
+      "nichado": true,
+      "usar_avatar": true,
+      "avatar_modelo": "jhonatan-avatar-preparado.png",
+      "avatar_posicao": "apresentador_principal_com_zoom",
+      "formato": "misto",
+      "voz": "pt-BR-AntonioNeural",
+      "voz_narrador": "pt-BR-AntonioNeural",
+      "voz_feminina": "pt-BR-FranciscaNeural",
+      "voz_masculina_extra": "pt-BR-FabioNeural",
+      "voz_vilao_misterio": "pt-BR-DonatoNeural",
+      "voz_cientista_militar": "pt-BR-NicolauNeural",
+      "usar_elenco_multivoz": true,
+      "elenco_vozes": {
+        "jhonatan_apresentador": {
+          "voz": "pt-BR-AntonioNeural",
+          "rate": "+6%",
+          "pitch": "+0Hz"
+        },
+        "voz_misteriosa": {
+          "voz": "pt-BR-NicolauNeural",
+          "rate": "-2%",
+          "pitch": "-5Hz"
+        },
+        "voz_urgencia_revelacao": {
+          "voz": "pt-BR-FabioNeural",
+          "rate": "+5%",
+          "pitch": "-2Hz"
+        },
+        "voz_testemunha_feminina": {
+          "voz": "pt-BR-FranciscaNeural",
+          "rate": "+4%",
+          "pitch": "+2Hz"
+        },
+        "voz_autoridade_militar": {
+          "voz": "pt-BR-DonatoNeural",
+          "rate": "+1%",
+          "pitch": "-6Hz"
+        }
+      },
+      "rate": "+6%",
+      "pitch": "+0Hz",
+      "idioma": "pt-BR",
+      "idiomas_extras": [],
+      "pais": "BR",
+      "regiao": "BR",
+      "local_video": {
+        "descricao": "Brasil",
+        "latitude": -14.235,
+        "longitude": -51.9253
+      },
+      "contains_synthetic_media": true,
+      "segmento": "documental_viral",
+      "tom_roteiro": "eletrizante_hipnotico_misterioso",
+      "modo_serie_continua": false,
+      "titulo_saga": "Arquivo Oculto",
+      "tema_visual": "dark_cyber_investigativo",
+      "bgm_mood": "dark_suspense_tension",
+      "ritmo_edicao": "frenetico",
+      "carisma_voz": "misterioso_envolvente",
+      "legenda_karaoke": true,
+      "legenda_estilo": {
+        "cor_destaque": "#FACC15",
+        "cor_texto": "#FFFFFF",
+        "cor_borda": "#000000",
+        "animacao": "pop_karaoke"
+      },
+      "slogan": "Mistérios, Curiosidades Ocultas & Tecnologias Proibidas",
+      "descricao_canal": "👁️ O que eles não querem que você descubra, revelado em segundos.\n\nBem-vindo ao canal oficial de Jhonatan Satiro (@jhonatansatiro1)! Aqui revelamos os arquivos que governos e big techs tentam apagar, mistérios sem explicação, enigmas reais de QI e tecnologias proibidas.\n\n⚡ Arquivos Ocultos & Conspirações Reais\n⚡ Tecnologias Secretas & Projetos Militares\n⚡ Desafios de QI & Testes Psicológicos\n⚡ Mistérios da Ciência e Inteligência Artificial\n\n🔥 VÍDEOS NOVOS TODOS OS DIAS!\n🔔 Inscreva-se para ver os relatórios antes que saiam do ar.\n\n🌐 REDES SOCIAIS:\n• Instagram: @jhonatansatiro1\n• X: @jhowlins1\n• Contato: jtsatiro@hotmail.com\n\n🤖 Transparência: Conteúdo produzido com auxílio de Inteligência Artificial avançada.",
+      "palavras_chave_canal": "jhonatan satiro, jhonatansatiro1, mistérios, misterios sem explicacao, curiosidades ocultas, tecnologias proibidas, tecnologia secreta, arquivos secretos, arquivos confidenciais, segredos do governo, teorias da conspiracao, enigmas reais, desafios de qi, testes de qi, ilusao de otica, fatos misteriosos, fatos desconhecidos, projetos militares secretos, shorts de misterio, shorts virais, curiosidades, ciencia oculta, coisas que voce nao sabia",
+      "seo_padrao_videos": {
+        "diretriz_titulo": "Gancho chocante nos primeiros 3 segundos (35-65 caracteres) com gatilho de curiosidade irresistível ou desafio de QI, sem hashtags no título principal.",
+        "diretriz_descricao": "2 linhas hipnóticas com palavras-chave + pergunta instigante para forçar comentários + links sociais + #Shorts #Misterio #Curiosidades.",
+        "tags_fixas_sempre": [
+          "jhonatan satiro",
+          "jhonatansatiro1",
+          "misterios",
+          "curiosidades ocultas",
+          "tecnologias proibidas"
+        ],
+        "tags_base_shorts": [
+          "shorts",
+          "misterio",
+          "curiosidades",
+          "segredos",
+          "enigmas",
+          "testes de qi"
+        ],
+        "tags_base_longo": [
+          "documentario misterio",
+          "investigacao profunda",
+          "tecnologia proibida",
+          "arquivos secretos"
+        ],
+        "hashtags_fixas_shorts": [
+          "#Shorts",
+          "#Misterio",
+          "#Curiosidades",
+          "#Tecnologia"
+        ],
+        "hashtags_fixas_longo": [
+          "#Misterios",
+          "#ArquivoOculto",
+          "#TecnologiaProibida"
+        ],
+        "categoria_id": "24"
+      },
+      "padrao_publicacao": {
+        "rodape_padrao_descricao": "👁️ Comente o que você acha que realmente aconteceu!\n🔔 Inscreva-se no canal @jhonatansatiro1 para não perder o próximo relatório confidencial.\n\n🌐 Redes: Instagram @jhonatansatiro1 | X @jhowlins1\n📩 Contato: jtsatiro@hotmail.com\n\n🤖 Transparência: Este vídeo foi produzido com auxílio de Inteligência Artificial avançada.",
+        "tags_fixas_sempre": [
+          "jhonatan satiro",
+          "jhonatansatiro1",
+          "misterios",
+          "curiosidades ocultas"
+        ],
+        "categoria_id": "24",
+        "playlist_padrao_longo": "Arquivos Ocultos & Tecnologias Proibidas",
+        "playlist_padrao_shorts": "Mistérios & Curiosidades em 60s",
+        "privacidade": "public",
+        "auto_publicar_direto": false
+      },
+      "foto_perfil_path": "assets/jhonatan-avatar-preparado.png",
+      "banner_path": "assets/banner-jhonatansatiro1-2560x1440.jpg",
+      "watermark_path": "assets/miniatura-watermark-jhonatan-150x150.png",
+      "cor_primaria": "#06B6D4",
+      "cor_secundaria": "#F59E0B",
+      "avatar": "assets/jhonatan-avatar-preparado.png",
+      "tokens_path": "credentials/channels/jhonatansatiro1/youtube-tokens.json",
+      "credentials_path": "credentials/google-youtube.json",
+      "horarios": "09:00,18:00",
+      "privacidade_padrao": "public",
+      "politica_seguranca_algoritmo": {
+        "proibido": [
+          "nudez",
+          "violencia_grafica",
+          "sangue",
+          "palavras_sensiveis_morte",
+          "armas_reais"
+        ],
+        "obrigatorio": [
+          "conteudo_familiar_seguro",
+          "idade_apropriada_sem_restricao",
+          "auditoria_visual_ia"
+        ],
+        "upload_modo": "agendado_ou_publico"
+      },
+      "efeitos_producao_gta_gamification": {
+        "som_dinheiro_cash": true,
+        "som_estrelas_wanted": true,
+        "som_tictac_relogio": true,
+        "glitch_cyber": true,
+        "zoom_dinamico_avatar": true
+      },
+      "diretrizes_gancho_3_segundos": {
+        "regra_ouro": "ZERO saudacao, ZERO introducao, ZERO enrolacao. O video abre no meio da acao.",
+        "modelos_de_gancho": [
+          "PARE O VIDEO! Se voce achar o erro nessa imagem em 5 segundos, seu cerebro e fora do comum...",
+          "Se voce pesquisar isso na internet agora, esse documento simplesmente foi apagado...",
+          "Esse cientista patenteou isso em 1982 e 24 horas depois a patente foi confiscada...",
+          "Seu cerebro esta sendo enganado por essa imagem e voce nem percebeu. Olha com atencao..."
+        ],
+        "gatilhos_visuais_obrigatorios_0_a_3s": {
+          "zoom_in_brusco": true,
+          "texto_gigante_bicolor": true,
+          "sfx_impacto_imediato": "sfx_dramatic_impact.wav",
+          "cronometro_ou_contador": true
+        }
+      },
+      "email_parceria": "JTSATIRO@HOTMAIL.COM",
+      "manual_producao": "content/MANUAL_DEFINITIVO_PRODUCAO_V3.md",
+      "formato_padrao": {
+        "resolucao": "1080x1920",
+        "fps": 30,
+        "duracao_otima_s": [
+          12,
+          25
+        ],
+        "audio_lufs": -14.0,
+        "loop_infinito_ativo": true,
+        "gancho_milissegundo_zero": true,
+        "upload_modo": "public_ou_scheduled"
+      },
+      "categoria_id": "24",
+      "categoria_nome": "Entertainment",
+      "email_conta": "jhonatan.satiro1@gmail.com",
+      "ativo": true
+    },
+    "jhonatan-diaadia": {
+      "id": "jhonatan-diaadia",
+      "nome": "Jhonatan",
+      "apresentador": "Jhonatan",
+      "handle": "@jhonatan.diaadia",
+      "email_conta": "jhonatan.satiro1@gmail.com",
+      "nicho": "Vlog, Dia a Dia, Bastidores & Rotina",
+      "temas_foco": [
+        "Vlogs do dia a dia, rotina e bastidores",
+        "Criação de conteúdo e tecnologia na prática",
+        "Estilo de vida, reflexões e motivação"
+      ],
+      "modo_nicho": "nichado",
+      "nichado": true,
+      "usar_avatar": false,
+      "avatar_modelo": "jhonatan-avatar-preparado.png",
+      "formato": "misto",
+      "voz": "pt-BR-AntonioNeural",
+      "rate": "+0%",
+      "pitch": "+0Hz",
+      "idioma": "pt-BR",
+      "pais": "BR",
+      "categoria_id": "22",
+      "categoria_nome": "People & Blogs",
+      "privacidade_padrao": "public",
+      "contains_synthetic_media": true,
+      "foto_perfil_path": "assets/jhonatan-avatar-preparado.png",
+      "banner_path": "assets/banner-jhonatansatiro1-2560x1440.jpg",
+      "credentials_path": "credentials/google-youtube.json",
+      "tokens_path": "credentials/youtube-tokens-jhonatan-diaadia.json",
+      "ativo": true,
+      "regiao": "BR",
+      "idiomas_extras": [],
+      "segmento": "documental_viral",
+      "tom_roteiro": "envolvente_engracado",
+      "modo_serie_continua": false,
+      "titulo_saga": "",
+      "voz_feminina": "pt-BR-FranciscaNeural",
+      "voz_masculina_extra": "pt-BR-FabioNeural",
+      "usar_elenco_multivoz": false,
+      "tema_visual": "jhonatan-satiro",
+      "bgm_mood": "lofi_chill_vlog",
+      "ritmo_edicao": "dinamico",
+      "carisma_voz": "carismatico",
+      "slogan": "",
+      "descricao_canal": "🎥 Bastidores reais, rotina, tecnologia e criação de conteúdo no dia a dia com Jhonatan (@jhonatan.diaadia).\n\n🔔 Inscreva-se para acompanhar a jornada!",
+      "palavras_chave_canal": "jhonatan, jhonatan dia a dia, vlog, rotina, bastidores, tecnologia, criacao de conteudo, dia a dia, motivacao",
+      "email_parceria": "JTSATIRO@HOTMAIL.COM",
+      "cor_primaria": "#0EA5E9",
+      "cor_secundaria": "#F59E0B",
+      "legenda_karaoke": true,
+      "youtube_channel_id": "UC7irz4CE1UOcuTwnyNsy7iA"
+    },
+    "spot-the-glitch": {
+      "id": "spot-the-glitch",
+      "nome": "SpotTheGlitch",
+      "apresentador": "Glitch Detective",
+      "handle": "@SpotTheGlitch",
+      "youtube_channel_id": "UCQzhVz1kf2Na08BLJK4vtRQ",
+      "email_conta": "satirojhonatan123@gmail.com",
+      "nicho": "Glitches in the Matrix, Unsolved Mysteries & Optical Illusions (US Market)",
+      "temas_foco": [
+        "Glitches in real life and matrix anomalies caught on tape",
+        "Unsolved mysterious events, declassified files and secret tech",
+        "Mind-bending optical illusions and visual IQ tests (100%+ retention)",
+        "Creepy coincidences and dark tech secrets"
+      ],
+      "modo_nicho": "nichado",
+      "nichado": true,
+      "usar_avatar": false,
+      "formato": "short",
+      "voz": "en-US-ChristopherNeural",
+      "voz_narrador": "en-US-ChristopherNeural",
+      "rate": "+8%",
+      "pitch": "+0Hz",
+      "idioma": "en-US",
+      "pais": "US",
+      "categoria_id": "24",
+      "categoria_nome": "Entertainment",
+      "privacidade_padrao": "public",
+      "tema_visual": "dark_cyber_glitch",
+      "bgm_mood": "glitch_matrix_tension",
+      "ritmo_edicao": "frenetico",
+      "legenda_karaoke": true,
+      "contains_synthetic_media": true,
+      "credentials_path": "credentials/channels/spot-the-glitch/google-youtube-spot-the-glitch.json",
+      "tokens_path": "credentials/youtube-tokens-spot-the-glitch.json",
+      "ativo": true,
+      "regiao": "US",
+      "idiomas_extras": [],
+      "segmento": "documental_viral",
+      "tom_roteiro": "envolvente_engracado",
+      "modo_serie_continua": false,
+      "titulo_saga": "",
+      "voz_feminina": "en-US-AriaNeural",
+      "voz_masculina_extra": "en-US-GuyNeural",
+      "usar_elenco_multivoz": false,
+      "carisma_voz": "carismatico",
+      "slogan": "",
+      "descricao_canal": "👁️ Can you spot the glitch before time runs out?\n\nReal-life matrix anomalies, mind-bending optical illusions, and unsolved mysteries.\n\n🔔 Subscribe to test your perception daily!",
+      "palavras_chave_canal": "spottheglitch, glitch in the matrix, optical illusions, iq test, unsolved mysteries, creepy coincidences, shorts",
+      "email_parceria": "JTSATIRO@HOTMAIL.COM",
+      "foto_perfil_path": "assets/jhonatan-avatar-preparado.png",
+      "banner_path": "",
+      "cor_primaria": "#0EA5E9",
+      "cor_secundaria": "#F59E0B"
+    },
+    "constelacao-sistemica-terapia": {
+      "id": "constelacao-sistemica-terapia",
+      "nome": "Constelação Sistêmica & Terapia",
+      "apresentador": "Constelação Sistêmica & Terapia",
+      "handle": "@constelacaosistemicaeterapia",
+      "youtube_channel_id": "UCPBUoEDKh8aKjl0YAW_wEtA",
+      "nicho": "Constelação Familiar Sistêmica, Terapia, Psicologia & Cura Emocional",
+      "temas_foco": [
+        "Constelação Familiar Sistêmica: as 3 Leis do Amor (Pertencimento, Hierarquia/Ordem e Equilíbrio entre Dar e Receber)",
+        "Emaranhamentos familiares, lealdades invisíveis e repetição de padrões entre gerações",
+        "Relacionamentos amorosos, vínculo com pai e mãe, criança interior e cura emocional",
+        "Ansiedade, bloqueios financeiros e autossabotagem sob o olhar da terapia sistêmica",
+        "Exercícios sistêmicos, frases de cura, autocuidado emocional e inteligência emocional na prática",
+        "Psicologia das relações familiares, limites saudáveis, perdão sistêmico e autoconhecimento profundo"
+      ],
+      "modo_nicho": "nichado",
+      "nichado": true,
+      "usar_avatar": false,
+      "formato": "misto",
+      "voz": "pt-BR-FranciscaNeural",
+      "voz_feminina": "pt-BR-ThalitaNeural",
+      "voz_masculina_extra": "pt-BR-AntonioNeural",
+      "usar_elenco_multivoz": false,
+      "rate": "-6%",
+      "idioma": "pt-BR",
+      "idiomas_extras": [],
+      "pais": "BR",
+      "regiao": "BR",
+      "local_video": {
+        "descricao": "Brasil",
+        "latitude": -14.235,
+        "longitude": -51.9253
+      },
+      "contains_synthetic_media": true,
+      "segmento": "documental_viral",
+      "tom_roteiro": "investigativo",
+      "modo_serie_continua": false,
+      "titulo_saga": "Cura Sistêmica & Autoconhecimento",
+      "tema_visual": "constelacao-sistemica-terapia",
+      "bgm_mood": "ambient_healing_calm",
+      "ritmo_edicao": "suave_contemplativo",
+      "carisma_voz": "narrador_calmo",
+      "legenda_karaoke": true,
+      "slogan": "Constelação Familiar Sistêmica, Terapia & Cura Emocional para transformar seus vínculos e sua história.",
+      "descricao_canal": "🌿 Constelação Familiar Sistêmica, Terapia e Cura Emocional (@constelacaosistemicaeterapia).\n\nCompreenda as 3 Leis do Amor e transforme seus relacionamentos.\n\n🔔 Inscreva-se para reflexões e exercícios diários.",
+      "palavras_chave_canal": "constelacao familiar, constelacao sistemica, bert hellinger, leis do amor, terapia sistemica, cura emocional, psicologia",
+      "seo_padrao_videos": {
+        "diretriz_titulo": "Título de alto CTR em Português do Brasil (45-70 caracteres), com a palavra-chave principal nos primeiros 30 caracteres, tom acolhedor e profundo com gatilho de clareza emocional ou revelação sistêmica, sem hashtags e sem sensacionalismo.",
+        "diretriz_descricao": "Descrição SEO em Português do Brasil: 2 linhas iniciais acolhedoras com as palavras-chave principais + resumo claro das reflexões e dinâmicas sistêmicas abordadas + pergunta reflexiva para comentários + 3 a 5 hashtags relevantes em português.",
+        "tags_fixas_sempre": [
+          "constelacao familiar",
+          "constelacao sistemica",
+          "terapia sistemica",
+          "autoconhecimento"
+        ],
+        "tags_base_shorts": [
+          "shorts",
+          "youtube shorts",
+          "cura emocional",
+          "reflexao sistemica"
+        ],
+        "tags_base_longo": [
+          "terapia familiar",
+          "leis do amor",
+          "bert hellinger",
+          "desenvolvimento pessoal"
+        ],
+        "hashtags_fixas_shorts": [
+          "#ConstelacaoFamiliar",
+          "#TerapiaSistemica",
+          "#Shorts"
+        ],
+        "hashtags_fixas_longo": [
+          "#ConstelacaoFamiliar",
+          "#TerapiaSistemica",
+          "#Autoconhecimento"
+        ],
+        "categoria_id": "27"
+      },
+      "padrao_publicacao": {
+        "rodape_padrao_descricao": "🌿 Inscreva-se no canal Constelação Sistêmica & Terapia e ative o sininho para novos vídeos sobre cura emocional, família e autoconhecimento!\n📌 Conteúdo educativo e reflexivo; não substitui atendimento médico ou psicológico individual.\n📩 Contato / Parcerias: JTSATIRO@HOTMAIL.COM\n\n🤖 Aviso de Transparência (IA): Este vídeo foi produzido com auxílio de Inteligência Artificial (roteiro, narração neural e elementos visuais).",
+        "tags_fixas_sempre": [
+          "constelacao familiar",
+          "constelacao sistemica",
+          "terapia sistemica"
+        ],
+        "categoria_id": "27",
+        "playlist_padrao_longo": "Constelação Sistêmica & Terapia na Prática",
+        "playlist_padrao_shorts": "Shorts de Constelação & Cura Emocional"
+      },
+      "foto_perfil_path": "assets/canais/constelacao-sistemica-terapia-perfil.png",
+      "banner_path": "assets/canais/constelacao-sistemica-terapia-banner.jpg",
+      "cor_primaria": "#D9A441",
+      "cor_secundaria": "#F5D78E",
+      "avatar": "assets/jhonatan-avatar-preparado.png",
+      "tokens_path": "credentials/youtube-tokens-constelacao-sistemica-terapia.json",
+      "credentials_path": "credentials/channels/constelacao-sistemica-terapia/google-youtube-constelacao-sistemica-terapia.json",
+      "horarios": "09:00,12:00",
+      "ativo_auto": true,
+      "email_parceria": "JTSATIRO@HOTMAIL.COM",
+      "visualTheme": "constelacao-sistemica-terapia",
+      "email_conta": "JTaoslove2014@gmail.com",
+      "privacidade_padrao": "public",
+      "categoria_id": "27",
+      "categoria_nome": "Education",
+      "ativo": true
+    },
+    "drama-shorts-play": {
+      "id": "drama-shorts-play",
+      "nome": "Drama Shorts Play",
+      "apresentador": "Drama Shorts Play",
+      "handle": "@dramashortsplay",
+      "youtube_channel_id": "UC4NEMJKp0sqfgeRlpAuercg",
+      "nicho": "Mininovelas, Dramas Intensos & Reviravoltas em Shorts",
+      "temas_foco": [
+        "Mininovelas em episódios curtos de até 60 segundos com gancho nos 2 primeiros segundos",
+        "Dramas familiares, traições, segredos revelados e reviravoltas emocionantes",
+        "Romances proibidos, vinganças e conflitos de alto impacto emocional",
+        "Finais em suspense (cliffhanger) para gerar maratona entre episódios"
+      ],
+      "modo_nicho": "nichado",
+      "nichado": true,
+      "usar_avatar": false,
+      "formato": "shorts",
+      "voz": "pt-BR-AntonioNeural",
+      "voz_feminina": "pt-BR-FranciscaNeural",
+      "voz_masculina_extra": "pt-BR-FabioNeural",
+      "usar_elenco_multivoz": true,
+      "rate": "+5%",
+      "idioma": "pt-BR",
+      "idiomas_extras": [],
+      "pais": "BR",
+      "regiao": "BR",
+      "local_video": {
+        "descricao": "Brasil",
+        "latitude": -14.235,
+        "longitude": -51.9253
+      },
+      "contains_synthetic_media": true,
+      "segmento": "documental_viral",
+      "tom_roteiro": "dramatico_envolvente",
+      "modo_serie_continua": true,
+      "titulo_saga": "Drama Shorts Play",
+      "tema_visual": "drama-shorts-play",
+      "bgm_mood": "dramatic_novela_tension",
+      "ritmo_edicao": "cinematografico",
+      "carisma_voz": "dramatico",
+      "legenda_karaoke": true,
+      "slogan": "Novelas e dramas intensos em menos de 1 minuto.",
+      "descricao_canal": "🎬 Histórias intensas, reviravoltas e dramas emocionantes em segundos (@dramashortsplay).\n\n🔔 Inscreva-se para novos episódios todos os dias!",
+      "palavras_chave_canal": "drama shorts play, novela curta, historia emocionante, drama familiar, reviravolta, shorts de novela",
+      "seo_padrao_videos": {
+        "diretriz_titulo": "Título curto e magnético em Português do Brasil (40-65 caracteres) com número do episódio e gatilho de curiosidade/reviravolta.",
+        "diretriz_descricao": "Resumo de 2 linhas do episódio + chamada para o próximo capítulo + hashtags #Shorts #Novela #Drama.",
+        "tags_fixas_sempre": [
+          "drama shorts play",
+          "novela shorts",
+          "mininovela",
+          "drama"
+        ],
+        "tags_base_shorts": [
+          "shorts",
+          "youtube shorts",
+          "novela",
+          "historia de drama"
+        ],
+        "tags_base_longo": [],
+        "hashtags_fixas_shorts": [
+          "#Shorts",
+          "#Novela",
+          "#Drama"
+        ],
+        "hashtags_fixas_longo": [],
+        "categoria_id": "24"
+      },
+      "padrao_publicacao": {
+        "rodape_padrao_descricao": "🔔 Inscreva-se no canal @dramashortsplay para acompanhar os próximos capítulos!\n\n🤖 Aviso de Transparência (IA): Este vídeo foi produzido com auxílio de Inteligência Artificial (roteiro, narração neural e elementos visuais).",
+        "tags_fixas_sempre": [
+          "drama shorts play",
+          "novela shorts",
+          "mininovela"
+        ],
+        "categoria_id": "24",
+        "playlist_padrao_longo": "",
+        "playlist_padrao_shorts": "Novelas em Shorts"
+      },
+      "foto_perfil_path": "assets/drama-shorts-play-avatar.png",
+      "banner_path": "assets/drama-shorts-play-banner.png",
+      "watermark_path": "assets/drama-shorts-play-watermark.png",
+      "cor_primaria": "#E11D48",
+      "cor_secundaria": "#FBBF24",
+      "avatar": "assets/drama-shorts-play-avatar.png",
+      "tokens_path": "credentials/youtube-tokens-drama-shorts-play.json",
+      "credentials_path": "credentials/channels/drama-shorts-play/google-youtube-drama-shorts-play.json",
+      "horarios": "12:00,18:00,21:00",
+      "email_parceria": "JTSATIRO@HOTMAIL.COM",
+      "voz_narrador": "pt-BR-AntonioNeural",
+      "voz_feminina_extra": "pt-BR-ThalitaMultilingualNeural",
+      "elenco_vozes": {
+        "narrador": {
+          "voz": "pt-BR-AntonioNeural",
+          "rate": "+5%",
+          "pitch": "+0Hz"
+        },
+        "protagonista_feminina": {
+          "voz": "pt-BR-FranciscaNeural",
+          "rate": "+3%",
+          "pitch": "+2Hz"
+        },
+        "protagonista_masculino": {
+          "voz": "pt-BR-FabioNeural",
+          "rate": "+2%",
+          "pitch": "-2Hz"
+        },
+        "vila_feminina": {
+          "voz": "pt-BR-ThalitaMultilingualNeural",
+          "rate": "+6%",
+          "pitch": "+4Hz"
+        },
+        "vilao_masculino": {
+          "voz": "pt-BR-DonatoNeural",
+          "rate": "+0%",
+          "pitch": "-6Hz"
+        },
+        "jovem_feminina": {
+          "voz": "pt-BR-GiovannaNeural",
+          "rate": "+7%",
+          "pitch": "+5Hz"
+        },
+        "jovem_masculino": {
+          "voz": "pt-BR-JulioNeural",
+          "rate": "+6%",
+          "pitch": "+2Hz"
+        },
+        "senhora_madura": {
+          "voz": "pt-BR-ElzaNeural",
+          "rate": "-3%",
+          "pitch": "-3Hz"
+        },
+        "senhor_maduro": {
+          "voz": "pt-BR-HumbertoNeural",
+          "rate": "-4%",
+          "pitch": "-5Hz"
+        },
+        "amiga_confidente": {
+          "voz": "pt-BR-BrendaNeural",
+          "rate": "+4%",
+          "pitch": "+2Hz"
+        },
+        "executivo": {
+          "voz": "pt-BR-ValerioNeural",
+          "rate": "+2%",
+          "pitch": "-3Hz"
+        },
+        "misterioso": {
+          "voz": "pt-BR-NicolauNeural",
+          "rate": "-2%",
+          "pitch": "-4Hz"
+        }
+      },
+      "categoria_id": "24",
+      "privacidade_padrao": "public",
+      "email_conta": "JTaoslove2014@gmail.com",
+      "categoria_nome": "Entertainment",
+      "ativo": true
+    }
+  }
+}

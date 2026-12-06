@@ -1,0 +1,4598 @@
+{
+  "total_cenarios": 510,
+  "resolucao": "1080x1920",
+  "proporcao": "9:16",
+  "motor": "Cinema_Pro_CLAHE_HighDetail",
+  "cenarios": [
+    {
+      "id": "cenario_hd_escritorio_executivo_golden_hour_v01",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_escritorio_executivo_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_golden_hour_v02",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_escritorio_executivo_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_golden_hour_v03",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_escritorio_executivo_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_golden_hour_v04",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_escritorio_executivo_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_golden_hour_v05",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_escritorio_executivo_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_midnight_noir_v01",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_escritorio_executivo_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_midnight_noir_v02",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_escritorio_executivo_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_midnight_noir_v03",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_escritorio_executivo_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_midnight_noir_v04",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_escritorio_executivo_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_midnight_noir_v05",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_escritorio_executivo_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_dusk_dourado_v01",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_escritorio_executivo_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_dusk_dourado_v02",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_escritorio_executivo_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_dusk_dourado_v03",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_escritorio_executivo_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_dusk_dourado_v04",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_escritorio_executivo_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_dusk_dourado_v05",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_escritorio_executivo_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_neon_cyber_v01",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_escritorio_executivo_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_neon_cyber_v02",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_escritorio_executivo_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_neon_cyber_v03",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_escritorio_executivo_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_neon_cyber_v04",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_escritorio_executivo_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_neon_cyber_v05",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_escritorio_executivo_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_hospital_frio_v01",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_escritorio_executivo_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_hospital_frio_v02",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_escritorio_executivo_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_hospital_frio_v03",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_escritorio_executivo_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_hospital_frio_v04",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_escritorio_executivo_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_hospital_frio_v05",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_escritorio_executivo_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_tenebroso_suspense_v01",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_escritorio_executivo_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_tenebroso_suspense_v02",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_escritorio_executivo_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_tenebroso_suspense_v03",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_escritorio_executivo_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_tenebroso_suspense_v04",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_escritorio_executivo_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_escritorio_executivo_tenebroso_suspense_v05",
+      "cenario_base": "escritorio_executivo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_escritorio_executivo_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_golden_hour_v01",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_diretoria_holding_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_golden_hour_v02",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_diretoria_holding_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_golden_hour_v03",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_diretoria_holding_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_golden_hour_v04",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_diretoria_holding_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_golden_hour_v05",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_diretoria_holding_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_midnight_noir_v01",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_diretoria_holding_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_midnight_noir_v02",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_diretoria_holding_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_midnight_noir_v03",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_diretoria_holding_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_midnight_noir_v04",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_diretoria_holding_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_midnight_noir_v05",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_diretoria_holding_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_dusk_dourado_v01",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_diretoria_holding_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_dusk_dourado_v02",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_diretoria_holding_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_dusk_dourado_v03",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_diretoria_holding_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_dusk_dourado_v04",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_diretoria_holding_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_dusk_dourado_v05",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_diretoria_holding_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_neon_cyber_v01",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_diretoria_holding_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_neon_cyber_v02",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_diretoria_holding_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_neon_cyber_v03",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_diretoria_holding_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_neon_cyber_v04",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_diretoria_holding_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_neon_cyber_v05",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_diretoria_holding_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_hospital_frio_v01",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_diretoria_holding_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_hospital_frio_v02",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_diretoria_holding_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_hospital_frio_v03",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_diretoria_holding_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_hospital_frio_v04",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_diretoria_holding_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_hospital_frio_v05",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_diretoria_holding_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_tenebroso_suspense_v01",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_diretoria_holding_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_tenebroso_suspense_v02",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_diretoria_holding_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_tenebroso_suspense_v03",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_diretoria_holding_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_tenebroso_suspense_v04",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_diretoria_holding_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_diretoria_holding_tenebroso_suspense_v05",
+      "cenario_base": "diretoria_holding",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_diretoria_holding_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_golden_hour_v01",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_sala_reuniao_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_golden_hour_v02",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_sala_reuniao_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_golden_hour_v03",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_sala_reuniao_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_golden_hour_v04",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_sala_reuniao_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_golden_hour_v05",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_sala_reuniao_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_midnight_noir_v01",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_sala_reuniao_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_midnight_noir_v02",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_sala_reuniao_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_midnight_noir_v03",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_sala_reuniao_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_midnight_noir_v04",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_sala_reuniao_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_midnight_noir_v05",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_sala_reuniao_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_dusk_dourado_v01",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_sala_reuniao_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_dusk_dourado_v02",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_sala_reuniao_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_dusk_dourado_v03",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_sala_reuniao_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_dusk_dourado_v04",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_sala_reuniao_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_dusk_dourado_v05",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_sala_reuniao_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_neon_cyber_v01",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_sala_reuniao_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_neon_cyber_v02",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_sala_reuniao_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_neon_cyber_v03",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_sala_reuniao_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_neon_cyber_v04",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_sala_reuniao_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_neon_cyber_v05",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_sala_reuniao_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_hospital_frio_v01",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_sala_reuniao_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_hospital_frio_v02",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_sala_reuniao_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_hospital_frio_v03",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_sala_reuniao_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_hospital_frio_v04",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_sala_reuniao_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_hospital_frio_v05",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_sala_reuniao_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_tenebroso_suspense_v01",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_sala_reuniao_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_tenebroso_suspense_v02",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_sala_reuniao_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_tenebroso_suspense_v03",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_sala_reuniao_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_tenebroso_suspense_v04",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_sala_reuniao_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_sala_reuniao_tenebroso_suspense_v05",
+      "cenario_base": "sala_reuniao",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_sala_reuniao_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_golden_hour_v01",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_quarto_luxo_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_golden_hour_v02",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_quarto_luxo_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_golden_hour_v03",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_quarto_luxo_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_golden_hour_v04",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_quarto_luxo_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_golden_hour_v05",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_quarto_luxo_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_midnight_noir_v01",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_quarto_luxo_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_midnight_noir_v02",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_quarto_luxo_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_midnight_noir_v03",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_quarto_luxo_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_midnight_noir_v04",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_quarto_luxo_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_midnight_noir_v05",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_quarto_luxo_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_dusk_dourado_v01",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_quarto_luxo_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_dusk_dourado_v02",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_quarto_luxo_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_dusk_dourado_v03",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_quarto_luxo_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_dusk_dourado_v04",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_quarto_luxo_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_dusk_dourado_v05",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_quarto_luxo_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_neon_cyber_v01",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_quarto_luxo_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_neon_cyber_v02",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_quarto_luxo_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_neon_cyber_v03",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_quarto_luxo_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_neon_cyber_v04",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_quarto_luxo_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_neon_cyber_v05",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_quarto_luxo_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_hospital_frio_v01",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_quarto_luxo_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_hospital_frio_v02",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_quarto_luxo_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_hospital_frio_v03",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_quarto_luxo_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_hospital_frio_v04",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_quarto_luxo_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_hospital_frio_v05",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_quarto_luxo_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_tenebroso_suspense_v01",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_quarto_luxo_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_tenebroso_suspense_v02",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_quarto_luxo_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_tenebroso_suspense_v03",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_quarto_luxo_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_tenebroso_suspense_v04",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_quarto_luxo_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_quarto_luxo_tenebroso_suspense_v05",
+      "cenario_base": "quarto_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_quarto_luxo_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_golden_hour_v01",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_mansao_luxo_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_golden_hour_v02",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_mansao_luxo_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_golden_hour_v03",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_mansao_luxo_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_golden_hour_v04",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_mansao_luxo_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_golden_hour_v05",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_mansao_luxo_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_midnight_noir_v01",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_mansao_luxo_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_midnight_noir_v02",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_mansao_luxo_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_midnight_noir_v03",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_mansao_luxo_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_midnight_noir_v04",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_mansao_luxo_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_midnight_noir_v05",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_mansao_luxo_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_dusk_dourado_v01",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_mansao_luxo_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_dusk_dourado_v02",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_mansao_luxo_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_dusk_dourado_v03",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_mansao_luxo_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_dusk_dourado_v04",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_mansao_luxo_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_dusk_dourado_v05",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_mansao_luxo_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_neon_cyber_v01",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_mansao_luxo_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_neon_cyber_v02",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_mansao_luxo_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_neon_cyber_v03",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_mansao_luxo_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_neon_cyber_v04",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_mansao_luxo_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_neon_cyber_v05",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_mansao_luxo_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_hospital_frio_v01",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_mansao_luxo_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_hospital_frio_v02",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_mansao_luxo_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_hospital_frio_v03",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_mansao_luxo_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_hospital_frio_v04",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_mansao_luxo_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_hospital_frio_v05",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_mansao_luxo_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_tenebroso_suspense_v01",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_mansao_luxo_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_tenebroso_suspense_v02",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_mansao_luxo_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_tenebroso_suspense_v03",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_mansao_luxo_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_tenebroso_suspense_v04",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_mansao_luxo_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_mansao_luxo_tenebroso_suspense_v05",
+      "cenario_base": "mansao_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_mansao_luxo_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_golden_hour_v01",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_hospital_quarto_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_golden_hour_v02",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_hospital_quarto_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_golden_hour_v03",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_hospital_quarto_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_golden_hour_v04",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_hospital_quarto_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_golden_hour_v05",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_hospital_quarto_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_midnight_noir_v01",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_hospital_quarto_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_midnight_noir_v02",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_hospital_quarto_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_midnight_noir_v03",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_hospital_quarto_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_midnight_noir_v04",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_hospital_quarto_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_midnight_noir_v05",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_hospital_quarto_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_dusk_dourado_v01",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_hospital_quarto_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_dusk_dourado_v02",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_hospital_quarto_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_dusk_dourado_v03",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_hospital_quarto_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_dusk_dourado_v04",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_hospital_quarto_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_dusk_dourado_v05",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_hospital_quarto_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_neon_cyber_v01",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_hospital_quarto_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_neon_cyber_v02",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_hospital_quarto_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_neon_cyber_v03",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_hospital_quarto_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_neon_cyber_v04",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_hospital_quarto_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_neon_cyber_v05",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_hospital_quarto_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_hospital_frio_v01",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_hospital_quarto_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_hospital_frio_v02",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_hospital_quarto_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_hospital_frio_v03",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_hospital_quarto_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_hospital_frio_v04",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_hospital_quarto_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_hospital_frio_v05",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_hospital_quarto_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_tenebroso_suspense_v01",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_hospital_quarto_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_tenebroso_suspense_v02",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_hospital_quarto_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_tenebroso_suspense_v03",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_hospital_quarto_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_tenebroso_suspense_v04",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_hospital_quarto_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_hospital_quarto_tenebroso_suspense_v05",
+      "cenario_base": "hospital_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_hospital_quarto_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_golden_hour_v01",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_centro_cirurgico_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_golden_hour_v02",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_centro_cirurgico_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_golden_hour_v03",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_centro_cirurgico_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_golden_hour_v04",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_centro_cirurgico_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_golden_hour_v05",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_centro_cirurgico_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_midnight_noir_v01",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_centro_cirurgico_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_midnight_noir_v02",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_centro_cirurgico_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_midnight_noir_v03",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_centro_cirurgico_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_midnight_noir_v04",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_centro_cirurgico_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_midnight_noir_v05",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_centro_cirurgico_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_dusk_dourado_v01",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_centro_cirurgico_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_dusk_dourado_v02",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_centro_cirurgico_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_dusk_dourado_v03",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_centro_cirurgico_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_dusk_dourado_v04",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_centro_cirurgico_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_dusk_dourado_v05",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_centro_cirurgico_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_neon_cyber_v01",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_centro_cirurgico_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_neon_cyber_v02",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_centro_cirurgico_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_neon_cyber_v03",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_centro_cirurgico_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_neon_cyber_v04",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_centro_cirurgico_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_neon_cyber_v05",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_centro_cirurgico_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_hospital_frio_v01",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_centro_cirurgico_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_hospital_frio_v02",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_centro_cirurgico_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_hospital_frio_v03",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_centro_cirurgico_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_hospital_frio_v04",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_centro_cirurgico_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_hospital_frio_v05",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_centro_cirurgico_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_tenebroso_suspense_v01",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_centro_cirurgico_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_tenebroso_suspense_v02",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_centro_cirurgico_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_tenebroso_suspense_v03",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_centro_cirurgico_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_tenebroso_suspense_v04",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_centro_cirurgico_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_centro_cirurgico_tenebroso_suspense_v05",
+      "cenario_base": "centro_cirurgico",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_centro_cirurgico_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_golden_hour_v01",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_elevador_luxo_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_golden_hour_v02",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_elevador_luxo_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_golden_hour_v03",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_elevador_luxo_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_golden_hour_v04",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_elevador_luxo_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_golden_hour_v05",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_elevador_luxo_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_midnight_noir_v01",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_elevador_luxo_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_midnight_noir_v02",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_elevador_luxo_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_midnight_noir_v03",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_elevador_luxo_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_midnight_noir_v04",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_elevador_luxo_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_midnight_noir_v05",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_elevador_luxo_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_dusk_dourado_v01",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_elevador_luxo_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_dusk_dourado_v02",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_elevador_luxo_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_dusk_dourado_v03",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_elevador_luxo_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_dusk_dourado_v04",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_elevador_luxo_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_dusk_dourado_v05",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_elevador_luxo_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_neon_cyber_v01",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_elevador_luxo_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_neon_cyber_v02",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_elevador_luxo_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_neon_cyber_v03",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_elevador_luxo_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_neon_cyber_v04",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_elevador_luxo_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_neon_cyber_v05",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_elevador_luxo_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_hospital_frio_v01",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_elevador_luxo_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_hospital_frio_v02",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_elevador_luxo_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_hospital_frio_v03",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_elevador_luxo_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_hospital_frio_v04",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_elevador_luxo_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_hospital_frio_v05",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_elevador_luxo_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_tenebroso_suspense_v01",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_elevador_luxo_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_tenebroso_suspense_v02",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_elevador_luxo_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_tenebroso_suspense_v03",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_elevador_luxo_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_tenebroso_suspense_v04",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_elevador_luxo_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_elevador_luxo_tenebroso_suspense_v05",
+      "cenario_base": "elevador_luxo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_elevador_luxo_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_golden_hour_v01",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_interior_carro_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_golden_hour_v02",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_interior_carro_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_golden_hour_v03",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_interior_carro_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_golden_hour_v04",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_interior_carro_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_golden_hour_v05",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_interior_carro_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_midnight_noir_v01",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_interior_carro_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_midnight_noir_v02",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_interior_carro_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_midnight_noir_v03",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_interior_carro_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_midnight_noir_v04",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_interior_carro_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_midnight_noir_v05",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_interior_carro_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_dusk_dourado_v01",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_interior_carro_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_dusk_dourado_v02",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_interior_carro_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_dusk_dourado_v03",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_interior_carro_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_dusk_dourado_v04",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_interior_carro_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_dusk_dourado_v05",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_interior_carro_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_neon_cyber_v01",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_interior_carro_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_neon_cyber_v02",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_interior_carro_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_neon_cyber_v03",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_interior_carro_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_neon_cyber_v04",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_interior_carro_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_neon_cyber_v05",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_interior_carro_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_hospital_frio_v01",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_interior_carro_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_hospital_frio_v02",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_interior_carro_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_hospital_frio_v03",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_interior_carro_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_hospital_frio_v04",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_interior_carro_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_hospital_frio_v05",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_interior_carro_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_tenebroso_suspense_v01",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_interior_carro_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_tenebroso_suspense_v02",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_interior_carro_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_tenebroso_suspense_v03",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_interior_carro_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_tenebroso_suspense_v04",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_interior_carro_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_interior_carro_tenebroso_suspense_v05",
+      "cenario_base": "interior_carro",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_interior_carro_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_golden_hour_v01",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_bar_noturno_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_golden_hour_v02",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_bar_noturno_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_golden_hour_v03",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_bar_noturno_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_golden_hour_v04",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_bar_noturno_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_golden_hour_v05",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_bar_noturno_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_midnight_noir_v01",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_bar_noturno_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_midnight_noir_v02",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_bar_noturno_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_midnight_noir_v03",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_bar_noturno_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_midnight_noir_v04",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_bar_noturno_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_midnight_noir_v05",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_bar_noturno_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_dusk_dourado_v01",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_bar_noturno_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_dusk_dourado_v02",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_bar_noturno_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_dusk_dourado_v03",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_bar_noturno_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_dusk_dourado_v04",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_bar_noturno_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_dusk_dourado_v05",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_bar_noturno_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_neon_cyber_v01",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_bar_noturno_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_neon_cyber_v02",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_bar_noturno_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_neon_cyber_v03",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_bar_noturno_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_neon_cyber_v04",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_bar_noturno_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_neon_cyber_v05",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_bar_noturno_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_hospital_frio_v01",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_bar_noturno_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_hospital_frio_v02",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_bar_noturno_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_hospital_frio_v03",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_bar_noturno_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_hospital_frio_v04",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_bar_noturno_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_hospital_frio_v05",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_bar_noturno_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_tenebroso_suspense_v01",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_bar_noturno_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_tenebroso_suspense_v02",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_bar_noturno_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_tenebroso_suspense_v03",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_bar_noturno_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_tenebroso_suspense_v04",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_bar_noturno_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_bar_noturno_tenebroso_suspense_v05",
+      "cenario_base": "bar_noturno",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_bar_noturno_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_golden_hour_v01",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_porta_quarto_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_golden_hour_v02",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_porta_quarto_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_golden_hour_v03",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_porta_quarto_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_golden_hour_v04",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_porta_quarto_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_golden_hour_v05",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_porta_quarto_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_midnight_noir_v01",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_porta_quarto_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_midnight_noir_v02",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_porta_quarto_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_midnight_noir_v03",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_porta_quarto_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_midnight_noir_v04",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_porta_quarto_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_midnight_noir_v05",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_porta_quarto_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_dusk_dourado_v01",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_porta_quarto_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_dusk_dourado_v02",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_porta_quarto_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_dusk_dourado_v03",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_porta_quarto_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_dusk_dourado_v04",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_porta_quarto_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_dusk_dourado_v05",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_porta_quarto_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_neon_cyber_v01",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_porta_quarto_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_neon_cyber_v02",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_porta_quarto_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_neon_cyber_v03",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_porta_quarto_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_neon_cyber_v04",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_porta_quarto_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_neon_cyber_v05",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_porta_quarto_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_hospital_frio_v01",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_porta_quarto_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_hospital_frio_v02",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_porta_quarto_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_hospital_frio_v03",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_porta_quarto_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_hospital_frio_v04",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_porta_quarto_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_hospital_frio_v05",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_porta_quarto_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_tenebroso_suspense_v01",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_porta_quarto_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_tenebroso_suspense_v02",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_porta_quarto_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_tenebroso_suspense_v03",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_porta_quarto_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_tenebroso_suspense_v04",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_porta_quarto_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_porta_quarto_tenebroso_suspense_v05",
+      "cenario_base": "porta_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_porta_quarto_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_golden_hour_v01",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_acidente_estrada_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_golden_hour_v02",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_acidente_estrada_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_golden_hour_v03",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_acidente_estrada_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_golden_hour_v04",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_acidente_estrada_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_golden_hour_v05",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_acidente_estrada_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_midnight_noir_v01",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_acidente_estrada_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_midnight_noir_v02",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_acidente_estrada_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_midnight_noir_v03",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_acidente_estrada_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_midnight_noir_v04",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_acidente_estrada_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_midnight_noir_v05",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_acidente_estrada_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_dusk_dourado_v01",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_acidente_estrada_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_dusk_dourado_v02",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_acidente_estrada_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_dusk_dourado_v03",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_acidente_estrada_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_dusk_dourado_v04",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_acidente_estrada_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_dusk_dourado_v05",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_acidente_estrada_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_neon_cyber_v01",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_acidente_estrada_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_neon_cyber_v02",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_acidente_estrada_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_neon_cyber_v03",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_acidente_estrada_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_neon_cyber_v04",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_acidente_estrada_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_neon_cyber_v05",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_acidente_estrada_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_hospital_frio_v01",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_acidente_estrada_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_hospital_frio_v02",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_acidente_estrada_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_hospital_frio_v03",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_acidente_estrada_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_hospital_frio_v04",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_acidente_estrada_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_hospital_frio_v05",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_acidente_estrada_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_tenebroso_suspense_v01",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_acidente_estrada_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_tenebroso_suspense_v02",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_acidente_estrada_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_tenebroso_suspense_v03",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_acidente_estrada_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_tenebroso_suspense_v04",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_acidente_estrada_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_acidente_estrada_tenebroso_suspense_v05",
+      "cenario_base": "acidente_estrada",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_acidente_estrada_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_golden_hour_v01",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_carro_chuva_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_golden_hour_v02",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_carro_chuva_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_golden_hour_v03",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_carro_chuva_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_golden_hour_v04",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_carro_chuva_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_golden_hour_v05",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_carro_chuva_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_midnight_noir_v01",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_carro_chuva_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_midnight_noir_v02",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_carro_chuva_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_midnight_noir_v03",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_carro_chuva_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_midnight_noir_v04",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_carro_chuva_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_midnight_noir_v05",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_carro_chuva_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_dusk_dourado_v01",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_carro_chuva_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_dusk_dourado_v02",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_carro_chuva_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_dusk_dourado_v03",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_carro_chuva_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_dusk_dourado_v04",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_carro_chuva_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_dusk_dourado_v05",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_carro_chuva_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_neon_cyber_v01",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_carro_chuva_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_neon_cyber_v02",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_carro_chuva_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_neon_cyber_v03",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_carro_chuva_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_neon_cyber_v04",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_carro_chuva_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_neon_cyber_v05",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_carro_chuva_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_hospital_frio_v01",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_carro_chuva_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_hospital_frio_v02",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_carro_chuva_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_hospital_frio_v03",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_carro_chuva_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_hospital_frio_v04",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_carro_chuva_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_hospital_frio_v05",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_carro_chuva_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_tenebroso_suspense_v01",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_carro_chuva_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_tenebroso_suspense_v02",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_carro_chuva_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_tenebroso_suspense_v03",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_carro_chuva_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_tenebroso_suspense_v04",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_carro_chuva_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_carro_chuva_tenebroso_suspense_v05",
+      "cenario_base": "carro_chuva",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_carro_chuva_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_golden_hour_v01",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_confronto_quarto_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_golden_hour_v02",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_confronto_quarto_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_golden_hour_v03",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_confronto_quarto_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_golden_hour_v04",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_confronto_quarto_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_golden_hour_v05",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_confronto_quarto_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_midnight_noir_v01",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_confronto_quarto_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_midnight_noir_v02",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_confronto_quarto_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_midnight_noir_v03",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_confronto_quarto_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_midnight_noir_v04",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_confronto_quarto_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_midnight_noir_v05",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_confronto_quarto_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_dusk_dourado_v01",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_confronto_quarto_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_dusk_dourado_v02",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_confronto_quarto_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_dusk_dourado_v03",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_confronto_quarto_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_dusk_dourado_v04",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_confronto_quarto_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_dusk_dourado_v05",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_confronto_quarto_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_neon_cyber_v01",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_confronto_quarto_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_neon_cyber_v02",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_confronto_quarto_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_neon_cyber_v03",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_confronto_quarto_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_neon_cyber_v04",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_confronto_quarto_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_neon_cyber_v05",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_confronto_quarto_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_hospital_frio_v01",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_confronto_quarto_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_hospital_frio_v02",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_confronto_quarto_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_hospital_frio_v03",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_confronto_quarto_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_hospital_frio_v04",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_confronto_quarto_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_hospital_frio_v05",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_confronto_quarto_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_tenebroso_suspense_v01",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_confronto_quarto_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_tenebroso_suspense_v02",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_confronto_quarto_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_tenebroso_suspense_v03",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_confronto_quarto_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_tenebroso_suspense_v04",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_confronto_quarto_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_confronto_quarto_tenebroso_suspense_v05",
+      "cenario_base": "confronto_quarto",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_confronto_quarto_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_golden_hour_v01",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_beijo_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_golden_hour_v02",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_beijo_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_golden_hour_v03",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_beijo_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_golden_hour_v04",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_beijo_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_golden_hour_v05",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_beijo_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_midnight_noir_v01",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_beijo_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_midnight_noir_v02",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_beijo_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_midnight_noir_v03",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_beijo_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_midnight_noir_v04",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_beijo_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_midnight_noir_v05",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_beijo_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_dusk_dourado_v01",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_beijo_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_dusk_dourado_v02",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_beijo_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_dusk_dourado_v03",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_beijo_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_dusk_dourado_v04",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_beijo_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_dusk_dourado_v05",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_beijo_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_neon_cyber_v01",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_beijo_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_neon_cyber_v02",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_beijo_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_neon_cyber_v03",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_beijo_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_neon_cyber_v04",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_beijo_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_neon_cyber_v05",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_beijo_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_hospital_frio_v01",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_beijo_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_hospital_frio_v02",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_beijo_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_hospital_frio_v03",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_beijo_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_hospital_frio_v04",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_beijo_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_hospital_frio_v05",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_beijo_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_tenebroso_suspense_v01",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_beijo_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_tenebroso_suspense_v02",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_beijo_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_tenebroso_suspense_v03",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_beijo_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_tenebroso_suspense_v04",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_beijo_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_beijo_tenebroso_suspense_v05",
+      "cenario_base": "prova_beijo",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_beijo_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_golden_hour_v01",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_elevador_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_golden_hour_v02",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_elevador_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_golden_hour_v03",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_elevador_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_golden_hour_v04",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_elevador_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_golden_hour_v05",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_elevador_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_midnight_noir_v01",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_elevador_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_midnight_noir_v02",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_elevador_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_midnight_noir_v03",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_elevador_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_midnight_noir_v04",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_elevador_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_midnight_noir_v05",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_elevador_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_dusk_dourado_v01",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_elevador_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_dusk_dourado_v02",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_elevador_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_dusk_dourado_v03",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_elevador_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_dusk_dourado_v04",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_elevador_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_dusk_dourado_v05",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_elevador_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_neon_cyber_v01",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_elevador_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_neon_cyber_v02",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_elevador_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_neon_cyber_v03",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_elevador_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_neon_cyber_v04",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_elevador_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_neon_cyber_v05",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_elevador_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_hospital_frio_v01",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_elevador_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_hospital_frio_v02",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_elevador_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_hospital_frio_v03",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_elevador_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_hospital_frio_v04",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_elevador_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_hospital_frio_v05",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_elevador_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_tenebroso_suspense_v01",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_elevador_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_tenebroso_suspense_v02",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_elevador_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_tenebroso_suspense_v03",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_elevador_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_tenebroso_suspense_v04",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_elevador_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_elevador_tenebroso_suspense_v05",
+      "cenario_base": "prova_elevador",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_elevador_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_golden_hour_v01",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "golden_hour",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_flagrante_golden_hour_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_golden_hour_v02",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "golden_hour",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_flagrante_golden_hour_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_golden_hour_v03",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "golden_hour",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_flagrante_golden_hour_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_golden_hour_v04",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "golden_hour",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_flagrante_golden_hour_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_golden_hour_v05",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "golden_hour",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_flagrante_golden_hour_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_midnight_noir_v01",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "midnight_noir",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_flagrante_midnight_noir_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_midnight_noir_v02",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "midnight_noir",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_flagrante_midnight_noir_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_midnight_noir_v03",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "midnight_noir",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_flagrante_midnight_noir_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_midnight_noir_v04",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "midnight_noir",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_flagrante_midnight_noir_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_midnight_noir_v05",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "midnight_noir",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_flagrante_midnight_noir_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_dusk_dourado_v01",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_flagrante_dusk_dourado_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_dusk_dourado_v02",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_flagrante_dusk_dourado_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_dusk_dourado_v03",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_flagrante_dusk_dourado_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_dusk_dourado_v04",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_flagrante_dusk_dourado_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_dusk_dourado_v05",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "dusk_dourado",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_flagrante_dusk_dourado_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_neon_cyber_v01",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "neon_cyber",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_flagrante_neon_cyber_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_neon_cyber_v02",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "neon_cyber",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_flagrante_neon_cyber_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_neon_cyber_v03",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "neon_cyber",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_flagrante_neon_cyber_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_neon_cyber_v04",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "neon_cyber",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_flagrante_neon_cyber_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_neon_cyber_v05",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "neon_cyber",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_flagrante_neon_cyber_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_hospital_frio_v01",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "hospital_frio",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_flagrante_hospital_frio_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_hospital_frio_v02",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "hospital_frio",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_flagrante_hospital_frio_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_hospital_frio_v03",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "hospital_frio",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_flagrante_hospital_frio_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_hospital_frio_v04",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "hospital_frio",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_flagrante_hospital_frio_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_hospital_frio_v05",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "hospital_frio",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_flagrante_hospital_frio_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_tenebroso_suspense_v01",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 1,
+      "arquivo": "cenario_hd_prova_flagrante_tenebroso_suspense_v01.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_tenebroso_suspense_v02",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 2,
+      "arquivo": "cenario_hd_prova_flagrante_tenebroso_suspense_v02.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_tenebroso_suspense_v03",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 3,
+      "arquivo": "cenario_hd_prova_flagrante_tenebroso_suspense_v03.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_tenebroso_suspense_v04",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 4,
+      "arquivo": "cenario_hd_prova_flagrante_tenebroso_suspense_v04.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    },
+    {
+      "id": "cenario_hd_prova_flagrante_tenebroso_suspense_v05",
+      "cenario_base": "prova_flagrante",
+      "estilo_luz": "tenebroso_suspense",
+      "variacao": 5,
+      "arquivo": "cenario_hd_prova_flagrante_tenebroso_suspense_v05.png",
+      "resolucao": "1080x1920",
+      "qualidade": "cinema_pro_4k_enhanced"
+    }
+  ]
+}

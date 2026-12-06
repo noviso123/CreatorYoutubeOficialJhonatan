@@ -1,0 +1,7 @@
+edge-tts>=7.0
+imageio-ffmpeg
+opencv-python>=4.8,<5
+ddgs
+pillow
+numpy
+playwright

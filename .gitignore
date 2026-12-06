@@ -1,0 +1,32 @@
+# Credenciais e segredos (OAuth2 YouTube, API keys, .env)
+credentials/
+*.env
+.env*
+
+# Mídias geradas e caches pesados
+videos/
+saida/
+__pycache__/
+*.pyc
+*.pyo
+*.mp4
+*.mp3
+*.wav
+*.tmp
+*.log
+*.exe
+*.dll
+tools/rhubarb/rhubarb
+node_modules/
+native_rs/target/
+native_orchestrator/target/
+
+# Estado gerado em content/ (histórico, filas, caches de execução).
+# content/canais.json é configuração e CONTINUA versionado.
+content/*.json
+!content/canais.json
+
+# Locks e arquivos temporários de execução
+content/.agendador_grade.lock
+content/current-topic-dir.txt
+robots/current-topic-dir.txt
