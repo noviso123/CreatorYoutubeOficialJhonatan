@@ -1,0 +1,6034 @@
+{
+ "id": "story4",
+ "transcricao": "Agora dois ovinhos com queijo, do jeito que eu gosto. Simples, rápido e top.",
+ "largura": 720,
+ "altura": 1280,
+ "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+ "roupa": "camiseta azul-marinho + calca azul",
+ "luz": "manha clara",
+ "legenda_estilo": "faixa translucida texto completo",
+ "segmentos": [
+  {
+   "frames": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "camera": "push-in",
+   "legenda_texto": "texto completo na faixa"
+  },
+  {
+   "frames": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "camera": "push-in ate close",
+   "legenda_texto": "texto completo na faixa"
+  }
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "tempo_s": 0.0,
+   "arquivo": "frames/frame_0001.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00786,
+   "audio_pico": 0.09344,
+   "movimento_mae_vs_anterior": 0.0,
+   "cor_media_rgb": [
+    103.5,
+    92.5,
+    82.5
+   ]
+  },
+  {
+   "frame": 2,
+   "tempo_s": 0.0417,
+   "arquivo": "frames/frame_0002.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01382,
+   "audio_pico": 0.0921,
+   "movimento_mae_vs_anterior": 0.256,
+   "cor_media_rgb": [
+    103.6,
+    92.6,
+    82.6
+   ]
+  },
+  {
+   "frame": 3,
+   "tempo_s": 0.0833,
+   "arquivo": "frames/frame_0003.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0202,
+   "audio_pico": 0.24008,
+   "movimento_mae_vs_anterior": 0.39,
+   "cor_media_rgb": [
+    103.7,
+    92.7,
+    82.7
+   ]
+  },
+  {
+   "frame": 4,
+   "tempo_s": 0.125,
+   "arquivo": "frames/frame_0004.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01418,
+   "audio_pico": 0.09998,
+   "movimento_mae_vs_anterior": 1.153,
+   "cor_media_rgb": [
+    103.9,
+    92.9,
+    83.0
+   ]
+  },
+  {
+   "frame": 5,
+   "tempo_s": 0.1667,
+   "arquivo": "frames/frame_0005.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01629,
+   "audio_pico": 0.09,
+   "movimento_mae_vs_anterior": 1.597,
+   "cor_media_rgb": [
+    103.8,
+    93.0,
+    82.9
+   ]
+  },
+  {
+   "frame": 6,
+   "tempo_s": 0.2083,
+   "arquivo": "frames/frame_0006.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01731,
+   "audio_pico": 0.15005,
+   "movimento_mae_vs_anterior": 2.277,
+   "cor_media_rgb": [
+    104.0,
+    93.1,
+    83.3
+   ]
+  },
+  {
+   "frame": 7,
+   "tempo_s": 0.25,
+   "arquivo": "frames/frame_0007.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01626,
+   "audio_pico": 0.09079,
+   "movimento_mae_vs_anterior": 2.546,
+   "cor_media_rgb": [
+    103.6,
+    92.8,
+    83.0
+   ]
+  },
+  {
+   "frame": 8,
+   "tempo_s": 0.2917,
+   "arquivo": "frames/frame_0008.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01791,
+   "audio_pico": 0.13809,
+   "movimento_mae_vs_anterior": 2.852,
+   "cor_media_rgb": [
+    103.4,
+    92.5,
+    82.8
+   ]
+  },
+  {
+   "frame": 9,
+   "tempo_s": 0.3333,
+   "arquivo": "frames/frame_0009.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02858,
+   "audio_pico": 0.30905,
+   "movimento_mae_vs_anterior": 2.656,
+   "cor_media_rgb": [
+    103.0,
+    92.1,
+    82.3
+   ]
+  },
+  {
+   "frame": 10,
+   "tempo_s": 0.375,
+   "arquivo": "frames/frame_0010.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02206,
+   "audio_pico": 0.10403,
+   "movimento_mae_vs_anterior": 3.304,
+   "cor_media_rgb": [
+    103.1,
+    92.1,
+    82.7
+   ]
+  },
+  {
+   "frame": 11,
+   "tempo_s": 0.4167,
+   "arquivo": "frames/frame_0011.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02294,
+   "audio_pico": 0.17444,
+   "movimento_mae_vs_anterior": 3.506,
+   "cor_media_rgb": [
+    102.8,
+    91.9,
+    82.7
+   ]
+  },
+  {
+   "frame": 12,
+   "tempo_s": 0.4583,
+   "arquivo": "frames/frame_0012.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02025,
+   "audio_pico": 0.19049,
+   "movimento_mae_vs_anterior": 3.701,
+   "cor_media_rgb": [
+    103.1,
+    92.2,
+    83.3
+   ]
+  },
+  {
+   "frame": 13,
+   "tempo_s": 0.5,
+   "arquivo": "frames/frame_0013.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01607,
+   "audio_pico": 0.08609,
+   "movimento_mae_vs_anterior": 3.97,
+   "cor_media_rgb": [
+    103.2,
+    92.6,
+    83.6
+   ]
+  },
+  {
+   "frame": 14,
+   "tempo_s": 0.5417,
+   "arquivo": "frames/frame_0014.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01691,
+   "audio_pico": 0.05228,
+   "movimento_mae_vs_anterior": 4.254,
+   "cor_media_rgb": [
+    103.3,
+    92.7,
+    84.1
+   ]
+  },
+  {
+   "frame": 15,
+   "tempo_s": 0.5833,
+   "arquivo": "frames/frame_0015.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02004,
+   "audio_pico": 0.10895,
+   "movimento_mae_vs_anterior": 4.53,
+   "cor_media_rgb": [
+    102.7,
+    92.4,
+    83.8
+   ]
+  },
+  {
+   "frame": 16,
+   "tempo_s": 0.625,
+   "arquivo": "frames/frame_0016.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02158,
+   "audio_pico": 0.10013,
+   "movimento_mae_vs_anterior": 4.57,
+   "cor_media_rgb": [
+    102.7,
+    92.3,
+    83.8
+   ]
+  },
+  {
+   "frame": 17,
+   "tempo_s": 0.6667,
+   "arquivo": "frames/frame_0017.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02708,
+   "audio_pico": 0.2431,
+   "movimento_mae_vs_anterior": 4.413,
+   "cor_media_rgb": [
+    102.5,
+    92.2,
+    83.6
+   ]
+  },
+  {
+   "frame": 18,
+   "tempo_s": 0.7083,
+   "arquivo": "frames/frame_0018.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02497,
+   "audio_pico": 0.28763,
+   "movimento_mae_vs_anterior": 4.453,
+   "cor_media_rgb": [
+    102.8,
+    92.3,
+    84.0
+   ]
+  },
+  {
+   "frame": 19,
+   "tempo_s": 0.75,
+   "arquivo": "frames/frame_0019.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01719,
+   "audio_pico": 0.0798,
+   "movimento_mae_vs_anterior": 4.158,
+   "cor_media_rgb": [
+    102.6,
+    92.2,
+    83.9
+   ]
+  },
+  {
+   "frame": 20,
+   "tempo_s": 0.7917,
+   "arquivo": "frames/frame_0020.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01796,
+   "audio_pico": 0.16562,
+   "movimento_mae_vs_anterior": 3.845,
+   "cor_media_rgb": [
+    102.6,
+    92.1,
+    84.0
+   ]
+  },
+  {
+   "frame": 21,
+   "tempo_s": 0.8333,
+   "arquivo": "frames/frame_0021.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01828,
+   "audio_pico": 0.07562,
+   "movimento_mae_vs_anterior": 3.266,
+   "cor_media_rgb": [
+    102.1,
+    91.9,
+    83.7
+   ]
+  },
+  {
+   "frame": 22,
+   "tempo_s": 0.875,
+   "arquivo": "frames/frame_0022.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02251,
+   "audio_pico": 0.12494,
+   "movimento_mae_vs_anterior": 2.903,
+   "cor_media_rgb": [
+    102.0,
+    91.7,
+    83.8
+   ]
+  },
+  {
+   "frame": 23,
+   "tempo_s": 0.9167,
+   "arquivo": "frames/frame_0023.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02392,
+   "audio_pico": 0.13892,
+   "movimento_mae_vs_anterior": 2.41,
+   "cor_media_rgb": [
+    101.6,
+    91.3,
+    83.3
+   ]
+  },
+  {
+   "frame": 24,
+   "tempo_s": 0.9583,
+   "arquivo": "frames/frame_0024.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0221,
+   "audio_pico": 0.12994,
+   "movimento_mae_vs_anterior": 2.103,
+   "cor_media_rgb": [
+    101.5,
+    91.2,
+    83.3
+   ]
+  },
+  {
+   "frame": 25,
+   "tempo_s": 1.0,
+   "arquivo": "frames/frame_0025.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02708,
+   "audio_pico": 0.11942,
+   "movimento_mae_vs_anterior": 1.76,
+   "cor_media_rgb": [
+    101.2,
+    91.1,
+    83.0
+   ]
+  },
+  {
+   "frame": 26,
+   "tempo_s": 1.0417,
+   "arquivo": "frames/frame_0026.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02835,
+   "audio_pico": 0.20584,
+   "movimento_mae_vs_anterior": 1.594,
+   "cor_media_rgb": [
+    101.5,
+    91.1,
+    83.3
+   ]
+  },
+  {
+   "frame": 27,
+   "tempo_s": 1.0833,
+   "arquivo": "frames/frame_0027.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03138,
+   "audio_pico": 0.23187,
+   "movimento_mae_vs_anterior": 1.452,
+   "cor_media_rgb": [
+    101.4,
+    91.1,
+    83.2
+   ]
+  },
+  {
+   "frame": 28,
+   "tempo_s": 1.125,
+   "arquivo": "frames/frame_0028.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02722,
+   "audio_pico": 0.19971,
+   "movimento_mae_vs_anterior": 1.406,
+   "cor_media_rgb": [
+    101.7,
+    91.4,
+    83.5
+   ]
+  },
+  {
+   "frame": 29,
+   "tempo_s": 1.1667,
+   "arquivo": "frames/frame_0029.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03945,
+   "audio_pico": 0.44833,
+   "movimento_mae_vs_anterior": 1.123,
+   "cor_media_rgb": [
+    101.5,
+    91.5,
+    83.5
+   ]
+  },
+  {
+   "frame": 30,
+   "tempo_s": 1.2083,
+   "arquivo": "frames/frame_0030.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02767,
+   "audio_pico": 0.16089,
+   "movimento_mae_vs_anterior": 1.16,
+   "cor_media_rgb": [
+    101.7,
+    91.6,
+    83.7
+   ]
+  },
+  {
+   "frame": 31,
+   "tempo_s": 1.25,
+   "arquivo": "frames/frame_0031.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03194,
+   "audio_pico": 0.13519,
+   "movimento_mae_vs_anterior": 1.141,
+   "cor_media_rgb": [
+    101.4,
+    91.4,
+    83.4
+   ]
+  },
+  {
+   "frame": 32,
+   "tempo_s": 1.2917,
+   "arquivo": "frames/frame_0032.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03679,
+   "audio_pico": 0.24094,
+   "movimento_mae_vs_anterior": 0.949,
+   "cor_media_rgb": [
+    101.5,
+    91.5,
+    83.5
+   ]
+  },
+  {
+   "frame": 33,
+   "tempo_s": 1.3333,
+   "arquivo": "frames/frame_0033.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03191,
+   "audio_pico": 0.10617,
+   "movimento_mae_vs_anterior": 0.758,
+   "cor_media_rgb": [
+    101.3,
+    91.4,
+    83.3
+   ]
+  },
+  {
+   "frame": 34,
+   "tempo_s": 1.375,
+   "arquivo": "frames/frame_0034.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03735,
+   "audio_pico": 0.23877,
+   "movimento_mae_vs_anterior": 1.047,
+   "cor_media_rgb": [
+    101.7,
+    91.7,
+    83.7
+   ]
+  },
+  {
+   "frame": 35,
+   "tempo_s": 1.4167,
+   "arquivo": "frames/frame_0035.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03838,
+   "audio_pico": 0.32724,
+   "movimento_mae_vs_anterior": 1.104,
+   "cor_media_rgb": [
+    101.8,
+    91.8,
+    83.7
+   ]
+  },
+  {
+   "frame": 36,
+   "tempo_s": 1.4583,
+   "arquivo": "frames/frame_0036.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02925,
+   "audio_pico": 0.12317,
+   "movimento_mae_vs_anterior": 1.381,
+   "cor_media_rgb": [
+    102.1,
+    92.1,
+    84.1
+   ]
+  },
+  {
+   "frame": 37,
+   "tempo_s": 1.5,
+   "arquivo": "frames/frame_0037.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03935,
+   "audio_pico": 0.36676,
+   "movimento_mae_vs_anterior": 1.332,
+   "cor_media_rgb": [
+    102.0,
+    92.2,
+    84.0
+   ]
+  },
+  {
+   "frame": 38,
+   "tempo_s": 1.5417,
+   "arquivo": "frames/frame_0038.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02931,
+   "audio_pico": 0.22223,
+   "movimento_mae_vs_anterior": 5.055,
+   "cor_media_rgb": [
+    103.4,
+    93.3,
+    85.2
+   ]
+  },
+  {
+   "frame": 39,
+   "tempo_s": 1.5833,
+   "arquivo": "frames/frame_0039.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02933,
+   "audio_pico": 0.08798,
+   "movimento_mae_vs_anterior": 1.265,
+   "cor_media_rgb": [
+    103.2,
+    93.2,
+    84.9
+   ]
+  },
+  {
+   "frame": 40,
+   "tempo_s": 1.625,
+   "arquivo": "frames/frame_0040.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03269,
+   "audio_pico": 0.12805,
+   "movimento_mae_vs_anterior": 1.294,
+   "cor_media_rgb": [
+    103.3,
+    93.3,
+    85.0
+   ]
+  },
+  {
+   "frame": 41,
+   "tempo_s": 1.6667,
+   "arquivo": "frames/frame_0041.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03143,
+   "audio_pico": 0.12466,
+   "movimento_mae_vs_anterior": 1.348,
+   "cor_media_rgb": [
+    103.1,
+    93.2,
+    84.7
+   ]
+  },
+  {
+   "frame": 42,
+   "tempo_s": 1.7083,
+   "arquivo": "frames/frame_0042.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.04902,
+   "audio_pico": 0.52673,
+   "movimento_mae_vs_anterior": 1.244,
+   "cor_media_rgb": [
+    103.3,
+    93.3,
+    85.0
+   ]
+  },
+  {
+   "frame": 43,
+   "tempo_s": 1.75,
+   "arquivo": "frames/frame_0043.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02524,
+   "audio_pico": 0.16318,
+   "movimento_mae_vs_anterior": 1.295,
+   "cor_media_rgb": [
+    103.2,
+    93.3,
+    84.9
+   ]
+  },
+  {
+   "frame": 44,
+   "tempo_s": 1.7917,
+   "arquivo": "frames/frame_0044.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02961,
+   "audio_pico": 0.13602,
+   "movimento_mae_vs_anterior": 1.328,
+   "cor_media_rgb": [
+    103.3,
+    93.3,
+    85.0
+   ]
+  },
+  {
+   "frame": 45,
+   "tempo_s": 1.8333,
+   "arquivo": "frames/frame_0045.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02808,
+   "audio_pico": 0.13458,
+   "movimento_mae_vs_anterior": 1.182,
+   "cor_media_rgb": [
+    103.2,
+    93.4,
+    84.9
+   ]
+  },
+  {
+   "frame": 46,
+   "tempo_s": 1.875,
+   "arquivo": "frames/frame_0046.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.04554,
+   "audio_pico": 0.36984,
+   "movimento_mae_vs_anterior": 1.307,
+   "cor_media_rgb": [
+    103.3,
+    93.4,
+    85.2
+   ]
+  },
+  {
+   "frame": 47,
+   "tempo_s": 1.9167,
+   "arquivo": "frames/frame_0047.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03684,
+   "audio_pico": 0.25098,
+   "movimento_mae_vs_anterior": 1.415,
+   "cor_media_rgb": [
+    103.2,
+    93.3,
+    84.9
+   ]
+  },
+  {
+   "frame": 48,
+   "tempo_s": 1.9583,
+   "arquivo": "frames/frame_0048.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03319,
+   "audio_pico": 0.18137,
+   "movimento_mae_vs_anterior": 1.51,
+   "cor_media_rgb": [
+    103.3,
+    93.4,
+    85.0
+   ]
+  },
+  {
+   "frame": 49,
+   "tempo_s": 2.0,
+   "arquivo": "frames/frame_0049.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0398,
+   "audio_pico": 0.33261,
+   "movimento_mae_vs_anterior": 1.539,
+   "cor_media_rgb": [
+    103.1,
+    93.4,
+    84.7
+   ]
+  },
+  {
+   "frame": 50,
+   "tempo_s": 2.0417,
+   "arquivo": "frames/frame_0050.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03023,
+   "audio_pico": 0.10339,
+   "movimento_mae_vs_anterior": 1.24,
+   "cor_media_rgb": [
+    103.3,
+    93.5,
+    85.0
+   ]
+  },
+  {
+   "frame": 51,
+   "tempo_s": 2.0833,
+   "arquivo": "frames/frame_0051.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0295,
+   "audio_pico": 0.16016,
+   "movimento_mae_vs_anterior": 1.336,
+   "cor_media_rgb": [
+    103.3,
+    93.5,
+    84.9
+   ]
+  },
+  {
+   "frame": 52,
+   "tempo_s": 2.125,
+   "arquivo": "frames/frame_0052.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03102,
+   "audio_pico": 0.11667,
+   "movimento_mae_vs_anterior": 1.207,
+   "cor_media_rgb": [
+    103.4,
+    93.6,
+    85.1
+   ]
+  },
+  {
+   "frame": 53,
+   "tempo_s": 2.1667,
+   "arquivo": "frames/frame_0053.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02862,
+   "audio_pico": 0.17752,
+   "movimento_mae_vs_anterior": 1.388,
+   "cor_media_rgb": [
+    103.4,
+    93.7,
+    84.9
+   ]
+  },
+  {
+   "frame": 54,
+   "tempo_s": 2.2083,
+   "arquivo": "frames/frame_0054.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03671,
+   "audio_pico": 0.32132,
+   "movimento_mae_vs_anterior": 1.825,
+   "cor_media_rgb": [
+    103.7,
+    93.8,
+    85.3
+   ]
+  },
+  {
+   "frame": 55,
+   "tempo_s": 2.25,
+   "arquivo": "frames/frame_0055.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03148,
+   "audio_pico": 0.23169,
+   "movimento_mae_vs_anterior": 1.829,
+   "cor_media_rgb": [
+    103.7,
+    93.8,
+    85.1
+   ]
+  },
+  {
+   "frame": 56,
+   "tempo_s": 2.2917,
+   "arquivo": "frames/frame_0056.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03196,
+   "audio_pico": 0.20178,
+   "movimento_mae_vs_anterior": 2.07,
+   "cor_media_rgb": [
+    103.8,
+    93.8,
+    85.2
+   ]
+  },
+  {
+   "frame": 57,
+   "tempo_s": 2.3333,
+   "arquivo": "frames/frame_0057.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03684,
+   "audio_pico": 0.16635,
+   "movimento_mae_vs_anterior": 2.726,
+   "cor_media_rgb": [
+    103.4,
+    93.5,
+    84.7
+   ]
+  },
+  {
+   "frame": 58,
+   "tempo_s": 2.375,
+   "arquivo": "frames/frame_0058.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02996,
+   "audio_pico": 0.12903,
+   "movimento_mae_vs_anterior": 3.714,
+   "cor_media_rgb": [
+    103.6,
+    93.4,
+    85.0
+   ]
+  },
+  {
+   "frame": 59,
+   "tempo_s": 2.4167,
+   "arquivo": "frames/frame_0059.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02746,
+   "audio_pico": 0.14801,
+   "movimento_mae_vs_anterior": 4.637,
+   "cor_media_rgb": [
+    103.5,
+    93.3,
+    84.8
+   ]
+  },
+  {
+   "frame": 60,
+   "tempo_s": 2.4583,
+   "arquivo": "frames/frame_0060.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02916,
+   "audio_pico": 0.1944,
+   "movimento_mae_vs_anterior": 5.329,
+   "cor_media_rgb": [
+    103.8,
+    93.5,
+    85.3
+   ]
+  },
+  {
+   "frame": 61,
+   "tempo_s": 2.5,
+   "arquivo": "frames/frame_0061.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02325,
+   "audio_pico": 0.09946,
+   "movimento_mae_vs_anterior": 6.17,
+   "cor_media_rgb": [
+    103.7,
+    93.5,
+    85.1
+   ]
+  },
+  {
+   "frame": 62,
+   "tempo_s": 2.5417,
+   "arquivo": "frames/frame_0062.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03176,
+   "audio_pico": 0.26099,
+   "movimento_mae_vs_anterior": 7.051,
+   "cor_media_rgb": [
+    103.8,
+    93.3,
+    85.3
+   ]
+  },
+  {
+   "frame": 63,
+   "tempo_s": 2.5833,
+   "arquivo": "frames/frame_0063.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02701,
+   "audio_pico": 0.2092,
+   "movimento_mae_vs_anterior": 7.437,
+   "cor_media_rgb": [
+    103.2,
+    92.9,
+    84.7
+   ]
+  },
+  {
+   "frame": 64,
+   "tempo_s": 2.625,
+   "arquivo": "frames/frame_0064.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03004,
+   "audio_pico": 0.24988,
+   "movimento_mae_vs_anterior": 8.105,
+   "cor_media_rgb": [
+    103.0,
+    92.4,
+    84.5
+   ]
+  },
+  {
+   "frame": 65,
+   "tempo_s": 2.6667,
+   "arquivo": "frames/frame_0065.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0346,
+   "audio_pico": 0.22452,
+   "movimento_mae_vs_anterior": 8.527,
+   "cor_media_rgb": [
+    102.1,
+    91.6,
+    83.6
+   ]
+  },
+  {
+   "frame": 66,
+   "tempo_s": 2.7083,
+   "arquivo": "frames/frame_0066.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02753,
+   "audio_pico": 0.10941,
+   "movimento_mae_vs_anterior": 8.681,
+   "cor_media_rgb": [
+    101.8,
+    91.0,
+    83.3
+   ]
+  },
+  {
+   "frame": 67,
+   "tempo_s": 2.75,
+   "arquivo": "frames/frame_0067.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02147,
+   "audio_pico": 0.08191,
+   "movimento_mae_vs_anterior": 9.077,
+   "cor_media_rgb": [
+    101.4,
+    90.6,
+    82.9
+   ]
+  },
+  {
+   "frame": 68,
+   "tempo_s": 2.7917,
+   "arquivo": "frames/frame_0068.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01803,
+   "audio_pico": 0.07523,
+   "movimento_mae_vs_anterior": 9.556,
+   "cor_media_rgb": [
+    101.5,
+    90.5,
+    83.3
+   ]
+  },
+  {
+   "frame": 69,
+   "tempo_s": 2.8333,
+   "arquivo": "frames/frame_0069.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0232,
+   "audio_pico": 0.09015,
+   "movimento_mae_vs_anterior": 9.966,
+   "cor_media_rgb": [
+    101.3,
+    90.6,
+    83.3
+   ]
+  },
+  {
+   "frame": 70,
+   "tempo_s": 2.875,
+   "arquivo": "frames/frame_0070.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02635,
+   "audio_pico": 0.15604,
+   "movimento_mae_vs_anterior": 10.114,
+   "cor_media_rgb": [
+    101.2,
+    90.2,
+    83.4
+   ]
+  },
+  {
+   "frame": 71,
+   "tempo_s": 2.9167,
+   "arquivo": "frames/frame_0071.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02494,
+   "audio_pico": 0.08948,
+   "movimento_mae_vs_anterior": 10.087,
+   "cor_media_rgb": [
+    100.5,
+    89.5,
+    82.7
+   ]
+  },
+  {
+   "frame": 72,
+   "tempo_s": 2.9583,
+   "arquivo": "frames/frame_0072.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02364,
+   "audio_pico": 0.10864,
+   "movimento_mae_vs_anterior": 10.016,
+   "cor_media_rgb": [
+    100.1,
+    88.9,
+    82.4
+   ]
+  },
+  {
+   "frame": 73,
+   "tempo_s": 3.0,
+   "arquivo": "frames/frame_0073.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02426,
+   "audio_pico": 0.14655,
+   "movimento_mae_vs_anterior": 10.269,
+   "cor_media_rgb": [
+    99.1,
+    88.1,
+    81.6
+   ]
+  },
+  {
+   "frame": 74,
+   "tempo_s": 3.0417,
+   "arquivo": "frames/frame_0074.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02473,
+   "audio_pico": 0.1109,
+   "movimento_mae_vs_anterior": 9.895,
+   "cor_media_rgb": [
+    98.7,
+    87.5,
+    81.4
+   ]
+  },
+  {
+   "frame": 75,
+   "tempo_s": 3.0833,
+   "arquivo": "frames/frame_0075.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02508,
+   "audio_pico": 0.14639,
+   "movimento_mae_vs_anterior": 10.12,
+   "cor_media_rgb": [
+    98.5,
+    87.4,
+    81.3
+   ]
+  },
+  {
+   "frame": 76,
+   "tempo_s": 3.125,
+   "arquivo": "frames/frame_0076.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0253,
+   "audio_pico": 0.116,
+   "movimento_mae_vs_anterior": 10.099,
+   "cor_media_rgb": [
+    98.6,
+    87.3,
+    81.4
+   ]
+  },
+  {
+   "frame": 77,
+   "tempo_s": 3.1667,
+   "arquivo": "frames/frame_0077.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.14403,
+   "audio_pico": 0.93686,
+   "movimento_mae_vs_anterior": 10.056,
+   "cor_media_rgb": [
+    98.7,
+    87.6,
+    81.4
+   ]
+  },
+  {
+   "frame": 78,
+   "tempo_s": 3.2083,
+   "arquivo": "frames/frame_0078.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.19528,
+   "audio_pico": 0.8111,
+   "movimento_mae_vs_anterior": 10.492,
+   "cor_media_rgb": [
+    98.9,
+    87.6,
+    81.5
+   ]
+  },
+  {
+   "frame": 79,
+   "tempo_s": 3.25,
+   "arquivo": "frames/frame_0079.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.07746,
+   "audio_pico": 0.19421,
+   "movimento_mae_vs_anterior": 10.62,
+   "cor_media_rgb": [
+    98.7,
+    87.3,
+    81.1
+   ]
+  },
+  {
+   "frame": 80,
+   "tempo_s": 3.2917,
+   "arquivo": "frames/frame_0080.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.20856,
+   "audio_pico": 0.8894,
+   "movimento_mae_vs_anterior": 10.533,
+   "cor_media_rgb": [
+    98.5,
+    86.9,
+    80.8
+   ]
+  },
+  {
+   "frame": 81,
+   "tempo_s": 3.3333,
+   "arquivo": "frames/frame_0081.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.33766,
+   "audio_pico": 0.93463,
+   "movimento_mae_vs_anterior": 10.62,
+   "cor_media_rgb": [
+    98.1,
+    86.6,
+    80.1
+   ]
+  },
+  {
+   "frame": 82,
+   "tempo_s": 3.375,
+   "arquivo": "frames/frame_0082.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.31601,
+   "audio_pico": 0.84268,
+   "movimento_mae_vs_anterior": 10.276,
+   "cor_media_rgb": [
+    98.0,
+    86.4,
+    79.8
+   ]
+  },
+  {
+   "frame": 83,
+   "tempo_s": 3.4167,
+   "arquivo": "frames/frame_0083.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.26898,
+   "audio_pico": 0.68781,
+   "movimento_mae_vs_anterior": 10.467,
+   "cor_media_rgb": [
+    98.3,
+    86.5,
+    80.0
+   ]
+  },
+  {
+   "frame": 84,
+   "tempo_s": 3.4583,
+   "arquivo": "frames/frame_0084.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.21102,
+   "audio_pico": 0.72885,
+   "movimento_mae_vs_anterior": 10.913,
+   "cor_media_rgb": [
+    99.0,
+    87.2,
+    80.3
+   ]
+  },
+  {
+   "frame": 85,
+   "tempo_s": 3.5,
+   "arquivo": "frames/frame_0085.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.25658,
+   "audio_pico": 0.69391,
+   "movimento_mae_vs_anterior": 11.249,
+   "cor_media_rgb": [
+    100.5,
+    88.2,
+    81.2
+   ]
+  },
+  {
+   "frame": 86,
+   "tempo_s": 3.5417,
+   "arquivo": "frames/frame_0086.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.15196,
+   "audio_pico": 0.51181,
+   "movimento_mae_vs_anterior": 11.459,
+   "cor_media_rgb": [
+    101.0,
+    88.7,
+    81.4
+   ]
+  },
+  {
+   "frame": 87,
+   "tempo_s": 3.5833,
+   "arquivo": "frames/frame_0087.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.05233,
+   "audio_pico": 0.23615,
+   "movimento_mae_vs_anterior": 11.639,
+   "cor_media_rgb": [
+    101.2,
+    88.8,
+    81.4
+   ]
+  },
+  {
+   "frame": 88,
+   "tempo_s": 3.625,
+   "arquivo": "frames/frame_0088.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02251,
+   "audio_pico": 0.07944,
+   "movimento_mae_vs_anterior": 11.208,
+   "cor_media_rgb": [
+    100.8,
+    88.5,
+    80.9
+   ]
+  },
+  {
+   "frame": 89,
+   "tempo_s": 3.6667,
+   "arquivo": "frames/frame_0089.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0227,
+   "audio_pico": 0.07187,
+   "movimento_mae_vs_anterior": 10.769,
+   "cor_media_rgb": [
+    100.9,
+    88.2,
+    80.8
+   ]
+  },
+  {
+   "frame": 90,
+   "tempo_s": 3.7083,
+   "arquivo": "frames/frame_0090.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.04319,
+   "audio_pico": 0.14352,
+   "movimento_mae_vs_anterior": 10.551,
+   "cor_media_rgb": [
+    100.7,
+    88.0,
+    80.6
+   ]
+  },
+  {
+   "frame": 91,
+   "tempo_s": 3.75,
+   "arquivo": "frames/frame_0091.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.10366,
+   "audio_pico": 0.22818,
+   "movimento_mae_vs_anterior": 11.094,
+   "cor_media_rgb": [
+    101.4,
+    88.3,
+    80.9
+   ]
+  },
+  {
+   "frame": 92,
+   "tempo_s": 3.7917,
+   "arquivo": "frames/frame_0092.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.18249,
+   "audio_pico": 0.84515,
+   "movimento_mae_vs_anterior": 11.462,
+   "cor_media_rgb": [
+    102.2,
+    89.0,
+    81.5
+   ]
+  },
+  {
+   "frame": 93,
+   "tempo_s": 3.8333,
+   "arquivo": "frames/frame_0093.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.32577,
+   "audio_pico": 0.78525,
+   "movimento_mae_vs_anterior": 11.572,
+   "cor_media_rgb": [
+    103.3,
+    89.5,
+    82.3
+   ]
+  },
+  {
+   "frame": 94,
+   "tempo_s": 3.875,
+   "arquivo": "frames/frame_0094.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.29712,
+   "audio_pico": 0.75992,
+   "movimento_mae_vs_anterior": 11.823,
+   "cor_media_rgb": [
+    103.4,
+    89.6,
+    82.2
+   ]
+  },
+  {
+   "frame": 95,
+   "tempo_s": 3.9167,
+   "arquivo": "frames/frame_0095.jpg",
+   "segmento": [
+    1,
+    95
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "frita dois ovos na frigideira",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.33918,
+   "audio_pico": 0.85483,
+   "movimento_mae_vs_anterior": 11.728,
+   "cor_media_rgb": [
+    103.1,
+    89.1,
+    82.0
+   ]
+  },
+  {
+   "frame": 96,
+   "tempo_s": 3.9583,
+   "arquivo": "frames/frame_0096.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.12479,
+   "audio_pico": 0.31128,
+   "movimento_mae_vs_anterior": 11.39,
+   "cor_media_rgb": [
+    102.2,
+    88.3,
+    81.3
+   ]
+  },
+  {
+   "frame": 97,
+   "tempo_s": 4.0,
+   "arquivo": "frames/frame_0097.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.33882,
+   "audio_pico": 0.76828,
+   "movimento_mae_vs_anterior": 10.895,
+   "cor_media_rgb": [
+    102.1,
+    88.1,
+    81.5
+   ]
+  },
+  {
+   "frame": 98,
+   "tempo_s": 4.0417,
+   "arquivo": "frames/frame_0098.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.35264,
+   "audio_pico": 0.87131,
+   "movimento_mae_vs_anterior": 10.481,
+   "cor_media_rgb": [
+    101.9,
+    88.1,
+    81.6
+   ]
+  },
+  {
+   "frame": 99,
+   "tempo_s": 4.0833,
+   "arquivo": "frames/frame_0099.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.18846,
+   "audio_pico": 0.6514,
+   "movimento_mae_vs_anterior": 11.461,
+   "cor_media_rgb": [
+    102.7,
+    88.7,
+    82.5
+   ]
+  },
+  {
+   "frame": 100,
+   "tempo_s": 4.125,
+   "arquivo": "frames/frame_0100.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.07935,
+   "audio_pico": 0.24979,
+   "movimento_mae_vs_anterior": 10.837,
+   "cor_media_rgb": [
+    103.2,
+    89.3,
+    82.9
+   ]
+  },
+  {
+   "frame": 101,
+   "tempo_s": 4.1667,
+   "arquivo": "frames/frame_0101.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.23351,
+   "audio_pico": 0.66696,
+   "movimento_mae_vs_anterior": 9.989,
+   "cor_media_rgb": [
+    103.3,
+    89.3,
+    83.3
+   ]
+  },
+  {
+   "frame": 102,
+   "tempo_s": 4.2083,
+   "arquivo": "frames/frame_0102.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.20141,
+   "audio_pico": 0.65717,
+   "movimento_mae_vs_anterior": 9.583,
+   "cor_media_rgb": [
+    102.6,
+    88.8,
+    83.0
+   ]
+  },
+  {
+   "frame": 103,
+   "tempo_s": 4.25,
+   "arquivo": "frames/frame_0103.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.20625,
+   "audio_pico": 0.52576,
+   "movimento_mae_vs_anterior": 9.146,
+   "cor_media_rgb": [
+    102.1,
+    88.3,
+    82.7
+   ]
+  },
+  {
+   "frame": 104,
+   "tempo_s": 4.2917,
+   "arquivo": "frames/frame_0104.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08665,
+   "audio_pico": 0.35541,
+   "movimento_mae_vs_anterior": 8.852,
+   "cor_media_rgb": [
+    101.5,
+    87.7,
+    82.2
+   ]
+  },
+  {
+   "frame": 105,
+   "tempo_s": 4.3333,
+   "arquivo": "frames/frame_0105.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0324,
+   "audio_pico": 0.13684,
+   "movimento_mae_vs_anterior": 8.304,
+   "cor_media_rgb": [
+    101.3,
+    87.2,
+    81.9
+   ]
+  },
+  {
+   "frame": 106,
+   "tempo_s": 4.375,
+   "arquivo": "frames/frame_0106.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.09463,
+   "audio_pico": 0.49072,
+   "movimento_mae_vs_anterior": 7.73,
+   "cor_media_rgb": [
+    100.9,
+    86.8,
+    81.6
+   ]
+  },
+  {
+   "frame": 107,
+   "tempo_s": 4.4167,
+   "arquivo": "frames/frame_0107.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.31693,
+   "audio_pico": 0.74991,
+   "movimento_mae_vs_anterior": 7.54,
+   "cor_media_rgb": [
+    100.8,
+    86.7,
+    81.6
+   ]
+  },
+  {
+   "frame": 108,
+   "tempo_s": 4.4583,
+   "arquivo": "frames/frame_0108.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.17043,
+   "audio_pico": 0.57971,
+   "movimento_mae_vs_anterior": 7.485,
+   "cor_media_rgb": [
+    100.9,
+    86.9,
+    81.8
+   ]
+  },
+  {
+   "frame": 109,
+   "tempo_s": 4.5,
+   "arquivo": "frames/frame_0109.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0326,
+   "audio_pico": 0.30377,
+   "movimento_mae_vs_anterior": 7.418,
+   "cor_media_rgb": [
+    101.4,
+    87.4,
+    82.6
+   ]
+  },
+  {
+   "frame": 110,
+   "tempo_s": 4.5417,
+   "arquivo": "frames/frame_0110.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.09207,
+   "audio_pico": 0.58582,
+   "movimento_mae_vs_anterior": 6.972,
+   "cor_media_rgb": [
+    101.3,
+    87.4,
+    82.6
+   ]
+  },
+  {
+   "frame": 111,
+   "tempo_s": 4.5833,
+   "arquivo": "frames/frame_0111.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.27669,
+   "audio_pico": 0.9136,
+   "movimento_mae_vs_anterior": 6.889,
+   "cor_media_rgb": [
+    101.2,
+    87.3,
+    82.6
+   ]
+  },
+  {
+   "frame": 112,
+   "tempo_s": 4.625,
+   "arquivo": "frames/frame_0112.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.25484,
+   "audio_pico": 0.76419,
+   "movimento_mae_vs_anterior": 6.67,
+   "cor_media_rgb": [
+    100.9,
+    87.2,
+    82.4
+   ]
+  },
+  {
+   "frame": 113,
+   "tempo_s": 4.6667,
+   "arquivo": "frames/frame_0113.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.26171,
+   "audio_pico": 0.74396,
+   "movimento_mae_vs_anterior": 6.704,
+   "cor_media_rgb": [
+    100.9,
+    87.0,
+    82.5
+   ]
+  },
+  {
+   "frame": 114,
+   "tempo_s": 4.7083,
+   "arquivo": "frames/frame_0114.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.21928,
+   "audio_pico": 0.68729,
+   "movimento_mae_vs_anterior": 6.169,
+   "cor_media_rgb": [
+    100.7,
+    86.9,
+    82.3
+   ]
+  },
+  {
+   "frame": 115,
+   "tempo_s": 4.75,
+   "arquivo": "frames/frame_0115.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.07683,
+   "audio_pico": 0.2981,
+   "movimento_mae_vs_anterior": 5.964,
+   "cor_media_rgb": [
+    100.6,
+    86.8,
+    82.4
+   ]
+  },
+  {
+   "frame": 116,
+   "tempo_s": 4.7917,
+   "arquivo": "frames/frame_0116.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0627,
+   "audio_pico": 0.18002,
+   "movimento_mae_vs_anterior": 6.006,
+   "cor_media_rgb": [
+    100.6,
+    87.2,
+    82.6
+   ]
+  },
+  {
+   "frame": 117,
+   "tempo_s": 4.8333,
+   "arquivo": "frames/frame_0117.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.09603,
+   "audio_pico": 0.26801,
+   "movimento_mae_vs_anterior": 6.237,
+   "cor_media_rgb": [
+    100.9,
+    87.4,
+    83.2
+   ]
+  },
+  {
+   "frame": 118,
+   "tempo_s": 4.875,
+   "arquivo": "frames/frame_0118.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0683,
+   "audio_pico": 0.13748,
+   "movimento_mae_vs_anterior": 6.282,
+   "cor_media_rgb": [
+    100.7,
+    87.4,
+    83.0
+   ]
+  },
+  {
+   "frame": 119,
+   "tempo_s": 4.9167,
+   "arquivo": "frames/frame_0119.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03712,
+   "audio_pico": 0.14069,
+   "movimento_mae_vs_anterior": 6.518,
+   "cor_media_rgb": [
+    100.4,
+    87.0,
+    82.7
+   ]
+  },
+  {
+   "frame": 120,
+   "tempo_s": 4.9583,
+   "arquivo": "frames/frame_0120.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01848,
+   "audio_pico": 0.06433,
+   "movimento_mae_vs_anterior": 5.753,
+   "cor_media_rgb": [
+    99.7,
+    86.5,
+    82.1
+   ]
+  },
+  {
+   "frame": 121,
+   "tempo_s": 5.0,
+   "arquivo": "frames/frame_0121.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02018,
+   "audio_pico": 0.05862,
+   "movimento_mae_vs_anterior": 5.372,
+   "cor_media_rgb": [
+    99.4,
+    86.1,
+    81.9
+   ]
+  },
+  {
+   "frame": 122,
+   "tempo_s": 5.0417,
+   "arquivo": "frames/frame_0122.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01814,
+   "audio_pico": 0.05328,
+   "movimento_mae_vs_anterior": 5.16,
+   "cor_media_rgb": [
+    99.2,
+    85.8,
+    81.5
+   ]
+  },
+  {
+   "frame": 123,
+   "tempo_s": 5.0833,
+   "arquivo": "frames/frame_0123.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02272,
+   "audio_pico": 0.08813,
+   "movimento_mae_vs_anterior": 4.377,
+   "cor_media_rgb": [
+    99.6,
+    85.9,
+    81.4
+   ]
+  },
+  {
+   "frame": 124,
+   "tempo_s": 5.125,
+   "arquivo": "frames/frame_0124.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02154,
+   "audio_pico": 0.06604,
+   "movimento_mae_vs_anterior": 3.446,
+   "cor_media_rgb": [
+    100.2,
+    86.3,
+    81.4
+   ]
+  },
+  {
+   "frame": 125,
+   "tempo_s": 5.1667,
+   "arquivo": "frames/frame_0125.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08029,
+   "audio_pico": 0.23114,
+   "movimento_mae_vs_anterior": 3.356,
+   "cor_media_rgb": [
+    100.7,
+    86.5,
+    81.7
+   ]
+  },
+  {
+   "frame": 126,
+   "tempo_s": 5.2083,
+   "arquivo": "frames/frame_0126.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.28898,
+   "audio_pico": 0.75613,
+   "movimento_mae_vs_anterior": 3.714,
+   "cor_media_rgb": [
+    100.2,
+    86.4,
+    81.7
+   ]
+  },
+  {
+   "frame": 127,
+   "tempo_s": 5.25,
+   "arquivo": "frames/frame_0127.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.30281,
+   "audio_pico": 0.75131,
+   "movimento_mae_vs_anterior": 4.015,
+   "cor_media_rgb": [
+    99.5,
+    86.1,
+    81.6
+   ]
+  },
+  {
+   "frame": 128,
+   "tempo_s": 5.2917,
+   "arquivo": "frames/frame_0128.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13007,
+   "audio_pico": 0.39215,
+   "movimento_mae_vs_anterior": 4.016,
+   "cor_media_rgb": [
+    98.9,
+    85.8,
+    81.4
+   ]
+  },
+  {
+   "frame": 129,
+   "tempo_s": 5.3333,
+   "arquivo": "frames/frame_0129.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.21214,
+   "audio_pico": 0.79764,
+   "movimento_mae_vs_anterior": 3.313,
+   "cor_media_rgb": [
+    99.1,
+    86.2,
+    81.8
+   ]
+  },
+  {
+   "frame": 130,
+   "tempo_s": 5.375,
+   "arquivo": "frames/frame_0130.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.30007,
+   "audio_pico": 0.85336,
+   "movimento_mae_vs_anterior": 2.218,
+   "cor_media_rgb": [
+    99.3,
+    86.5,
+    82.0
+   ]
+  },
+  {
+   "frame": 131,
+   "tempo_s": 5.4167,
+   "arquivo": "frames/frame_0131.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.20271,
+   "audio_pico": 0.68503,
+   "movimento_mae_vs_anterior": 2.564,
+   "cor_media_rgb": [
+    99.8,
+    86.8,
+    82.2
+   ]
+  },
+  {
+   "frame": 132,
+   "tempo_s": 5.4583,
+   "arquivo": "frames/frame_0132.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03211,
+   "audio_pico": 0.12704,
+   "movimento_mae_vs_anterior": 3.168,
+   "cor_media_rgb": [
+    101.1,
+    87.7,
+    82.8
+   ]
+  },
+  {
+   "frame": 133,
+   "tempo_s": 5.5,
+   "arquivo": "frames/frame_0133.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02681,
+   "audio_pico": 0.09592,
+   "movimento_mae_vs_anterior": 4.34,
+   "cor_media_rgb": [
+    102.5,
+    88.7,
+    83.6
+   ]
+  },
+  {
+   "frame": 134,
+   "tempo_s": 5.5417,
+   "arquivo": "frames/frame_0134.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0234,
+   "audio_pico": 0.12933,
+   "movimento_mae_vs_anterior": 4.321,
+   "cor_media_rgb": [
+    102.2,
+    88.8,
+    83.8
+   ]
+  },
+  {
+   "frame": 135,
+   "tempo_s": 5.5833,
+   "arquivo": "frames/frame_0135.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.24739,
+   "audio_pico": 0.77371,
+   "movimento_mae_vs_anterior": 3.471,
+   "cor_media_rgb": [
+    101.1,
+    88.3,
+    83.7
+   ]
+  },
+  {
+   "frame": 136,
+   "tempo_s": 5.625,
+   "arquivo": "frames/frame_0136.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.28541,
+   "audio_pico": 0.78387,
+   "movimento_mae_vs_anterior": 2.645,
+   "cor_media_rgb": [
+    100.5,
+    88.0,
+    83.6
+   ]
+  },
+  {
+   "frame": 137,
+   "tempo_s": 5.6667,
+   "arquivo": "frames/frame_0137.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15411,
+   "audio_pico": 0.67654,
+   "movimento_mae_vs_anterior": 1.948,
+   "cor_media_rgb": [
+    100.4,
+    87.8,
+    83.7
+   ]
+  },
+  {
+   "frame": 138,
+   "tempo_s": 5.7083,
+   "arquivo": "frames/frame_0138.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.14198,
+   "audio_pico": 0.53363,
+   "movimento_mae_vs_anterior": 1.683,
+   "cor_media_rgb": [
+    100.2,
+    87.8,
+    83.7
+   ]
+  },
+  {
+   "frame": 139,
+   "tempo_s": 5.75,
+   "arquivo": "frames/frame_0139.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.32883,
+   "audio_pico": 0.94434,
+   "movimento_mae_vs_anterior": 1.643,
+   "cor_media_rgb": [
+    100.2,
+    87.7,
+    83.7
+   ]
+  },
+  {
+   "frame": 140,
+   "tempo_s": 5.7917,
+   "arquivo": "frames/frame_0140.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.27216,
+   "audio_pico": 0.86993,
+   "movimento_mae_vs_anterior": 1.85,
+   "cor_media_rgb": [
+    100.2,
+    87.9,
+    83.7
+   ]
+  },
+  {
+   "frame": 141,
+   "tempo_s": 5.8333,
+   "arquivo": "frames/frame_0141.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.21837,
+   "audio_pico": 0.85895,
+   "movimento_mae_vs_anterior": 1.79,
+   "cor_media_rgb": [
+    100.4,
+    87.9,
+    83.8
+   ]
+  },
+  {
+   "frame": 142,
+   "tempo_s": 5.875,
+   "arquivo": "frames/frame_0142.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.06772,
+   "audio_pico": 0.35437,
+   "movimento_mae_vs_anterior": 1.663,
+   "cor_media_rgb": [
+    100.4,
+    88.0,
+    83.8
+   ]
+  },
+  {
+   "frame": 143,
+   "tempo_s": 5.9167,
+   "arquivo": "frames/frame_0143.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03719,
+   "audio_pico": 0.12927,
+   "movimento_mae_vs_anterior": 1.35,
+   "cor_media_rgb": [
+    100.4,
+    87.9,
+    83.6
+   ]
+  },
+  {
+   "frame": 144,
+   "tempo_s": 5.9583,
+   "arquivo": "frames/frame_0144.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02873,
+   "audio_pico": 0.10077,
+   "movimento_mae_vs_anterior": 1.122,
+   "cor_media_rgb": [
+    100.4,
+    87.9,
+    83.4
+   ]
+  },
+  {
+   "frame": 145,
+   "tempo_s": 6.0,
+   "arquivo": "frames/frame_0145.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0154,
+   "audio_pico": 0.05386,
+   "movimento_mae_vs_anterior": 1.014,
+   "cor_media_rgb": [
+    100.7,
+    88.0,
+    83.7
+   ]
+  },
+  {
+   "frame": 146,
+   "tempo_s": 6.0417,
+   "arquivo": "frames/frame_0146.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.05016,
+   "audio_pico": 0.25076,
+   "movimento_mae_vs_anterior": 0.656,
+   "cor_media_rgb": [
+    100.7,
+    88.1,
+    83.6
+   ]
+  },
+  {
+   "frame": 147,
+   "tempo_s": 6.0833,
+   "arquivo": "frames/frame_0147.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.06221,
+   "audio_pico": 0.21341,
+   "movimento_mae_vs_anterior": 0.982,
+   "cor_media_rgb": [
+    100.9,
+    88.2,
+    83.7
+   ]
+  },
+  {
+   "frame": 148,
+   "tempo_s": 6.125,
+   "arquivo": "frames/frame_0148.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04457,
+   "audio_pico": 0.10559,
+   "movimento_mae_vs_anterior": 1.307,
+   "cor_media_rgb": [
+    101.0,
+    88.4,
+    83.8
+   ]
+  },
+  {
+   "frame": 149,
+   "tempo_s": 6.1667,
+   "arquivo": "frames/frame_0149.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01671,
+   "audio_pico": 0.05884,
+   "movimento_mae_vs_anterior": 1.925,
+   "cor_media_rgb": [
+    101.2,
+    88.5,
+    84.1
+   ]
+  },
+  {
+   "frame": 150,
+   "tempo_s": 6.2083,
+   "arquivo": "frames/frame_0150.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01758,
+   "audio_pico": 0.05081,
+   "movimento_mae_vs_anterior": 2.555,
+   "cor_media_rgb": [
+    100.8,
+    88.3,
+    83.9
+   ]
+  },
+  {
+   "frame": 151,
+   "tempo_s": 6.25,
+   "arquivo": "frames/frame_0151.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02198,
+   "audio_pico": 0.06015,
+   "movimento_mae_vs_anterior": 3.159,
+   "cor_media_rgb": [
+    100.0,
+    87.6,
+    83.5
+   ]
+  },
+  {
+   "frame": 152,
+   "tempo_s": 6.2917,
+   "arquivo": "frames/frame_0152.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02172,
+   "audio_pico": 0.06967,
+   "movimento_mae_vs_anterior": 3.119,
+   "cor_media_rgb": [
+    98.8,
+    86.8,
+    82.7
+   ]
+  },
+  {
+   "frame": 153,
+   "tempo_s": 6.3333,
+   "arquivo": "frames/frame_0153.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02337,
+   "audio_pico": 0.08578,
+   "movimento_mae_vs_anterior": 2.733,
+   "cor_media_rgb": [
+    98.1,
+    86.2,
+    82.4
+   ]
+  },
+  {
+   "frame": 154,
+   "tempo_s": 6.375,
+   "arquivo": "frames/frame_0154.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01962,
+   "audio_pico": 0.06149,
+   "movimento_mae_vs_anterior": 2.478,
+   "cor_media_rgb": [
+    97.9,
+    85.9,
+    82.0
+   ]
+  },
+  {
+   "frame": 155,
+   "tempo_s": 6.4167,
+   "arquivo": "frames/frame_0155.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02754,
+   "audio_pico": 0.07202,
+   "movimento_mae_vs_anterior": 2.752,
+   "cor_media_rgb": [
+    98.5,
+    86.0,
+    81.9
+   ]
+  },
+  {
+   "frame": 156,
+   "tempo_s": 6.4583,
+   "arquivo": "frames/frame_0156.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02738,
+   "audio_pico": 0.07986,
+   "movimento_mae_vs_anterior": 2.914,
+   "cor_media_rgb": [
+    99.3,
+    86.4,
+    81.8
+   ]
+  },
+  {
+   "frame": 157,
+   "tempo_s": 6.5,
+   "arquivo": "frames/frame_0157.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03109,
+   "audio_pico": 0.08051,
+   "movimento_mae_vs_anterior": 2.812,
+   "cor_media_rgb": [
+    99.8,
+    86.6,
+    82.0
+   ]
+  },
+  {
+   "frame": 158,
+   "tempo_s": 6.5417,
+   "arquivo": "frames/frame_0158.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.05628,
+   "audio_pico": 0.26105,
+   "movimento_mae_vs_anterior": 3.265,
+   "cor_media_rgb": [
+    99.4,
+    86.2,
+    81.6
+   ]
+  },
+  {
+   "frame": 159,
+   "tempo_s": 6.5833,
+   "arquivo": "frames/frame_0159.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0513,
+   "audio_pico": 0.13562,
+   "movimento_mae_vs_anterior": 3.714,
+   "cor_media_rgb": [
+    98.1,
+    85.3,
+    81.0
+   ]
+  },
+  {
+   "frame": 160,
+   "tempo_s": 6.625,
+   "arquivo": "frames/frame_0160.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04408,
+   "audio_pico": 0.13205,
+   "movimento_mae_vs_anterior": 3.85,
+   "cor_media_rgb": [
+    97.3,
+    84.9,
+    80.6
+   ]
+  },
+  {
+   "frame": 161,
+   "tempo_s": 6.6667,
+   "arquivo": "frames/frame_0161.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02684,
+   "audio_pico": 0.08301,
+   "movimento_mae_vs_anterior": 3.751,
+   "cor_media_rgb": [
+    97.6,
+    84.9,
+    80.7
+   ]
+  },
+  {
+   "frame": 162,
+   "tempo_s": 6.7083,
+   "arquivo": "frames/frame_0162.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02765,
+   "audio_pico": 0.08093,
+   "movimento_mae_vs_anterior": 3.181,
+   "cor_media_rgb": [
+    98.4,
+    85.3,
+    80.5
+   ]
+  },
+  {
+   "frame": 163,
+   "tempo_s": 6.75,
+   "arquivo": "frames/frame_0163.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0214,
+   "audio_pico": 0.06107,
+   "movimento_mae_vs_anterior": 2.959,
+   "cor_media_rgb": [
+    99.2,
+    85.7,
+    80.6
+   ]
+  },
+  {
+   "frame": 164,
+   "tempo_s": 6.7917,
+   "arquivo": "frames/frame_0164.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02115,
+   "audio_pico": 0.06543,
+   "movimento_mae_vs_anterior": 2.564,
+   "cor_media_rgb": [
+    99.6,
+    86.0,
+    80.7
+   ]
+  },
+  {
+   "frame": 165,
+   "tempo_s": 6.8333,
+   "arquivo": "frames/frame_0165.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01761,
+   "audio_pico": 0.06024,
+   "movimento_mae_vs_anterior": 2.581,
+   "cor_media_rgb": [
+    99.9,
+    86.2,
+    81.1
+   ]
+  },
+  {
+   "frame": 166,
+   "tempo_s": 6.875,
+   "arquivo": "frames/frame_0166.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04584,
+   "audio_pico": 0.16861,
+   "movimento_mae_vs_anterior": 3.677,
+   "cor_media_rgb": [
+    99.2,
+    86.0,
+    81.1
+   ]
+  },
+  {
+   "frame": 167,
+   "tempo_s": 6.9167,
+   "arquivo": "frames/frame_0167.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.06844,
+   "audio_pico": 0.27151,
+   "movimento_mae_vs_anterior": 4.258,
+   "cor_media_rgb": [
+    98.5,
+    85.7,
+    81.2
+   ]
+  },
+  {
+   "frame": 168,
+   "tempo_s": 6.9583,
+   "arquivo": "frames/frame_0168.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.09548,
+   "audio_pico": 0.35007,
+   "movimento_mae_vs_anterior": 4.339,
+   "cor_media_rgb": [
+    98.7,
+    85.8,
+    81.1
+   ]
+  },
+  {
+   "frame": 169,
+   "tempo_s": 7.0,
+   "arquivo": "frames/frame_0169.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.32792,
+   "audio_pico": 0.85257,
+   "movimento_mae_vs_anterior": 2.691,
+   "cor_media_rgb": [
+    99.1,
+    85.9,
+    81.4
+   ]
+  },
+  {
+   "frame": 170,
+   "tempo_s": 7.0417,
+   "arquivo": "frames/frame_0170.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.24562,
+   "audio_pico": 0.60196,
+   "movimento_mae_vs_anterior": 1.609,
+   "cor_media_rgb": [
+    98.8,
+    85.7,
+    81.1
+   ]
+  },
+  {
+   "frame": 171,
+   "tempo_s": 7.0833,
+   "arquivo": "frames/frame_0171.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.23232,
+   "audio_pico": 0.56689,
+   "movimento_mae_vs_anterior": 1.786,
+   "cor_media_rgb": [
+    98.7,
+    85.6,
+    81.1
+   ]
+  },
+  {
+   "frame": 172,
+   "tempo_s": 7.125,
+   "arquivo": "frames/frame_0172.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.07976,
+   "audio_pico": 0.26767,
+   "movimento_mae_vs_anterior": 2.045,
+   "cor_media_rgb": [
+    98.6,
+    85.7,
+    81.2
+   ]
+  },
+  {
+   "frame": 173,
+   "tempo_s": 7.1667,
+   "arquivo": "frames/frame_0173.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01893,
+   "audio_pico": 0.14606,
+   "movimento_mae_vs_anterior": 2.321,
+   "cor_media_rgb": [
+    99.2,
+    86.1,
+    81.6
+   ]
+  },
+  {
+   "frame": 174,
+   "tempo_s": 7.2083,
+   "arquivo": "frames/frame_0174.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.10537,
+   "audio_pico": 0.28394,
+   "movimento_mae_vs_anterior": 2.548,
+   "cor_media_rgb": [
+    99.7,
+    86.3,
+    81.6
+   ]
+  },
+  {
+   "frame": 175,
+   "tempo_s": 7.25,
+   "arquivo": "frames/frame_0175.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.1886,
+   "audio_pico": 0.47412,
+   "movimento_mae_vs_anterior": 2.553,
+   "cor_media_rgb": [
+    100.2,
+    86.5,
+    81.6
+   ]
+  },
+  {
+   "frame": 176,
+   "tempo_s": 7.2917,
+   "arquivo": "frames/frame_0176.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.12318,
+   "audio_pico": 0.38913,
+   "movimento_mae_vs_anterior": 2.212,
+   "cor_media_rgb": [
+    100.4,
+    86.6,
+    81.4
+   ]
+  },
+  {
+   "frame": 177,
+   "tempo_s": 7.3333,
+   "arquivo": "frames/frame_0177.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0318,
+   "audio_pico": 0.09778,
+   "movimento_mae_vs_anterior": 2.034,
+   "cor_media_rgb": [
+    100.5,
+    86.6,
+    81.7
+   ]
+  },
+  {
+   "frame": 178,
+   "tempo_s": 7.375,
+   "arquivo": "frames/frame_0178.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02934,
+   "audio_pico": 0.0925,
+   "movimento_mae_vs_anterior": 1.636,
+   "cor_media_rgb": [
+    99.9,
+    86.3,
+    81.5
+   ]
+  },
+  {
+   "frame": 179,
+   "tempo_s": 7.4167,
+   "arquivo": "frames/frame_0179.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02752,
+   "audio_pico": 0.10504,
+   "movimento_mae_vs_anterior": 0.678,
+   "cor_media_rgb": [
+    99.9,
+    86.3,
+    81.6
+   ]
+  },
+  {
+   "frame": 180,
+   "tempo_s": 7.4583,
+   "arquivo": "frames/frame_0180.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02179,
+   "audio_pico": 0.0643,
+   "movimento_mae_vs_anterior": 1.557,
+   "cor_media_rgb": [
+    100.0,
+    86.5,
+    81.6
+   ]
+  },
+  {
+   "frame": 181,
+   "tempo_s": 7.5,
+   "arquivo": "frames/frame_0181.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0147,
+   "audio_pico": 0.04279,
+   "movimento_mae_vs_anterior": 2.104,
+   "cor_media_rgb": [
+    100.3,
+    86.7,
+    82.1
+   ]
+  },
+  {
+   "frame": 182,
+   "tempo_s": 7.5417,
+   "arquivo": "frames/frame_0182.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0164,
+   "audio_pico": 0.04944,
+   "movimento_mae_vs_anterior": 2.279,
+   "cor_media_rgb": [
+    100.4,
+    86.9,
+    82.2
+   ]
+  },
+  {
+   "frame": 183,
+   "tempo_s": 7.5833,
+   "arquivo": "frames/frame_0183.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01525,
+   "audio_pico": 0.04855,
+   "movimento_mae_vs_anterior": 2.5,
+   "cor_media_rgb": [
+    100.6,
+    87.0,
+    82.3
+   ]
+  },
+  {
+   "frame": 184,
+   "tempo_s": 7.625,
+   "arquivo": "frames/frame_0184.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02693,
+   "audio_pico": 0.14484,
+   "movimento_mae_vs_anterior": 2.401,
+   "cor_media_rgb": [
+    100.8,
+    87.3,
+    82.3
+   ]
+  },
+  {
+   "frame": 185,
+   "tempo_s": 7.6667,
+   "arquivo": "frames/frame_0185.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.09529,
+   "audio_pico": 0.30829,
+   "movimento_mae_vs_anterior": 2.21,
+   "cor_media_rgb": [
+    101.4,
+    87.6,
+    82.8
+   ]
+  },
+  {
+   "frame": 186,
+   "tempo_s": 7.7083,
+   "arquivo": "frames/frame_0186.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.21431,
+   "audio_pico": 0.87778,
+   "movimento_mae_vs_anterior": 2.585,
+   "cor_media_rgb": [
+    101.8,
+    88.0,
+    83.0
+   ]
+  },
+  {
+   "frame": 187,
+   "tempo_s": 7.75,
+   "arquivo": "frames/frame_0187.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.22568,
+   "audio_pico": 0.7709,
+   "movimento_mae_vs_anterior": 2.855,
+   "cor_media_rgb": [
+    102.3,
+    88.3,
+    83.4
+   ]
+  },
+  {
+   "frame": 188,
+   "tempo_s": 7.7917,
+   "arquivo": "frames/frame_0188.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.20863,
+   "audio_pico": 0.71866,
+   "movimento_mae_vs_anterior": 2.815,
+   "cor_media_rgb": [
+    102.8,
+    88.9,
+    83.8
+   ]
+  },
+  {
+   "frame": 189,
+   "tempo_s": 7.8333,
+   "arquivo": "frames/frame_0189.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.06091,
+   "audio_pico": 0.35468,
+   "movimento_mae_vs_anterior": 2.747,
+   "cor_media_rgb": [
+    103.2,
+    89.3,
+    84.3
+   ]
+  },
+  {
+   "frame": 190,
+   "tempo_s": 7.875,
+   "arquivo": "frames/frame_0190.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01161,
+   "audio_pico": 0.03555,
+   "movimento_mae_vs_anterior": 2.838,
+   "cor_media_rgb": [
+    103.1,
+    89.2,
+    84.2
+   ]
+  },
+  {
+   "frame": 191,
+   "tempo_s": 7.9167,
+   "arquivo": "frames/frame_0191.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02885,
+   "audio_pico": 0.20581,
+   "movimento_mae_vs_anterior": 2.633,
+   "cor_media_rgb": [
+    102.8,
+    89.0,
+    84.0
+   ]
+  },
+  {
+   "frame": 192,
+   "tempo_s": 7.9583,
+   "arquivo": "frames/frame_0192.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.14408,
+   "audio_pico": 0.46399,
+   "movimento_mae_vs_anterior": 1.928,
+   "cor_media_rgb": [
+    102.5,
+    88.9,
+    83.7
+   ]
+  },
+  {
+   "frame": 193,
+   "tempo_s": 8.0,
+   "arquivo": "frames/frame_0193.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08453,
+   "audio_pico": 0.1799,
+   "movimento_mae_vs_anterior": 1.368,
+   "cor_media_rgb": [
+    102.9,
+    89.1,
+    84.1
+   ]
+  },
+  {
+   "frame": 194,
+   "tempo_s": 8.0417,
+   "arquivo": "frames/frame_0194.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.16733,
+   "audio_pico": 0.42999,
+   "movimento_mae_vs_anterior": 0.868,
+   "cor_media_rgb": [
+    102.8,
+    89.1,
+    84.1
+   ]
+  },
+  {
+   "frame": 195,
+   "tempo_s": 8.0833,
+   "arquivo": "frames/frame_0195.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13998,
+   "audio_pico": 0.4129,
+   "movimento_mae_vs_anterior": 1.403,
+   "cor_media_rgb": [
+    102.9,
+    89.2,
+    84.1
+   ]
+  },
+  {
+   "frame": 196,
+   "tempo_s": 8.125,
+   "arquivo": "frames/frame_0196.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0771,
+   "audio_pico": 0.17648,
+   "movimento_mae_vs_anterior": 1.445,
+   "cor_media_rgb": [
+    102.9,
+    89.3,
+    84.1
+   ]
+  },
+  {
+   "frame": 197,
+   "tempo_s": 8.1667,
+   "arquivo": "frames/frame_0197.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02304,
+   "audio_pico": 0.0592,
+   "movimento_mae_vs_anterior": 1.086,
+   "cor_media_rgb": [
+    103.1,
+    89.4,
+    84.4
+   ]
+  },
+  {
+   "frame": 198,
+   "tempo_s": 8.2083,
+   "arquivo": "frames/frame_0198.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01668,
+   "audio_pico": 0.05243,
+   "movimento_mae_vs_anterior": 0.473,
+   "cor_media_rgb": [
+    103.1,
+    89.4,
+    84.3
+   ]
+  },
+  {
+   "frame": 199,
+   "tempo_s": 8.25,
+   "arquivo": "frames/frame_0199.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02411,
+   "audio_pico": 0.06546,
+   "movimento_mae_vs_anterior": 0.602,
+   "cor_media_rgb": [
+    103.0,
+    89.3,
+    84.3
+   ]
+  },
+  {
+   "frame": 200,
+   "tempo_s": 8.2917,
+   "arquivo": "frames/frame_0200.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03663,
+   "audio_pico": 0.09866,
+   "movimento_mae_vs_anterior": 0.545,
+   "cor_media_rgb": [
+    102.8,
+    89.2,
+    84.0
+   ]
+  },
+  {
+   "frame": 201,
+   "tempo_s": 8.3333,
+   "arquivo": "frames/frame_0201.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03279,
+   "audio_pico": 0.09482,
+   "movimento_mae_vs_anterior": 0.668,
+   "cor_media_rgb": [
+    103.0,
+    89.2,
+    84.1
+   ]
+  },
+  {
+   "frame": 202,
+   "tempo_s": 8.375,
+   "arquivo": "frames/frame_0202.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01902,
+   "audio_pico": 0.05289,
+   "movimento_mae_vs_anterior": 0.586,
+   "cor_media_rgb": [
+    102.8,
+    89.0,
+    83.9
+   ]
+  },
+  {
+   "frame": 203,
+   "tempo_s": 8.4167,
+   "arquivo": "frames/frame_0203.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02161,
+   "audio_pico": 0.05756,
+   "movimento_mae_vs_anterior": 0.693,
+   "cor_media_rgb": [
+    102.9,
+    89.1,
+    83.9
+   ]
+  },
+  {
+   "frame": 204,
+   "tempo_s": 8.4583,
+   "arquivo": "frames/frame_0204.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0198,
+   "audio_pico": 0.06464,
+   "movimento_mae_vs_anterior": 1.132,
+   "cor_media_rgb": [
+    102.9,
+    89.2,
+    83.9
+   ]
+  },
+  {
+   "frame": 205,
+   "tempo_s": 8.5,
+   "arquivo": "frames/frame_0205.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01827,
+   "audio_pico": 0.06866,
+   "movimento_mae_vs_anterior": 0.864,
+   "cor_media_rgb": [
+    103.2,
+    89.4,
+    84.2
+   ]
+  },
+  {
+   "frame": 206,
+   "tempo_s": 8.5417,
+   "arquivo": "frames/frame_0206.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01606,
+   "audio_pico": 0.04413,
+   "movimento_mae_vs_anterior": 2.097,
+   "cor_media_rgb": [
+    103.4,
+    89.6,
+    84.3
+   ]
+  },
+  {
+   "frame": 207,
+   "tempo_s": 8.5833,
+   "arquivo": "frames/frame_0207.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0159,
+   "audio_pico": 0.04736,
+   "movimento_mae_vs_anterior": 3.693,
+   "cor_media_rgb": [
+    103.3,
+    89.3,
+    84.1
+   ]
+  },
+  {
+   "frame": 208,
+   "tempo_s": 8.625,
+   "arquivo": "frames/frame_0208.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.21007,
+   "audio_pico": 0.52502,
+   "movimento_mae_vs_anterior": 4.418,
+   "cor_media_rgb": [
+    102.7,
+    88.9,
+    83.5
+   ]
+  },
+  {
+   "frame": 209,
+   "tempo_s": 8.6667,
+   "arquivo": "frames/frame_0209.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13549,
+   "audio_pico": 0.56802,
+   "movimento_mae_vs_anterior": 3.986,
+   "cor_media_rgb": [
+    102.4,
+    88.5,
+    83.2
+   ]
+  },
+  {
+   "frame": 210,
+   "tempo_s": 8.7083,
+   "arquivo": "frames/frame_0210.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01636,
+   "audio_pico": 0.04843,
+   "movimento_mae_vs_anterior": 3.254,
+   "cor_media_rgb": [
+    102.0,
+    88.2,
+    82.9
+   ]
+  },
+  {
+   "frame": 211,
+   "tempo_s": 8.75,
+   "arquivo": "frames/frame_0211.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0141,
+   "audio_pico": 0.03552,
+   "movimento_mae_vs_anterior": 2.766,
+   "cor_media_rgb": [
+    101.7,
+    87.9,
+    82.7
+   ]
+  },
+  {
+   "frame": 212,
+   "tempo_s": 8.7917,
+   "arquivo": "frames/frame_0212.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15167,
+   "audio_pico": 0.94882,
+   "movimento_mae_vs_anterior": 2.468,
+   "cor_media_rgb": [
+    101.6,
+    87.9,
+    82.6
+   ]
+  },
+  {
+   "frame": 213,
+   "tempo_s": 8.8333,
+   "arquivo": "frames/frame_0213.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.26259,
+   "audio_pico": 0.89044,
+   "movimento_mae_vs_anterior": 2.855,
+   "cor_media_rgb": [
+    101.6,
+    88.0,
+    82.9
+   ]
+  },
+  {
+   "frame": 214,
+   "tempo_s": 8.875,
+   "arquivo": "frames/frame_0214.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.22746,
+   "audio_pico": 0.98013,
+   "movimento_mae_vs_anterior": 2.538,
+   "cor_media_rgb": [
+    101.5,
+    88.0,
+    82.8
+   ]
+  },
+  {
+   "frame": 215,
+   "tempo_s": 8.9167,
+   "arquivo": "frames/frame_0215.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.09919,
+   "audio_pico": 0.60025,
+   "movimento_mae_vs_anterior": 1.7,
+   "cor_media_rgb": [
+    101.7,
+    88.0,
+    82.8
+   ]
+  },
+  {
+   "frame": 216,
+   "tempo_s": 8.9583,
+   "arquivo": "frames/frame_0216.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02809,
+   "audio_pico": 0.11435,
+   "movimento_mae_vs_anterior": 1.723,
+   "cor_media_rgb": [
+    101.8,
+    88.1,
+    82.7
+   ]
+  },
+  {
+   "frame": 217,
+   "tempo_s": 9.0,
+   "arquivo": "frames/frame_0217.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01305,
+   "audio_pico": 0.03659,
+   "movimento_mae_vs_anterior": 1.826,
+   "cor_media_rgb": [
+    102.1,
+    88.2,
+    82.9
+   ]
+  },
+  {
+   "frame": 218,
+   "tempo_s": 9.0417,
+   "arquivo": "frames/frame_0218.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02728,
+   "audio_pico": 0.26062,
+   "movimento_mae_vs_anterior": 1.858,
+   "cor_media_rgb": [
+    102.0,
+    88.1,
+    82.8
+   ]
+  },
+  {
+   "frame": 219,
+   "tempo_s": 9.0833,
+   "arquivo": "frames/frame_0219.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.044,
+   "audio_pico": 0.2392,
+   "movimento_mae_vs_anterior": 1.848,
+   "cor_media_rgb": [
+    102.0,
+    88.2,
+    82.8
+   ]
+  },
+  {
+   "frame": 220,
+   "tempo_s": 9.125,
+   "arquivo": "frames/frame_0220.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02091,
+   "audio_pico": 0.06387,
+   "movimento_mae_vs_anterior": 1.326,
+   "cor_media_rgb": [
+    102.0,
+    88.2,
+    82.8
+   ]
+  },
+  {
+   "frame": 221,
+   "tempo_s": 9.1667,
+   "arquivo": "frames/frame_0221.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03931,
+   "audio_pico": 0.11282,
+   "movimento_mae_vs_anterior": 2.52,
+   "cor_media_rgb": [
+    102.2,
+    88.4,
+    83.0
+   ]
+  },
+  {
+   "frame": 222,
+   "tempo_s": 9.2083,
+   "arquivo": "frames/frame_0222.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04566,
+   "audio_pico": 0.15292,
+   "movimento_mae_vs_anterior": 2.806,
+   "cor_media_rgb": [
+    102.3,
+    88.5,
+    83.0
+   ]
+  },
+  {
+   "frame": 223,
+   "tempo_s": 9.25,
+   "arquivo": "frames/frame_0223.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02987,
+   "audio_pico": 0.09607,
+   "movimento_mae_vs_anterior": 2.308,
+   "cor_media_rgb": [
+    102.3,
+    88.5,
+    82.9
+   ]
+  },
+  {
+   "frame": 224,
+   "tempo_s": 9.2917,
+   "arquivo": "frames/frame_0224.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02619,
+   "audio_pico": 0.09177,
+   "movimento_mae_vs_anterior": 2.02,
+   "cor_media_rgb": [
+    102.2,
+    88.4,
+    82.8
+   ]
+  },
+  {
+   "frame": 225,
+   "tempo_s": 9.3333,
+   "arquivo": "frames/frame_0225.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.28778,
+   "audio_pico": 0.8504,
+   "movimento_mae_vs_anterior": 1.621,
+   "cor_media_rgb": [
+    102.2,
+    88.3,
+    82.8
+   ]
+  },
+  {
+   "frame": 226,
+   "tempo_s": 9.375,
+   "arquivo": "frames/frame_0226.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.2106,
+   "audio_pico": 0.63089,
+   "movimento_mae_vs_anterior": 1.66,
+   "cor_media_rgb": [
+    102.0,
+    88.2,
+    82.7
+   ]
+  },
+  {
+   "frame": 227,
+   "tempo_s": 9.4167,
+   "arquivo": "frames/frame_0227.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03105,
+   "audio_pico": 0.08365,
+   "movimento_mae_vs_anterior": 2.467,
+   "cor_media_rgb": [
+    102.1,
+    88.2,
+    82.7
+   ]
+  },
+  {
+   "frame": 228,
+   "tempo_s": 9.4583,
+   "arquivo": "frames/frame_0228.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.20006,
+   "audio_pico": 0.91687,
+   "movimento_mae_vs_anterior": 3.614,
+   "cor_media_rgb": [
+    102.2,
+    88.4,
+    82.8
+   ]
+  },
+  {
+   "frame": 229,
+   "tempo_s": 9.5,
+   "arquivo": "frames/frame_0229.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.21406,
+   "audio_pico": 0.66415,
+   "movimento_mae_vs_anterior": 3.367,
+   "cor_media_rgb": [
+    102.6,
+    88.7,
+    83.2
+   ]
+  },
+  {
+   "frame": 230,
+   "tempo_s": 9.5417,
+   "arquivo": "frames/frame_0230.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02512,
+   "audio_pico": 0.05637,
+   "movimento_mae_vs_anterior": 2.054,
+   "cor_media_rgb": [
+    102.5,
+    88.8,
+    83.2
+   ]
+  },
+  {
+   "frame": 231,
+   "tempo_s": 9.5833,
+   "arquivo": "frames/frame_0231.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.05446,
+   "audio_pico": 0.54242,
+   "movimento_mae_vs_anterior": 6.661,
+   "cor_media_rgb": [
+    105.3,
+    90.9,
+    85.0
+   ]
+  },
+  {
+   "frame": 232,
+   "tempo_s": 9.625,
+   "arquivo": "frames/frame_0232.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.23414,
+   "audio_pico": 0.80798,
+   "movimento_mae_vs_anterior": 2.023,
+   "cor_media_rgb": [
+    105.1,
+    90.8,
+    84.8
+   ]
+  },
+  {
+   "frame": 233,
+   "tempo_s": 9.6667,
+   "arquivo": "frames/frame_0233.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.12456,
+   "audio_pico": 0.43976,
+   "movimento_mae_vs_anterior": 1.033,
+   "cor_media_rgb": [
+    105.3,
+    90.9,
+    85.0
+   ]
+  },
+  {
+   "frame": 234,
+   "tempo_s": 9.7083,
+   "arquivo": "frames/frame_0234.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01756,
+   "audio_pico": 0.04584,
+   "movimento_mae_vs_anterior": 1.465,
+   "cor_media_rgb": [
+    105.3,
+    90.9,
+    85.0
+   ]
+  },
+  {
+   "frame": 235,
+   "tempo_s": 9.75,
+   "arquivo": "frames/frame_0235.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01903,
+   "audio_pico": 0.06509,
+   "movimento_mae_vs_anterior": 2.6,
+   "cor_media_rgb": [
+    105.5,
+    91.0,
+    85.1
+   ]
+  },
+  {
+   "frame": 236,
+   "tempo_s": 9.7917,
+   "arquivo": "frames/frame_0236.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04512,
+   "audio_pico": 0.13989,
+   "movimento_mae_vs_anterior": 2.549,
+   "cor_media_rgb": [
+    105.9,
+    91.5,
+    85.4
+   ]
+  },
+  {
+   "frame": 237,
+   "tempo_s": 9.8333,
+   "arquivo": "frames/frame_0237.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00511,
+   "audio_pico": 0.04471,
+   "movimento_mae_vs_anterior": 1.112,
+   "cor_media_rgb": [
+    106.3,
+    91.8,
+    85.8
+   ]
+  },
+  {
+   "frame": 238,
+   "tempo_s": 9.875,
+   "arquivo": "frames/frame_0238.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0,
+   "audio_pico": 0.0,
+   "movimento_mae_vs_anterior": 1.715,
+   "cor_media_rgb": [
+    106.3,
+    91.8,
+    85.8
+   ]
+  },
+  {
+   "frame": 239,
+   "tempo_s": 9.9167,
+   "arquivo": "frames/frame_0239.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0,
+   "audio_pico": 0.0,
+   "movimento_mae_vs_anterior": 1.983,
+   "cor_media_rgb": [
+    106.2,
+    91.6,
+    85.6
+   ]
+  },
+  {
+   "frame": 240,
+   "tempo_s": 9.9583,
+   "arquivo": "frames/frame_0240.jpg",
+   "segmento": [
+    96,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, sorri",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0,
+   "audio_pico": 0.0,
+   "movimento_mae_vs_anterior": 1.559,
+   "cor_media_rgb": [
+    105.9,
+    91.4,
+    85.3
+   ]
+  }
+ ]
+}

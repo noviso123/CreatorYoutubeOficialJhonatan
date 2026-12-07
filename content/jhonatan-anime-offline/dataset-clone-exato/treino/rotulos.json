@@ -1,0 +1,6054 @@
+{
+ "id": "treino",
+ "transcricao": "Cheguei, agora treino de bíceps, tríceps e peito.",
+ "largura": 720,
+ "altura": 1280,
+ "cenario": "interior Wellness (equipamentos, halteres, supino)",
+ "roupa": "regata azul-marinho sem marca + bermuda preta",
+ "luz": "luz interna academia",
+ "legenda_estilo": "rodape pequeno branco",
+ "segmentos": [
+  {
+   "frames": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "camera": "push-in leve",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito."
+  },
+  {
+   "frames": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "camera": "estatica lateral",
+   "legenda_texto": ""
+  },
+  {
+   "frames": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "camera": "corte p/ polia",
+   "legenda_texto": ""
+  },
+  {
+   "frames": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "camera": "corte p/ supino",
+   "legenda_texto": ""
+  }
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "tempo_s": 0.0,
+   "arquivo": "frames/frame_0001.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01026,
+   "audio_pico": 0.03479,
+   "movimento_mae_vs_anterior": 0.0,
+   "cor_media_rgb": [
+    62.0,
+    62.7,
+    75.4
+   ]
+  },
+  {
+   "frame": 2,
+   "tempo_s": 0.0417,
+   "arquivo": "frames/frame_0002.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.00998,
+   "audio_pico": 0.02875,
+   "movimento_mae_vs_anterior": 0.257,
+   "cor_media_rgb": [
+    62.1,
+    62.7,
+    75.5
+   ]
+  },
+  {
+   "frame": 3,
+   "tempo_s": 0.0833,
+   "arquivo": "frames/frame_0003.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01317,
+   "audio_pico": 0.0387,
+   "movimento_mae_vs_anterior": 1.046,
+   "cor_media_rgb": [
+    62.3,
+    62.9,
+    75.8
+   ]
+  },
+  {
+   "frame": 4,
+   "tempo_s": 0.125,
+   "arquivo": "frames/frame_0004.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.0133,
+   "audio_pico": 0.04669,
+   "movimento_mae_vs_anterior": 1.576,
+   "cor_media_rgb": [
+    62.7,
+    63.2,
+    76.3
+   ]
+  },
+  {
+   "frame": 5,
+   "tempo_s": 0.1667,
+   "arquivo": "frames/frame_0005.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.00957,
+   "audio_pico": 0.02515,
+   "movimento_mae_vs_anterior": 2.295,
+   "cor_media_rgb": [
+    62.5,
+    63.3,
+    76.2
+   ]
+  },
+  {
+   "frame": 6,
+   "tempo_s": 0.2083,
+   "arquivo": "frames/frame_0006.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01176,
+   "audio_pico": 0.03467,
+   "movimento_mae_vs_anterior": 3.042,
+   "cor_media_rgb": [
+    62.8,
+    63.4,
+    76.5
+   ]
+  },
+  {
+   "frame": 7,
+   "tempo_s": 0.25,
+   "arquivo": "frames/frame_0007.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01089,
+   "audio_pico": 0.03113,
+   "movimento_mae_vs_anterior": 3.49,
+   "cor_media_rgb": [
+    62.5,
+    63.2,
+    76.2
+   ]
+  },
+  {
+   "frame": 8,
+   "tempo_s": 0.2917,
+   "arquivo": "frames/frame_0008.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.00968,
+   "audio_pico": 0.02448,
+   "movimento_mae_vs_anterior": 4.205,
+   "cor_media_rgb": [
+    62.4,
+    63.1,
+    76.3
+   ]
+  },
+  {
+   "frame": 9,
+   "tempo_s": 0.3333,
+   "arquivo": "frames/frame_0009.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01171,
+   "audio_pico": 0.02911,
+   "movimento_mae_vs_anterior": 4.433,
+   "cor_media_rgb": [
+    62.0,
+    62.9,
+    75.8
+   ]
+  },
+  {
+   "frame": 10,
+   "tempo_s": 0.375,
+   "arquivo": "frames/frame_0010.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01477,
+   "audio_pico": 0.04819,
+   "movimento_mae_vs_anterior": 4.741,
+   "cor_media_rgb": [
+    62.1,
+    62.9,
+    76.2
+   ]
+  },
+  {
+   "frame": 11,
+   "tempo_s": 0.4167,
+   "arquivo": "frames/frame_0011.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01518,
+   "audio_pico": 0.05118,
+   "movimento_mae_vs_anterior": 5.153,
+   "cor_media_rgb": [
+    61.8,
+    63.0,
+    76.4
+   ]
+  },
+  {
+   "frame": 12,
+   "tempo_s": 0.4583,
+   "arquivo": "frames/frame_0012.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01766,
+   "audio_pico": 0.06506,
+   "movimento_mae_vs_anterior": 5.38,
+   "cor_media_rgb": [
+    61.6,
+    63.0,
+    77.0
+   ]
+  },
+  {
+   "frame": 13,
+   "tempo_s": 0.5,
+   "arquivo": "frames/frame_0013.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01605,
+   "audio_pico": 0.06308,
+   "movimento_mae_vs_anterior": 5.714,
+   "cor_media_rgb": [
+    61.6,
+    63.4,
+    77.4
+   ]
+  },
+  {
+   "frame": 14,
+   "tempo_s": 0.5417,
+   "arquivo": "frames/frame_0014.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01715,
+   "audio_pico": 0.06018,
+   "movimento_mae_vs_anterior": 5.739,
+   "cor_media_rgb": [
+    62.0,
+    63.4,
+    77.5
+   ]
+  },
+  {
+   "frame": 15,
+   "tempo_s": 0.5833,
+   "arquivo": "frames/frame_0015.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01612,
+   "audio_pico": 0.04907,
+   "movimento_mae_vs_anterior": 6.729,
+   "cor_media_rgb": [
+    63.2,
+    64.1,
+    77.8
+   ]
+  },
+  {
+   "frame": 16,
+   "tempo_s": 0.625,
+   "arquivo": "frames/frame_0016.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01213,
+   "audio_pico": 0.04498,
+   "movimento_mae_vs_anterior": 5.823,
+   "cor_media_rgb": [
+    63.5,
+    64.0,
+    77.4
+   ]
+  },
+  {
+   "frame": 17,
+   "tempo_s": 0.6667,
+   "arquivo": "frames/frame_0017.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01278,
+   "audio_pico": 0.04263,
+   "movimento_mae_vs_anterior": 6.278,
+   "cor_media_rgb": [
+    63.4,
+    63.8,
+    77.0
+   ]
+  },
+  {
+   "frame": 18,
+   "tempo_s": 0.7083,
+   "arquivo": "frames/frame_0018.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.02165,
+   "audio_pico": 0.11484,
+   "movimento_mae_vs_anterior": 6.775,
+   "cor_media_rgb": [
+    63.7,
+    64.0,
+    77.4
+   ]
+  },
+  {
+   "frame": 19,
+   "tempo_s": 0.75,
+   "arquivo": "frames/frame_0019.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.13418,
+   "audio_pico": 0.57159,
+   "movimento_mae_vs_anterior": 7.055,
+   "cor_media_rgb": [
+    63.9,
+    64.2,
+    77.5
+   ]
+  },
+  {
+   "frame": 20,
+   "tempo_s": 0.7917,
+   "arquivo": "frames/frame_0020.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.144,
+   "audio_pico": 0.55072,
+   "movimento_mae_vs_anterior": 8.121,
+   "cor_media_rgb": [
+    64.9,
+    65.1,
+    78.7
+   ]
+  },
+  {
+   "frame": 21,
+   "tempo_s": 0.8333,
+   "arquivo": "frames/frame_0021.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.32574,
+   "audio_pico": 0.89789,
+   "movimento_mae_vs_anterior": 8.76,
+   "cor_media_rgb": [
+    65.5,
+    65.8,
+    79.4
+   ]
+  },
+  {
+   "frame": 22,
+   "tempo_s": 0.875,
+   "arquivo": "frames/frame_0022.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.18978,
+   "audio_pico": 0.68997,
+   "movimento_mae_vs_anterior": 9.078,
+   "cor_media_rgb": [
+    65.8,
+    66.0,
+    79.7
+   ]
+  },
+  {
+   "frame": 23,
+   "tempo_s": 0.9167,
+   "arquivo": "frames/frame_0023.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.07777,
+   "audio_pico": 0.20715,
+   "movimento_mae_vs_anterior": 9.562,
+   "cor_media_rgb": [
+    65.2,
+    65.4,
+    79.1
+   ]
+  },
+  {
+   "frame": 24,
+   "tempo_s": 0.9583,
+   "arquivo": "frames/frame_0024.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.24537,
+   "audio_pico": 0.97321,
+   "movimento_mae_vs_anterior": 10.41,
+   "cor_media_rgb": [
+    64.1,
+    64.4,
+    77.9
+   ]
+  },
+  {
+   "frame": 25,
+   "tempo_s": 1.0,
+   "arquivo": "frames/frame_0025.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.32681,
+   "audio_pico": 0.97464,
+   "movimento_mae_vs_anterior": 9.613,
+   "cor_media_rgb": [
+    63.6,
+    63.8,
+    77.0
+   ]
+  },
+  {
+   "frame": 26,
+   "tempo_s": 1.0417,
+   "arquivo": "frames/frame_0026.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.29673,
+   "audio_pico": 0.87497,
+   "movimento_mae_vs_anterior": 8.997,
+   "cor_media_rgb": [
+    63.4,
+    63.4,
+    76.7
+   ]
+  },
+  {
+   "frame": 27,
+   "tempo_s": 1.0833,
+   "arquivo": "frames/frame_0027.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.20819,
+   "audio_pico": 0.7243,
+   "movimento_mae_vs_anterior": 8.178,
+   "cor_media_rgb": [
+    63.3,
+    63.4,
+    76.5
+   ]
+  },
+  {
+   "frame": 28,
+   "tempo_s": 1.125,
+   "arquivo": "frames/frame_0028.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.13981,
+   "audio_pico": 0.49243,
+   "movimento_mae_vs_anterior": 7.593,
+   "cor_media_rgb": [
+    63.2,
+    63.6,
+    76.9
+   ]
+  },
+  {
+   "frame": 29,
+   "tempo_s": 1.1667,
+   "arquivo": "frames/frame_0029.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.03478,
+   "audio_pico": 0.10184,
+   "movimento_mae_vs_anterior": 7.891,
+   "cor_media_rgb": [
+    63.2,
+    63.7,
+    77.5
+   ]
+  },
+  {
+   "frame": 30,
+   "tempo_s": 1.2083,
+   "arquivo": "frames/frame_0030.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.03495,
+   "audio_pico": 0.12726,
+   "movimento_mae_vs_anterior": 8.456,
+   "cor_media_rgb": [
+    62.3,
+    63.3,
+    77.1
+   ]
+  },
+  {
+   "frame": 31,
+   "tempo_s": 1.25,
+   "arquivo": "frames/frame_0031.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01995,
+   "audio_pico": 0.05548,
+   "movimento_mae_vs_anterior": 9.23,
+   "cor_media_rgb": [
+    61.2,
+    62.4,
+    76.5
+   ]
+  },
+  {
+   "frame": 32,
+   "tempo_s": 1.2917,
+   "arquivo": "frames/frame_0032.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01406,
+   "audio_pico": 0.03873,
+   "movimento_mae_vs_anterior": 9.26,
+   "cor_media_rgb": [
+    60.2,
+    61.6,
+    75.4
+   ]
+  },
+  {
+   "frame": 33,
+   "tempo_s": 1.3333,
+   "arquivo": "frames/frame_0033.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01163,
+   "audio_pico": 0.03439,
+   "movimento_mae_vs_anterior": 9.847,
+   "cor_media_rgb": [
+    59.4,
+    60.7,
+    74.8
+   ]
+  },
+  {
+   "frame": 34,
+   "tempo_s": 1.375,
+   "arquivo": "frames/frame_0034.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01383,
+   "audio_pico": 0.03903,
+   "movimento_mae_vs_anterior": 10.039,
+   "cor_media_rgb": [
+    58.6,
+    60.2,
+    74.2
+   ]
+  },
+  {
+   "frame": 35,
+   "tempo_s": 1.4167,
+   "arquivo": "frames/frame_0035.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01178,
+   "audio_pico": 0.03714,
+   "movimento_mae_vs_anterior": 11.044,
+   "cor_media_rgb": [
+    58.3,
+    60.2,
+    74.3
+   ]
+  },
+  {
+   "frame": 36,
+   "tempo_s": 1.4583,
+   "arquivo": "frames/frame_0036.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.08903,
+   "audio_pico": 0.69293,
+   "movimento_mae_vs_anterior": 11.144,
+   "cor_media_rgb": [
+    58.4,
+    60.4,
+    74.5
+   ]
+  },
+  {
+   "frame": 37,
+   "tempo_s": 1.5,
+   "arquivo": "frames/frame_0037.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.18594,
+   "audio_pico": 0.97891,
+   "movimento_mae_vs_anterior": 11.881,
+   "cor_media_rgb": [
+    60.7,
+    61.7,
+    75.9
+   ]
+  },
+  {
+   "frame": 38,
+   "tempo_s": 1.5417,
+   "arquivo": "frames/frame_0038.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.10245,
+   "audio_pico": 0.47214,
+   "movimento_mae_vs_anterior": 11.605,
+   "cor_media_rgb": [
+    61.7,
+    61.9,
+    75.6
+   ]
+  },
+  {
+   "frame": 39,
+   "tempo_s": 1.5833,
+   "arquivo": "frames/frame_0039.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.10113,
+   "audio_pico": 0.51556,
+   "movimento_mae_vs_anterior": 11.508,
+   "cor_media_rgb": [
+    61.8,
+    61.3,
+    74.7
+   ]
+  },
+  {
+   "frame": 40,
+   "tempo_s": 1.625,
+   "arquivo": "frames/frame_0040.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.3174,
+   "audio_pico": 0.94812,
+   "movimento_mae_vs_anterior": 12.472,
+   "cor_media_rgb": [
+    62.0,
+    61.1,
+    73.8
+   ]
+  },
+  {
+   "frame": 41,
+   "tempo_s": 1.6667,
+   "arquivo": "frames/frame_0041.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.31378,
+   "audio_pico": 0.89661,
+   "movimento_mae_vs_anterior": 12.623,
+   "cor_media_rgb": [
+    62.1,
+    60.7,
+    73.1
+   ]
+  },
+  {
+   "frame": 42,
+   "tempo_s": 1.7083,
+   "arquivo": "frames/frame_0042.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.20878,
+   "audio_pico": 0.84052,
+   "movimento_mae_vs_anterior": 12.862,
+   "cor_media_rgb": [
+    62.6,
+    61.1,
+    73.2
+   ]
+  },
+  {
+   "frame": 43,
+   "tempo_s": 1.75,
+   "arquivo": "frames/frame_0043.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.25789,
+   "audio_pico": 0.92786,
+   "movimento_mae_vs_anterior": 12.864,
+   "cor_media_rgb": [
+    63.6,
+    62.1,
+    74.0
+   ]
+  },
+  {
+   "frame": 44,
+   "tempo_s": 1.7917,
+   "arquivo": "frames/frame_0044.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.08688,
+   "audio_pico": 0.48038,
+   "movimento_mae_vs_anterior": 12.915,
+   "cor_media_rgb": [
+    64.2,
+    63.0,
+    74.9
+   ]
+  },
+  {
+   "frame": 45,
+   "tempo_s": 1.8333,
+   "arquivo": "frames/frame_0045.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.02999,
+   "audio_pico": 0.07907,
+   "movimento_mae_vs_anterior": 13.774,
+   "cor_media_rgb": [
+    64.9,
+    64.0,
+    76.2
+   ]
+  },
+  {
+   "frame": 46,
+   "tempo_s": 1.875,
+   "arquivo": "frames/frame_0046.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.1585,
+   "audio_pico": 0.88153,
+   "movimento_mae_vs_anterior": 14.298,
+   "cor_media_rgb": [
+    64.6,
+    64.1,
+    76.5
+   ]
+  },
+  {
+   "frame": 47,
+   "tempo_s": 1.9167,
+   "arquivo": "frames/frame_0047.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.22772,
+   "audio_pico": 0.93875,
+   "movimento_mae_vs_anterior": 15.066,
+   "cor_media_rgb": [
+    63.1,
+    63.2,
+    75.8
+   ]
+  },
+  {
+   "frame": 48,
+   "tempo_s": 1.9583,
+   "arquivo": "frames/frame_0048.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.21112,
+   "audio_pico": 0.90378,
+   "movimento_mae_vs_anterior": 14.201,
+   "cor_media_rgb": [
+    63.1,
+    62.9,
+    75.6
+   ]
+  },
+  {
+   "frame": 49,
+   "tempo_s": 2.0,
+   "arquivo": "frames/frame_0049.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.18311,
+   "audio_pico": 0.75714,
+   "movimento_mae_vs_anterior": 13.907,
+   "cor_media_rgb": [
+    63.8,
+    63.5,
+    76.2
+   ]
+  },
+  {
+   "frame": 50,
+   "tempo_s": 2.0417,
+   "arquivo": "frames/frame_0050.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.17667,
+   "audio_pico": 0.62,
+   "movimento_mae_vs_anterior": 14.113,
+   "cor_media_rgb": [
+    64.8,
+    64.4,
+    77.0
+   ]
+  },
+  {
+   "frame": 51,
+   "tempo_s": 2.0833,
+   "arquivo": "frames/frame_0051.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.19979,
+   "audio_pico": 0.54358,
+   "movimento_mae_vs_anterior": 15.253,
+   "cor_media_rgb": [
+    65.8,
+    65.0,
+    77.3
+   ]
+  },
+  {
+   "frame": 52,
+   "tempo_s": 2.125,
+   "arquivo": "frames/frame_0052.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.19401,
+   "audio_pico": 0.58698,
+   "movimento_mae_vs_anterior": 16.299,
+   "cor_media_rgb": [
+    67.9,
+    66.7,
+    78.1
+   ]
+  },
+  {
+   "frame": 53,
+   "tempo_s": 2.1667,
+   "arquivo": "frames/frame_0053.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.07919,
+   "audio_pico": 0.22684,
+   "movimento_mae_vs_anterior": 17.71,
+   "cor_media_rgb": [
+    69.4,
+    67.9,
+    79.3
+   ]
+  },
+  {
+   "frame": 54,
+   "tempo_s": 2.2083,
+   "arquivo": "frames/frame_0054.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.08576,
+   "audio_pico": 0.32153,
+   "movimento_mae_vs_anterior": 18.018,
+   "cor_media_rgb": [
+    69.2,
+    67.8,
+    79.3
+   ]
+  },
+  {
+   "frame": 55,
+   "tempo_s": 2.25,
+   "arquivo": "frames/frame_0055.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.20074,
+   "audio_pico": 0.49564,
+   "movimento_mae_vs_anterior": 18.115,
+   "cor_media_rgb": [
+    68.5,
+    66.8,
+    77.9
+   ]
+  },
+  {
+   "frame": 56,
+   "tempo_s": 2.2917,
+   "arquivo": "frames/frame_0056.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.27624,
+   "audio_pico": 0.68613,
+   "movimento_mae_vs_anterior": 17.743,
+   "cor_media_rgb": [
+    67.7,
+    65.2,
+    75.8
+   ]
+  },
+  {
+   "frame": 57,
+   "tempo_s": 2.3333,
+   "arquivo": "frames/frame_0057.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.22699,
+   "audio_pico": 0.54141,
+   "movimento_mae_vs_anterior": 16.461,
+   "cor_media_rgb": [
+    67.9,
+    64.3,
+    74.1
+   ]
+  },
+  {
+   "frame": 58,
+   "tempo_s": 2.375,
+   "arquivo": "frames/frame_0058.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.12182,
+   "audio_pico": 0.5159,
+   "movimento_mae_vs_anterior": 15.975,
+   "cor_media_rgb": [
+    68.5,
+    64.1,
+    73.6
+   ]
+  },
+  {
+   "frame": 59,
+   "tempo_s": 2.4167,
+   "arquivo": "frames/frame_0059.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.04236,
+   "audio_pico": 0.10794,
+   "movimento_mae_vs_anterior": 16.24,
+   "cor_media_rgb": [
+    68.1,
+    63.5,
+    72.7
+   ]
+  },
+  {
+   "frame": 60,
+   "tempo_s": 2.4583,
+   "arquivo": "frames/frame_0060.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.03856,
+   "audio_pico": 0.09348,
+   "movimento_mae_vs_anterior": 15.856,
+   "cor_media_rgb": [
+    67.8,
+    63.4,
+    72.8
+   ]
+  },
+  {
+   "frame": 61,
+   "tempo_s": 2.5,
+   "arquivo": "frames/frame_0061.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.03322,
+   "audio_pico": 0.08521,
+   "movimento_mae_vs_anterior": 15.474,
+   "cor_media_rgb": [
+    67.4,
+    63.7,
+    73.3
+   ]
+  },
+  {
+   "frame": 62,
+   "tempo_s": 2.5417,
+   "arquivo": "frames/frame_0062.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.03524,
+   "audio_pico": 0.08405,
+   "movimento_mae_vs_anterior": 14.437,
+   "cor_media_rgb": [
+    66.6,
+    63.1,
+    72.9
+   ]
+  },
+  {
+   "frame": 63,
+   "tempo_s": 2.5833,
+   "arquivo": "frames/frame_0063.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.38314,
+   "audio_pico": 0.93958,
+   "movimento_mae_vs_anterior": 13.545,
+   "cor_media_rgb": [
+    65.5,
+    62.3,
+    71.9
+   ]
+  },
+  {
+   "frame": 64,
+   "tempo_s": 2.625,
+   "arquivo": "frames/frame_0064.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.28731,
+   "audio_pico": 0.76608,
+   "movimento_mae_vs_anterior": 12.756,
+   "cor_media_rgb": [
+    64.5,
+    61.2,
+    70.9
+   ]
+  },
+  {
+   "frame": 65,
+   "tempo_s": 2.6667,
+   "arquivo": "frames/frame_0065.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.25216,
+   "audio_pico": 0.64203,
+   "movimento_mae_vs_anterior": 12.938,
+   "cor_media_rgb": [
+    64.2,
+    60.8,
+    70.3
+   ]
+  },
+  {
+   "frame": 66,
+   "tempo_s": 2.7083,
+   "arquivo": "frames/frame_0066.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.08516,
+   "audio_pico": 0.28491,
+   "movimento_mae_vs_anterior": 13.358,
+   "cor_media_rgb": [
+    64.2,
+    60.8,
+    70.6
+   ]
+  },
+  {
+   "frame": 67,
+   "tempo_s": 2.75,
+   "arquivo": "frames/frame_0067.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.07247,
+   "audio_pico": 0.24847,
+   "movimento_mae_vs_anterior": 14.193,
+   "cor_media_rgb": [
+    64.3,
+    60.8,
+    70.3
+   ]
+  },
+  {
+   "frame": 68,
+   "tempo_s": 2.7917,
+   "arquivo": "frames/frame_0068.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.06662,
+   "audio_pico": 0.24548,
+   "movimento_mae_vs_anterior": 14.319,
+   "cor_media_rgb": [
+    65.6,
+    61.9,
+    71.5
+   ]
+  },
+  {
+   "frame": 69,
+   "tempo_s": 2.8333,
+   "arquivo": "frames/frame_0069.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.17032,
+   "audio_pico": 0.56329,
+   "movimento_mae_vs_anterior": 14.615,
+   "cor_media_rgb": [
+    67.1,
+    63.1,
+    72.6
+   ]
+  },
+  {
+   "frame": 70,
+   "tempo_s": 2.875,
+   "arquivo": "frames/frame_0070.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.17189,
+   "audio_pico": 0.43875,
+   "movimento_mae_vs_anterior": 16.551,
+   "cor_media_rgb": [
+    67.6,
+    63.6,
+    72.9
+   ]
+  },
+  {
+   "frame": 71,
+   "tempo_s": 2.9167,
+   "arquivo": "frames/frame_0071.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.02772,
+   "audio_pico": 0.08557,
+   "movimento_mae_vs_anterior": 17.813,
+   "cor_media_rgb": [
+    66.8,
+    62.9,
+    72.2
+   ]
+  },
+  {
+   "frame": 72,
+   "tempo_s": 2.9583,
+   "arquivo": "frames/frame_0072.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.02033,
+   "audio_pico": 0.05786,
+   "movimento_mae_vs_anterior": 16.668,
+   "cor_media_rgb": [
+    65.4,
+    61.2,
+    70.3
+   ]
+  },
+  {
+   "frame": 73,
+   "tempo_s": 3.0,
+   "arquivo": "frames/frame_0073.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.0449,
+   "audio_pico": 0.20935,
+   "movimento_mae_vs_anterior": 16.095,
+   "cor_media_rgb": [
+    65.1,
+    60.6,
+    69.6
+   ]
+  },
+  {
+   "frame": 74,
+   "tempo_s": 3.0417,
+   "arquivo": "frames/frame_0074.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.07894,
+   "audio_pico": 0.25464,
+   "movimento_mae_vs_anterior": 16.173,
+   "cor_media_rgb": [
+    64.8,
+    60.7,
+    69.4
+   ]
+  },
+  {
+   "frame": 75,
+   "tempo_s": 3.0833,
+   "arquivo": "frames/frame_0075.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.06398,
+   "audio_pico": 0.246,
+   "movimento_mae_vs_anterior": 17.302,
+   "cor_media_rgb": [
+    64.5,
+    60.7,
+    68.9
+   ]
+  },
+  {
+   "frame": 76,
+   "tempo_s": 3.125,
+   "arquivo": "frames/frame_0076.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.04796,
+   "audio_pico": 0.14548,
+   "movimento_mae_vs_anterior": 17.87,
+   "cor_media_rgb": [
+    65.5,
+    61.9,
+    70.2
+   ]
+  },
+  {
+   "frame": 77,
+   "tempo_s": 3.1667,
+   "arquivo": "frames/frame_0077.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.02115,
+   "audio_pico": 0.10483,
+   "movimento_mae_vs_anterior": 19.304,
+   "cor_media_rgb": [
+    67.5,
+    64.3,
+    72.7
+   ]
+  },
+  {
+   "frame": 78,
+   "tempo_s": 3.2083,
+   "arquivo": "frames/frame_0078.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.0116,
+   "audio_pico": 0.03259,
+   "movimento_mae_vs_anterior": 19.341,
+   "cor_media_rgb": [
+    69.1,
+    66.2,
+    74.6
+   ]
+  },
+  {
+   "frame": 79,
+   "tempo_s": 3.25,
+   "arquivo": "frames/frame_0079.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01415,
+   "audio_pico": 0.04578,
+   "movimento_mae_vs_anterior": 18.903,
+   "cor_media_rgb": [
+    68.6,
+    65.8,
+    74.2
+   ]
+  },
+  {
+   "frame": 80,
+   "tempo_s": 3.2917,
+   "arquivo": "frames/frame_0080.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01099,
+   "audio_pico": 0.03134,
+   "movimento_mae_vs_anterior": 18.865,
+   "cor_media_rgb": [
+    68.7,
+    65.1,
+    73.3
+   ]
+  },
+  {
+   "frame": 81,
+   "tempo_s": 3.3333,
+   "arquivo": "frames/frame_0081.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.01022,
+   "audio_pico": 0.02863,
+   "movimento_mae_vs_anterior": 18.613,
+   "cor_media_rgb": [
+    68.7,
+    64.8,
+    72.8
+   ]
+  },
+  {
+   "frame": 82,
+   "tempo_s": 3.375,
+   "arquivo": "frames/frame_0082.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.03166,
+   "audio_pico": 0.25302,
+   "movimento_mae_vs_anterior": 19.351,
+   "cor_media_rgb": [
+    68.4,
+    64.5,
+    72.3
+   ]
+  },
+  {
+   "frame": 83,
+   "tempo_s": 3.4167,
+   "arquivo": "frames/frame_0083.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.34283,
+   "audio_pico": 0.99997,
+   "movimento_mae_vs_anterior": 19.976,
+   "cor_media_rgb": [
+    68.0,
+    63.8,
+    70.7
+   ]
+  },
+  {
+   "frame": 84,
+   "tempo_s": 3.4583,
+   "arquivo": "frames/frame_0084.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.28871,
+   "audio_pico": 0.91245,
+   "movimento_mae_vs_anterior": 21.175,
+   "cor_media_rgb": [
+    68.9,
+    64.4,
+    70.8
+   ]
+  },
+  {
+   "frame": 85,
+   "tempo_s": 3.5,
+   "arquivo": "frames/frame_0085.jpg",
+   "segmento": [
+    1,
+    85
+   ],
+   "enquadramento": "medio",
+   "pose": "chega, acena, fala p/ camera",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito.",
+   "camera": "push-in leve",
+   "audio_rms": 0.30894,
+   "audio_pico": 0.85663,
+   "movimento_mae_vs_anterior": 21.482,
+   "cor_media_rgb": [
+    69.6,
+    65.0,
+    71.3
+   ]
+  },
+  {
+   "frame": 86,
+   "tempo_s": 3.5417,
+   "arquivo": "frames/frame_0086.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.23906,
+   "audio_pico": 0.56665,
+   "movimento_mae_vs_anterior": 21.326,
+   "cor_media_rgb": [
+    70.3,
+    65.7,
+    71.9
+   ]
+  },
+  {
+   "frame": 87,
+   "tempo_s": 3.5833,
+   "arquivo": "frames/frame_0087.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.09939,
+   "audio_pico": 0.37933,
+   "movimento_mae_vs_anterior": 20.936,
+   "cor_media_rgb": [
+    68.3,
+    64.0,
+    70.4
+   ]
+  },
+  {
+   "frame": 88,
+   "tempo_s": 3.625,
+   "arquivo": "frames/frame_0088.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.08639,
+   "audio_pico": 0.28992,
+   "movimento_mae_vs_anterior": 19.081,
+   "cor_media_rgb": [
+    66.4,
+    61.8,
+    68.2
+   ]
+  },
+  {
+   "frame": 89,
+   "tempo_s": 3.6667,
+   "arquivo": "frames/frame_0089.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.0862,
+   "audio_pico": 0.28964,
+   "movimento_mae_vs_anterior": 20.781,
+   "cor_media_rgb": [
+    64.8,
+    60.2,
+    66.6
+   ]
+  },
+  {
+   "frame": 90,
+   "tempo_s": 3.7083,
+   "arquivo": "frames/frame_0090.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.14038,
+   "audio_pico": 0.57956,
+   "movimento_mae_vs_anterior": 21.971,
+   "cor_media_rgb": [
+    64.2,
+    59.7,
+    66.1
+   ]
+  },
+  {
+   "frame": 91,
+   "tempo_s": 3.75,
+   "arquivo": "frames/frame_0091.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.25507,
+   "audio_pico": 0.62927,
+   "movimento_mae_vs_anterior": 22.56,
+   "cor_media_rgb": [
+    64.4,
+    59.7,
+    65.5
+   ]
+  },
+  {
+   "frame": 92,
+   "tempo_s": 3.7917,
+   "arquivo": "frames/frame_0092.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.03503,
+   "audio_pico": 0.08966,
+   "movimento_mae_vs_anterior": 22.4,
+   "cor_media_rgb": [
+    64.4,
+    59.9,
+    65.6
+   ]
+  },
+  {
+   "frame": 93,
+   "tempo_s": 3.8333,
+   "arquivo": "frames/frame_0093.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.02051,
+   "audio_pico": 0.06268,
+   "movimento_mae_vs_anterior": 22.223,
+   "cor_media_rgb": [
+    65.4,
+    60.7,
+    66.2
+   ]
+  },
+  {
+   "frame": 94,
+   "tempo_s": 3.875,
+   "arquivo": "frames/frame_0094.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.0342,
+   "audio_pico": 0.12311,
+   "movimento_mae_vs_anterior": 21.567,
+   "cor_media_rgb": [
+    65.4,
+    61.2,
+    66.7
+   ]
+  },
+  {
+   "frame": 95,
+   "tempo_s": 3.9167,
+   "arquivo": "frames/frame_0095.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.06814,
+   "audio_pico": 0.24072,
+   "movimento_mae_vs_anterior": 20.753,
+   "cor_media_rgb": [
+    64.9,
+    60.6,
+    65.9
+   ]
+  },
+  {
+   "frame": 96,
+   "tempo_s": 3.9583,
+   "arquivo": "frames/frame_0096.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.07859,
+   "audio_pico": 0.2702,
+   "movimento_mae_vs_anterior": 18.406,
+   "cor_media_rgb": [
+    63.3,
+    58.8,
+    64.0
+   ]
+  },
+  {
+   "frame": 97,
+   "tempo_s": 4.0,
+   "arquivo": "frames/frame_0097.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.06413,
+   "audio_pico": 0.23907,
+   "movimento_mae_vs_anterior": 16.72,
+   "cor_media_rgb": [
+    61.6,
+    57.2,
+    62.5
+   ]
+  },
+  {
+   "frame": 98,
+   "tempo_s": 4.0417,
+   "arquivo": "frames/frame_0098.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.04221,
+   "audio_pico": 0.15643,
+   "movimento_mae_vs_anterior": 16.529,
+   "cor_media_rgb": [
+    60.7,
+    56.5,
+    61.8
+   ]
+  },
+  {
+   "frame": 99,
+   "tempo_s": 4.0833,
+   "arquivo": "frames/frame_0099.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.01917,
+   "audio_pico": 0.06451,
+   "movimento_mae_vs_anterior": 17.929,
+   "cor_media_rgb": [
+    60.8,
+    56.7,
+    61.6
+   ]
+  },
+  {
+   "frame": 100,
+   "tempo_s": 4.125,
+   "arquivo": "frames/frame_0100.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.01813,
+   "audio_pico": 0.05106,
+   "movimento_mae_vs_anterior": 18.267,
+   "cor_media_rgb": [
+    60.8,
+    57.1,
+    62.3
+   ]
+  },
+  {
+   "frame": 101,
+   "tempo_s": 4.1667,
+   "arquivo": "frames/frame_0101.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.01735,
+   "audio_pico": 0.05652,
+   "movimento_mae_vs_anterior": 18.006,
+   "cor_media_rgb": [
+    60.5,
+    57.4,
+    63.1
+   ]
+  },
+  {
+   "frame": 102,
+   "tempo_s": 4.2083,
+   "arquivo": "frames/frame_0102.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.01575,
+   "audio_pico": 0.04596,
+   "movimento_mae_vs_anterior": 16.067,
+   "cor_media_rgb": [
+    59.6,
+    57.1,
+    63.3
+   ]
+  },
+  {
+   "frame": 103,
+   "tempo_s": 4.25,
+   "arquivo": "frames/frame_0103.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.01673,
+   "audio_pico": 0.04608,
+   "movimento_mae_vs_anterior": 14.477,
+   "cor_media_rgb": [
+    58.6,
+    56.4,
+    62.6
+   ]
+  },
+  {
+   "frame": 104,
+   "tempo_s": 4.2917,
+   "arquivo": "frames/frame_0104.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.01611,
+   "audio_pico": 0.0491,
+   "movimento_mae_vs_anterior": 15.812,
+   "cor_media_rgb": [
+    58.3,
+    55.9,
+    62.1
+   ]
+  },
+  {
+   "frame": 105,
+   "tempo_s": 4.3333,
+   "arquivo": "frames/frame_0105.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.01746,
+   "audio_pico": 0.04987,
+   "movimento_mae_vs_anterior": 16.817,
+   "cor_media_rgb": [
+    58.7,
+    55.9,
+    61.9
+   ]
+  },
+  {
+   "frame": 106,
+   "tempo_s": 4.375,
+   "arquivo": "frames/frame_0106.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.21298,
+   "audio_pico": 0.64453,
+   "movimento_mae_vs_anterior": 17.447,
+   "cor_media_rgb": [
+    60.2,
+    57.1,
+    63.0
+   ]
+  },
+  {
+   "frame": 107,
+   "tempo_s": 4.4167,
+   "arquivo": "frames/frame_0107.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.07985,
+   "audio_pico": 0.23938,
+   "movimento_mae_vs_anterior": 18.6,
+   "cor_media_rgb": [
+    61.6,
+    58.4,
+    64.1
+   ]
+  },
+  {
+   "frame": 108,
+   "tempo_s": 4.4583,
+   "arquivo": "frames/frame_0108.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.02316,
+   "audio_pico": 0.05811,
+   "movimento_mae_vs_anterior": 18.765,
+   "cor_media_rgb": [
+    64.0,
+    60.9,
+    66.9
+   ]
+  },
+  {
+   "frame": 109,
+   "tempo_s": 4.5,
+   "arquivo": "frames/frame_0109.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.01663,
+   "audio_pico": 0.04532,
+   "movimento_mae_vs_anterior": 19.022,
+   "cor_media_rgb": [
+    66.0,
+    63.3,
+    69.7
+   ]
+  },
+  {
+   "frame": 110,
+   "tempo_s": 4.5417,
+   "arquivo": "frames/frame_0110.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.25671,
+   "audio_pico": 0.94345,
+   "movimento_mae_vs_anterior": 19.37,
+   "cor_media_rgb": [
+    67.5,
+    65.1,
+    71.7
+   ]
+  },
+  {
+   "frame": 111,
+   "tempo_s": 4.5833,
+   "arquivo": "frames/frame_0111.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.22271,
+   "audio_pico": 0.82715,
+   "movimento_mae_vs_anterior": 19.53,
+   "cor_media_rgb": [
+    66.8,
+    65.0,
+    72.2
+   ]
+  },
+  {
+   "frame": 112,
+   "tempo_s": 4.625,
+   "arquivo": "frames/frame_0112.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.16434,
+   "audio_pico": 0.56985,
+   "movimento_mae_vs_anterior": 20.861,
+   "cor_media_rgb": [
+    65.9,
+    64.0,
+    71.6
+   ]
+  },
+  {
+   "frame": 113,
+   "tempo_s": 4.6667,
+   "arquivo": "frames/frame_0113.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.10897,
+   "audio_pico": 0.41684,
+   "movimento_mae_vs_anterior": 20.377,
+   "cor_media_rgb": [
+    65.3,
+    63.2,
+    71.1
+   ]
+  },
+  {
+   "frame": 114,
+   "tempo_s": 4.7083,
+   "arquivo": "frames/frame_0114.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.02958,
+   "audio_pico": 0.09665,
+   "movimento_mae_vs_anterior": 20.861,
+   "cor_media_rgb": [
+    65.2,
+    63.4,
+    71.4
+   ]
+  },
+  {
+   "frame": 115,
+   "tempo_s": 4.75,
+   "arquivo": "frames/frame_0115.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.02033,
+   "audio_pico": 0.0715,
+   "movimento_mae_vs_anterior": 21.899,
+   "cor_media_rgb": [
+    64.5,
+    63.3,
+    71.6
+   ]
+  },
+  {
+   "frame": 116,
+   "tempo_s": 4.7917,
+   "arquivo": "frames/frame_0116.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.02988,
+   "audio_pico": 0.19193,
+   "movimento_mae_vs_anterior": 22.023,
+   "cor_media_rgb": [
+    65.4,
+    64.6,
+    73.1
+   ]
+  },
+  {
+   "frame": 117,
+   "tempo_s": 4.8333,
+   "arquivo": "frames/frame_0117.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.03366,
+   "audio_pico": 0.10544,
+   "movimento_mae_vs_anterior": 21.702,
+   "cor_media_rgb": [
+    66.9,
+    66.1,
+    75.0
+   ]
+  },
+  {
+   "frame": 118,
+   "tempo_s": 4.875,
+   "arquivo": "frames/frame_0118.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.03649,
+   "audio_pico": 0.12402,
+   "movimento_mae_vs_anterior": 22.142,
+   "cor_media_rgb": [
+    68.1,
+    67.5,
+    76.3
+   ]
+  },
+  {
+   "frame": 119,
+   "tempo_s": 4.9167,
+   "arquivo": "frames/frame_0119.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.01669,
+   "audio_pico": 0.05222,
+   "movimento_mae_vs_anterior": 23.389,
+   "cor_media_rgb": [
+    66.9,
+    65.9,
+    74.3
+   ]
+  },
+  {
+   "frame": 120,
+   "tempo_s": 4.9583,
+   "arquivo": "frames/frame_0120.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.02984,
+   "audio_pico": 0.09213,
+   "movimento_mae_vs_anterior": 22.617,
+   "cor_media_rgb": [
+    66.7,
+    65.0,
+    72.8
+   ]
+  },
+  {
+   "frame": 121,
+   "tempo_s": 5.0,
+   "arquivo": "frames/frame_0121.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.0265,
+   "audio_pico": 0.07178,
+   "movimento_mae_vs_anterior": 19.924,
+   "cor_media_rgb": [
+    68.4,
+    66.2,
+    73.6
+   ]
+  },
+  {
+   "frame": 122,
+   "tempo_s": 5.0417,
+   "arquivo": "frames/frame_0122.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.02882,
+   "audio_pico": 0.06805,
+   "movimento_mae_vs_anterior": 18.384,
+   "cor_media_rgb": [
+    69.1,
+    66.5,
+    73.4
+   ]
+  },
+  {
+   "frame": 123,
+   "tempo_s": 5.0833,
+   "arquivo": "frames/frame_0123.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.03726,
+   "audio_pico": 0.09955,
+   "movimento_mae_vs_anterior": 18.782,
+   "cor_media_rgb": [
+    69.1,
+    66.7,
+    73.5
+   ]
+  },
+  {
+   "frame": 124,
+   "tempo_s": 5.125,
+   "arquivo": "frames/frame_0124.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.03634,
+   "audio_pico": 0.10892,
+   "movimento_mae_vs_anterior": 19.746,
+   "cor_media_rgb": [
+    69.6,
+    67.7,
+    74.9
+   ]
+  },
+  {
+   "frame": 125,
+   "tempo_s": 5.1667,
+   "arquivo": "frames/frame_0125.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.02912,
+   "audio_pico": 0.08353,
+   "movimento_mae_vs_anterior": 21.202,
+   "cor_media_rgb": [
+    69.7,
+    68.9,
+    76.8
+   ]
+  },
+  {
+   "frame": 126,
+   "tempo_s": 5.2083,
+   "arquivo": "frames/frame_0126.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.03466,
+   "audio_pico": 0.1062,
+   "movimento_mae_vs_anterior": 21.611,
+   "cor_media_rgb": [
+    68.1,
+    68.3,
+    77.2
+   ]
+  },
+  {
+   "frame": 127,
+   "tempo_s": 5.25,
+   "arquivo": "frames/frame_0127.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.02111,
+   "audio_pico": 0.06973,
+   "movimento_mae_vs_anterior": 22.162,
+   "cor_media_rgb": [
+    66.2,
+    67.1,
+    76.5
+   ]
+  },
+  {
+   "frame": 128,
+   "tempo_s": 5.2917,
+   "arquivo": "frames/frame_0128.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.02511,
+   "audio_pico": 0.10031,
+   "movimento_mae_vs_anterior": 21.573,
+   "cor_media_rgb": [
+    65.3,
+    66.0,
+    75.5
+   ]
+  },
+  {
+   "frame": 129,
+   "tempo_s": 5.3333,
+   "arquivo": "frames/frame_0129.jpg",
+   "segmento": [
+    86,
+    129
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "rosca biceps com halteres",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica lateral",
+   "audio_rms": 0.03012,
+   "audio_pico": 0.07907,
+   "movimento_mae_vs_anterior": 19.719,
+   "cor_media_rgb": [
+    67.0,
+    66.8,
+    75.6
+   ]
+  },
+  {
+   "frame": 130,
+   "tempo_s": 5.375,
+   "arquivo": "frames/frame_0130.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.04572,
+   "audio_pico": 0.13837,
+   "movimento_mae_vs_anterior": 62.584,
+   "cor_media_rgb": [
+    71.5,
+    75.4,
+    91.5
+   ]
+  },
+  {
+   "frame": 131,
+   "tempo_s": 5.4167,
+   "arquivo": "frames/frame_0131.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.04214,
+   "audio_pico": 0.13828,
+   "movimento_mae_vs_anterior": 5.181,
+   "cor_media_rgb": [
+    72.0,
+    76.3,
+    92.6
+   ]
+  },
+  {
+   "frame": 132,
+   "tempo_s": 5.4583,
+   "arquivo": "frames/frame_0132.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.03116,
+   "audio_pico": 0.10196,
+   "movimento_mae_vs_anterior": 4.666,
+   "cor_media_rgb": [
+    72.8,
+    77.2,
+    93.8
+   ]
+  },
+  {
+   "frame": 133,
+   "tempo_s": 5.5,
+   "arquivo": "frames/frame_0133.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02973,
+   "audio_pico": 0.08533,
+   "movimento_mae_vs_anterior": 4.281,
+   "cor_media_rgb": [
+    73.5,
+    78.1,
+    94.8
+   ]
+  },
+  {
+   "frame": 134,
+   "tempo_s": 5.5417,
+   "arquivo": "frames/frame_0134.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.03608,
+   "audio_pico": 0.09879,
+   "movimento_mae_vs_anterior": 3.673,
+   "cor_media_rgb": [
+    73.9,
+    78.6,
+    95.4
+   ]
+  },
+  {
+   "frame": 135,
+   "tempo_s": 5.5833,
+   "arquivo": "frames/frame_0135.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.036,
+   "audio_pico": 0.09323,
+   "movimento_mae_vs_anterior": 2.956,
+   "cor_media_rgb": [
+    73.6,
+    78.4,
+    94.7
+   ]
+  },
+  {
+   "frame": 136,
+   "tempo_s": 5.625,
+   "arquivo": "frames/frame_0136.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02847,
+   "audio_pico": 0.07516,
+   "movimento_mae_vs_anterior": 0.759,
+   "cor_media_rgb": [
+    73.8,
+    78.4,
+    94.7
+   ]
+  },
+  {
+   "frame": 137,
+   "tempo_s": 5.6667,
+   "arquivo": "frames/frame_0137.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.03698,
+   "audio_pico": 0.10327,
+   "movimento_mae_vs_anterior": 2.319,
+   "cor_media_rgb": [
+    73.6,
+    78.0,
+    94.0
+   ]
+  },
+  {
+   "frame": 138,
+   "tempo_s": 5.7083,
+   "arquivo": "frames/frame_0138.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.04539,
+   "audio_pico": 0.13998,
+   "movimento_mae_vs_anterior": 3.349,
+   "cor_media_rgb": [
+    73.5,
+    77.7,
+    93.6
+   ]
+  },
+  {
+   "frame": 139,
+   "tempo_s": 5.75,
+   "arquivo": "frames/frame_0139.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.25885,
+   "audio_pico": 0.82816,
+   "movimento_mae_vs_anterior": 4.208,
+   "cor_media_rgb": [
+    73.1,
+    77.3,
+    92.9
+   ]
+  },
+  {
+   "frame": 140,
+   "tempo_s": 5.7917,
+   "arquivo": "frames/frame_0140.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.28253,
+   "audio_pico": 0.94009,
+   "movimento_mae_vs_anterior": 4.771,
+   "cor_media_rgb": [
+    73.3,
+    77.2,
+    92.8
+   ]
+  },
+  {
+   "frame": 141,
+   "tempo_s": 5.8333,
+   "arquivo": "frames/frame_0141.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.16827,
+   "audio_pico": 0.52454,
+   "movimento_mae_vs_anterior": 4.718,
+   "cor_media_rgb": [
+    73.0,
+    76.8,
+    92.2
+   ]
+  },
+  {
+   "frame": 142,
+   "tempo_s": 5.875,
+   "arquivo": "frames/frame_0142.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.14314,
+   "audio_pico": 0.40729,
+   "movimento_mae_vs_anterior": 4.878,
+   "cor_media_rgb": [
+    73.0,
+    76.7,
+    92.1
+   ]
+  },
+  {
+   "frame": 143,
+   "tempo_s": 5.9167,
+   "arquivo": "frames/frame_0143.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.07671,
+   "audio_pico": 0.22668,
+   "movimento_mae_vs_anterior": 4.775,
+   "cor_media_rgb": [
+    72.9,
+    76.6,
+    91.7
+   ]
+  },
+  {
+   "frame": 144,
+   "tempo_s": 5.9583,
+   "arquivo": "frames/frame_0144.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.05007,
+   "audio_pico": 0.15216,
+   "movimento_mae_vs_anterior": 4.932,
+   "cor_media_rgb": [
+    73.2,
+    76.6,
+    91.6
+   ]
+  },
+  {
+   "frame": 145,
+   "tempo_s": 6.0,
+   "arquivo": "frames/frame_0145.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.03647,
+   "audio_pico": 0.10446,
+   "movimento_mae_vs_anterior": 4.998,
+   "cor_media_rgb": [
+    73.1,
+    76.4,
+    91.4
+   ]
+  },
+  {
+   "frame": 146,
+   "tempo_s": 6.0417,
+   "arquivo": "frames/frame_0146.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.03778,
+   "audio_pico": 0.13156,
+   "movimento_mae_vs_anterior": 5.299,
+   "cor_media_rgb": [
+    73.2,
+    76.3,
+    91.2
+   ]
+  },
+  {
+   "frame": 147,
+   "tempo_s": 6.0833,
+   "arquivo": "frames/frame_0147.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.03626,
+   "audio_pico": 0.11133,
+   "movimento_mae_vs_anterior": 5.698,
+   "cor_media_rgb": [
+    73.1,
+    76.2,
+    90.9
+   ]
+  },
+  {
+   "frame": 148,
+   "tempo_s": 6.125,
+   "arquivo": "frames/frame_0148.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.04085,
+   "audio_pico": 0.11865,
+   "movimento_mae_vs_anterior": 5.901,
+   "cor_media_rgb": [
+    73.5,
+    76.5,
+    91.4
+   ]
+  },
+  {
+   "frame": 149,
+   "tempo_s": 6.1667,
+   "arquivo": "frames/frame_0149.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.0414,
+   "audio_pico": 0.10959,
+   "movimento_mae_vs_anterior": 5.505,
+   "cor_media_rgb": [
+    74.1,
+    77.2,
+    92.0
+   ]
+  },
+  {
+   "frame": 150,
+   "tempo_s": 6.2083,
+   "arquivo": "frames/frame_0150.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.03273,
+   "audio_pico": 0.09796,
+   "movimento_mae_vs_anterior": 5.143,
+   "cor_media_rgb": [
+    74.7,
+    78.0,
+    93.0
+   ]
+  },
+  {
+   "frame": 151,
+   "tempo_s": 6.25,
+   "arquivo": "frames/frame_0151.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.0299,
+   "audio_pico": 0.09909,
+   "movimento_mae_vs_anterior": 4.816,
+   "cor_media_rgb": [
+    75.2,
+    78.8,
+    93.8
+   ]
+  },
+  {
+   "frame": 152,
+   "tempo_s": 6.2917,
+   "arquivo": "frames/frame_0152.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02678,
+   "audio_pico": 0.07544,
+   "movimento_mae_vs_anterior": 4.392,
+   "cor_media_rgb": [
+    75.8,
+    79.6,
+    94.9
+   ]
+  },
+  {
+   "frame": 153,
+   "tempo_s": 6.3333,
+   "arquivo": "frames/frame_0153.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.03315,
+   "audio_pico": 0.09027,
+   "movimento_mae_vs_anterior": 4.003,
+   "cor_media_rgb": [
+    76.0,
+    80.1,
+    95.5
+   ]
+  },
+  {
+   "frame": 154,
+   "tempo_s": 6.375,
+   "arquivo": "frames/frame_0154.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.04017,
+   "audio_pico": 0.11267,
+   "movimento_mae_vs_anterior": 2.985,
+   "cor_media_rgb": [
+    76.4,
+    80.6,
+    96.2
+   ]
+  },
+  {
+   "frame": 155,
+   "tempo_s": 6.4167,
+   "arquivo": "frames/frame_0155.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.03478,
+   "audio_pico": 0.11392,
+   "movimento_mae_vs_anterior": 1.921,
+   "cor_media_rgb": [
+    76.5,
+    80.9,
+    96.4
+   ]
+  },
+  {
+   "frame": 156,
+   "tempo_s": 6.4583,
+   "arquivo": "frames/frame_0156.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.0325,
+   "audio_pico": 0.09161,
+   "movimento_mae_vs_anterior": 0.828,
+   "cor_media_rgb": [
+    76.6,
+    80.9,
+    96.5
+   ]
+  },
+  {
+   "frame": 157,
+   "tempo_s": 6.5,
+   "arquivo": "frames/frame_0157.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.03537,
+   "audio_pico": 0.11008,
+   "movimento_mae_vs_anterior": 2.775,
+   "cor_media_rgb": [
+    76.4,
+    80.5,
+    96.0
+   ]
+  },
+  {
+   "frame": 158,
+   "tempo_s": 6.5417,
+   "arquivo": "frames/frame_0158.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.03022,
+   "audio_pico": 0.08258,
+   "movimento_mae_vs_anterior": 4.353,
+   "cor_media_rgb": [
+    75.9,
+    79.8,
+    95.1
+   ]
+  },
+  {
+   "frame": 159,
+   "tempo_s": 6.5833,
+   "arquivo": "frames/frame_0159.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02709,
+   "audio_pico": 0.08081,
+   "movimento_mae_vs_anterior": 5.262,
+   "cor_media_rgb": [
+    74.9,
+    78.6,
+    93.4
+   ]
+  },
+  {
+   "frame": 160,
+   "tempo_s": 6.625,
+   "arquivo": "frames/frame_0160.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.0218,
+   "audio_pico": 0.06726,
+   "movimento_mae_vs_anterior": 5.515,
+   "cor_media_rgb": [
+    73.8,
+    77.1,
+    91.6
+   ]
+  },
+  {
+   "frame": 161,
+   "tempo_s": 6.6667,
+   "arquivo": "frames/frame_0161.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02447,
+   "audio_pico": 0.07196,
+   "movimento_mae_vs_anterior": 5.601,
+   "cor_media_rgb": [
+    73.2,
+    76.2,
+    90.8
+   ]
+  },
+  {
+   "frame": 162,
+   "tempo_s": 6.7083,
+   "arquivo": "frames/frame_0162.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02366,
+   "audio_pico": 0.08206,
+   "movimento_mae_vs_anterior": 6.033,
+   "cor_media_rgb": [
+    72.6,
+    75.6,
+    90.2
+   ]
+  },
+  {
+   "frame": 163,
+   "tempo_s": 6.75,
+   "arquivo": "frames/frame_0163.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02917,
+   "audio_pico": 0.09018,
+   "movimento_mae_vs_anterior": 6.334,
+   "cor_media_rgb": [
+    72.6,
+    75.7,
+    90.4
+   ]
+  },
+  {
+   "frame": 164,
+   "tempo_s": 6.7917,
+   "arquivo": "frames/frame_0164.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02829,
+   "audio_pico": 0.07507,
+   "movimento_mae_vs_anterior": 5.909,
+   "cor_media_rgb": [
+    72.7,
+    76.1,
+    91.0
+   ]
+  },
+  {
+   "frame": 165,
+   "tempo_s": 6.8333,
+   "arquivo": "frames/frame_0165.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02293,
+   "audio_pico": 0.06711,
+   "movimento_mae_vs_anterior": 5.531,
+   "cor_media_rgb": [
+    72.8,
+    76.3,
+    91.4
+   ]
+  },
+  {
+   "frame": 166,
+   "tempo_s": 6.875,
+   "arquivo": "frames/frame_0166.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02675,
+   "audio_pico": 0.08429,
+   "movimento_mae_vs_anterior": 5.326,
+   "cor_media_rgb": [
+    72.6,
+    76.2,
+    91.4
+   ]
+  },
+  {
+   "frame": 167,
+   "tempo_s": 6.9167,
+   "arquivo": "frames/frame_0167.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02488,
+   "audio_pico": 0.0744,
+   "movimento_mae_vs_anterior": 5.307,
+   "cor_media_rgb": [
+    72.3,
+    76.1,
+    91.5
+   ]
+  },
+  {
+   "frame": 168,
+   "tempo_s": 6.9583,
+   "arquivo": "frames/frame_0168.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02033,
+   "audio_pico": 0.06903,
+   "movimento_mae_vs_anterior": 5.303,
+   "cor_media_rgb": [
+    71.8,
+    75.6,
+    91.1
+   ]
+  },
+  {
+   "frame": 169,
+   "tempo_s": 7.0,
+   "arquivo": "frames/frame_0169.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02504,
+   "audio_pico": 0.08701,
+   "movimento_mae_vs_anterior": 4.746,
+   "cor_media_rgb": [
+    71.7,
+    75.7,
+    91.4
+   ]
+  },
+  {
+   "frame": 170,
+   "tempo_s": 7.0417,
+   "arquivo": "frames/frame_0170.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02617,
+   "audio_pico": 0.07352,
+   "movimento_mae_vs_anterior": 4.636,
+   "cor_media_rgb": [
+    71.8,
+    75.9,
+    91.9
+   ]
+  },
+  {
+   "frame": 171,
+   "tempo_s": 7.0833,
+   "arquivo": "frames/frame_0171.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.0286,
+   "audio_pico": 0.07925,
+   "movimento_mae_vs_anterior": 4.758,
+   "cor_media_rgb": [
+    71.7,
+    76.3,
+    92.4
+   ]
+  },
+  {
+   "frame": 172,
+   "tempo_s": 7.125,
+   "arquivo": "frames/frame_0172.jpg",
+   "segmento": [
+    130,
+    172
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "triceps na polia",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ polia",
+   "audio_rms": 0.02211,
+   "audio_pico": 0.06897,
+   "movimento_mae_vs_anterior": 4.199,
+   "cor_media_rgb": [
+    71.8,
+    76.7,
+    93.3
+   ]
+  },
+  {
+   "frame": 173,
+   "tempo_s": 7.1667,
+   "arquivo": "frames/frame_0173.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02378,
+   "audio_pico": 0.0657,
+   "movimento_mae_vs_anterior": 58.573,
+   "cor_media_rgb": [
+    55.1,
+    62.7,
+    79.8
+   ]
+  },
+  {
+   "frame": 174,
+   "tempo_s": 7.2083,
+   "arquivo": "frames/frame_0174.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.04235,
+   "audio_pico": 0.12854,
+   "movimento_mae_vs_anterior": 21.218,
+   "cor_media_rgb": [
+    54.9,
+    62.1,
+    78.9
+   ]
+  },
+  {
+   "frame": 175,
+   "tempo_s": 7.25,
+   "arquivo": "frames/frame_0175.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.03448,
+   "audio_pico": 0.10251,
+   "movimento_mae_vs_anterior": 21.056,
+   "cor_media_rgb": [
+    54.2,
+    61.4,
+    78.0
+   ]
+  },
+  {
+   "frame": 176,
+   "tempo_s": 7.2917,
+   "arquivo": "frames/frame_0176.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02803,
+   "audio_pico": 0.08588,
+   "movimento_mae_vs_anterior": 21.084,
+   "cor_media_rgb": [
+    54.7,
+    61.0,
+    77.3
+   ]
+  },
+  {
+   "frame": 177,
+   "tempo_s": 7.3333,
+   "arquivo": "frames/frame_0177.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02088,
+   "audio_pico": 0.06052,
+   "movimento_mae_vs_anterior": 20.162,
+   "cor_media_rgb": [
+    55.7,
+    61.5,
+    77.5
+   ]
+  },
+  {
+   "frame": 178,
+   "tempo_s": 7.375,
+   "arquivo": "frames/frame_0178.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02184,
+   "audio_pico": 0.08533,
+   "movimento_mae_vs_anterior": 20.083,
+   "cor_media_rgb": [
+    56.6,
+    62.1,
+    77.5
+   ]
+  },
+  {
+   "frame": 179,
+   "tempo_s": 7.4167,
+   "arquivo": "frames/frame_0179.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.0222,
+   "audio_pico": 0.06204,
+   "movimento_mae_vs_anterior": 19.757,
+   "cor_media_rgb": [
+    57.6,
+    62.8,
+    77.9
+   ]
+  },
+  {
+   "frame": 180,
+   "tempo_s": 7.4583,
+   "arquivo": "frames/frame_0180.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.01672,
+   "audio_pico": 0.05661,
+   "movimento_mae_vs_anterior": 19.435,
+   "cor_media_rgb": [
+    59.0,
+    63.9,
+    78.5
+   ]
+  },
+  {
+   "frame": 181,
+   "tempo_s": 7.5,
+   "arquivo": "frames/frame_0181.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.01973,
+   "audio_pico": 0.06064,
+   "movimento_mae_vs_anterior": 19.307,
+   "cor_media_rgb": [
+    61.5,
+    65.6,
+    79.9
+   ]
+  },
+  {
+   "frame": 182,
+   "tempo_s": 7.5417,
+   "arquivo": "frames/frame_0182.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02778,
+   "audio_pico": 0.0788,
+   "movimento_mae_vs_anterior": 18.821,
+   "cor_media_rgb": [
+    61.9,
+    65.7,
+    79.6
+   ]
+  },
+  {
+   "frame": 183,
+   "tempo_s": 7.5833,
+   "arquivo": "frames/frame_0183.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02481,
+   "audio_pico": 0.07971,
+   "movimento_mae_vs_anterior": 18.397,
+   "cor_media_rgb": [
+    61.9,
+    65.0,
+    78.8
+   ]
+  },
+  {
+   "frame": 184,
+   "tempo_s": 7.625,
+   "arquivo": "frames/frame_0184.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.04812,
+   "audio_pico": 0.20435,
+   "movimento_mae_vs_anterior": 17.835,
+   "cor_media_rgb": [
+    61.0,
+    63.9,
+    77.2
+   ]
+  },
+  {
+   "frame": 185,
+   "tempo_s": 7.6667,
+   "arquivo": "frames/frame_0185.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.2926,
+   "audio_pico": 0.94247,
+   "movimento_mae_vs_anterior": 16.453,
+   "cor_media_rgb": [
+    62.1,
+    64.6,
+    77.9
+   ]
+  },
+  {
+   "frame": 186,
+   "tempo_s": 7.7083,
+   "arquivo": "frames/frame_0186.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.24398,
+   "audio_pico": 0.72604,
+   "movimento_mae_vs_anterior": 15.17,
+   "cor_media_rgb": [
+    62.1,
+    64.9,
+    78.1
+   ]
+  },
+  {
+   "frame": 187,
+   "tempo_s": 7.75,
+   "arquivo": "frames/frame_0187.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.18327,
+   "audio_pico": 0.46991,
+   "movimento_mae_vs_anterior": 15.245,
+   "cor_media_rgb": [
+    62.8,
+    65.6,
+    79.1
+   ]
+  },
+  {
+   "frame": 188,
+   "tempo_s": 7.7917,
+   "arquivo": "frames/frame_0188.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.1144,
+   "audio_pico": 0.34293,
+   "movimento_mae_vs_anterior": 15.736,
+   "cor_media_rgb": [
+    63.5,
+    66.8,
+    80.3
+   ]
+  },
+  {
+   "frame": 189,
+   "tempo_s": 7.8333,
+   "arquivo": "frames/frame_0189.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.06979,
+   "audio_pico": 0.23187,
+   "movimento_mae_vs_anterior": 15.77,
+   "cor_media_rgb": [
+    65.0,
+    68.4,
+    82.3
+   ]
+  },
+  {
+   "frame": 190,
+   "tempo_s": 7.875,
+   "arquivo": "frames/frame_0190.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.05578,
+   "audio_pico": 0.18607,
+   "movimento_mae_vs_anterior": 15.911,
+   "cor_media_rgb": [
+    65.6,
+    69.5,
+    83.4
+   ]
+  },
+  {
+   "frame": 191,
+   "tempo_s": 7.9167,
+   "arquivo": "frames/frame_0191.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.03977,
+   "audio_pico": 0.12482,
+   "movimento_mae_vs_anterior": 15.902,
+   "cor_media_rgb": [
+    65.9,
+    69.7,
+    83.6
+   ]
+  },
+  {
+   "frame": 192,
+   "tempo_s": 7.9583,
+   "arquivo": "frames/frame_0192.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.04375,
+   "audio_pico": 0.16702,
+   "movimento_mae_vs_anterior": 15.136,
+   "cor_media_rgb": [
+    66.0,
+    69.8,
+    83.6
+   ]
+  },
+  {
+   "frame": 193,
+   "tempo_s": 8.0,
+   "arquivo": "frames/frame_0193.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02498,
+   "audio_pico": 0.08377,
+   "movimento_mae_vs_anterior": 14.794,
+   "cor_media_rgb": [
+    66.7,
+    70.4,
+    84.5
+   ]
+  },
+  {
+   "frame": 194,
+   "tempo_s": 8.0417,
+   "arquivo": "frames/frame_0194.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02522,
+   "audio_pico": 0.07059,
+   "movimento_mae_vs_anterior": 13.698,
+   "cor_media_rgb": [
+    67.1,
+    71.2,
+    85.3
+   ]
+  },
+  {
+   "frame": 195,
+   "tempo_s": 8.0833,
+   "arquivo": "frames/frame_0195.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.01969,
+   "audio_pico": 0.06104,
+   "movimento_mae_vs_anterior": 13.552,
+   "cor_media_rgb": [
+    67.5,
+    71.8,
+    86.4
+   ]
+  },
+  {
+   "frame": 196,
+   "tempo_s": 8.125,
+   "arquivo": "frames/frame_0196.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.021,
+   "audio_pico": 0.06641,
+   "movimento_mae_vs_anterior": 12.576,
+   "cor_media_rgb": [
+    67.7,
+    72.7,
+    87.3
+   ]
+  },
+  {
+   "frame": 197,
+   "tempo_s": 8.1667,
+   "arquivo": "frames/frame_0197.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02492,
+   "audio_pico": 0.06534,
+   "movimento_mae_vs_anterior": 12.036,
+   "cor_media_rgb": [
+    68.6,
+    73.7,
+    88.8
+   ]
+  },
+  {
+   "frame": 198,
+   "tempo_s": 8.2083,
+   "arquivo": "frames/frame_0198.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02168,
+   "audio_pico": 0.05695,
+   "movimento_mae_vs_anterior": 10.716,
+   "cor_media_rgb": [
+    68.5,
+    73.9,
+    89.1
+   ]
+  },
+  {
+   "frame": 199,
+   "tempo_s": 8.25,
+   "arquivo": "frames/frame_0199.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.01881,
+   "audio_pico": 0.05847,
+   "movimento_mae_vs_anterior": 9.3,
+   "cor_media_rgb": [
+    68.3,
+    73.8,
+    89.1
+   ]
+  },
+  {
+   "frame": 200,
+   "tempo_s": 8.2917,
+   "arquivo": "frames/frame_0200.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.01883,
+   "audio_pico": 0.06519,
+   "movimento_mae_vs_anterior": 7.709,
+   "cor_media_rgb": [
+    67.6,
+    73.4,
+    88.5
+   ]
+  },
+  {
+   "frame": 201,
+   "tempo_s": 8.3333,
+   "arquivo": "frames/frame_0201.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.01774,
+   "audio_pico": 0.07327,
+   "movimento_mae_vs_anterior": 7.594,
+   "cor_media_rgb": [
+    67.4,
+    73.3,
+    88.7
+   ]
+  },
+  {
+   "frame": 202,
+   "tempo_s": 8.375,
+   "arquivo": "frames/frame_0202.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.01965,
+   "audio_pico": 0.05353,
+   "movimento_mae_vs_anterior": 5.688,
+   "cor_media_rgb": [
+    67.2,
+    73.4,
+    88.9
+   ]
+  },
+  {
+   "frame": 203,
+   "tempo_s": 8.4167,
+   "arquivo": "frames/frame_0203.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02071,
+   "audio_pico": 0.06271,
+   "movimento_mae_vs_anterior": 5.355,
+   "cor_media_rgb": [
+    66.7,
+    73.2,
+    89.0
+   ]
+  },
+  {
+   "frame": 204,
+   "tempo_s": 8.4583,
+   "arquivo": "frames/frame_0204.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.01775,
+   "audio_pico": 0.06326,
+   "movimento_mae_vs_anterior": 4.7,
+   "cor_media_rgb": [
+    66.4,
+    73.2,
+    89.1
+   ]
+  },
+  {
+   "frame": 205,
+   "tempo_s": 8.5,
+   "arquivo": "frames/frame_0205.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02257,
+   "audio_pico": 0.07706,
+   "movimento_mae_vs_anterior": 4.177,
+   "cor_media_rgb": [
+    66.3,
+    73.2,
+    89.4
+   ]
+  },
+  {
+   "frame": 206,
+   "tempo_s": 8.5417,
+   "arquivo": "frames/frame_0206.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02547,
+   "audio_pico": 0.08185,
+   "movimento_mae_vs_anterior": 2.731,
+   "cor_media_rgb": [
+    66.0,
+    72.9,
+    89.1
+   ]
+  },
+  {
+   "frame": 207,
+   "tempo_s": 8.5833,
+   "arquivo": "frames/frame_0207.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02532,
+   "audio_pico": 0.078,
+   "movimento_mae_vs_anterior": 2.198,
+   "cor_media_rgb": [
+    65.9,
+    72.9,
+    89.0
+   ]
+  },
+  {
+   "frame": 208,
+   "tempo_s": 8.625,
+   "arquivo": "frames/frame_0208.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02679,
+   "audio_pico": 0.09109,
+   "movimento_mae_vs_anterior": 4.44,
+   "cor_media_rgb": [
+    65.9,
+    72.8,
+    88.7
+   ]
+  },
+  {
+   "frame": 209,
+   "tempo_s": 8.6667,
+   "arquivo": "frames/frame_0209.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.03045,
+   "audio_pico": 0.09119,
+   "movimento_mae_vs_anterior": 5.474,
+   "cor_media_rgb": [
+    66.4,
+    72.9,
+    88.7
+   ]
+  },
+  {
+   "frame": 210,
+   "tempo_s": 8.7083,
+   "arquivo": "frames/frame_0210.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02471,
+   "audio_pico": 0.07544,
+   "movimento_mae_vs_anterior": 6.368,
+   "cor_media_rgb": [
+    66.9,
+    73.0,
+    88.4
+   ]
+  },
+  {
+   "frame": 211,
+   "tempo_s": 8.75,
+   "arquivo": "frames/frame_0211.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.0254,
+   "audio_pico": 0.08664,
+   "movimento_mae_vs_anterior": 6.642,
+   "cor_media_rgb": [
+    67.4,
+    73.2,
+    88.3
+   ]
+  },
+  {
+   "frame": 212,
+   "tempo_s": 8.7917,
+   "arquivo": "frames/frame_0212.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02053,
+   "audio_pico": 0.06674,
+   "movimento_mae_vs_anterior": 6.826,
+   "cor_media_rgb": [
+    68.0,
+    73.7,
+    88.6
+   ]
+  },
+  {
+   "frame": 213,
+   "tempo_s": 8.8333,
+   "arquivo": "frames/frame_0213.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02179,
+   "audio_pico": 0.07672,
+   "movimento_mae_vs_anterior": 7.653,
+   "cor_media_rgb": [
+    68.6,
+    74.0,
+    89.0
+   ]
+  },
+  {
+   "frame": 214,
+   "tempo_s": 8.875,
+   "arquivo": "frames/frame_0214.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02556,
+   "audio_pico": 0.08426,
+   "movimento_mae_vs_anterior": 7.801,
+   "cor_media_rgb": [
+    68.6,
+    73.9,
+    88.6
+   ]
+  },
+  {
+   "frame": 215,
+   "tempo_s": 8.9167,
+   "arquivo": "frames/frame_0215.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02257,
+   "audio_pico": 0.05972,
+   "movimento_mae_vs_anterior": 8.064,
+   "cor_media_rgb": [
+    68.3,
+    73.3,
+    87.9
+   ]
+  },
+  {
+   "frame": 216,
+   "tempo_s": 8.9583,
+   "arquivo": "frames/frame_0216.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02379,
+   "audio_pico": 0.05835,
+   "movimento_mae_vs_anterior": 7.779,
+   "cor_media_rgb": [
+    67.9,
+    72.6,
+    86.8
+   ]
+  },
+  {
+   "frame": 217,
+   "tempo_s": 9.0,
+   "arquivo": "frames/frame_0217.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02983,
+   "audio_pico": 0.09122,
+   "movimento_mae_vs_anterior": 7.218,
+   "cor_media_rgb": [
+    68.2,
+    72.6,
+    86.7
+   ]
+  },
+  {
+   "frame": 218,
+   "tempo_s": 9.0417,
+   "arquivo": "frames/frame_0218.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02676,
+   "audio_pico": 0.10037,
+   "movimento_mae_vs_anterior": 7.209,
+   "cor_media_rgb": [
+    68.1,
+    72.4,
+    86.3
+   ]
+  },
+  {
+   "frame": 219,
+   "tempo_s": 9.0833,
+   "arquivo": "frames/frame_0219.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02115,
+   "audio_pico": 0.05426,
+   "movimento_mae_vs_anterior": 7.069,
+   "cor_media_rgb": [
+    68.0,
+    72.1,
+    86.0
+   ]
+  },
+  {
+   "frame": 220,
+   "tempo_s": 9.125,
+   "arquivo": "frames/frame_0220.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.0273,
+   "audio_pico": 0.07986,
+   "movimento_mae_vs_anterior": 6.8,
+   "cor_media_rgb": [
+    67.8,
+    72.1,
+    85.9
+   ]
+  },
+  {
+   "frame": 221,
+   "tempo_s": 9.1667,
+   "arquivo": "frames/frame_0221.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.03364,
+   "audio_pico": 0.10434,
+   "movimento_mae_vs_anterior": 6.905,
+   "cor_media_rgb": [
+    67.8,
+    71.8,
+    85.7
+   ]
+  },
+  {
+   "frame": 222,
+   "tempo_s": 9.2083,
+   "arquivo": "frames/frame_0222.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.05664,
+   "audio_pico": 0.17688,
+   "movimento_mae_vs_anterior": 6.606,
+   "cor_media_rgb": [
+    67.1,
+    71.2,
+    85.1
+   ]
+  },
+  {
+   "frame": 223,
+   "tempo_s": 9.25,
+   "arquivo": "frames/frame_0223.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.28781,
+   "audio_pico": 0.89163,
+   "movimento_mae_vs_anterior": 6.464,
+   "cor_media_rgb": [
+    66.3,
+    70.5,
+    84.4
+   ]
+  },
+  {
+   "frame": 224,
+   "tempo_s": 9.2917,
+   "arquivo": "frames/frame_0224.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.20282,
+   "audio_pico": 0.51862,
+   "movimento_mae_vs_anterior": 4.646,
+   "cor_media_rgb": [
+    65.7,
+    69.9,
+    83.6
+   ]
+  },
+  {
+   "frame": 225,
+   "tempo_s": 9.3333,
+   "arquivo": "frames/frame_0225.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.21375,
+   "audio_pico": 0.55103,
+   "movimento_mae_vs_anterior": 2.181,
+   "cor_media_rgb": [
+    65.8,
+    69.9,
+    83.8
+   ]
+  },
+  {
+   "frame": 226,
+   "tempo_s": 9.375,
+   "arquivo": "frames/frame_0226.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.12685,
+   "audio_pico": 0.39413,
+   "movimento_mae_vs_anterior": 4.806,
+   "cor_media_rgb": [
+    66.1,
+    70.2,
+    83.9
+   ]
+  },
+  {
+   "frame": 227,
+   "tempo_s": 9.4167,
+   "arquivo": "frames/frame_0227.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.08906,
+   "audio_pico": 0.25778,
+   "movimento_mae_vs_anterior": 5.839,
+   "cor_media_rgb": [
+    66.5,
+    70.7,
+    84.4
+   ]
+  },
+  {
+   "frame": 228,
+   "tempo_s": 9.4583,
+   "arquivo": "frames/frame_0228.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.0631,
+   "audio_pico": 0.20483,
+   "movimento_mae_vs_anterior": 6.211,
+   "cor_media_rgb": [
+    67.3,
+    71.6,
+    85.2
+   ]
+  },
+  {
+   "frame": 229,
+   "tempo_s": 9.5,
+   "arquivo": "frames/frame_0229.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.05169,
+   "audio_pico": 0.16681,
+   "movimento_mae_vs_anterior": 6.744,
+   "cor_media_rgb": [
+    68.0,
+    72.4,
+    86.2
+   ]
+  },
+  {
+   "frame": 230,
+   "tempo_s": 9.5417,
+   "arquivo": "frames/frame_0230.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.04292,
+   "audio_pico": 0.11972,
+   "movimento_mae_vs_anterior": 7.017,
+   "cor_media_rgb": [
+    68.2,
+    72.7,
+    86.5
+   ]
+  },
+  {
+   "frame": 231,
+   "tempo_s": 9.5833,
+   "arquivo": "frames/frame_0231.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.04264,
+   "audio_pico": 0.16663,
+   "movimento_mae_vs_anterior": 7.284,
+   "cor_media_rgb": [
+    68.1,
+    72.7,
+    86.6
+   ]
+  },
+  {
+   "frame": 232,
+   "tempo_s": 9.625,
+   "arquivo": "frames/frame_0232.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.03397,
+   "audio_pico": 0.12711,
+   "movimento_mae_vs_anterior": 7.275,
+   "cor_media_rgb": [
+    67.7,
+    72.4,
+    86.3
+   ]
+  },
+  {
+   "frame": 233,
+   "tempo_s": 9.6667,
+   "arquivo": "frames/frame_0233.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02493,
+   "audio_pico": 0.07126,
+   "movimento_mae_vs_anterior": 7.218,
+   "cor_media_rgb": [
+    67.7,
+    72.3,
+    86.3
+   ]
+  },
+  {
+   "frame": 234,
+   "tempo_s": 9.7083,
+   "arquivo": "frames/frame_0234.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02369,
+   "audio_pico": 0.0842,
+   "movimento_mae_vs_anterior": 7.143,
+   "cor_media_rgb": [
+    67.7,
+    72.6,
+    86.8
+   ]
+  },
+  {
+   "frame": 235,
+   "tempo_s": 9.75,
+   "arquivo": "frames/frame_0235.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.0211,
+   "audio_pico": 0.06952,
+   "movimento_mae_vs_anterior": 7.286,
+   "cor_media_rgb": [
+    68.0,
+    73.1,
+    87.4
+   ]
+  },
+  {
+   "frame": 236,
+   "tempo_s": 9.7917,
+   "arquivo": "frames/frame_0236.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.02608,
+   "audio_pico": 0.07407,
+   "movimento_mae_vs_anterior": 7.011,
+   "cor_media_rgb": [
+    68.4,
+    73.8,
+    88.1
+   ]
+  },
+  {
+   "frame": 237,
+   "tempo_s": 9.8333,
+   "arquivo": "frames/frame_0237.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.00461,
+   "audio_pico": 0.02927,
+   "movimento_mae_vs_anterior": 6.817,
+   "cor_media_rgb": [
+    68.6,
+    74.1,
+    88.7
+   ]
+  },
+  {
+   "frame": 238,
+   "tempo_s": 9.875,
+   "arquivo": "frames/frame_0238.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.0,
+   "audio_pico": 0.0,
+   "movimento_mae_vs_anterior": 6.419,
+   "cor_media_rgb": [
+    68.3,
+    74.1,
+    88.7
+   ]
+  },
+  {
+   "frame": 239,
+   "tempo_s": 9.9167,
+   "arquivo": "frames/frame_0239.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.0,
+   "audio_pico": 0.0,
+   "movimento_mae_vs_anterior": 5.771,
+   "cor_media_rgb": [
+    67.7,
+    73.8,
+    88.5
+   ]
+  },
+  {
+   "frame": 240,
+   "tempo_s": 9.9583,
+   "arquivo": "frames/frame_0240.jpg",
+   "segmento": [
+    173,
+    240
+   ],
+   "enquadramento": "medio",
+   "pose": "supino com barra deitado",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "corte p/ supino",
+   "audio_rms": 0.0,
+   "audio_pico": 0.0,
+   "movimento_mae_vs_anterior": 5.438,
+   "cor_media_rgb": [
+    67.0,
+    73.3,
+    88.2
+   ]
+  }
+ ]
+}

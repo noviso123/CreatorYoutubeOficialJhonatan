@@ -1,0 +1,6024 @@
+{
+ "id": "orla",
+ "transcricao": "Café tomado, agora caminhando aqui pelo calçadão, indo treinar. Hoje é bíceps, tríceps e peito, bora comigo.",
+ "largura": 720,
+ "altura": 1280,
+ "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+ "roupa": "regata azul-marinho sem marca + bermuda preta",
+ "luz": "manha ensolarada/nublada clara",
+ "legenda_estilo": "rodape pequeno branco",
+ "segmentos": [
+  {
+   "frames": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "legenda_texto": "frases da transcricao no rodape"
+  }
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "tempo_s": 0.0,
+   "arquivo": "frames/frame_0001.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.00454,
+   "audio_pico": 0.02838,
+   "movimento_mae_vs_anterior": 0.0,
+   "cor_media_rgb": [
+    90.4,
+    81.5,
+    75.5
+   ]
+  },
+  {
+   "frame": 2,
+   "tempo_s": 0.0417,
+   "arquivo": "frames/frame_0002.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01272,
+   "audio_pico": 0.03818,
+   "movimento_mae_vs_anterior": 0.889,
+   "cor_media_rgb": [
+    90.6,
+    81.7,
+    75.8
+   ]
+  },
+  {
+   "frame": 3,
+   "tempo_s": 0.0833,
+   "arquivo": "frames/frame_0003.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01322,
+   "audio_pico": 0.03473,
+   "movimento_mae_vs_anterior": 0.977,
+   "cor_media_rgb": [
+    90.5,
+    81.7,
+    75.8
+   ]
+  },
+  {
+   "frame": 4,
+   "tempo_s": 0.125,
+   "arquivo": "frames/frame_0004.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.10998,
+   "audio_pico": 0.93326,
+   "movimento_mae_vs_anterior": 18.486,
+   "cor_media_rgb": [
+    92.4,
+    85.3,
+    80.6
+   ]
+  },
+  {
+   "frame": 5,
+   "tempo_s": 0.1667,
+   "arquivo": "frames/frame_0005.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.21598,
+   "audio_pico": 0.85751,
+   "movimento_mae_vs_anterior": 0.659,
+   "cor_media_rgb": [
+    92.5,
+    85.4,
+    80.7
+   ]
+  },
+  {
+   "frame": 6,
+   "tempo_s": 0.2083,
+   "arquivo": "frames/frame_0006.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.07597,
+   "audio_pico": 0.42657,
+   "movimento_mae_vs_anterior": 0.524,
+   "cor_media_rgb": [
+    92.6,
+    85.5,
+    80.8
+   ]
+  },
+  {
+   "frame": 7,
+   "tempo_s": 0.25,
+   "arquivo": "frames/frame_0007.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01316,
+   "audio_pico": 0.04471,
+   "movimento_mae_vs_anterior": 21.428,
+   "cor_media_rgb": [
+    90.4,
+    83.8,
+    80.2
+   ]
+  },
+  {
+   "frame": 8,
+   "tempo_s": 0.2917,
+   "arquivo": "frames/frame_0008.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02743,
+   "audio_pico": 0.15875,
+   "movimento_mae_vs_anterior": 1.159,
+   "cor_media_rgb": [
+    90.5,
+    83.8,
+    80.3
+   ]
+  },
+  {
+   "frame": 9,
+   "tempo_s": 0.3333,
+   "arquivo": "frames/frame_0009.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.25992,
+   "audio_pico": 0.95447,
+   "movimento_mae_vs_anterior": 3.33,
+   "cor_media_rgb": [
+    90.4,
+    83.7,
+    80.2
+   ]
+  },
+  {
+   "frame": 10,
+   "tempo_s": 0.375,
+   "arquivo": "frames/frame_0010.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.14628,
+   "audio_pico": 0.57367,
+   "movimento_mae_vs_anterior": 22.573,
+   "cor_media_rgb": [
+    88.8,
+    82.2,
+    78.5
+   ]
+  },
+  {
+   "frame": 11,
+   "tempo_s": 0.4167,
+   "arquivo": "frames/frame_0011.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.00711,
+   "audio_pico": 0.02051,
+   "movimento_mae_vs_anterior": 1.661,
+   "cor_media_rgb": [
+    89.1,
+    82.4,
+    78.9
+   ]
+  },
+  {
+   "frame": 12,
+   "tempo_s": 0.4583,
+   "arquivo": "frames/frame_0012.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.18167,
+   "audio_pico": 0.81998,
+   "movimento_mae_vs_anterior": 1.066,
+   "cor_media_rgb": [
+    89.0,
+    82.5,
+    78.8
+   ]
+  },
+  {
+   "frame": 13,
+   "tempo_s": 0.5,
+   "arquivo": "frames/frame_0013.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.26774,
+   "audio_pico": 0.81302,
+   "movimento_mae_vs_anterior": 20.93,
+   "cor_media_rgb": [
+    92.0,
+    85.7,
+    82.4
+   ]
+  },
+  {
+   "frame": 14,
+   "tempo_s": 0.5417,
+   "arquivo": "frames/frame_0014.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.18404,
+   "audio_pico": 0.72885,
+   "movimento_mae_vs_anterior": 1.537,
+   "cor_media_rgb": [
+    91.9,
+    85.7,
+    82.3
+   ]
+  },
+  {
+   "frame": 15,
+   "tempo_s": 0.5833,
+   "arquivo": "frames/frame_0015.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.1887,
+   "audio_pico": 0.43115,
+   "movimento_mae_vs_anterior": 0.987,
+   "cor_media_rgb": [
+    92.0,
+    85.7,
+    82.4
+   ]
+  },
+  {
+   "frame": 16,
+   "tempo_s": 0.625,
+   "arquivo": "frames/frame_0016.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.21868,
+   "audio_pico": 0.77972,
+   "movimento_mae_vs_anterior": 18.203,
+   "cor_media_rgb": [
+    91.9,
+    86.4,
+    83.8
+   ]
+  },
+  {
+   "frame": 17,
+   "tempo_s": 0.6667,
+   "arquivo": "frames/frame_0017.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.23372,
+   "audio_pico": 0.9472,
+   "movimento_mae_vs_anterior": 4.813,
+   "cor_media_rgb": [
+    92.6,
+    87.1,
+    84.5
+   ]
+  },
+  {
+   "frame": 18,
+   "tempo_s": 0.7083,
+   "arquivo": "frames/frame_0018.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.22979,
+   "audio_pico": 0.86884,
+   "movimento_mae_vs_anterior": 1.974,
+   "cor_media_rgb": [
+    92.5,
+    87.2,
+    84.6
+   ]
+  },
+  {
+   "frame": 19,
+   "tempo_s": 0.75,
+   "arquivo": "frames/frame_0019.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.26262,
+   "audio_pico": 0.90637,
+   "movimento_mae_vs_anterior": 17.621,
+   "cor_media_rgb": [
+    92.6,
+    87.4,
+    84.5
+   ]
+  },
+  {
+   "frame": 20,
+   "tempo_s": 0.7917,
+   "arquivo": "frames/frame_0020.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.232,
+   "audio_pico": 0.82785,
+   "movimento_mae_vs_anterior": 1.372,
+   "cor_media_rgb": [
+    92.7,
+    87.6,
+    84.6
+   ]
+  },
+  {
+   "frame": 21,
+   "tempo_s": 0.8333,
+   "arquivo": "frames/frame_0021.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04403,
+   "audio_pico": 0.12,
+   "movimento_mae_vs_anterior": 1.685,
+   "cor_media_rgb": [
+    92.9,
+    87.8,
+    84.9
+   ]
+  },
+  {
+   "frame": 22,
+   "tempo_s": 0.875,
+   "arquivo": "frames/frame_0022.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.10322,
+   "audio_pico": 0.3418,
+   "movimento_mae_vs_anterior": 22.801,
+   "cor_media_rgb": [
+    89.8,
+    85.2,
+    82.8
+   ]
+  },
+  {
+   "frame": 23,
+   "tempo_s": 0.9167,
+   "arquivo": "frames/frame_0023.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.10441,
+   "audio_pico": 0.26913,
+   "movimento_mae_vs_anterior": 1.82,
+   "cor_media_rgb": [
+    89.8,
+    85.2,
+    82.8
+   ]
+  },
+  {
+   "frame": 24,
+   "tempo_s": 0.9583,
+   "arquivo": "frames/frame_0024.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.05732,
+   "audio_pico": 0.13525,
+   "movimento_mae_vs_anterior": 2.358,
+   "cor_media_rgb": [
+    89.4,
+    85.0,
+    82.5
+   ]
+  },
+  {
+   "frame": 25,
+   "tempo_s": 1.0,
+   "arquivo": "frames/frame_0025.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02037,
+   "audio_pico": 0.05557,
+   "movimento_mae_vs_anterior": 24.729,
+   "cor_media_rgb": [
+    89.7,
+    84.9,
+    83.1
+   ]
+  },
+  {
+   "frame": 26,
+   "tempo_s": 1.0417,
+   "arquivo": "frames/frame_0026.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.00839,
+   "audio_pico": 0.03918,
+   "movimento_mae_vs_anterior": 1.704,
+   "cor_media_rgb": [
+    89.6,
+    85.0,
+    83.1
+   ]
+  },
+  {
+   "frame": 27,
+   "tempo_s": 1.0833,
+   "arquivo": "frames/frame_0027.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.0084,
+   "audio_pico": 0.02783,
+   "movimento_mae_vs_anterior": 2.887,
+   "cor_media_rgb": [
+    89.6,
+    85.1,
+    83.2
+   ]
+  },
+  {
+   "frame": 28,
+   "tempo_s": 1.125,
+   "arquivo": "frames/frame_0028.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.0954,
+   "audio_pico": 0.71201,
+   "movimento_mae_vs_anterior": 27.844,
+   "cor_media_rgb": [
+    94.5,
+    91.2,
+    89.4
+   ]
+  },
+  {
+   "frame": 29,
+   "tempo_s": 1.1667,
+   "arquivo": "frames/frame_0029.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.15108,
+   "audio_pico": 0.76892,
+   "movimento_mae_vs_anterior": 2.983,
+   "cor_media_rgb": [
+    95.2,
+    91.8,
+    90.0
+   ]
+  },
+  {
+   "frame": 30,
+   "tempo_s": 1.2083,
+   "arquivo": "frames/frame_0030.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.08665,
+   "audio_pico": 0.48495,
+   "movimento_mae_vs_anterior": 2.745,
+   "cor_media_rgb": [
+    95.2,
+    92.0,
+    90.0
+   ]
+  },
+  {
+   "frame": 31,
+   "tempo_s": 1.25,
+   "arquivo": "frames/frame_0031.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.10688,
+   "audio_pico": 0.49786,
+   "movimento_mae_vs_anterior": 24.038,
+   "cor_media_rgb": [
+    97.9,
+    93.7,
+    90.7
+   ]
+  },
+  {
+   "frame": 32,
+   "tempo_s": 1.2917,
+   "arquivo": "frames/frame_0032.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.29981,
+   "audio_pico": 0.92178,
+   "movimento_mae_vs_anterior": 3.302,
+   "cor_media_rgb": [
+    97.8,
+    93.5,
+    90.5
+   ]
+  },
+  {
+   "frame": 33,
+   "tempo_s": 1.3333,
+   "arquivo": "frames/frame_0033.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.28892,
+   "audio_pico": 0.75684,
+   "movimento_mae_vs_anterior": 3.985,
+   "cor_media_rgb": [
+    97.7,
+    93.3,
+    90.1
+   ]
+  },
+  {
+   "frame": 34,
+   "tempo_s": 1.375,
+   "arquivo": "frames/frame_0034.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.19026,
+   "audio_pico": 0.92911,
+   "movimento_mae_vs_anterior": 26.088,
+   "cor_media_rgb": [
+    93.9,
+    88.1,
+    84.7
+   ]
+  },
+  {
+   "frame": 35,
+   "tempo_s": 1.4167,
+   "arquivo": "frames/frame_0035.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.11055,
+   "audio_pico": 0.62747,
+   "movimento_mae_vs_anterior": 2.402,
+   "cor_media_rgb": [
+    94.1,
+    88.2,
+    84.8
+   ]
+  },
+  {
+   "frame": 36,
+   "tempo_s": 1.4583,
+   "arquivo": "frames/frame_0036.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.00507,
+   "audio_pico": 0.01819,
+   "movimento_mae_vs_anterior": 1.326,
+   "cor_media_rgb": [
+    94.0,
+    88.2,
+    84.7
+   ]
+  },
+  {
+   "frame": 37,
+   "tempo_s": 1.5,
+   "arquivo": "frames/frame_0037.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.08896,
+   "audio_pico": 0.55151,
+   "movimento_mae_vs_anterior": 28.024,
+   "cor_media_rgb": [
+    90.2,
+    84.1,
+    81.1
+   ]
+  },
+  {
+   "frame": 38,
+   "tempo_s": 1.5417,
+   "arquivo": "frames/frame_0038.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.20309,
+   "audio_pico": 0.75659,
+   "movimento_mae_vs_anterior": 2.221,
+   "cor_media_rgb": [
+    90.5,
+    84.1,
+    81.3
+   ]
+  },
+  {
+   "frame": 39,
+   "tempo_s": 1.5833,
+   "arquivo": "frames/frame_0039.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.17394,
+   "audio_pico": 0.42856,
+   "movimento_mae_vs_anterior": 2.01,
+   "cor_media_rgb": [
+    90.1,
+    83.9,
+    81.0
+   ]
+  },
+  {
+   "frame": 40,
+   "tempo_s": 1.625,
+   "arquivo": "frames/frame_0040.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.22294,
+   "audio_pico": 0.55911,
+   "movimento_mae_vs_anterior": 23.715,
+   "cor_media_rgb": [
+    89.6,
+    83.3,
+    80.1
+   ]
+  },
+  {
+   "frame": 41,
+   "tempo_s": 1.6667,
+   "arquivo": "frames/frame_0041.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.23363,
+   "audio_pico": 0.72705,
+   "movimento_mae_vs_anterior": 4.999,
+   "cor_media_rgb": [
+    90.0,
+    83.7,
+    80.3
+   ]
+  },
+  {
+   "frame": 42,
+   "tempo_s": 1.7083,
+   "arquivo": "frames/frame_0042.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.20695,
+   "audio_pico": 0.77353,
+   "movimento_mae_vs_anterior": 3.181,
+   "cor_media_rgb": [
+    90.0,
+    83.7,
+    80.3
+   ]
+  },
+  {
+   "frame": 43,
+   "tempo_s": 1.75,
+   "arquivo": "frames/frame_0043.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.2024,
+   "audio_pico": 0.78262,
+   "movimento_mae_vs_anterior": 22.44,
+   "cor_media_rgb": [
+    91.3,
+    85.5,
+    82.2
+   ]
+  },
+  {
+   "frame": 44,
+   "tempo_s": 1.7917,
+   "arquivo": "frames/frame_0044.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.20692,
+   "audio_pico": 0.72012,
+   "movimento_mae_vs_anterior": 2.879,
+   "cor_media_rgb": [
+    91.6,
+    85.8,
+    82.7
+   ]
+  },
+  {
+   "frame": 45,
+   "tempo_s": 1.8333,
+   "arquivo": "frames/frame_0045.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.16984,
+   "audio_pico": 0.58984,
+   "movimento_mae_vs_anterior": 3.571,
+   "cor_media_rgb": [
+    91.6,
+    86.1,
+    82.9
+   ]
+  },
+  {
+   "frame": 46,
+   "tempo_s": 1.875,
+   "arquivo": "frames/frame_0046.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.19917,
+   "audio_pico": 0.53854,
+   "movimento_mae_vs_anterior": 22.258,
+   "cor_media_rgb": [
+    89.4,
+    84.9,
+    81.8
+   ]
+  },
+  {
+   "frame": 47,
+   "tempo_s": 1.9167,
+   "arquivo": "frames/frame_0047.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03003,
+   "audio_pico": 0.12061,
+   "movimento_mae_vs_anterior": 2.851,
+   "cor_media_rgb": [
+    89.3,
+    84.8,
+    81.6
+   ]
+  },
+  {
+   "frame": 48,
+   "tempo_s": 1.9583,
+   "arquivo": "frames/frame_0048.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02554,
+   "audio_pico": 0.23251,
+   "movimento_mae_vs_anterior": 3.153,
+   "cor_media_rgb": [
+    89.2,
+    84.8,
+    81.7
+   ]
+  },
+  {
+   "frame": 49,
+   "tempo_s": 2.0,
+   "arquivo": "frames/frame_0049.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.11543,
+   "audio_pico": 0.32648,
+   "movimento_mae_vs_anterior": 28.459,
+   "cor_media_rgb": [
+    87.1,
+    81.4,
+    78.8
+   ]
+  },
+  {
+   "frame": 50,
+   "tempo_s": 2.0417,
+   "arquivo": "frames/frame_0050.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02317,
+   "audio_pico": 0.08578,
+   "movimento_mae_vs_anterior": 3.018,
+   "cor_media_rgb": [
+    87.2,
+    81.4,
+    79.0
+   ]
+  },
+  {
+   "frame": 51,
+   "tempo_s": 2.0833,
+   "arquivo": "frames/frame_0051.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03826,
+   "audio_pico": 0.20563,
+   "movimento_mae_vs_anterior": 4.794,
+   "cor_media_rgb": [
+    86.9,
+    81.4,
+    78.9
+   ]
+  },
+  {
+   "frame": 52,
+   "tempo_s": 2.125,
+   "arquivo": "frames/frame_0052.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.21151,
+   "audio_pico": 0.57358,
+   "movimento_mae_vs_anterior": 29.687,
+   "cor_media_rgb": [
+    90.0,
+    86.4,
+    85.2
+   ]
+  },
+  {
+   "frame": 53,
+   "tempo_s": 2.1667,
+   "arquivo": "frames/frame_0053.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.13225,
+   "audio_pico": 0.42453,
+   "movimento_mae_vs_anterior": 5.868,
+   "cor_media_rgb": [
+    90.5,
+    87.0,
+    85.9
+   ]
+  },
+  {
+   "frame": 54,
+   "tempo_s": 2.2083,
+   "arquivo": "frames/frame_0054.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.14677,
+   "audio_pico": 0.59393,
+   "movimento_mae_vs_anterior": 4.519,
+   "cor_media_rgb": [
+    90.6,
+    87.2,
+    86.0
+   ]
+  },
+  {
+   "frame": 55,
+   "tempo_s": 2.25,
+   "arquivo": "frames/frame_0055.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.00982,
+   "audio_pico": 0.02963,
+   "movimento_mae_vs_anterior": 30.235,
+   "cor_media_rgb": [
+    92.6,
+    89.3,
+    87.9
+   ]
+  },
+  {
+   "frame": 56,
+   "tempo_s": 2.2917,
+   "arquivo": "frames/frame_0056.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.1186,
+   "audio_pico": 0.82199,
+   "movimento_mae_vs_anterior": 5.057,
+   "cor_media_rgb": [
+    92.9,
+    89.5,
+    88.1
+   ]
+  },
+  {
+   "frame": 57,
+   "tempo_s": 2.3333,
+   "arquivo": "frames/frame_0057.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.24596,
+   "audio_pico": 0.84073,
+   "movimento_mae_vs_anterior": 6.846,
+   "cor_media_rgb": [
+    92.7,
+    89.2,
+    87.8
+   ]
+  },
+  {
+   "frame": 58,
+   "tempo_s": 2.375,
+   "arquivo": "frames/frame_0058.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.13374,
+   "audio_pico": 0.54996,
+   "movimento_mae_vs_anterior": 23.822,
+   "cor_media_rgb": [
+    94.4,
+    91.9,
+    90.1
+   ]
+  },
+  {
+   "frame": 59,
+   "tempo_s": 2.4167,
+   "arquivo": "frames/frame_0059.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04005,
+   "audio_pico": 0.14246,
+   "movimento_mae_vs_anterior": 4.202,
+   "cor_media_rgb": [
+    94.6,
+    92.3,
+    90.3
+   ]
+  },
+  {
+   "frame": 60,
+   "tempo_s": 2.4583,
+   "arquivo": "frames/frame_0060.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04585,
+   "audio_pico": 0.18573,
+   "movimento_mae_vs_anterior": 2.989,
+   "cor_media_rgb": [
+    94.8,
+    92.5,
+    90.6
+   ]
+  },
+  {
+   "frame": 61,
+   "tempo_s": 2.5,
+   "arquivo": "frames/frame_0061.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.13944,
+   "audio_pico": 0.88773,
+   "movimento_mae_vs_anterior": 25.653,
+   "cor_media_rgb": [
+    95.8,
+    94.1,
+    92.6
+   ]
+  },
+  {
+   "frame": 62,
+   "tempo_s": 2.5417,
+   "arquivo": "frames/frame_0062.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.25032,
+   "audio_pico": 0.94241,
+   "movimento_mae_vs_anterior": 3.987,
+   "cor_media_rgb": [
+    96.2,
+    94.3,
+    93.0
+   ]
+  },
+  {
+   "frame": 63,
+   "tempo_s": 2.5833,
+   "arquivo": "frames/frame_0063.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.09571,
+   "audio_pico": 0.47424,
+   "movimento_mae_vs_anterior": 3.003,
+   "cor_media_rgb": [
+    95.9,
+    94.3,
+    92.8
+   ]
+  },
+  {
+   "frame": 64,
+   "tempo_s": 2.625,
+   "arquivo": "frames/frame_0064.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.06256,
+   "audio_pico": 0.17145,
+   "movimento_mae_vs_anterior": 24.902,
+   "cor_media_rgb": [
+    95.2,
+    92.3,
+    90.7
+   ]
+  },
+  {
+   "frame": 65,
+   "tempo_s": 2.6667,
+   "arquivo": "frames/frame_0065.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.26358,
+   "audio_pico": 0.77155,
+   "movimento_mae_vs_anterior": 5.72,
+   "cor_media_rgb": [
+    95.7,
+    92.6,
+    90.8
+   ]
+  },
+  {
+   "frame": 66,
+   "tempo_s": 2.7083,
+   "arquivo": "frames/frame_0066.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.20371,
+   "audio_pico": 0.78632,
+   "movimento_mae_vs_anterior": 3.576,
+   "cor_media_rgb": [
+    96.0,
+    92.9,
+    91.1
+   ]
+  },
+  {
+   "frame": 67,
+   "tempo_s": 2.75,
+   "arquivo": "frames/frame_0067.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.21986,
+   "audio_pico": 0.815,
+   "movimento_mae_vs_anterior": 20.266,
+   "cor_media_rgb": [
+    99.1,
+    96.2,
+    94.6
+   ]
+  },
+  {
+   "frame": 68,
+   "tempo_s": 2.7917,
+   "arquivo": "frames/frame_0068.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.1984,
+   "audio_pico": 0.82956,
+   "movimento_mae_vs_anterior": 3.661,
+   "cor_media_rgb": [
+    99.6,
+    96.7,
+    95.3
+   ]
+  },
+  {
+   "frame": 69,
+   "tempo_s": 2.8333,
+   "arquivo": "frames/frame_0069.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.16441,
+   "audio_pico": 0.65146,
+   "movimento_mae_vs_anterior": 4.277,
+   "cor_media_rgb": [
+    100.0,
+    97.3,
+    95.8
+   ]
+  },
+  {
+   "frame": 70,
+   "tempo_s": 2.875,
+   "arquivo": "frames/frame_0070.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.11283,
+   "audio_pico": 0.39758,
+   "movimento_mae_vs_anterior": 17.316,
+   "cor_media_rgb": [
+    101.2,
+    99.1,
+    98.0
+   ]
+  },
+  {
+   "frame": 71,
+   "tempo_s": 2.9167,
+   "arquivo": "frames/frame_0071.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04785,
+   "audio_pico": 0.12869,
+   "movimento_mae_vs_anterior": 4.295,
+   "cor_media_rgb": [
+    101.1,
+    99.2,
+    98.2
+   ]
+  },
+  {
+   "frame": 72,
+   "tempo_s": 2.9583,
+   "arquivo": "frames/frame_0072.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01304,
+   "audio_pico": 0.04099,
+   "movimento_mae_vs_anterior": 3.7,
+   "cor_media_rgb": [
+    101.0,
+    99.3,
+    98.4
+   ]
+  },
+  {
+   "frame": 73,
+   "tempo_s": 3.0,
+   "arquivo": "frames/frame_0073.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01048,
+   "audio_pico": 0.03339,
+   "movimento_mae_vs_anterior": 20.865,
+   "cor_media_rgb": [
+    99.2,
+    97.4,
+    96.9
+   ]
+  },
+  {
+   "frame": 74,
+   "tempo_s": 3.0417,
+   "arquivo": "frames/frame_0074.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02999,
+   "audio_pico": 0.14355,
+   "movimento_mae_vs_anterior": 2.907,
+   "cor_media_rgb": [
+    99.5,
+    97.6,
+    97.4
+   ]
+  },
+  {
+   "frame": 75,
+   "tempo_s": 3.0833,
+   "arquivo": "frames/frame_0075.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.13999,
+   "audio_pico": 0.47006,
+   "movimento_mae_vs_anterior": 4.573,
+   "cor_media_rgb": [
+    99.4,
+    97.8,
+    97.5
+   ]
+  },
+  {
+   "frame": 76,
+   "tempo_s": 3.125,
+   "arquivo": "frames/frame_0076.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.24688,
+   "audio_pico": 0.63361,
+   "movimento_mae_vs_anterior": 23.105,
+   "cor_media_rgb": [
+    99.8,
+    100.1,
+    100.5
+   ]
+  },
+  {
+   "frame": 77,
+   "tempo_s": 3.1667,
+   "arquivo": "frames/frame_0077.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.18486,
+   "audio_pico": 0.53555,
+   "movimento_mae_vs_anterior": 4.452,
+   "cor_media_rgb": [
+    100.1,
+    100.5,
+    100.9
+   ]
+  },
+  {
+   "frame": 78,
+   "tempo_s": 3.2083,
+   "arquivo": "frames/frame_0078.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.17167,
+   "audio_pico": 0.47031,
+   "movimento_mae_vs_anterior": 3.649,
+   "cor_media_rgb": [
+    100.2,
+    100.8,
+    101.3
+   ]
+  },
+  {
+   "frame": 79,
+   "tempo_s": 3.25,
+   "arquivo": "frames/frame_0079.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.11953,
+   "audio_pico": 0.43091,
+   "movimento_mae_vs_anterior": 22.747,
+   "cor_media_rgb": [
+    100.7,
+    101.3,
+    101.8
+   ]
+  },
+  {
+   "frame": 80,
+   "tempo_s": 3.2917,
+   "arquivo": "frames/frame_0080.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01232,
+   "audio_pico": 0.05426,
+   "movimento_mae_vs_anterior": 5.45,
+   "cor_media_rgb": [
+    100.7,
+    101.1,
+    101.9
+   ]
+  },
+  {
+   "frame": 81,
+   "tempo_s": 3.3333,
+   "arquivo": "frames/frame_0081.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.118,
+   "audio_pico": 0.62958,
+   "movimento_mae_vs_anterior": 6.283,
+   "cor_media_rgb": [
+    100.4,
+    100.7,
+    101.6
+   ]
+  },
+  {
+   "frame": 82,
+   "tempo_s": 3.375,
+   "arquivo": "frames/frame_0082.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.23627,
+   "audio_pico": 0.8783,
+   "movimento_mae_vs_anterior": 20.898,
+   "cor_media_rgb": [
+    101.7,
+    101.3,
+    101.9
+   ]
+  },
+  {
+   "frame": 83,
+   "tempo_s": 3.4167,
+   "arquivo": "frames/frame_0083.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.17626,
+   "audio_pico": 0.68768,
+   "movimento_mae_vs_anterior": 4.471,
+   "cor_media_rgb": [
+    101.7,
+    101.4,
+    101.8
+   ]
+  },
+  {
+   "frame": 84,
+   "tempo_s": 3.4583,
+   "arquivo": "frames/frame_0084.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.13678,
+   "audio_pico": 0.48312,
+   "movimento_mae_vs_anterior": 3.497,
+   "cor_media_rgb": [
+    101.7,
+    101.3,
+    101.9
+   ]
+  },
+  {
+   "frame": 85,
+   "tempo_s": 3.5,
+   "arquivo": "frames/frame_0085.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.14335,
+   "audio_pico": 0.46219,
+   "movimento_mae_vs_anterior": 27.274,
+   "cor_media_rgb": [
+    101.9,
+    100.6,
+    101.1
+   ]
+  },
+  {
+   "frame": 86,
+   "tempo_s": 3.5417,
+   "arquivo": "frames/frame_0086.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.16865,
+   "audio_pico": 0.87933,
+   "movimento_mae_vs_anterior": 4.611,
+   "cor_media_rgb": [
+    101.8,
+    100.5,
+    101.2
+   ]
+  },
+  {
+   "frame": 87,
+   "tempo_s": 3.5833,
+   "arquivo": "frames/frame_0087.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.14263,
+   "audio_pico": 0.79959,
+   "movimento_mae_vs_anterior": 3.62,
+   "cor_media_rgb": [
+    101.3,
+    100.3,
+    100.9
+   ]
+  },
+  {
+   "frame": 88,
+   "tempo_s": 3.625,
+   "arquivo": "frames/frame_0088.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.13223,
+   "audio_pico": 0.80148,
+   "movimento_mae_vs_anterior": 27.784,
+   "cor_media_rgb": [
+    97.0,
+    94.9,
+    95.7
+   ]
+  },
+  {
+   "frame": 89,
+   "tempo_s": 3.6667,
+   "arquivo": "frames/frame_0089.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.06543,
+   "audio_pico": 0.63107,
+   "movimento_mae_vs_anterior": 8.617,
+   "cor_media_rgb": [
+    96.6,
+    94.4,
+    95.3
+   ]
+  },
+  {
+   "frame": 90,
+   "tempo_s": 3.7083,
+   "arquivo": "frames/frame_0090.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01745,
+   "audio_pico": 0.05832,
+   "movimento_mae_vs_anterior": 10.024,
+   "cor_media_rgb": [
+    96.0,
+    93.9,
+    95.1
+   ]
+  },
+  {
+   "frame": 91,
+   "tempo_s": 3.75,
+   "arquivo": "frames/frame_0091.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.00864,
+   "audio_pico": 0.02496,
+   "movimento_mae_vs_anterior": 23.713,
+   "cor_media_rgb": [
+    93.1,
+    92.9,
+    94.8
+   ]
+  },
+  {
+   "frame": 92,
+   "tempo_s": 3.7917,
+   "arquivo": "frames/frame_0092.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01171,
+   "audio_pico": 0.05133,
+   "movimento_mae_vs_anterior": 9.25,
+   "cor_media_rgb": [
+    93.7,
+    93.6,
+    95.7
+   ]
+  },
+  {
+   "frame": 93,
+   "tempo_s": 3.8333,
+   "arquivo": "frames/frame_0093.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01357,
+   "audio_pico": 0.03809,
+   "movimento_mae_vs_anterior": 16.17,
+   "cor_media_rgb": [
+    95.0,
+    95.3,
+    97.5
+   ]
+  },
+  {
+   "frame": 94,
+   "tempo_s": 3.875,
+   "arquivo": "frames/frame_0094.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01556,
+   "audio_pico": 0.04681,
+   "movimento_mae_vs_anterior": 16.036,
+   "cor_media_rgb": [
+    95.0,
+    96.2,
+    99.0
+   ]
+  },
+  {
+   "frame": 95,
+   "tempo_s": 3.9167,
+   "arquivo": "frames/frame_0095.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01476,
+   "audio_pico": 0.04248,
+   "movimento_mae_vs_anterior": 13.528,
+   "cor_media_rgb": [
+    95.1,
+    96.9,
+    99.8
+   ]
+  },
+  {
+   "frame": 96,
+   "tempo_s": 3.9583,
+   "arquivo": "frames/frame_0096.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01556,
+   "audio_pico": 0.0412,
+   "movimento_mae_vs_anterior": 11.51,
+   "cor_media_rgb": [
+    95.3,
+    97.3,
+    100.3
+   ]
+  },
+  {
+   "frame": 97,
+   "tempo_s": 4.0,
+   "arquivo": "frames/frame_0097.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01448,
+   "audio_pico": 0.04346,
+   "movimento_mae_vs_anterior": 12.04,
+   "cor_media_rgb": [
+    94.9,
+    96.7,
+    99.8
+   ]
+  },
+  {
+   "frame": 98,
+   "tempo_s": 4.0417,
+   "arquivo": "frames/frame_0098.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01684,
+   "audio_pico": 0.05487,
+   "movimento_mae_vs_anterior": 12.948,
+   "cor_media_rgb": [
+    94.6,
+    96.2,
+    99.0
+   ]
+  },
+  {
+   "frame": 99,
+   "tempo_s": 4.0833,
+   "arquivo": "frames/frame_0099.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01488,
+   "audio_pico": 0.04379,
+   "movimento_mae_vs_anterior": 13.099,
+   "cor_media_rgb": [
+    94.4,
+    96.0,
+    98.6
+   ]
+  },
+  {
+   "frame": 100,
+   "tempo_s": 4.125,
+   "arquivo": "frames/frame_0100.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01667,
+   "audio_pico": 0.04623,
+   "movimento_mae_vs_anterior": 13.229,
+   "cor_media_rgb": [
+    94.4,
+    96.1,
+    98.8
+   ]
+  },
+  {
+   "frame": 101,
+   "tempo_s": 4.1667,
+   "arquivo": "frames/frame_0101.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01744,
+   "audio_pico": 0.05191,
+   "movimento_mae_vs_anterior": 13.983,
+   "cor_media_rgb": [
+    94.6,
+    96.7,
+    99.6
+   ]
+  },
+  {
+   "frame": 102,
+   "tempo_s": 4.2083,
+   "arquivo": "frames/frame_0102.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02122,
+   "audio_pico": 0.06433,
+   "movimento_mae_vs_anterior": 14.251,
+   "cor_media_rgb": [
+    95.1,
+    97.5,
+    100.5
+   ]
+  },
+  {
+   "frame": 103,
+   "tempo_s": 4.25,
+   "arquivo": "frames/frame_0103.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01993,
+   "audio_pico": 0.06885,
+   "movimento_mae_vs_anterior": 13.643,
+   "cor_media_rgb": [
+    95.7,
+    98.4,
+    101.6
+   ]
+  },
+  {
+   "frame": 104,
+   "tempo_s": 4.2917,
+   "arquivo": "frames/frame_0104.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02257,
+   "audio_pico": 0.08636,
+   "movimento_mae_vs_anterior": 12.144,
+   "cor_media_rgb": [
+    96.8,
+    99.3,
+    102.2
+   ]
+  },
+  {
+   "frame": 105,
+   "tempo_s": 4.3333,
+   "arquivo": "frames/frame_0105.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02204,
+   "audio_pico": 0.06363,
+   "movimento_mae_vs_anterior": 12.049,
+   "cor_media_rgb": [
+    97.6,
+    99.9,
+    102.9
+   ]
+  },
+  {
+   "frame": 106,
+   "tempo_s": 4.375,
+   "arquivo": "frames/frame_0106.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02224,
+   "audio_pico": 0.06769,
+   "movimento_mae_vs_anterior": 12.409,
+   "cor_media_rgb": [
+    98.0,
+    100.6,
+    103.5
+   ]
+  },
+  {
+   "frame": 107,
+   "tempo_s": 4.4167,
+   "arquivo": "frames/frame_0107.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.0189,
+   "audio_pico": 0.06052,
+   "movimento_mae_vs_anterior": 12.295,
+   "cor_media_rgb": [
+    98.8,
+    101.6,
+    104.6
+   ]
+  },
+  {
+   "frame": 108,
+   "tempo_s": 4.4583,
+   "arquivo": "frames/frame_0108.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02278,
+   "audio_pico": 0.065,
+   "movimento_mae_vs_anterior": 11.221,
+   "cor_media_rgb": [
+    99.6,
+    102.9,
+    105.6
+   ]
+  },
+  {
+   "frame": 109,
+   "tempo_s": 4.5,
+   "arquivo": "frames/frame_0109.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02329,
+   "audio_pico": 0.08826,
+   "movimento_mae_vs_anterior": 10.463,
+   "cor_media_rgb": [
+    100.6,
+    104.0,
+    106.8
+   ]
+  },
+  {
+   "frame": 110,
+   "tempo_s": 4.5417,
+   "arquivo": "frames/frame_0110.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02293,
+   "audio_pico": 0.08038,
+   "movimento_mae_vs_anterior": 11.867,
+   "cor_media_rgb": [
+    99.7,
+    103.4,
+    106.0
+   ]
+  },
+  {
+   "frame": 111,
+   "tempo_s": 4.5833,
+   "arquivo": "frames/frame_0111.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02262,
+   "audio_pico": 0.07166,
+   "movimento_mae_vs_anterior": 14.283,
+   "cor_media_rgb": [
+    98.4,
+    101.8,
+    104.4
+   ]
+  },
+  {
+   "frame": 112,
+   "tempo_s": 4.625,
+   "arquivo": "frames/frame_0112.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02324,
+   "audio_pico": 0.07376,
+   "movimento_mae_vs_anterior": 15.444,
+   "cor_media_rgb": [
+    95.7,
+    98.8,
+    101.4
+   ]
+  },
+  {
+   "frame": 113,
+   "tempo_s": 4.6667,
+   "arquivo": "frames/frame_0113.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02364,
+   "audio_pico": 0.06891,
+   "movimento_mae_vs_anterior": 17.239,
+   "cor_media_rgb": [
+    93.6,
+    96.3,
+    99.0
+   ]
+  },
+  {
+   "frame": 114,
+   "tempo_s": 4.7083,
+   "arquivo": "frames/frame_0114.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01976,
+   "audio_pico": 0.05814,
+   "movimento_mae_vs_anterior": 17.667,
+   "cor_media_rgb": [
+    92.0,
+    94.1,
+    96.8
+   ]
+  },
+  {
+   "frame": 115,
+   "tempo_s": 4.75,
+   "arquivo": "frames/frame_0115.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02132,
+   "audio_pico": 0.06631,
+   "movimento_mae_vs_anterior": 18.738,
+   "cor_media_rgb": [
+    89.6,
+    91.3,
+    93.8
+   ]
+  },
+  {
+   "frame": 116,
+   "tempo_s": 4.7917,
+   "arquivo": "frames/frame_0116.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01883,
+   "audio_pico": 0.05881,
+   "movimento_mae_vs_anterior": 18.149,
+   "cor_media_rgb": [
+    88.1,
+    89.9,
+    92.6
+   ]
+  },
+  {
+   "frame": 117,
+   "tempo_s": 4.8333,
+   "arquivo": "frames/frame_0117.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.19567,
+   "audio_pico": 0.78589,
+   "movimento_mae_vs_anterior": 17.221,
+   "cor_media_rgb": [
+    87.8,
+    90.2,
+    92.9
+   ]
+  },
+  {
+   "frame": 118,
+   "tempo_s": 4.875,
+   "arquivo": "frames/frame_0118.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.35617,
+   "audio_pico": 0.90082,
+   "movimento_mae_vs_anterior": 16.597,
+   "cor_media_rgb": [
+    88.4,
+    91.6,
+    94.6
+   ]
+  },
+  {
+   "frame": 119,
+   "tempo_s": 4.9167,
+   "arquivo": "frames/frame_0119.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.36969,
+   "audio_pico": 0.88565,
+   "movimento_mae_vs_anterior": 16.258,
+   "cor_media_rgb": [
+    89.6,
+    93.1,
+    95.9
+   ]
+  },
+  {
+   "frame": 120,
+   "tempo_s": 4.9583,
+   "arquivo": "frames/frame_0120.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.19844,
+   "audio_pico": 0.69034,
+   "movimento_mae_vs_anterior": 15.312,
+   "cor_media_rgb": [
+    90.8,
+    93.9,
+    96.8
+   ]
+  },
+  {
+   "frame": 121,
+   "tempo_s": 5.0,
+   "arquivo": "frames/frame_0121.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.13099,
+   "audio_pico": 0.39694,
+   "movimento_mae_vs_anterior": 14.195,
+   "cor_media_rgb": [
+    91.7,
+    94.6,
+    97.4
+   ]
+  },
+  {
+   "frame": 122,
+   "tempo_s": 5.0417,
+   "arquivo": "frames/frame_0122.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.35711,
+   "audio_pico": 0.92838,
+   "movimento_mae_vs_anterior": 11.829,
+   "cor_media_rgb": [
+    92.0,
+    94.6,
+    97.3
+   ]
+  },
+  {
+   "frame": 123,
+   "tempo_s": 5.0833,
+   "arquivo": "frames/frame_0123.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.23756,
+   "audio_pico": 0.6879,
+   "movimento_mae_vs_anterior": 13.652,
+   "cor_media_rgb": [
+    92.5,
+    94.5,
+    97.2
+   ]
+  },
+  {
+   "frame": 124,
+   "tempo_s": 5.125,
+   "arquivo": "frames/frame_0124.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.06348,
+   "audio_pico": 0.20093,
+   "movimento_mae_vs_anterior": 13.891,
+   "cor_media_rgb": [
+    92.5,
+    94.4,
+    96.8
+   ]
+  },
+  {
+   "frame": 125,
+   "tempo_s": 5.1667,
+   "arquivo": "frames/frame_0125.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.06024,
+   "audio_pico": 0.1272,
+   "movimento_mae_vs_anterior": 13.121,
+   "cor_media_rgb": [
+    93.5,
+    95.2,
+    97.5
+   ]
+  },
+  {
+   "frame": 126,
+   "tempo_s": 5.2083,
+   "arquivo": "frames/frame_0126.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.13616,
+   "audio_pico": 0.58682,
+   "movimento_mae_vs_anterior": 13.063,
+   "cor_media_rgb": [
+    93.3,
+    94.8,
+    96.8
+   ]
+  },
+  {
+   "frame": 127,
+   "tempo_s": 5.25,
+   "arquivo": "frames/frame_0127.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.24958,
+   "audio_pico": 0.69531,
+   "movimento_mae_vs_anterior": 14.533,
+   "cor_media_rgb": [
+    93.7,
+    94.8,
+    96.5
+   ]
+  },
+  {
+   "frame": 128,
+   "tempo_s": 5.2917,
+   "arquivo": "frames/frame_0128.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.22768,
+   "audio_pico": 0.673,
+   "movimento_mae_vs_anterior": 15.567,
+   "cor_media_rgb": [
+    94.3,
+    94.6,
+    95.8
+   ]
+  },
+  {
+   "frame": 129,
+   "tempo_s": 5.3333,
+   "arquivo": "frames/frame_0129.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.21818,
+   "audio_pico": 0.60999,
+   "movimento_mae_vs_anterior": 15.626,
+   "cor_media_rgb": [
+    94.5,
+    94.0,
+    94.9
+   ]
+  },
+  {
+   "frame": 130,
+   "tempo_s": 5.375,
+   "arquivo": "frames/frame_0130.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.07754,
+   "audio_pico": 0.33173,
+   "movimento_mae_vs_anterior": 15.31,
+   "cor_media_rgb": [
+    94.4,
+    93.5,
+    94.4
+   ]
+  },
+  {
+   "frame": 131,
+   "tempo_s": 5.4167,
+   "arquivo": "frames/frame_0131.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.06308,
+   "audio_pico": 0.22183,
+   "movimento_mae_vs_anterior": 17.762,
+   "cor_media_rgb": [
+    93.7,
+    92.6,
+    93.5
+   ]
+  },
+  {
+   "frame": 132,
+   "tempo_s": 5.4583,
+   "arquivo": "frames/frame_0132.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.2385,
+   "audio_pico": 0.79715,
+   "movimento_mae_vs_anterior": 18.366,
+   "cor_media_rgb": [
+    93.4,
+    92.2,
+    93.5
+   ]
+  },
+  {
+   "frame": 133,
+   "tempo_s": 5.5,
+   "arquivo": "frames/frame_0133.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.25154,
+   "audio_pico": 0.72861,
+   "movimento_mae_vs_anterior": 18.377,
+   "cor_media_rgb": [
+    93.4,
+    92.5,
+    94.2
+   ]
+  },
+  {
+   "frame": 134,
+   "tempo_s": 5.5417,
+   "arquivo": "frames/frame_0134.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02232,
+   "audio_pico": 0.08841,
+   "movimento_mae_vs_anterior": 17.39,
+   "cor_media_rgb": [
+    92.8,
+    92.2,
+    94.4
+   ]
+  },
+  {
+   "frame": 135,
+   "tempo_s": 5.5833,
+   "arquivo": "frames/frame_0135.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01537,
+   "audio_pico": 0.05215,
+   "movimento_mae_vs_anterior": 17.763,
+   "cor_media_rgb": [
+    91.9,
+    91.8,
+    94.1
+   ]
+  },
+  {
+   "frame": 136,
+   "tempo_s": 5.625,
+   "arquivo": "frames/frame_0136.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04438,
+   "audio_pico": 0.15781,
+   "movimento_mae_vs_anterior": 18.178,
+   "cor_media_rgb": [
+    91.8,
+    91.3,
+    93.8
+   ]
+  },
+  {
+   "frame": 137,
+   "tempo_s": 5.6667,
+   "arquivo": "frames/frame_0137.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.06114,
+   "audio_pico": 0.21869,
+   "movimento_mae_vs_anterior": 17.143,
+   "cor_media_rgb": [
+    92.0,
+    91.3,
+    93.7
+   ]
+  },
+  {
+   "frame": 138,
+   "tempo_s": 5.7083,
+   "arquivo": "frames/frame_0138.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04726,
+   "audio_pico": 0.17508,
+   "movimento_mae_vs_anterior": 16.505,
+   "cor_media_rgb": [
+    92.3,
+    91.7,
+    93.9
+   ]
+  },
+  {
+   "frame": 139,
+   "tempo_s": 5.75,
+   "arquivo": "frames/frame_0139.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03316,
+   "audio_pico": 0.14673,
+   "movimento_mae_vs_anterior": 17.052,
+   "cor_media_rgb": [
+    92.5,
+    92.3,
+    94.6
+   ]
+  },
+  {
+   "frame": 140,
+   "tempo_s": 5.7917,
+   "arquivo": "frames/frame_0140.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01883,
+   "audio_pico": 0.06241,
+   "movimento_mae_vs_anterior": 16.614,
+   "cor_media_rgb": [
+    93.1,
+    92.8,
+    95.0
+   ]
+  },
+  {
+   "frame": 141,
+   "tempo_s": 5.8333,
+   "arquivo": "frames/frame_0141.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01927,
+   "audio_pico": 0.05054,
+   "movimento_mae_vs_anterior": 16.034,
+   "cor_media_rgb": [
+    94.0,
+    93.4,
+    95.5
+   ]
+  },
+  {
+   "frame": 142,
+   "tempo_s": 5.875,
+   "arquivo": "frames/frame_0142.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01853,
+   "audio_pico": 0.06662,
+   "movimento_mae_vs_anterior": 15.506,
+   "cor_media_rgb": [
+    94.5,
+    93.5,
+    95.5
+   ]
+  },
+  {
+   "frame": 143,
+   "tempo_s": 5.9167,
+   "arquivo": "frames/frame_0143.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01986,
+   "audio_pico": 0.05795,
+   "movimento_mae_vs_anterior": 14.686,
+   "cor_media_rgb": [
+    95.4,
+    94.0,
+    95.9
+   ]
+  },
+  {
+   "frame": 144,
+   "tempo_s": 5.9583,
+   "arquivo": "frames/frame_0144.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02152,
+   "audio_pico": 0.0654,
+   "movimento_mae_vs_anterior": 14.615,
+   "cor_media_rgb": [
+    95.6,
+    93.6,
+    95.7
+   ]
+  },
+  {
+   "frame": 145,
+   "tempo_s": 6.0,
+   "arquivo": "frames/frame_0145.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03469,
+   "audio_pico": 0.1806,
+   "movimento_mae_vs_anterior": 14.208,
+   "cor_media_rgb": [
+    95.8,
+    93.6,
+    95.7
+   ]
+  },
+  {
+   "frame": 146,
+   "tempo_s": 6.0417,
+   "arquivo": "frames/frame_0146.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.29143,
+   "audio_pico": 0.86786,
+   "movimento_mae_vs_anterior": 13.501,
+   "cor_media_rgb": [
+    96.1,
+    93.7,
+    95.7
+   ]
+  },
+  {
+   "frame": 147,
+   "tempo_s": 6.0833,
+   "arquivo": "frames/frame_0147.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.24228,
+   "audio_pico": 0.7431,
+   "movimento_mae_vs_anterior": 12.991,
+   "cor_media_rgb": [
+    97.0,
+    94.2,
+    96.0
+   ]
+  },
+  {
+   "frame": 148,
+   "tempo_s": 6.125,
+   "arquivo": "frames/frame_0148.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.23607,
+   "audio_pico": 0.64536,
+   "movimento_mae_vs_anterior": 12.609,
+   "cor_media_rgb": [
+    96.5,
+    94.0,
+    95.5
+   ]
+  },
+  {
+   "frame": 149,
+   "tempo_s": 6.1667,
+   "arquivo": "frames/frame_0149.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.21647,
+   "audio_pico": 0.552,
+   "movimento_mae_vs_anterior": 13.86,
+   "cor_media_rgb": [
+    96.0,
+    93.8,
+    95.3
+   ]
+  },
+  {
+   "frame": 150,
+   "tempo_s": 6.2083,
+   "arquivo": "frames/frame_0150.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.08886,
+   "audio_pico": 0.28723,
+   "movimento_mae_vs_anterior": 14.574,
+   "cor_media_rgb": [
+    94.7,
+    92.8,
+    93.9
+   ]
+  },
+  {
+   "frame": 151,
+   "tempo_s": 6.25,
+   "arquivo": "frames/frame_0151.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04491,
+   "audio_pico": 0.13678,
+   "movimento_mae_vs_anterior": 15.299,
+   "cor_media_rgb": [
+    93.8,
+    91.7,
+    92.2
+   ]
+  },
+  {
+   "frame": 152,
+   "tempo_s": 6.2917,
+   "arquivo": "frames/frame_0152.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.05827,
+   "audio_pico": 0.19821,
+   "movimento_mae_vs_anterior": 15.543,
+   "cor_media_rgb": [
+    93.9,
+    90.9,
+    90.8
+   ]
+  },
+  {
+   "frame": 153,
+   "tempo_s": 6.3333,
+   "arquivo": "frames/frame_0153.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.28517,
+   "audio_pico": 0.71616,
+   "movimento_mae_vs_anterior": 15.685,
+   "cor_media_rgb": [
+    94.4,
+    90.4,
+    89.6
+   ]
+  },
+  {
+   "frame": 154,
+   "tempo_s": 6.375,
+   "arquivo": "frames/frame_0154.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.13361,
+   "audio_pico": 0.55951,
+   "movimento_mae_vs_anterior": 14.97,
+   "cor_media_rgb": [
+    94.8,
+    90.4,
+    89.1
+   ]
+  },
+  {
+   "frame": 155,
+   "tempo_s": 6.4167,
+   "arquivo": "frames/frame_0155.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01739,
+   "audio_pico": 0.05777,
+   "movimento_mae_vs_anterior": 14.349,
+   "cor_media_rgb": [
+    95.4,
+    90.9,
+    88.9
+   ]
+  },
+  {
+   "frame": 156,
+   "tempo_s": 6.4583,
+   "arquivo": "frames/frame_0156.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03113,
+   "audio_pico": 0.12445,
+   "movimento_mae_vs_anterior": 15.107,
+   "cor_media_rgb": [
+    96.0,
+    91.4,
+    88.9
+   ]
+  },
+  {
+   "frame": 157,
+   "tempo_s": 6.5,
+   "arquivo": "frames/frame_0157.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.05063,
+   "audio_pico": 0.1705,
+   "movimento_mae_vs_anterior": 16.189,
+   "cor_media_rgb": [
+    97.0,
+    92.4,
+    89.6
+   ]
+  },
+  {
+   "frame": 158,
+   "tempo_s": 6.5417,
+   "arquivo": "frames/frame_0158.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04699,
+   "audio_pico": 0.14264,
+   "movimento_mae_vs_anterior": 15.68,
+   "cor_media_rgb": [
+    96.6,
+    92.4,
+    89.2
+   ]
+  },
+  {
+   "frame": 159,
+   "tempo_s": 6.5833,
+   "arquivo": "frames/frame_0159.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.05369,
+   "audio_pico": 0.17435,
+   "movimento_mae_vs_anterior": 15.122,
+   "cor_media_rgb": [
+    96.0,
+    92.0,
+    88.7
+   ]
+  },
+  {
+   "frame": 160,
+   "tempo_s": 6.625,
+   "arquivo": "frames/frame_0160.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.1557,
+   "audio_pico": 0.44775,
+   "movimento_mae_vs_anterior": 15.467,
+   "cor_media_rgb": [
+    95.1,
+    91.0,
+    87.5
+   ]
+  },
+  {
+   "frame": 161,
+   "tempo_s": 6.6667,
+   "arquivo": "frames/frame_0161.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04422,
+   "audio_pico": 0.14456,
+   "movimento_mae_vs_anterior": 16.203,
+   "cor_media_rgb": [
+    94.2,
+    90.1,
+    86.5
+   ]
+  },
+  {
+   "frame": 162,
+   "tempo_s": 6.7083,
+   "arquivo": "frames/frame_0162.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01797,
+   "audio_pico": 0.06033,
+   "movimento_mae_vs_anterior": 16.112,
+   "cor_media_rgb": [
+    93.2,
+    89.1,
+    85.6
+   ]
+  },
+  {
+   "frame": 163,
+   "tempo_s": 6.75,
+   "arquivo": "frames/frame_0163.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.08888,
+   "audio_pico": 0.72424,
+   "movimento_mae_vs_anterior": 16.454,
+   "cor_media_rgb": [
+    91.8,
+    87.9,
+    84.2
+   ]
+  },
+  {
+   "frame": 164,
+   "tempo_s": 6.7917,
+   "arquivo": "frames/frame_0164.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.36126,
+   "audio_pico": 0.95374,
+   "movimento_mae_vs_anterior": 17.497,
+   "cor_media_rgb": [
+    90.9,
+    87.1,
+    83.3
+   ]
+  },
+  {
+   "frame": 165,
+   "tempo_s": 6.8333,
+   "arquivo": "frames/frame_0165.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.31183,
+   "audio_pico": 0.81189,
+   "movimento_mae_vs_anterior": 19.262,
+   "cor_media_rgb": [
+    90.0,
+    86.6,
+    82.6
+   ]
+  },
+  {
+   "frame": 166,
+   "tempo_s": 6.875,
+   "arquivo": "frames/frame_0166.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.20812,
+   "audio_pico": 0.57837,
+   "movimento_mae_vs_anterior": 20.045,
+   "cor_media_rgb": [
+    88.8,
+    85.7,
+    81.9
+   ]
+  },
+  {
+   "frame": 167,
+   "tempo_s": 6.9167,
+   "arquivo": "frames/frame_0167.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.15311,
+   "audio_pico": 0.41861,
+   "movimento_mae_vs_anterior": 19.425,
+   "cor_media_rgb": [
+    87.0,
+    84.0,
+    80.5
+   ]
+  },
+  {
+   "frame": 168,
+   "tempo_s": 6.9583,
+   "arquivo": "frames/frame_0168.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01815,
+   "audio_pico": 0.05887,
+   "movimento_mae_vs_anterior": 18.962,
+   "cor_media_rgb": [
+    86.2,
+    83.2,
+    79.6
+   ]
+  },
+  {
+   "frame": 169,
+   "tempo_s": 7.0,
+   "arquivo": "frames/frame_0169.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01795,
+   "audio_pico": 0.06448,
+   "movimento_mae_vs_anterior": 20.097,
+   "cor_media_rgb": [
+    88.6,
+    84.3,
+    80.1
+   ]
+  },
+  {
+   "frame": 170,
+   "tempo_s": 7.0417,
+   "arquivo": "frames/frame_0170.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04935,
+   "audio_pico": 0.19785,
+   "movimento_mae_vs_anterior": 20.302,
+   "cor_media_rgb": [
+    87.5,
+    83.5,
+    79.6
+   ]
+  },
+  {
+   "frame": 171,
+   "tempo_s": 7.0833,
+   "arquivo": "frames/frame_0171.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04227,
+   "audio_pico": 0.159,
+   "movimento_mae_vs_anterior": 19.882,
+   "cor_media_rgb": [
+    86.6,
+    83.1,
+    79.6
+   ]
+  },
+  {
+   "frame": 172,
+   "tempo_s": 7.125,
+   "arquivo": "frames/frame_0172.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02747,
+   "audio_pico": 0.07697,
+   "movimento_mae_vs_anterior": 18.004,
+   "cor_media_rgb": [
+    87.4,
+    83.4,
+    80.1
+   ]
+  },
+  {
+   "frame": 173,
+   "tempo_s": 7.1667,
+   "arquivo": "frames/frame_0173.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02116,
+   "audio_pico": 0.1019,
+   "movimento_mae_vs_anterior": 17.588,
+   "cor_media_rgb": [
+    86.7,
+    82.9,
+    79.3
+   ]
+  },
+  {
+   "frame": 174,
+   "tempo_s": 7.2083,
+   "arquivo": "frames/frame_0174.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.0207,
+   "audio_pico": 0.07129,
+   "movimento_mae_vs_anterior": 19.361,
+   "cor_media_rgb": [
+    85.4,
+    82.2,
+    78.3
+   ]
+  },
+  {
+   "frame": 175,
+   "tempo_s": 7.25,
+   "arquivo": "frames/frame_0175.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.0218,
+   "audio_pico": 0.06839,
+   "movimento_mae_vs_anterior": 19.62,
+   "cor_media_rgb": [
+    85.2,
+    81.8,
+    77.1
+   ]
+  },
+  {
+   "frame": 176,
+   "tempo_s": 7.2917,
+   "arquivo": "frames/frame_0176.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02027,
+   "audio_pico": 0.0647,
+   "movimento_mae_vs_anterior": 18.825,
+   "cor_media_rgb": [
+    85.8,
+    81.2,
+    75.8
+   ]
+  },
+  {
+   "frame": 177,
+   "tempo_s": 7.3333,
+   "arquivo": "frames/frame_0177.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02465,
+   "audio_pico": 0.077,
+   "movimento_mae_vs_anterior": 19.054,
+   "cor_media_rgb": [
+    87.3,
+    81.1,
+    75.2
+   ]
+  },
+  {
+   "frame": 178,
+   "tempo_s": 7.375,
+   "arquivo": "frames/frame_0178.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02449,
+   "audio_pico": 0.08743,
+   "movimento_mae_vs_anterior": 19.686,
+   "cor_media_rgb": [
+    87.2,
+    80.4,
+    74.2
+   ]
+  },
+  {
+   "frame": 179,
+   "tempo_s": 7.4167,
+   "arquivo": "frames/frame_0179.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.0209,
+   "audio_pico": 0.0816,
+   "movimento_mae_vs_anterior": 19.726,
+   "cor_media_rgb": [
+    87.8,
+    80.8,
+    74.5
+   ]
+  },
+  {
+   "frame": 180,
+   "tempo_s": 7.4583,
+   "arquivo": "frames/frame_0180.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01967,
+   "audio_pico": 0.06622,
+   "movimento_mae_vs_anterior": 19.902,
+   "cor_media_rgb": [
+    88.4,
+    81.5,
+    75.3
+   ]
+  },
+  {
+   "frame": 181,
+   "tempo_s": 7.5,
+   "arquivo": "frames/frame_0181.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.09941,
+   "audio_pico": 0.2565,
+   "movimento_mae_vs_anterior": 20.891,
+   "cor_media_rgb": [
+    89.0,
+    82.1,
+    76.0
+   ]
+  },
+  {
+   "frame": 182,
+   "tempo_s": 7.5417,
+   "arquivo": "frames/frame_0182.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.26505,
+   "audio_pico": 0.9079,
+   "movimento_mae_vs_anterior": 21.299,
+   "cor_media_rgb": [
+    87.7,
+    81.2,
+    75.3
+   ]
+  },
+  {
+   "frame": 183,
+   "tempo_s": 7.5833,
+   "arquivo": "frames/frame_0183.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.28876,
+   "audio_pico": 0.88989,
+   "movimento_mae_vs_anterior": 20.383,
+   "cor_media_rgb": [
+    86.3,
+    79.8,
+    74.5
+   ]
+  },
+  {
+   "frame": 184,
+   "tempo_s": 7.625,
+   "arquivo": "frames/frame_0184.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.19731,
+   "audio_pico": 0.76953,
+   "movimento_mae_vs_anterior": 18.786,
+   "cor_media_rgb": [
+    85.0,
+    78.1,
+    72.8
+   ]
+  },
+  {
+   "frame": 185,
+   "tempo_s": 7.6667,
+   "arquivo": "frames/frame_0185.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.16884,
+   "audio_pico": 0.81561,
+   "movimento_mae_vs_anterior": 18.801,
+   "cor_media_rgb": [
+    84.8,
+    77.4,
+    72.6
+   ]
+  },
+  {
+   "frame": 186,
+   "tempo_s": 7.7083,
+   "arquivo": "frames/frame_0186.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01452,
+   "audio_pico": 0.05328,
+   "movimento_mae_vs_anterior": 20.228,
+   "cor_media_rgb": [
+    85.6,
+    77.1,
+    72.0
+   ]
+  },
+  {
+   "frame": 187,
+   "tempo_s": 7.75,
+   "arquivo": "frames/frame_0187.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.10227,
+   "audio_pico": 0.57797,
+   "movimento_mae_vs_anterior": 20.12,
+   "cor_media_rgb": [
+    87.6,
+    78.0,
+    72.5
+   ]
+  },
+  {
+   "frame": 188,
+   "tempo_s": 7.7917,
+   "arquivo": "frames/frame_0188.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.20554,
+   "audio_pico": 0.63895,
+   "movimento_mae_vs_anterior": 19.932,
+   "cor_media_rgb": [
+    89.8,
+    79.1,
+    73.0
+   ]
+  },
+  {
+   "frame": 189,
+   "tempo_s": 7.8333,
+   "arquivo": "frames/frame_0189.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.25634,
+   "audio_pico": 0.75262,
+   "movimento_mae_vs_anterior": 20.049,
+   "cor_media_rgb": [
+    91.0,
+    79.5,
+    73.3
+   ]
+  },
+  {
+   "frame": 190,
+   "tempo_s": 7.875,
+   "arquivo": "frames/frame_0190.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.2702,
+   "audio_pico": 0.68781,
+   "movimento_mae_vs_anterior": 20.233,
+   "cor_media_rgb": [
+    91.4,
+    79.4,
+    73.0
+   ]
+  },
+  {
+   "frame": 191,
+   "tempo_s": 7.9167,
+   "arquivo": "frames/frame_0191.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.27264,
+   "audio_pico": 0.7016,
+   "movimento_mae_vs_anterior": 19.944,
+   "cor_media_rgb": [
+    90.4,
+    78.3,
+    72.0
+   ]
+  },
+  {
+   "frame": 192,
+   "tempo_s": 7.9583,
+   "arquivo": "frames/frame_0192.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.14859,
+   "audio_pico": 0.47916,
+   "movimento_mae_vs_anterior": 19.052,
+   "cor_media_rgb": [
+    89.5,
+    77.1,
+    70.4
+   ]
+  },
+  {
+   "frame": 193,
+   "tempo_s": 8.0,
+   "arquivo": "frames/frame_0193.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.06952,
+   "audio_pico": 0.21094,
+   "movimento_mae_vs_anterior": 17.371,
+   "cor_media_rgb": [
+    88.6,
+    76.9,
+    70.7
+   ]
+  },
+  {
+   "frame": 194,
+   "tempo_s": 8.0417,
+   "arquivo": "frames/frame_0194.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.07146,
+   "audio_pico": 0.25034,
+   "movimento_mae_vs_anterior": 17.428,
+   "cor_media_rgb": [
+    88.9,
+    77.2,
+    70.8
+   ]
+  },
+  {
+   "frame": 195,
+   "tempo_s": 8.0833,
+   "arquivo": "frames/frame_0195.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03727,
+   "audio_pico": 0.11188,
+   "movimento_mae_vs_anterior": 18.92,
+   "cor_media_rgb": [
+    89.4,
+    77.4,
+    70.0
+   ]
+  },
+  {
+   "frame": 196,
+   "tempo_s": 8.125,
+   "arquivo": "frames/frame_0196.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01708,
+   "audio_pico": 0.05923,
+   "movimento_mae_vs_anterior": 18.449,
+   "cor_media_rgb": [
+    90.2,
+    77.3,
+    69.6
+   ]
+  },
+  {
+   "frame": 197,
+   "tempo_s": 8.1667,
+   "arquivo": "frames/frame_0197.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02046,
+   "audio_pico": 0.0527,
+   "movimento_mae_vs_anterior": 18.031,
+   "cor_media_rgb": [
+    89.7,
+    77.3,
+    69.7
+   ]
+  },
+  {
+   "frame": 198,
+   "tempo_s": 8.2083,
+   "arquivo": "frames/frame_0198.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.01754,
+   "audio_pico": 0.05139,
+   "movimento_mae_vs_anterior": 18.815,
+   "cor_media_rgb": [
+    89.2,
+    77.5,
+    70.4
+   ]
+  },
+  {
+   "frame": 199,
+   "tempo_s": 8.25,
+   "arquivo": "frames/frame_0199.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02206,
+   "audio_pico": 0.08252,
+   "movimento_mae_vs_anterior": 20.737,
+   "cor_media_rgb": [
+    88.0,
+    76.8,
+    69.7
+   ]
+  },
+  {
+   "frame": 200,
+   "tempo_s": 8.2917,
+   "arquivo": "frames/frame_0200.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02746,
+   "audio_pico": 0.08005,
+   "movimento_mae_vs_anterior": 20.509,
+   "cor_media_rgb": [
+    86.4,
+    75.1,
+    68.3
+   ]
+  },
+  {
+   "frame": 201,
+   "tempo_s": 8.3333,
+   "arquivo": "frames/frame_0201.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.02688,
+   "audio_pico": 0.08508,
+   "movimento_mae_vs_anterior": 20.201,
+   "cor_media_rgb": [
+    86.8,
+    75.1,
+    68.1
+   ]
+  },
+  {
+   "frame": 202,
+   "tempo_s": 8.375,
+   "arquivo": "frames/frame_0202.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03764,
+   "audio_pico": 0.11765,
+   "movimento_mae_vs_anterior": 20.72,
+   "cor_media_rgb": [
+    87.0,
+    75.5,
+    68.1
+   ]
+  },
+  {
+   "frame": 203,
+   "tempo_s": 8.4167,
+   "arquivo": "frames/frame_0203.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03145,
+   "audio_pico": 0.09879,
+   "movimento_mae_vs_anterior": 21.094,
+   "cor_media_rgb": [
+    87.2,
+    76.2,
+    68.5
+   ]
+  },
+  {
+   "frame": 204,
+   "tempo_s": 8.4583,
+   "arquivo": "frames/frame_0204.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03953,
+   "audio_pico": 0.1203,
+   "movimento_mae_vs_anterior": 20.81,
+   "cor_media_rgb": [
+    88.4,
+    77.5,
+    69.2
+   ]
+  },
+  {
+   "frame": 205,
+   "tempo_s": 8.5,
+   "arquivo": "frames/frame_0205.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03909,
+   "audio_pico": 0.15387,
+   "movimento_mae_vs_anterior": 20.647,
+   "cor_media_rgb": [
+    89.5,
+    78.5,
+    70.0
+   ]
+  },
+  {
+   "frame": 206,
+   "tempo_s": 8.5417,
+   "arquivo": "frames/frame_0206.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.0399,
+   "audio_pico": 0.1264,
+   "movimento_mae_vs_anterior": 20.636,
+   "cor_media_rgb": [
+    89.4,
+    78.2,
+    69.4
+   ]
+  },
+  {
+   "frame": 207,
+   "tempo_s": 8.5833,
+   "arquivo": "frames/frame_0207.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.08157,
+   "audio_pico": 0.26303,
+   "movimento_mae_vs_anterior": 19.936,
+   "cor_media_rgb": [
+    88.5,
+    76.7,
+    67.7
+   ]
+  },
+  {
+   "frame": 208,
+   "tempo_s": 8.625,
+   "arquivo": "frames/frame_0208.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.05833,
+   "audio_pico": 0.16449,
+   "movimento_mae_vs_anterior": 19.037,
+   "cor_media_rgb": [
+    87.8,
+    75.1,
+    65.8
+   ]
+  },
+  {
+   "frame": 209,
+   "tempo_s": 8.6667,
+   "arquivo": "frames/frame_0209.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04744,
+   "audio_pico": 0.16672,
+   "movimento_mae_vs_anterior": 17.759,
+   "cor_media_rgb": [
+    87.2,
+    73.8,
+    64.9
+   ]
+  },
+  {
+   "frame": 210,
+   "tempo_s": 8.7083,
+   "arquivo": "frames/frame_0210.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.05353,
+   "audio_pico": 0.16187,
+   "movimento_mae_vs_anterior": 17.737,
+   "cor_media_rgb": [
+    86.7,
+    73.0,
+    64.4
+   ]
+  },
+  {
+   "frame": 211,
+   "tempo_s": 8.75,
+   "arquivo": "frames/frame_0211.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.0657,
+   "audio_pico": 0.18246,
+   "movimento_mae_vs_anterior": 20.002,
+   "cor_media_rgb": [
+    87.3,
+    73.0,
+    63.8
+   ]
+  },
+  {
+   "frame": 212,
+   "tempo_s": 8.7917,
+   "arquivo": "frames/frame_0212.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.05073,
+   "audio_pico": 0.16824,
+   "movimento_mae_vs_anterior": 22.194,
+   "cor_media_rgb": [
+    89.6,
+    74.8,
+    64.9
+   ]
+  },
+  {
+   "frame": 213,
+   "tempo_s": 8.8333,
+   "arquivo": "frames/frame_0213.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03929,
+   "audio_pico": 0.12906,
+   "movimento_mae_vs_anterior": 23.158,
+   "cor_media_rgb": [
+    91.4,
+    76.8,
+    67.0
+   ]
+  },
+  {
+   "frame": 214,
+   "tempo_s": 8.875,
+   "arquivo": "frames/frame_0214.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.07037,
+   "audio_pico": 0.20544,
+   "movimento_mae_vs_anterior": 23.185,
+   "cor_media_rgb": [
+    92.2,
+    77.3,
+    67.2
+   ]
+  },
+  {
+   "frame": 215,
+   "tempo_s": 8.9167,
+   "arquivo": "frames/frame_0215.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.06676,
+   "audio_pico": 0.23428,
+   "movimento_mae_vs_anterior": 25.177,
+   "cor_media_rgb": [
+    93.4,
+    78.3,
+    67.6
+   ]
+  },
+  {
+   "frame": 216,
+   "tempo_s": 8.9583,
+   "arquivo": "frames/frame_0216.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.05486,
+   "audio_pico": 0.15536,
+   "movimento_mae_vs_anterior": 25.745,
+   "cor_media_rgb": [
+    94.9,
+    78.5,
+    67.6
+   ]
+  },
+  {
+   "frame": 217,
+   "tempo_s": 9.0,
+   "arquivo": "frames/frame_0217.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.0433,
+   "audio_pico": 0.12497,
+   "movimento_mae_vs_anterior": 27.865,
+   "cor_media_rgb": [
+    94.0,
+    76.5,
+    65.5
+   ]
+  },
+  {
+   "frame": 218,
+   "tempo_s": 9.0417,
+   "arquivo": "frames/frame_0218.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04846,
+   "audio_pico": 0.15097,
+   "movimento_mae_vs_anterior": 25.84,
+   "cor_media_rgb": [
+    92.5,
+    74.4,
+    63.3
+   ]
+  },
+  {
+   "frame": 219,
+   "tempo_s": 9.0833,
+   "arquivo": "frames/frame_0219.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04597,
+   "audio_pico": 0.14246,
+   "movimento_mae_vs_anterior": 23.616,
+   "cor_media_rgb": [
+    88.6,
+    71.4,
+    60.8
+   ]
+  },
+  {
+   "frame": 220,
+   "tempo_s": 9.125,
+   "arquivo": "frames/frame_0220.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04644,
+   "audio_pico": 0.12369,
+   "movimento_mae_vs_anterior": 22.817,
+   "cor_media_rgb": [
+    87.6,
+    70.7,
+    60.1
+   ]
+  },
+  {
+   "frame": 221,
+   "tempo_s": 9.1667,
+   "arquivo": "frames/frame_0221.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04383,
+   "audio_pico": 0.11957,
+   "movimento_mae_vs_anterior": 21.827,
+   "cor_media_rgb": [
+    87.8,
+    71.8,
+    61.8
+   ]
+  },
+  {
+   "frame": 222,
+   "tempo_s": 9.2083,
+   "arquivo": "frames/frame_0222.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.0618,
+   "audio_pico": 0.20978,
+   "movimento_mae_vs_anterior": 20.161,
+   "cor_media_rgb": [
+    86.8,
+    71.6,
+    62.3
+   ]
+  },
+  {
+   "frame": 223,
+   "tempo_s": 9.25,
+   "arquivo": "frames/frame_0223.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.21048,
+   "audio_pico": 0.63553,
+   "movimento_mae_vs_anterior": 20.824,
+   "cor_media_rgb": [
+    86.4,
+    71.4,
+    62.4
+   ]
+  },
+  {
+   "frame": 224,
+   "tempo_s": 9.2917,
+   "arquivo": "frames/frame_0224.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.25898,
+   "audio_pico": 0.73047,
+   "movimento_mae_vs_anterior": 22.422,
+   "cor_media_rgb": [
+    88.5,
+    72.6,
+    63.6
+   ]
+  },
+  {
+   "frame": 225,
+   "tempo_s": 9.3333,
+   "arquivo": "frames/frame_0225.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.05267,
+   "audio_pico": 0.19797,
+   "movimento_mae_vs_anterior": 22.016,
+   "cor_media_rgb": [
+    91.0,
+    73.9,
+    64.5
+   ]
+  },
+  {
+   "frame": 226,
+   "tempo_s": 9.375,
+   "arquivo": "frames/frame_0226.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04693,
+   "audio_pico": 0.19846,
+   "movimento_mae_vs_anterior": 23.495,
+   "cor_media_rgb": [
+    92.6,
+    74.9,
+    64.9
+   ]
+  },
+  {
+   "frame": 227,
+   "tempo_s": 9.4167,
+   "arquivo": "frames/frame_0227.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.27975,
+   "audio_pico": 0.68091,
+   "movimento_mae_vs_anterior": 24.515,
+   "cor_media_rgb": [
+    92.8,
+    75.5,
+    65.0
+   ]
+  },
+  {
+   "frame": 228,
+   "tempo_s": 9.4583,
+   "arquivo": "frames/frame_0228.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.15088,
+   "audio_pico": 0.42926,
+   "movimento_mae_vs_anterior": 24.138,
+   "cor_media_rgb": [
+    94.2,
+    77.1,
+    66.6
+   ]
+  },
+  {
+   "frame": 229,
+   "tempo_s": 9.5,
+   "arquivo": "frames/frame_0229.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03881,
+   "audio_pico": 0.11249,
+   "movimento_mae_vs_anterior": 23.37,
+   "cor_media_rgb": [
+    95.0,
+    78.1,
+    67.3
+   ]
+  },
+  {
+   "frame": 230,
+   "tempo_s": 9.5417,
+   "arquivo": "frames/frame_0230.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.1517,
+   "audio_pico": 0.45825,
+   "movimento_mae_vs_anterior": 22.138,
+   "cor_media_rgb": [
+    93.5,
+    76.9,
+    66.2
+   ]
+  },
+  {
+   "frame": 231,
+   "tempo_s": 9.5833,
+   "arquivo": "frames/frame_0231.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.09922,
+   "audio_pico": 0.31824,
+   "movimento_mae_vs_anterior": 21.0,
+   "cor_media_rgb": [
+    89.8,
+    73.5,
+    62.8
+   ]
+  },
+  {
+   "frame": 232,
+   "tempo_s": 9.625,
+   "arquivo": "frames/frame_0232.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03671,
+   "audio_pico": 0.11084,
+   "movimento_mae_vs_anterior": 20.116,
+   "cor_media_rgb": [
+    87.6,
+    70.0,
+    59.2
+   ]
+  },
+  {
+   "frame": 233,
+   "tempo_s": 9.6667,
+   "arquivo": "frames/frame_0233.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04313,
+   "audio_pico": 0.16321,
+   "movimento_mae_vs_anterior": 19.195,
+   "cor_media_rgb": [
+    86.3,
+    68.0,
+    57.4
+   ]
+  },
+  {
+   "frame": 234,
+   "tempo_s": 9.7083,
+   "arquivo": "frames/frame_0234.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04005,
+   "audio_pico": 0.13058,
+   "movimento_mae_vs_anterior": 17.54,
+   "cor_media_rgb": [
+    85.6,
+    66.6,
+    56.0
+   ]
+  },
+  {
+   "frame": 235,
+   "tempo_s": 9.75,
+   "arquivo": "frames/frame_0235.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04428,
+   "audio_pico": 0.13525,
+   "movimento_mae_vs_anterior": 16.76,
+   "cor_media_rgb": [
+    85.8,
+    66.3,
+    55.5
+   ]
+  },
+  {
+   "frame": 236,
+   "tempo_s": 9.7917,
+   "arquivo": "frames/frame_0236.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04762,
+   "audio_pico": 0.12744,
+   "movimento_mae_vs_anterior": 18.195,
+   "cor_media_rgb": [
+    86.9,
+    67.2,
+    56.4
+   ]
+  },
+  {
+   "frame": 237,
+   "tempo_s": 9.8333,
+   "arquivo": "frames/frame_0237.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.03928,
+   "audio_pico": 0.10889,
+   "movimento_mae_vs_anterior": 19.068,
+   "cor_media_rgb": [
+    89.1,
+    69.8,
+    59.1
+   ]
+  },
+  {
+   "frame": 238,
+   "tempo_s": 9.875,
+   "arquivo": "frames/frame_0238.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04553,
+   "audio_pico": 0.15927,
+   "movimento_mae_vs_anterior": 19.507,
+   "cor_media_rgb": [
+    91.7,
+    72.8,
+    62.0
+   ]
+  },
+  {
+   "frame": 239,
+   "tempo_s": 9.9167,
+   "arquivo": "frames/frame_0239.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04208,
+   "audio_pico": 0.12213,
+   "movimento_mae_vs_anterior": 19.899,
+   "cor_media_rgb": [
+    93.8,
+    75.2,
+    64.4
+   ]
+  },
+  {
+   "frame": 240,
+   "tempo_s": 9.9583,
+   "arquivo": "frames/frame_0240.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio/corpo inteiro caminhando",
+   "pose": "caminha pelo calcadao falando",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "camera acompanha (tracking lateral/frontal)",
+   "audio_rms": 0.04326,
+   "audio_pico": 0.15961,
+   "movimento_mae_vs_anterior": 19.812,
+   "cor_media_rgb": [
+    94.9,
+    76.0,
+    65.4
+   ]
+  }
+ ]
+}

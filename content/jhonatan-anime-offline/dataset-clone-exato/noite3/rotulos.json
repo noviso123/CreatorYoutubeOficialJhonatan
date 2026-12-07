@@ -1,0 +1,6044 @@
+{
+ "id": "noite3",
+ "transcricao": "Pra fechar a noite, me conta: qual lugar de Vitória você quer conhecer comigo amanhã? Boa noite, galera!",
+ "largura": 1080,
+ "altura": 1920,
+ "cenario": "orla noite, ponte iluminada ao fundo",
+ "roupa": "camiseta azul-marinho + calca azul",
+ "luz": "noite nublada, luzes da ponte",
+ "legenda_estilo": "rodape pequeno branco",
+ "segmentos": [
+  {
+   "frames": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "camera": "push-in leve",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar..."
+  },
+  {
+   "frames": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "camera": "estatica",
+   "legenda_texto": "Boa noite, galera!"
+  },
+  {
+   "frames": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "camera": "estatica, ele se afasta",
+   "legenda_texto": ""
+  }
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "tempo_s": 0.0,
+   "arquivo": "frames/frame_0001.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 1e-05,
+   "audio_pico": 3e-05,
+   "movimento_mae_vs_anterior": 0.0,
+   "cor_media_rgb": [
+    62.5,
+    45.6,
+    46.3
+   ]
+  },
+  {
+   "frame": 2,
+   "tempo_s": 0.0417,
+   "arquivo": "frames/frame_0002.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00177,
+   "audio_pico": 0.01126,
+   "movimento_mae_vs_anterior": 1.217,
+   "cor_media_rgb": [
+    62.6,
+    45.8,
+    46.5
+   ]
+  },
+  {
+   "frame": 3,
+   "tempo_s": 0.0833,
+   "arquivo": "frames/frame_0003.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00611,
+   "audio_pico": 0.01782,
+   "movimento_mae_vs_anterior": 2.717,
+   "cor_media_rgb": [
+    63.9,
+    46.4,
+    47.0
+   ]
+  },
+  {
+   "frame": 4,
+   "tempo_s": 0.125,
+   "arquivo": "frames/frame_0004.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00807,
+   "audio_pico": 0.02441,
+   "movimento_mae_vs_anterior": 3.936,
+   "cor_media_rgb": [
+    64.0,
+    46.6,
+    47.2
+   ]
+  },
+  {
+   "frame": 5,
+   "tempo_s": 0.1667,
+   "arquivo": "frames/frame_0005.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00686,
+   "audio_pico": 0.01913,
+   "movimento_mae_vs_anterior": 5.464,
+   "cor_media_rgb": [
+    65.0,
+    47.6,
+    48.4
+   ]
+  },
+  {
+   "frame": 6,
+   "tempo_s": 0.2083,
+   "arquivo": "frames/frame_0006.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00957,
+   "audio_pico": 0.02762,
+   "movimento_mae_vs_anterior": 4.954,
+   "cor_media_rgb": [
+    64.7,
+    47.5,
+    48.4
+   ]
+  },
+  {
+   "frame": 7,
+   "tempo_s": 0.25,
+   "arquivo": "frames/frame_0007.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.18289,
+   "audio_pico": 0.72769,
+   "movimento_mae_vs_anterior": 4.491,
+   "cor_media_rgb": [
+    64.4,
+    47.0,
+    48.0
+   ]
+  },
+  {
+   "frame": 8,
+   "tempo_s": 0.2917,
+   "arquivo": "frames/frame_0008.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.21192,
+   "audio_pico": 0.71436,
+   "movimento_mae_vs_anterior": 3.888,
+   "cor_media_rgb": [
+    65.5,
+    47.5,
+    48.2
+   ]
+  },
+  {
+   "frame": 9,
+   "tempo_s": 0.3333,
+   "arquivo": "frames/frame_0009.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.16476,
+   "audio_pico": 0.7746,
+   "movimento_mae_vs_anterior": 2.785,
+   "cor_media_rgb": [
+    66.3,
+    47.9,
+    48.5
+   ]
+  },
+  {
+   "frame": 10,
+   "tempo_s": 0.375,
+   "arquivo": "frames/frame_0010.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01171,
+   "audio_pico": 0.04813,
+   "movimento_mae_vs_anterior": 2.466,
+   "cor_media_rgb": [
+    66.3,
+    47.9,
+    48.4
+   ]
+  },
+  {
+   "frame": 11,
+   "tempo_s": 0.4167,
+   "arquivo": "frames/frame_0011.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.03901,
+   "audio_pico": 0.25317,
+   "movimento_mae_vs_anterior": 3.816,
+   "cor_media_rgb": [
+    65.9,
+    47.7,
+    48.5
+   ]
+  },
+  {
+   "frame": 12,
+   "tempo_s": 0.4583,
+   "arquivo": "frames/frame_0012.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.24887,
+   "audio_pico": 0.65915,
+   "movimento_mae_vs_anterior": 3.774,
+   "cor_media_rgb": [
+    66.0,
+    48.1,
+    49.0
+   ]
+  },
+  {
+   "frame": 13,
+   "tempo_s": 0.5,
+   "arquivo": "frames/frame_0013.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.15019,
+   "audio_pico": 0.50662,
+   "movimento_mae_vs_anterior": 2.795,
+   "cor_media_rgb": [
+    66.2,
+    48.4,
+    49.5
+   ]
+  },
+  {
+   "frame": 14,
+   "tempo_s": 0.5417,
+   "arquivo": "frames/frame_0014.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.07615,
+   "audio_pico": 0.27396,
+   "movimento_mae_vs_anterior": 1.874,
+   "cor_media_rgb": [
+    66.2,
+    48.5,
+    49.5
+   ]
+  },
+  {
+   "frame": 15,
+   "tempo_s": 0.5833,
+   "arquivo": "frames/frame_0015.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.0763,
+   "audio_pico": 0.25098,
+   "movimento_mae_vs_anterior": 1.712,
+   "cor_media_rgb": [
+    66.1,
+    48.4,
+    49.5
+   ]
+  },
+  {
+   "frame": 16,
+   "tempo_s": 0.625,
+   "arquivo": "frames/frame_0016.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.18079,
+   "audio_pico": 0.65735,
+   "movimento_mae_vs_anterior": 1.255,
+   "cor_media_rgb": [
+    66.2,
+    48.5,
+    49.4
+   ]
+  },
+  {
+   "frame": 17,
+   "tempo_s": 0.6667,
+   "arquivo": "frames/frame_0017.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.25198,
+   "audio_pico": 0.73929,
+   "movimento_mae_vs_anterior": 1.018,
+   "cor_media_rgb": [
+    66.3,
+    48.5,
+    49.7
+   ]
+  },
+  {
+   "frame": 18,
+   "tempo_s": 0.7083,
+   "arquivo": "frames/frame_0018.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.20409,
+   "audio_pico": 0.72519,
+   "movimento_mae_vs_anterior": 0.711,
+   "cor_media_rgb": [
+    66.1,
+    48.5,
+    49.6
+   ]
+  },
+  {
+   "frame": 19,
+   "tempo_s": 0.75,
+   "arquivo": "frames/frame_0019.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.23859,
+   "audio_pico": 0.76337,
+   "movimento_mae_vs_anterior": 1.041,
+   "cor_media_rgb": [
+    66.1,
+    48.6,
+    49.8
+   ]
+  },
+  {
+   "frame": 20,
+   "tempo_s": 0.7917,
+   "arquivo": "frames/frame_0020.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.1775,
+   "audio_pico": 0.61893,
+   "movimento_mae_vs_anterior": 1.165,
+   "cor_media_rgb": [
+    66.1,
+    48.7,
+    49.9
+   ]
+  },
+  {
+   "frame": 21,
+   "tempo_s": 0.8333,
+   "arquivo": "frames/frame_0021.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.1006,
+   "audio_pico": 0.27652,
+   "movimento_mae_vs_anterior": 1.038,
+   "cor_media_rgb": [
+    66.2,
+    48.8,
+    50.2
+   ]
+  },
+  {
+   "frame": 22,
+   "tempo_s": 0.875,
+   "arquivo": "frames/frame_0022.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.15845,
+   "audio_pico": 0.45694,
+   "movimento_mae_vs_anterior": 0.807,
+   "cor_media_rgb": [
+    66.1,
+    48.8,
+    50.1
+   ]
+  },
+  {
+   "frame": 23,
+   "tempo_s": 0.9167,
+   "arquivo": "frames/frame_0023.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.23305,
+   "audio_pico": 0.6745,
+   "movimento_mae_vs_anterior": 0.799,
+   "cor_media_rgb": [
+    66.0,
+    48.7,
+    50.1
+   ]
+  },
+  {
+   "frame": 24,
+   "tempo_s": 0.9583,
+   "arquivo": "frames/frame_0024.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.30882,
+   "audio_pico": 0.67578,
+   "movimento_mae_vs_anterior": 0.752,
+   "cor_media_rgb": [
+    65.9,
+    48.7,
+    50.1
+   ]
+  },
+  {
+   "frame": 25,
+   "tempo_s": 1.0,
+   "arquivo": "frames/frame_0025.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.32068,
+   "audio_pico": 0.7598,
+   "movimento_mae_vs_anterior": 0.819,
+   "cor_media_rgb": [
+    65.9,
+    48.7,
+    50.3
+   ]
+  },
+  {
+   "frame": 26,
+   "tempo_s": 1.0417,
+   "arquivo": "frames/frame_0026.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.17393,
+   "audio_pico": 0.66827,
+   "movimento_mae_vs_anterior": 0.824,
+   "cor_media_rgb": [
+    65.7,
+    48.7,
+    50.3
+   ]
+  },
+  {
+   "frame": 27,
+   "tempo_s": 1.0833,
+   "arquivo": "frames/frame_0027.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01555,
+   "audio_pico": 0.08847,
+   "movimento_mae_vs_anterior": 1.086,
+   "cor_media_rgb": [
+    65.7,
+    48.7,
+    50.4
+   ]
+  },
+  {
+   "frame": 28,
+   "tempo_s": 1.125,
+   "arquivo": "frames/frame_0028.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.06544,
+   "audio_pico": 0.20801,
+   "movimento_mae_vs_anterior": 1.204,
+   "cor_media_rgb": [
+    65.6,
+    48.8,
+    50.5
+   ]
+  },
+  {
+   "frame": 29,
+   "tempo_s": 1.1667,
+   "arquivo": "frames/frame_0029.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.06027,
+   "audio_pico": 0.17908,
+   "movimento_mae_vs_anterior": 1.127,
+   "cor_media_rgb": [
+    65.7,
+    48.8,
+    50.7
+   ]
+  },
+  {
+   "frame": 30,
+   "tempo_s": 1.2083,
+   "arquivo": "frames/frame_0030.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.09713,
+   "audio_pico": 0.19357,
+   "movimento_mae_vs_anterior": 1.835,
+   "cor_media_rgb": [
+    65.4,
+    48.8,
+    50.6
+   ]
+  },
+  {
+   "frame": 31,
+   "tempo_s": 1.25,
+   "arquivo": "frames/frame_0031.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.05768,
+   "audio_pico": 0.13718,
+   "movimento_mae_vs_anterior": 2.963,
+   "cor_media_rgb": [
+    65.1,
+    48.5,
+    50.4
+   ]
+  },
+  {
+   "frame": 32,
+   "tempo_s": 1.2917,
+   "arquivo": "frames/frame_0032.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01255,
+   "audio_pico": 0.03128,
+   "movimento_mae_vs_anterior": 3.263,
+   "cor_media_rgb": [
+    65.1,
+    48.4,
+    50.2
+   ]
+  },
+  {
+   "frame": 33,
+   "tempo_s": 1.3333,
+   "arquivo": "frames/frame_0033.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.084,
+   "audio_pico": 0.19077,
+   "movimento_mae_vs_anterior": 2.836,
+   "cor_media_rgb": [
+    65.7,
+    48.7,
+    50.4
+   ]
+  },
+  {
+   "frame": 34,
+   "tempo_s": 1.375,
+   "arquivo": "frames/frame_0034.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.17142,
+   "audio_pico": 0.37311,
+   "movimento_mae_vs_anterior": 2.279,
+   "cor_media_rgb": [
+    66.1,
+    49.1,
+    50.5
+   ]
+  },
+  {
+   "frame": 35,
+   "tempo_s": 1.4167,
+   "arquivo": "frames/frame_0035.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.15044,
+   "audio_pico": 0.46414,
+   "movimento_mae_vs_anterior": 1.746,
+   "cor_media_rgb": [
+    66.2,
+    49.1,
+    50.5
+   ]
+  },
+  {
+   "frame": 36,
+   "tempo_s": 1.4583,
+   "arquivo": "frames/frame_0036.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.0064,
+   "audio_pico": 0.02356,
+   "movimento_mae_vs_anterior": 3.261,
+   "cor_media_rgb": [
+    65.7,
+    49.0,
+    50.4
+   ]
+  },
+  {
+   "frame": 37,
+   "tempo_s": 1.5,
+   "arquivo": "frames/frame_0037.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.10835,
+   "audio_pico": 0.47577,
+   "movimento_mae_vs_anterior": 3.741,
+   "cor_media_rgb": [
+    65.8,
+    49.0,
+    50.6
+   ]
+  },
+  {
+   "frame": 38,
+   "tempo_s": 1.5417,
+   "arquivo": "frames/frame_0038.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.24102,
+   "audio_pico": 0.72702,
+   "movimento_mae_vs_anterior": 2.917,
+   "cor_media_rgb": [
+    65.6,
+    49.0,
+    50.4
+   ]
+  },
+  {
+   "frame": 39,
+   "tempo_s": 1.5833,
+   "arquivo": "frames/frame_0039.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.24496,
+   "audio_pico": 0.70596,
+   "movimento_mae_vs_anterior": 2.069,
+   "cor_media_rgb": [
+    65.3,
+    48.7,
+    50.1
+   ]
+  },
+  {
+   "frame": 40,
+   "tempo_s": 1.625,
+   "arquivo": "frames/frame_0040.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.22743,
+   "audio_pico": 0.67169,
+   "movimento_mae_vs_anterior": 1.489,
+   "cor_media_rgb": [
+    65.5,
+    48.7,
+    50.0
+   ]
+  },
+  {
+   "frame": 41,
+   "tempo_s": 1.6667,
+   "arquivo": "frames/frame_0041.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.19784,
+   "audio_pico": 0.74982,
+   "movimento_mae_vs_anterior": 1.143,
+   "cor_media_rgb": [
+    65.8,
+    48.7,
+    50.1
+   ]
+  },
+  {
+   "frame": 42,
+   "tempo_s": 1.7083,
+   "arquivo": "frames/frame_0042.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.0354,
+   "audio_pico": 0.14008,
+   "movimento_mae_vs_anterior": 0.796,
+   "cor_media_rgb": [
+    65.9,
+    48.7,
+    50.0
+   ]
+  },
+  {
+   "frame": 43,
+   "tempo_s": 1.75,
+   "arquivo": "frames/frame_0043.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.0215,
+   "audio_pico": 0.0968,
+   "movimento_mae_vs_anterior": 0.712,
+   "cor_media_rgb": [
+    65.9,
+    48.7,
+    50.0
+   ]
+  },
+  {
+   "frame": 44,
+   "tempo_s": 1.7917,
+   "arquivo": "frames/frame_0044.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.15124,
+   "audio_pico": 0.4639,
+   "movimento_mae_vs_anterior": 1.913,
+   "cor_media_rgb": [
+    64.9,
+    47.8,
+    49.2
+   ]
+  },
+  {
+   "frame": 45,
+   "tempo_s": 1.8333,
+   "arquivo": "frames/frame_0045.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.07503,
+   "audio_pico": 0.31943,
+   "movimento_mae_vs_anterior": 0.861,
+   "cor_media_rgb": [
+    65.0,
+    47.8,
+    49.4
+   ]
+  },
+  {
+   "frame": 46,
+   "tempo_s": 1.875,
+   "arquivo": "frames/frame_0046.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01883,
+   "audio_pico": 0.06403,
+   "movimento_mae_vs_anterior": 0.881,
+   "cor_media_rgb": [
+    64.9,
+    47.8,
+    49.3
+   ]
+  },
+  {
+   "frame": 47,
+   "tempo_s": 1.9167,
+   "arquivo": "frames/frame_0047.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00661,
+   "audio_pico": 0.0228,
+   "movimento_mae_vs_anterior": 1.149,
+   "cor_media_rgb": [
+    64.7,
+    47.6,
+    49.1
+   ]
+  },
+  {
+   "frame": 48,
+   "tempo_s": 1.9583,
+   "arquivo": "frames/frame_0048.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00806,
+   "audio_pico": 0.02063,
+   "movimento_mae_vs_anterior": 1.196,
+   "cor_media_rgb": [
+    64.6,
+    47.5,
+    49.0
+   ]
+  },
+  {
+   "frame": 49,
+   "tempo_s": 2.0,
+   "arquivo": "frames/frame_0049.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00648,
+   "audio_pico": 0.01715,
+   "movimento_mae_vs_anterior": 1.324,
+   "cor_media_rgb": [
+    64.6,
+    47.4,
+    49.1
+   ]
+  },
+  {
+   "frame": 50,
+   "tempo_s": 2.0417,
+   "arquivo": "frames/frame_0050.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00963,
+   "audio_pico": 0.02429,
+   "movimento_mae_vs_anterior": 2.208,
+   "cor_media_rgb": [
+    64.6,
+    47.3,
+    48.8
+   ]
+  },
+  {
+   "frame": 51,
+   "tempo_s": 2.0833,
+   "arquivo": "frames/frame_0051.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00828,
+   "audio_pico": 0.02567,
+   "movimento_mae_vs_anterior": 2.882,
+   "cor_media_rgb": [
+    64.5,
+    47.3,
+    48.8
+   ]
+  },
+  {
+   "frame": 52,
+   "tempo_s": 2.125,
+   "arquivo": "frames/frame_0052.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.02868,
+   "audio_pico": 0.1579,
+   "movimento_mae_vs_anterior": 3.952,
+   "cor_media_rgb": [
+    65.7,
+    48.4,
+    49.7
+   ]
+  },
+  {
+   "frame": 53,
+   "tempo_s": 2.1667,
+   "arquivo": "frames/frame_0053.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.1968,
+   "audio_pico": 0.85693,
+   "movimento_mae_vs_anterior": 3.242,
+   "cor_media_rgb": [
+    66.3,
+    48.8,
+    50.2
+   ]
+  },
+  {
+   "frame": 54,
+   "tempo_s": 2.2083,
+   "arquivo": "frames/frame_0054.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.30596,
+   "audio_pico": 0.8251,
+   "movimento_mae_vs_anterior": 2.489,
+   "cor_media_rgb": [
+    66.4,
+    49.0,
+    50.3
+   ]
+  },
+  {
+   "frame": 55,
+   "tempo_s": 2.25,
+   "arquivo": "frames/frame_0055.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.2177,
+   "audio_pico": 0.57462,
+   "movimento_mae_vs_anterior": 1.753,
+   "cor_media_rgb": [
+    66.3,
+    48.9,
+    50.1
+   ]
+  },
+  {
+   "frame": 56,
+   "tempo_s": 2.2917,
+   "arquivo": "frames/frame_0056.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.18994,
+   "audio_pico": 0.58997,
+   "movimento_mae_vs_anterior": 2.417,
+   "cor_media_rgb": [
+    66.2,
+    48.8,
+    50.0
+   ]
+  },
+  {
+   "frame": 57,
+   "tempo_s": 2.3333,
+   "arquivo": "frames/frame_0057.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.15461,
+   "audio_pico": 0.42563,
+   "movimento_mae_vs_anterior": 3.532,
+   "cor_media_rgb": [
+    66.2,
+    48.7,
+    50.0
+   ]
+  },
+  {
+   "frame": 58,
+   "tempo_s": 2.375,
+   "arquivo": "frames/frame_0058.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.14562,
+   "audio_pico": 0.41238,
+   "movimento_mae_vs_anterior": 3.079,
+   "cor_media_rgb": [
+    66.2,
+    48.7,
+    49.9
+   ]
+  },
+  {
+   "frame": 59,
+   "tempo_s": 2.4167,
+   "arquivo": "frames/frame_0059.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.06509,
+   "audio_pico": 0.17487,
+   "movimento_mae_vs_anterior": 2.679,
+   "cor_media_rgb": [
+    66.1,
+    48.8,
+    50.1
+   ]
+  },
+  {
+   "frame": 60,
+   "tempo_s": 2.4583,
+   "arquivo": "frames/frame_0060.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.22052,
+   "audio_pico": 0.59619,
+   "movimento_mae_vs_anterior": 1.93,
+   "cor_media_rgb": [
+    66.2,
+    48.9,
+    50.2
+   ]
+  },
+  {
+   "frame": 61,
+   "tempo_s": 2.5,
+   "arquivo": "frames/frame_0061.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.24101,
+   "audio_pico": 0.82739,
+   "movimento_mae_vs_anterior": 1.389,
+   "cor_media_rgb": [
+    66.4,
+    49.1,
+    50.5
+   ]
+  },
+  {
+   "frame": 62,
+   "tempo_s": 2.5417,
+   "arquivo": "frames/frame_0062.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.14197,
+   "audio_pico": 0.72968,
+   "movimento_mae_vs_anterior": 1.111,
+   "cor_media_rgb": [
+    66.5,
+    49.1,
+    50.5
+   ]
+  },
+  {
+   "frame": 63,
+   "tempo_s": 2.5833,
+   "arquivo": "frames/frame_0063.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.14033,
+   "audio_pico": 0.3692,
+   "movimento_mae_vs_anterior": 1.091,
+   "cor_media_rgb": [
+    66.5,
+    49.0,
+    50.4
+   ]
+  },
+  {
+   "frame": 64,
+   "tempo_s": 2.625,
+   "arquivo": "frames/frame_0064.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.06644,
+   "audio_pico": 0.14597,
+   "movimento_mae_vs_anterior": 0.704,
+   "cor_media_rgb": [
+    66.5,
+    49.1,
+    50.4
+   ]
+  },
+  {
+   "frame": 65,
+   "tempo_s": 2.6667,
+   "arquivo": "frames/frame_0065.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.12706,
+   "audio_pico": 0.31262,
+   "movimento_mae_vs_anterior": 0.674,
+   "cor_media_rgb": [
+    66.7,
+    49.0,
+    50.5
+   ]
+  },
+  {
+   "frame": 66,
+   "tempo_s": 2.7083,
+   "arquivo": "frames/frame_0066.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.07602,
+   "audio_pico": 0.21689,
+   "movimento_mae_vs_anterior": 0.702,
+   "cor_media_rgb": [
+    66.6,
+    49.0,
+    50.3
+   ]
+  },
+  {
+   "frame": 67,
+   "tempo_s": 2.75,
+   "arquivo": "frames/frame_0067.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.1222,
+   "audio_pico": 0.40564,
+   "movimento_mae_vs_anterior": 0.757,
+   "cor_media_rgb": [
+    66.6,
+    48.9,
+    50.4
+   ]
+  },
+  {
+   "frame": 68,
+   "tempo_s": 2.7917,
+   "arquivo": "frames/frame_0068.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.17855,
+   "audio_pico": 0.51102,
+   "movimento_mae_vs_anterior": 0.762,
+   "cor_media_rgb": [
+    66.7,
+    49.1,
+    50.5
+   ]
+  },
+  {
+   "frame": 69,
+   "tempo_s": 2.8333,
+   "arquivo": "frames/frame_0069.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01027,
+   "audio_pico": 0.02301,
+   "movimento_mae_vs_anterior": 0.695,
+   "cor_media_rgb": [
+    66.9,
+    49.1,
+    50.7
+   ]
+  },
+  {
+   "frame": 70,
+   "tempo_s": 2.875,
+   "arquivo": "frames/frame_0070.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.0067,
+   "audio_pico": 0.02228,
+   "movimento_mae_vs_anterior": 0.64,
+   "cor_media_rgb": [
+    66.8,
+    49.1,
+    50.6
+   ]
+  },
+  {
+   "frame": 71,
+   "tempo_s": 2.9167,
+   "arquivo": "frames/frame_0071.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.2065,
+   "audio_pico": 0.74554,
+   "movimento_mae_vs_anterior": 0.718,
+   "cor_media_rgb": [
+    66.8,
+    49.0,
+    50.6
+   ]
+  },
+  {
+   "frame": 72,
+   "tempo_s": 2.9583,
+   "arquivo": "frames/frame_0072.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.23355,
+   "audio_pico": 0.60406,
+   "movimento_mae_vs_anterior": 0.653,
+   "cor_media_rgb": [
+    66.7,
+    49.0,
+    50.5
+   ]
+  },
+  {
+   "frame": 73,
+   "tempo_s": 3.0,
+   "arquivo": "frames/frame_0073.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.25355,
+   "audio_pico": 0.58127,
+   "movimento_mae_vs_anterior": 0.689,
+   "cor_media_rgb": [
+    66.8,
+    49.0,
+    50.7
+   ]
+  },
+  {
+   "frame": 74,
+   "tempo_s": 3.0417,
+   "arquivo": "frames/frame_0074.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.19362,
+   "audio_pico": 0.53967,
+   "movimento_mae_vs_anterior": 0.531,
+   "cor_media_rgb": [
+    66.7,
+    48.9,
+    50.6
+   ]
+  },
+  {
+   "frame": 75,
+   "tempo_s": 3.0833,
+   "arquivo": "frames/frame_0075.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.16531,
+   "audio_pico": 0.57172,
+   "movimento_mae_vs_anterior": 0.614,
+   "cor_media_rgb": [
+    66.7,
+    48.9,
+    50.7
+   ]
+  },
+  {
+   "frame": 76,
+   "tempo_s": 3.125,
+   "arquivo": "frames/frame_0076.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.17014,
+   "audio_pico": 0.49078,
+   "movimento_mae_vs_anterior": 2.067,
+   "cor_media_rgb": [
+    67.4,
+    49.6,
+    51.1
+   ]
+  },
+  {
+   "frame": 77,
+   "tempo_s": 3.1667,
+   "arquivo": "frames/frame_0077.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.03739,
+   "audio_pico": 0.10373,
+   "movimento_mae_vs_anterior": 0.837,
+   "cor_media_rgb": [
+    67.5,
+    49.6,
+    51.3
+   ]
+  },
+  {
+   "frame": 78,
+   "tempo_s": 3.2083,
+   "arquivo": "frames/frame_0078.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.11831,
+   "audio_pico": 0.32672,
+   "movimento_mae_vs_anterior": 1.031,
+   "cor_media_rgb": [
+    67.3,
+    49.6,
+    51.2
+   ]
+  },
+  {
+   "frame": 79,
+   "tempo_s": 3.25,
+   "arquivo": "frames/frame_0079.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.05533,
+   "audio_pico": 0.18311,
+   "movimento_mae_vs_anterior": 1.186,
+   "cor_media_rgb": [
+    67.1,
+    49.4,
+    51.1
+   ]
+  },
+  {
+   "frame": 80,
+   "tempo_s": 3.2917,
+   "arquivo": "frames/frame_0080.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.04532,
+   "audio_pico": 0.17172,
+   "movimento_mae_vs_anterior": 0.84,
+   "cor_media_rgb": [
+    67.1,
+    49.5,
+    51.0
+   ]
+  },
+  {
+   "frame": 81,
+   "tempo_s": 3.3333,
+   "arquivo": "frames/frame_0081.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.11867,
+   "audio_pico": 0.39185,
+   "movimento_mae_vs_anterior": 0.679,
+   "cor_media_rgb": [
+    67.1,
+    49.4,
+    51.1
+   ]
+  },
+  {
+   "frame": 82,
+   "tempo_s": 3.375,
+   "arquivo": "frames/frame_0082.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.0587,
+   "audio_pico": 0.30087,
+   "movimento_mae_vs_anterior": 0.875,
+   "cor_media_rgb": [
+    67.1,
+    49.4,
+    51.0
+   ]
+  },
+  {
+   "frame": 83,
+   "tempo_s": 3.4167,
+   "arquivo": "frames/frame_0083.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01379,
+   "audio_pico": 0.1181,
+   "movimento_mae_vs_anterior": 1.195,
+   "cor_media_rgb": [
+    67.0,
+    49.3,
+    51.1
+   ]
+  },
+  {
+   "frame": 84,
+   "tempo_s": 3.4583,
+   "arquivo": "frames/frame_0084.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.13033,
+   "audio_pico": 0.48312,
+   "movimento_mae_vs_anterior": 1.26,
+   "cor_media_rgb": [
+    66.9,
+    49.3,
+    51.0
+   ]
+  },
+  {
+   "frame": 85,
+   "tempo_s": 3.5,
+   "arquivo": "frames/frame_0085.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.13641,
+   "audio_pico": 0.52722,
+   "movimento_mae_vs_anterior": 0.959,
+   "cor_media_rgb": [
+    66.9,
+    49.2,
+    51.1
+   ]
+  },
+  {
+   "frame": 86,
+   "tempo_s": 3.5417,
+   "arquivo": "frames/frame_0086.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.04754,
+   "audio_pico": 0.15808,
+   "movimento_mae_vs_anterior": 0.675,
+   "cor_media_rgb": [
+    66.8,
+    49.2,
+    50.9
+   ]
+  },
+  {
+   "frame": 87,
+   "tempo_s": 3.5833,
+   "arquivo": "frames/frame_0087.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01244,
+   "audio_pico": 0.06009,
+   "movimento_mae_vs_anterior": 0.83,
+   "cor_media_rgb": [
+    66.8,
+    49.0,
+    50.8
+   ]
+  },
+  {
+   "frame": 88,
+   "tempo_s": 3.625,
+   "arquivo": "frames/frame_0088.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.08143,
+   "audio_pico": 0.29797,
+   "movimento_mae_vs_anterior": 0.708,
+   "cor_media_rgb": [
+    66.9,
+    49.1,
+    50.7
+   ]
+  },
+  {
+   "frame": 89,
+   "tempo_s": 3.6667,
+   "arquivo": "frames/frame_0089.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.0843,
+   "audio_pico": 0.29037,
+   "movimento_mae_vs_anterior": 0.655,
+   "cor_media_rgb": [
+    67.1,
+    49.1,
+    50.9
+   ]
+  },
+  {
+   "frame": 90,
+   "tempo_s": 3.7083,
+   "arquivo": "frames/frame_0090.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.12155,
+   "audio_pico": 0.38693,
+   "movimento_mae_vs_anterior": 0.666,
+   "cor_media_rgb": [
+    67.0,
+    49.1,
+    50.7
+   ]
+  },
+  {
+   "frame": 91,
+   "tempo_s": 3.75,
+   "arquivo": "frames/frame_0091.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.09934,
+   "audio_pico": 0.32199,
+   "movimento_mae_vs_anterior": 0.764,
+   "cor_media_rgb": [
+    67.1,
+    49.1,
+    50.8
+   ]
+  },
+  {
+   "frame": 92,
+   "tempo_s": 3.7917,
+   "arquivo": "frames/frame_0092.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.04654,
+   "audio_pico": 0.15622,
+   "movimento_mae_vs_anterior": 0.715,
+   "cor_media_rgb": [
+    67.0,
+    49.2,
+    50.8
+   ]
+  },
+  {
+   "frame": 93,
+   "tempo_s": 3.8333,
+   "arquivo": "frames/frame_0093.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.04439,
+   "audio_pico": 0.17026,
+   "movimento_mae_vs_anterior": 0.596,
+   "cor_media_rgb": [
+    67.2,
+    49.2,
+    51.0
+   ]
+  },
+  {
+   "frame": 94,
+   "tempo_s": 3.875,
+   "arquivo": "frames/frame_0094.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.1852,
+   "audio_pico": 0.50171,
+   "movimento_mae_vs_anterior": 0.541,
+   "cor_media_rgb": [
+    67.0,
+    49.2,
+    50.8
+   ]
+  },
+  {
+   "frame": 95,
+   "tempo_s": 3.9167,
+   "arquivo": "frames/frame_0095.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.14894,
+   "audio_pico": 0.4281,
+   "movimento_mae_vs_anterior": 0.696,
+   "cor_media_rgb": [
+    66.8,
+    49.1,
+    50.7
+   ]
+  },
+  {
+   "frame": 96,
+   "tempo_s": 3.9583,
+   "arquivo": "frames/frame_0096.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.03702,
+   "audio_pico": 0.11502,
+   "movimento_mae_vs_anterior": 0.688,
+   "cor_media_rgb": [
+    66.7,
+    49.0,
+    50.5
+   ]
+  },
+  {
+   "frame": 97,
+   "tempo_s": 4.0,
+   "arquivo": "frames/frame_0097.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.02585,
+   "audio_pico": 0.1153,
+   "movimento_mae_vs_anterior": 0.617,
+   "cor_media_rgb": [
+    66.8,
+    49.0,
+    50.5
+   ]
+  },
+  {
+   "frame": 98,
+   "tempo_s": 4.0417,
+   "arquivo": "frames/frame_0098.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.13861,
+   "audio_pico": 0.47302,
+   "movimento_mae_vs_anterior": 0.542,
+   "cor_media_rgb": [
+    66.7,
+    49.0,
+    50.5
+   ]
+  },
+  {
+   "frame": 99,
+   "tempo_s": 4.0833,
+   "arquivo": "frames/frame_0099.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.10618,
+   "audio_pico": 0.25848,
+   "movimento_mae_vs_anterior": 0.637,
+   "cor_media_rgb": [
+    66.8,
+    49.0,
+    50.5
+   ]
+  },
+  {
+   "frame": 100,
+   "tempo_s": 4.125,
+   "arquivo": "frames/frame_0100.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.13482,
+   "audio_pico": 0.38516,
+   "movimento_mae_vs_anterior": 0.557,
+   "cor_media_rgb": [
+    66.7,
+    49.1,
+    50.5
+   ]
+  },
+  {
+   "frame": 101,
+   "tempo_s": 4.1667,
+   "arquivo": "frames/frame_0101.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.19081,
+   "audio_pico": 0.45981,
+   "movimento_mae_vs_anterior": 0.646,
+   "cor_media_rgb": [
+    66.8,
+    49.2,
+    50.7
+   ]
+  },
+  {
+   "frame": 102,
+   "tempo_s": 4.2083,
+   "arquivo": "frames/frame_0102.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.24291,
+   "audio_pico": 0.62537,
+   "movimento_mae_vs_anterior": 0.518,
+   "cor_media_rgb": [
+    66.6,
+    49.2,
+    50.6
+   ]
+  },
+  {
+   "frame": 103,
+   "tempo_s": 4.25,
+   "arquivo": "frames/frame_0103.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.04403,
+   "audio_pico": 0.15173,
+   "movimento_mae_vs_anterior": 0.63,
+   "cor_media_rgb": [
+    66.5,
+    49.1,
+    50.5
+   ]
+  },
+  {
+   "frame": 104,
+   "tempo_s": 4.2917,
+   "arquivo": "frames/frame_0104.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.17445,
+   "audio_pico": 0.48352,
+   "movimento_mae_vs_anterior": 0.699,
+   "cor_media_rgb": [
+    66.4,
+    49.1,
+    50.5
+   ]
+  },
+  {
+   "frame": 105,
+   "tempo_s": 4.3333,
+   "arquivo": "frames/frame_0105.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.20921,
+   "audio_pico": 0.58063,
+   "movimento_mae_vs_anterior": 0.751,
+   "cor_media_rgb": [
+    66.3,
+    49.0,
+    50.6
+   ]
+  },
+  {
+   "frame": 106,
+   "tempo_s": 4.375,
+   "arquivo": "frames/frame_0106.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.11255,
+   "audio_pico": 0.42163,
+   "movimento_mae_vs_anterior": 0.935,
+   "cor_media_rgb": [
+    66.1,
+    49.0,
+    50.5
+   ]
+  },
+  {
+   "frame": 107,
+   "tempo_s": 4.4167,
+   "arquivo": "frames/frame_0107.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.12974,
+   "audio_pico": 0.51117,
+   "movimento_mae_vs_anterior": 1.404,
+   "cor_media_rgb": [
+    66.0,
+    48.9,
+    50.5
+   ]
+  },
+  {
+   "frame": 108,
+   "tempo_s": 4.4583,
+   "arquivo": "frames/frame_0108.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.14904,
+   "audio_pico": 0.53873,
+   "movimento_mae_vs_anterior": 2.336,
+   "cor_media_rgb": [
+    66.1,
+    49.1,
+    50.9
+   ]
+  },
+  {
+   "frame": 109,
+   "tempo_s": 4.5,
+   "arquivo": "frames/frame_0109.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.11888,
+   "audio_pico": 0.35687,
+   "movimento_mae_vs_anterior": 3.496,
+   "cor_media_rgb": [
+    66.3,
+    49.4,
+    51.3
+   ]
+  },
+  {
+   "frame": 110,
+   "tempo_s": 4.5417,
+   "arquivo": "frames/frame_0110.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.16074,
+   "audio_pico": 0.49689,
+   "movimento_mae_vs_anterior": 4.679,
+   "cor_media_rgb": [
+    66.1,
+    49.4,
+    51.4
+   ]
+  },
+  {
+   "frame": 111,
+   "tempo_s": 4.5833,
+   "arquivo": "frames/frame_0111.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.18751,
+   "audio_pico": 0.6095,
+   "movimento_mae_vs_anterior": 5.805,
+   "cor_media_rgb": [
+    65.5,
+    49.0,
+    51.1
+   ]
+  },
+  {
+   "frame": 112,
+   "tempo_s": 4.625,
+   "arquivo": "frames/frame_0112.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.17942,
+   "audio_pico": 0.5791,
+   "movimento_mae_vs_anterior": 5.131,
+   "cor_media_rgb": [
+    65.2,
+    48.8,
+    51.0
+   ]
+  },
+  {
+   "frame": 113,
+   "tempo_s": 4.6667,
+   "arquivo": "frames/frame_0113.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.13306,
+   "audio_pico": 0.59564,
+   "movimento_mae_vs_anterior": 4.116,
+   "cor_media_rgb": [
+    62.8,
+    47.8,
+    50.7
+   ]
+  },
+  {
+   "frame": 114,
+   "tempo_s": 4.7083,
+   "arquivo": "frames/frame_0114.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.06148,
+   "audio_pico": 0.27701,
+   "movimento_mae_vs_anterior": 2.386,
+   "cor_media_rgb": [
+    63.0,
+    47.9,
+    50.9
+   ]
+  },
+  {
+   "frame": 115,
+   "tempo_s": 4.75,
+   "arquivo": "frames/frame_0115.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.0194,
+   "audio_pico": 0.06708,
+   "movimento_mae_vs_anterior": 2.658,
+   "cor_media_rgb": [
+    62.9,
+    48.0,
+    50.6
+   ]
+  },
+  {
+   "frame": 116,
+   "tempo_s": 4.7917,
+   "arquivo": "frames/frame_0116.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00822,
+   "audio_pico": 0.02097,
+   "movimento_mae_vs_anterior": 3.823,
+   "cor_media_rgb": [
+    61.6,
+    46.8,
+    49.9
+   ]
+  },
+  {
+   "frame": 117,
+   "tempo_s": 4.8333,
+   "arquivo": "frames/frame_0117.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00927,
+   "audio_pico": 0.02606,
+   "movimento_mae_vs_anterior": 1.894,
+   "cor_media_rgb": [
+    61.2,
+    46.6,
+    49.8
+   ]
+  },
+  {
+   "frame": 118,
+   "tempo_s": 4.875,
+   "arquivo": "frames/frame_0118.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.0108,
+   "audio_pico": 0.03436,
+   "movimento_mae_vs_anterior": 1.551,
+   "cor_media_rgb": [
+    60.8,
+    46.3,
+    49.7
+   ]
+  },
+  {
+   "frame": 119,
+   "tempo_s": 4.9167,
+   "arquivo": "frames/frame_0119.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01095,
+   "audio_pico": 0.03165,
+   "movimento_mae_vs_anterior": 1.505,
+   "cor_media_rgb": [
+    60.0,
+    45.9,
+    49.2
+   ]
+  },
+  {
+   "frame": 120,
+   "tempo_s": 4.9583,
+   "arquivo": "frames/frame_0120.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00957,
+   "audio_pico": 0.03302,
+   "movimento_mae_vs_anterior": 1.344,
+   "cor_media_rgb": [
+    59.9,
+    45.8,
+    49.3
+   ]
+  },
+  {
+   "frame": 121,
+   "tempo_s": 5.0,
+   "arquivo": "frames/frame_0121.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.00947,
+   "audio_pico": 0.02524,
+   "movimento_mae_vs_anterior": 1.451,
+   "cor_media_rgb": [
+    59.8,
+    45.7,
+    49.2
+   ]
+  },
+  {
+   "frame": 122,
+   "tempo_s": 5.0417,
+   "arquivo": "frames/frame_0122.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.0098,
+   "audio_pico": 0.02719,
+   "movimento_mae_vs_anterior": 1.607,
+   "cor_media_rgb": [
+    60.0,
+    45.8,
+    49.5
+   ]
+  },
+  {
+   "frame": 123,
+   "tempo_s": 5.0833,
+   "arquivo": "frames/frame_0123.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01122,
+   "audio_pico": 0.02814,
+   "movimento_mae_vs_anterior": 1.982,
+   "cor_media_rgb": [
+    59.9,
+    45.8,
+    49.3
+   ]
+  },
+  {
+   "frame": 124,
+   "tempo_s": 5.125,
+   "arquivo": "frames/frame_0124.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01278,
+   "audio_pico": 0.04181,
+   "movimento_mae_vs_anterior": 2.086,
+   "cor_media_rgb": [
+    60.3,
+    46.1,
+    49.8
+   ]
+  },
+  {
+   "frame": 125,
+   "tempo_s": 5.1667,
+   "arquivo": "frames/frame_0125.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01017,
+   "audio_pico": 0.03333,
+   "movimento_mae_vs_anterior": 2.255,
+   "cor_media_rgb": [
+    60.2,
+    46.2,
+    50.0
+   ]
+  },
+  {
+   "frame": 126,
+   "tempo_s": 5.2083,
+   "arquivo": "frames/frame_0126.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01226,
+   "audio_pico": 0.03491,
+   "movimento_mae_vs_anterior": 3.254,
+   "cor_media_rgb": [
+    61.2,
+    46.9,
+    50.8
+   ]
+  },
+  {
+   "frame": 127,
+   "tempo_s": 5.25,
+   "arquivo": "frames/frame_0127.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01153,
+   "audio_pico": 0.0318,
+   "movimento_mae_vs_anterior": 3.697,
+   "cor_media_rgb": [
+    61.1,
+    46.6,
+    50.3
+   ]
+  },
+  {
+   "frame": 128,
+   "tempo_s": 5.2917,
+   "arquivo": "frames/frame_0128.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01183,
+   "audio_pico": 0.03525,
+   "movimento_mae_vs_anterior": 4.986,
+   "cor_media_rgb": [
+    59.7,
+    45.9,
+    50.3
+   ]
+  },
+  {
+   "frame": 129,
+   "tempo_s": 5.3333,
+   "arquivo": "frames/frame_0129.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.0106,
+   "audio_pico": 0.03104,
+   "movimento_mae_vs_anterior": 5.869,
+   "cor_media_rgb": [
+    60.3,
+    45.9,
+    50.1
+   ]
+  },
+  {
+   "frame": 130,
+   "tempo_s": 5.375,
+   "arquivo": "frames/frame_0130.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.01058,
+   "audio_pico": 0.03195,
+   "movimento_mae_vs_anterior": 6.122,
+   "cor_media_rgb": [
+    61.6,
+    46.4,
+    50.3
+   ]
+  },
+  {
+   "frame": 131,
+   "tempo_s": 5.4167,
+   "arquivo": "frames/frame_0131.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.09401,
+   "audio_pico": 0.18585,
+   "movimento_mae_vs_anterior": 7.273,
+   "cor_media_rgb": [
+    62.0,
+    46.6,
+    50.5
+   ]
+  },
+  {
+   "frame": 132,
+   "tempo_s": 5.4583,
+   "arquivo": "frames/frame_0132.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.28751,
+   "audio_pico": 0.76337,
+   "movimento_mae_vs_anterior": 8.55,
+   "cor_media_rgb": [
+    62.3,
+    46.8,
+    50.8
+   ]
+  },
+  {
+   "frame": 133,
+   "tempo_s": 5.5,
+   "arquivo": "frames/frame_0133.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.38823,
+   "audio_pico": 0.72876,
+   "movimento_mae_vs_anterior": 9.606,
+   "cor_media_rgb": [
+    64.0,
+    47.5,
+    51.6
+   ]
+  },
+  {
+   "frame": 134,
+   "tempo_s": 5.5417,
+   "arquivo": "frames/frame_0134.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.25287,
+   "audio_pico": 0.76761,
+   "movimento_mae_vs_anterior": 9.481,
+   "cor_media_rgb": [
+    65.9,
+    48.6,
+    52.4
+   ]
+  },
+  {
+   "frame": 135,
+   "tempo_s": 5.5833,
+   "arquivo": "frames/frame_0135.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.20942,
+   "audio_pico": 0.5036,
+   "movimento_mae_vs_anterior": 8.472,
+   "cor_media_rgb": [
+    66.1,
+    48.8,
+    52.3
+   ]
+  },
+  {
+   "frame": 136,
+   "tempo_s": 5.625,
+   "arquivo": "frames/frame_0136.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.14329,
+   "audio_pico": 0.37784,
+   "movimento_mae_vs_anterior": 6.87,
+   "cor_media_rgb": [
+    67.1,
+    49.0,
+    52.1
+   ]
+  },
+  {
+   "frame": 137,
+   "tempo_s": 5.6667,
+   "arquivo": "frames/frame_0137.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.22381,
+   "audio_pico": 0.51028,
+   "movimento_mae_vs_anterior": 8.195,
+   "cor_media_rgb": [
+    66.9,
+    48.6,
+    51.4
+   ]
+  },
+  {
+   "frame": 138,
+   "tempo_s": 5.7083,
+   "arquivo": "frames/frame_0138.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.33553,
+   "audio_pico": 0.76413,
+   "movimento_mae_vs_anterior": 6.532,
+   "cor_media_rgb": [
+    66.0,
+    48.3,
+    51.0
+   ]
+  },
+  {
+   "frame": 139,
+   "tempo_s": 5.75,
+   "arquivo": "frames/frame_0139.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.39739,
+   "audio_pico": 0.80139,
+   "movimento_mae_vs_anterior": 5.101,
+   "cor_media_rgb": [
+    66.1,
+    48.3,
+    50.8
+   ]
+  },
+  {
+   "frame": 140,
+   "tempo_s": 5.7917,
+   "arquivo": "frames/frame_0140.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.36528,
+   "audio_pico": 0.77191,
+   "movimento_mae_vs_anterior": 6.208,
+   "cor_media_rgb": [
+    66.8,
+    48.9,
+    51.5
+   ]
+  },
+  {
+   "frame": 141,
+   "tempo_s": 5.8333,
+   "arquivo": "frames/frame_0141.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.23721,
+   "audio_pico": 0.71167,
+   "movimento_mae_vs_anterior": 3.446,
+   "cor_media_rgb": [
+    66.9,
+    49.0,
+    51.6
+   ]
+  },
+  {
+   "frame": 142,
+   "tempo_s": 5.875,
+   "arquivo": "frames/frame_0142.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.02368,
+   "audio_pico": 0.09027,
+   "movimento_mae_vs_anterior": 4.731,
+   "cor_media_rgb": [
+    66.6,
+    48.7,
+    51.3
+   ]
+  },
+  {
+   "frame": 143,
+   "tempo_s": 5.9167,
+   "arquivo": "frames/frame_0143.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.07679,
+   "audio_pico": 0.23288,
+   "movimento_mae_vs_anterior": 4.558,
+   "cor_media_rgb": [
+    65.9,
+    48.2,
+    50.8
+   ]
+  },
+  {
+   "frame": 144,
+   "tempo_s": 5.9583,
+   "arquivo": "frames/frame_0144.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.14004,
+   "audio_pico": 0.3696,
+   "movimento_mae_vs_anterior": 3.046,
+   "cor_media_rgb": [
+    65.7,
+    48.0,
+    50.6
+   ]
+  },
+  {
+   "frame": 145,
+   "tempo_s": 6.0,
+   "arquivo": "frames/frame_0145.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.05459,
+   "audio_pico": 0.27689,
+   "movimento_mae_vs_anterior": 2.866,
+   "cor_media_rgb": [
+    65.5,
+    47.7,
+    50.3
+   ]
+  },
+  {
+   "frame": 146,
+   "tempo_s": 6.0417,
+   "arquivo": "frames/frame_0146.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.26512,
+   "audio_pico": 0.73648,
+   "movimento_mae_vs_anterior": 3.652,
+   "cor_media_rgb": [
+    65.7,
+    47.7,
+    50.2
+   ]
+  },
+  {
+   "frame": 147,
+   "tempo_s": 6.0833,
+   "arquivo": "frames/frame_0147.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.27184,
+   "audio_pico": 0.69025,
+   "movimento_mae_vs_anterior": 3.815,
+   "cor_media_rgb": [
+    65.9,
+    47.9,
+    50.3
+   ]
+  },
+  {
+   "frame": 148,
+   "tempo_s": 6.125,
+   "arquivo": "frames/frame_0148.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.19066,
+   "audio_pico": 0.46637,
+   "movimento_mae_vs_anterior": 4.63,
+   "cor_media_rgb": [
+    66.4,
+    48.3,
+    50.8
+   ]
+  },
+  {
+   "frame": 149,
+   "tempo_s": 6.1667,
+   "arquivo": "frames/frame_0149.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.27344,
+   "audio_pico": 0.62018,
+   "movimento_mae_vs_anterior": 5.681,
+   "cor_media_rgb": [
+    66.8,
+    48.7,
+    51.3
+   ]
+  },
+  {
+   "frame": 150,
+   "tempo_s": 6.2083,
+   "arquivo": "frames/frame_0150.jpg",
+   "segmento": [
+    1,
+    150
+   ],
+   "enquadramento": "medio",
+   "pose": "aponta p/ camera, polegar p/ cima",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Pra fechar a noite, me conta: qual lugar...",
+   "camera": "push-in leve",
+   "audio_rms": 0.25799,
+   "audio_pico": 0.62463,
+   "movimento_mae_vs_anterior": 6.932,
+   "cor_media_rgb": [
+    66.2,
+    48.2,
+    50.9
+   ]
+  },
+  {
+   "frame": 151,
+   "tempo_s": 6.25,
+   "arquivo": "frames/frame_0151.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.30207,
+   "audio_pico": 0.68317,
+   "movimento_mae_vs_anterior": 6.658,
+   "cor_media_rgb": [
+    66.0,
+    48.2,
+    50.8
+   ]
+  },
+  {
+   "frame": 152,
+   "tempo_s": 6.2917,
+   "arquivo": "frames/frame_0152.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.24607,
+   "audio_pico": 0.60446,
+   "movimento_mae_vs_anterior": 7.238,
+   "cor_media_rgb": [
+    66.0,
+    48.0,
+    50.7
+   ]
+  },
+  {
+   "frame": 153,
+   "tempo_s": 6.3333,
+   "arquivo": "frames/frame_0153.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.18021,
+   "audio_pico": 0.58633,
+   "movimento_mae_vs_anterior": 7.428,
+   "cor_media_rgb": [
+    66.0,
+    47.6,
+    50.3
+   ]
+  },
+  {
+   "frame": 154,
+   "tempo_s": 6.375,
+   "arquivo": "frames/frame_0154.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.27605,
+   "audio_pico": 0.59341,
+   "movimento_mae_vs_anterior": 7.35,
+   "cor_media_rgb": [
+    65.6,
+    47.2,
+    49.8
+   ]
+  },
+  {
+   "frame": 155,
+   "tempo_s": 6.4167,
+   "arquivo": "frames/frame_0155.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.2726,
+   "audio_pico": 0.58865,
+   "movimento_mae_vs_anterior": 8.241,
+   "cor_media_rgb": [
+    63.7,
+    46.1,
+    48.9
+   ]
+  },
+  {
+   "frame": 156,
+   "tempo_s": 6.4583,
+   "arquivo": "frames/frame_0156.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.16183,
+   "audio_pico": 0.49597,
+   "movimento_mae_vs_anterior": 8.565,
+   "cor_media_rgb": [
+    62.4,
+    45.4,
+    48.9
+   ]
+  },
+  {
+   "frame": 157,
+   "tempo_s": 6.5,
+   "arquivo": "frames/frame_0157.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.05607,
+   "audio_pico": 0.15216,
+   "movimento_mae_vs_anterior": 8.062,
+   "cor_media_rgb": [
+    61.0,
+    44.8,
+    48.7
+   ]
+  },
+  {
+   "frame": 158,
+   "tempo_s": 6.5417,
+   "arquivo": "frames/frame_0158.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.02113,
+   "audio_pico": 0.06064,
+   "movimento_mae_vs_anterior": 8.164,
+   "cor_media_rgb": [
+    61.9,
+    45.7,
+    49.5
+   ]
+  },
+  {
+   "frame": 159,
+   "tempo_s": 6.5833,
+   "arquivo": "frames/frame_0159.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01143,
+   "audio_pico": 0.03009,
+   "movimento_mae_vs_anterior": 10.019,
+   "cor_media_rgb": [
+    62.1,
+    46.0,
+    49.5
+   ]
+  },
+  {
+   "frame": 160,
+   "tempo_s": 6.625,
+   "arquivo": "frames/frame_0160.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01052,
+   "audio_pico": 0.04016,
+   "movimento_mae_vs_anterior": 11.572,
+   "cor_media_rgb": [
+    64.4,
+    47.2,
+    50.4
+   ]
+  },
+  {
+   "frame": 161,
+   "tempo_s": 6.6667,
+   "arquivo": "frames/frame_0161.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01111,
+   "audio_pico": 0.03601,
+   "movimento_mae_vs_anterior": 10.113,
+   "cor_media_rgb": [
+    62.5,
+    46.6,
+    50.5
+   ]
+  },
+  {
+   "frame": 162,
+   "tempo_s": 6.7083,
+   "arquivo": "frames/frame_0162.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01211,
+   "audio_pico": 0.03033,
+   "movimento_mae_vs_anterior": 6.165,
+   "cor_media_rgb": [
+    60.9,
+    46.2,
+    51.1
+   ]
+  },
+  {
+   "frame": 163,
+   "tempo_s": 6.75,
+   "arquivo": "frames/frame_0163.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.00982,
+   "audio_pico": 0.02591,
+   "movimento_mae_vs_anterior": 4.833,
+   "cor_media_rgb": [
+    61.9,
+    47.0,
+    51.8
+   ]
+  },
+  {
+   "frame": 164,
+   "tempo_s": 6.7917,
+   "arquivo": "frames/frame_0164.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01494,
+   "audio_pico": 0.04709,
+   "movimento_mae_vs_anterior": 5.098,
+   "cor_media_rgb": [
+    62.8,
+    47.7,
+    52.7
+   ]
+  },
+  {
+   "frame": 165,
+   "tempo_s": 6.8333,
+   "arquivo": "frames/frame_0165.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01127,
+   "audio_pico": 0.03534,
+   "movimento_mae_vs_anterior": 4.848,
+   "cor_media_rgb": [
+    63.3,
+    48.1,
+    53.0
+   ]
+  },
+  {
+   "frame": 166,
+   "tempo_s": 6.875,
+   "arquivo": "frames/frame_0166.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01513,
+   "audio_pico": 0.03723,
+   "movimento_mae_vs_anterior": 3.893,
+   "cor_media_rgb": [
+    63.2,
+    47.9,
+    53.2
+   ]
+  },
+  {
+   "frame": 167,
+   "tempo_s": 6.9167,
+   "arquivo": "frames/frame_0167.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01327,
+   "audio_pico": 0.03592,
+   "movimento_mae_vs_anterior": 3.48,
+   "cor_media_rgb": [
+    62.4,
+    47.4,
+    52.7
+   ]
+  },
+  {
+   "frame": 168,
+   "tempo_s": 6.9583,
+   "arquivo": "frames/frame_0168.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01048,
+   "audio_pico": 0.04034,
+   "movimento_mae_vs_anterior": 3.613,
+   "cor_media_rgb": [
+    62.4,
+    47.2,
+    52.8
+   ]
+  },
+  {
+   "frame": 169,
+   "tempo_s": 7.0,
+   "arquivo": "frames/frame_0169.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.00955,
+   "audio_pico": 0.03113,
+   "movimento_mae_vs_anterior": 4.085,
+   "cor_media_rgb": [
+    62.4,
+    47.3,
+    52.6
+   ]
+  },
+  {
+   "frame": 170,
+   "tempo_s": 7.0417,
+   "arquivo": "frames/frame_0170.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01212,
+   "audio_pico": 0.03894,
+   "movimento_mae_vs_anterior": 4.888,
+   "cor_media_rgb": [
+    63.5,
+    47.8,
+    53.3
+   ]
+  },
+  {
+   "frame": 171,
+   "tempo_s": 7.0833,
+   "arquivo": "frames/frame_0171.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.0142,
+   "audio_pico": 0.04431,
+   "movimento_mae_vs_anterior": 5.409,
+   "cor_media_rgb": [
+    64.0,
+    48.2,
+    53.4
+   ]
+  },
+  {
+   "frame": 172,
+   "tempo_s": 7.125,
+   "arquivo": "frames/frame_0172.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01506,
+   "audio_pico": 0.05551,
+   "movimento_mae_vs_anterior": 5.755,
+   "cor_media_rgb": [
+    65.4,
+    49.0,
+    54.2
+   ]
+  },
+  {
+   "frame": 173,
+   "tempo_s": 7.1667,
+   "arquivo": "frames/frame_0173.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01447,
+   "audio_pico": 0.05011,
+   "movimento_mae_vs_anterior": 5.503,
+   "cor_media_rgb": [
+    66.1,
+    49.6,
+    54.5
+   ]
+  },
+  {
+   "frame": 174,
+   "tempo_s": 7.2083,
+   "arquivo": "frames/frame_0174.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01386,
+   "audio_pico": 0.04547,
+   "movimento_mae_vs_anterior": 5.353,
+   "cor_media_rgb": [
+    66.4,
+    49.6,
+    54.8
+   ]
+  },
+  {
+   "frame": 175,
+   "tempo_s": 7.25,
+   "arquivo": "frames/frame_0175.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.02788,
+   "audio_pico": 0.09811,
+   "movimento_mae_vs_anterior": 5.857,
+   "cor_media_rgb": [
+    65.5,
+    49.0,
+    54.0
+   ]
+  },
+  {
+   "frame": 176,
+   "tempo_s": 7.2917,
+   "arquivo": "frames/frame_0176.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.04351,
+   "audio_pico": 0.14319,
+   "movimento_mae_vs_anterior": 6.005,
+   "cor_media_rgb": [
+    65.0,
+    48.3,
+    53.6
+   ]
+  },
+  {
+   "frame": 177,
+   "tempo_s": 7.3333,
+   "arquivo": "frames/frame_0177.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.02775,
+   "audio_pico": 0.09625,
+   "movimento_mae_vs_anterior": 6.067,
+   "cor_media_rgb": [
+    63.8,
+    47.5,
+    52.5
+   ]
+  },
+  {
+   "frame": 178,
+   "tempo_s": 7.375,
+   "arquivo": "frames/frame_0178.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.02038,
+   "audio_pico": 0.06439,
+   "movimento_mae_vs_anterior": 6.099,
+   "cor_media_rgb": [
+    63.0,
+    46.7,
+    52.2
+   ]
+  },
+  {
+   "frame": 179,
+   "tempo_s": 7.4167,
+   "arquivo": "frames/frame_0179.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01509,
+   "audio_pico": 0.04416,
+   "movimento_mae_vs_anterior": 6.258,
+   "cor_media_rgb": [
+    61.3,
+    45.8,
+    51.3
+   ]
+  },
+  {
+   "frame": 180,
+   "tempo_s": 7.4583,
+   "arquivo": "frames/frame_0180.jpg",
+   "segmento": [
+    151,
+    180
+   ],
+   "enquadramento": "medio",
+   "pose": "acena tchau",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "estatica",
+   "audio_rms": 0.01635,
+   "audio_pico": 0.04807,
+   "movimento_mae_vs_anterior": 6.489,
+   "cor_media_rgb": [
+    60.4,
+    45.5,
+    51.7
+   ]
+  },
+  {
+   "frame": 181,
+   "tempo_s": 7.5,
+   "arquivo": "frames/frame_0181.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01381,
+   "audio_pico": 0.0455,
+   "movimento_mae_vs_anterior": 6.525,
+   "cor_media_rgb": [
+    58.8,
+    44.9,
+    51.5
+   ]
+  },
+  {
+   "frame": 182,
+   "tempo_s": 7.5417,
+   "arquivo": "frames/frame_0182.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01573,
+   "audio_pico": 0.04404,
+   "movimento_mae_vs_anterior": 6.579,
+   "cor_media_rgb": [
+    57.3,
+    43.8,
+    51.1
+   ]
+  },
+  {
+   "frame": 183,
+   "tempo_s": 7.5833,
+   "arquivo": "frames/frame_0183.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01638,
+   "audio_pico": 0.05197,
+   "movimento_mae_vs_anterior": 6.718,
+   "cor_media_rgb": [
+    55.1,
+    42.5,
+    49.5
+   ]
+  },
+  {
+   "frame": 184,
+   "tempo_s": 7.625,
+   "arquivo": "frames/frame_0184.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01441,
+   "audio_pico": 0.05704,
+   "movimento_mae_vs_anterior": 6.449,
+   "cor_media_rgb": [
+    53.7,
+    41.6,
+    48.7
+   ]
+  },
+  {
+   "frame": 185,
+   "tempo_s": 7.6667,
+   "arquivo": "frames/frame_0185.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.0166,
+   "audio_pico": 0.05191,
+   "movimento_mae_vs_anterior": 6.232,
+   "cor_media_rgb": [
+    52.1,
+    40.9,
+    47.8
+   ]
+  },
+  {
+   "frame": 186,
+   "tempo_s": 7.7083,
+   "arquivo": "frames/frame_0186.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01525,
+   "audio_pico": 0.04568,
+   "movimento_mae_vs_anterior": 5.904,
+   "cor_media_rgb": [
+    51.2,
+    40.5,
+    48.0
+   ]
+  },
+  {
+   "frame": 187,
+   "tempo_s": 7.75,
+   "arquivo": "frames/frame_0187.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01461,
+   "audio_pico": 0.06204,
+   "movimento_mae_vs_anterior": 5.972,
+   "cor_media_rgb": [
+    49.7,
+    40.0,
+    47.6
+   ]
+  },
+  {
+   "frame": 188,
+   "tempo_s": 7.7917,
+   "arquivo": "frames/frame_0188.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01788,
+   "audio_pico": 0.08545,
+   "movimento_mae_vs_anterior": 5.534,
+   "cor_media_rgb": [
+    49.6,
+    40.2,
+    48.3
+   ]
+  },
+  {
+   "frame": 189,
+   "tempo_s": 7.8333,
+   "arquivo": "frames/frame_0189.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.0177,
+   "audio_pico": 0.05798,
+   "movimento_mae_vs_anterior": 5.292,
+   "cor_media_rgb": [
+    49.7,
+    40.6,
+    48.7
+   ]
+  },
+  {
+   "frame": 190,
+   "tempo_s": 7.875,
+   "arquivo": "frames/frame_0190.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01664,
+   "audio_pico": 0.05093,
+   "movimento_mae_vs_anterior": 4.503,
+   "cor_media_rgb": [
+    49.6,
+    40.6,
+    49.0
+   ]
+  },
+  {
+   "frame": 191,
+   "tempo_s": 7.9167,
+   "arquivo": "frames/frame_0191.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.0184,
+   "audio_pico": 0.07022,
+   "movimento_mae_vs_anterior": 4.085,
+   "cor_media_rgb": [
+    48.8,
+    40.0,
+    48.4
+   ]
+  },
+  {
+   "frame": 192,
+   "tempo_s": 7.9583,
+   "arquivo": "frames/frame_0192.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.0149,
+   "audio_pico": 0.04709,
+   "movimento_mae_vs_anterior": 3.378,
+   "cor_media_rgb": [
+    48.7,
+    39.9,
+    48.2
+   ]
+  },
+  {
+   "frame": 193,
+   "tempo_s": 8.0,
+   "arquivo": "frames/frame_0193.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01445,
+   "audio_pico": 0.0513,
+   "movimento_mae_vs_anterior": 3.156,
+   "cor_media_rgb": [
+    48.4,
+    39.6,
+    47.8
+   ]
+  },
+  {
+   "frame": 194,
+   "tempo_s": 8.0417,
+   "arquivo": "frames/frame_0194.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01722,
+   "audio_pico": 0.05542,
+   "movimento_mae_vs_anterior": 3.059,
+   "cor_media_rgb": [
+    48.4,
+    39.6,
+    47.7
+   ]
+  },
+  {
+   "frame": 195,
+   "tempo_s": 8.0833,
+   "arquivo": "frames/frame_0195.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01445,
+   "audio_pico": 0.04233,
+   "movimento_mae_vs_anterior": 3.257,
+   "cor_media_rgb": [
+    48.6,
+    39.8,
+    47.7
+   ]
+  },
+  {
+   "frame": 196,
+   "tempo_s": 8.125,
+   "arquivo": "frames/frame_0196.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01583,
+   "audio_pico": 0.04929,
+   "movimento_mae_vs_anterior": 3.384,
+   "cor_media_rgb": [
+    49.1,
+    40.3,
+    48.2
+   ]
+  },
+  {
+   "frame": 197,
+   "tempo_s": 8.1667,
+   "arquivo": "frames/frame_0197.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01947,
+   "audio_pico": 0.06232,
+   "movimento_mae_vs_anterior": 3.193,
+   "cor_media_rgb": [
+    49.5,
+    40.8,
+    48.7
+   ]
+  },
+  {
+   "frame": 198,
+   "tempo_s": 8.2083,
+   "arquivo": "frames/frame_0198.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01657,
+   "audio_pico": 0.05484,
+   "movimento_mae_vs_anterior": 3.003,
+   "cor_media_rgb": [
+    49.8,
+    40.9,
+    49.0
+   ]
+  },
+  {
+   "frame": 199,
+   "tempo_s": 8.25,
+   "arquivo": "frames/frame_0199.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01464,
+   "audio_pico": 0.05533,
+   "movimento_mae_vs_anterior": 3.271,
+   "cor_media_rgb": [
+    49.4,
+    40.7,
+    48.5
+   ]
+  },
+  {
+   "frame": 200,
+   "tempo_s": 8.2917,
+   "arquivo": "frames/frame_0200.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01668,
+   "audio_pico": 0.0448,
+   "movimento_mae_vs_anterior": 3.423,
+   "cor_media_rgb": [
+    49.4,
+    40.5,
+    48.3
+   ]
+  },
+  {
+   "frame": 201,
+   "tempo_s": 8.3333,
+   "arquivo": "frames/frame_0201.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.0159,
+   "audio_pico": 0.05978,
+   "movimento_mae_vs_anterior": 3.56,
+   "cor_media_rgb": [
+    49.6,
+    40.4,
+    48.0
+   ]
+  },
+  {
+   "frame": 202,
+   "tempo_s": 8.375,
+   "arquivo": "frames/frame_0202.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01693,
+   "audio_pico": 0.04929,
+   "movimento_mae_vs_anterior": 3.221,
+   "cor_media_rgb": [
+    49.9,
+    40.4,
+    48.0
+   ]
+  },
+  {
+   "frame": 203,
+   "tempo_s": 8.4167,
+   "arquivo": "frames/frame_0203.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01493,
+   "audio_pico": 0.05148,
+   "movimento_mae_vs_anterior": 3.403,
+   "cor_media_rgb": [
+    50.0,
+    40.4,
+    47.9
+   ]
+  },
+  {
+   "frame": 204,
+   "tempo_s": 8.4583,
+   "arquivo": "frames/frame_0204.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01509,
+   "audio_pico": 0.04617,
+   "movimento_mae_vs_anterior": 3.562,
+   "cor_media_rgb": [
+    49.7,
+    40.3,
+    47.8
+   ]
+  },
+  {
+   "frame": 205,
+   "tempo_s": 8.5,
+   "arquivo": "frames/frame_0205.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01408,
+   "audio_pico": 0.05005,
+   "movimento_mae_vs_anterior": 3.833,
+   "cor_media_rgb": [
+    50.0,
+    40.5,
+    48.2
+   ]
+  },
+  {
+   "frame": 206,
+   "tempo_s": 8.5417,
+   "arquivo": "frames/frame_0206.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01382,
+   "audio_pico": 0.05154,
+   "movimento_mae_vs_anterior": 3.692,
+   "cor_media_rgb": [
+    50.0,
+    40.5,
+    48.3
+   ]
+  },
+  {
+   "frame": 207,
+   "tempo_s": 8.5833,
+   "arquivo": "frames/frame_0207.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01651,
+   "audio_pico": 0.06473,
+   "movimento_mae_vs_anterior": 3.554,
+   "cor_media_rgb": [
+    50.0,
+    40.4,
+    48.0
+   ]
+  },
+  {
+   "frame": 208,
+   "tempo_s": 8.625,
+   "arquivo": "frames/frame_0208.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01523,
+   "audio_pico": 0.05301,
+   "movimento_mae_vs_anterior": 3.351,
+   "cor_media_rgb": [
+    50.2,
+    40.5,
+    47.9
+   ]
+  },
+  {
+   "frame": 209,
+   "tempo_s": 8.6667,
+   "arquivo": "frames/frame_0209.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01494,
+   "audio_pico": 0.04288,
+   "movimento_mae_vs_anterior": 3.682,
+   "cor_media_rgb": [
+    50.8,
+    40.7,
+    48.0
+   ]
+  },
+  {
+   "frame": 210,
+   "tempo_s": 8.7083,
+   "arquivo": "frames/frame_0210.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01661,
+   "audio_pico": 0.06964,
+   "movimento_mae_vs_anterior": 3.672,
+   "cor_media_rgb": [
+    51.4,
+    40.9,
+    48.1
+   ]
+  },
+  {
+   "frame": 211,
+   "tempo_s": 8.75,
+   "arquivo": "frames/frame_0211.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01671,
+   "audio_pico": 0.05463,
+   "movimento_mae_vs_anterior": 4.043,
+   "cor_media_rgb": [
+    52.1,
+    41.3,
+    48.2
+   ]
+  },
+  {
+   "frame": 212,
+   "tempo_s": 8.7917,
+   "arquivo": "frames/frame_0212.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01647,
+   "audio_pico": 0.05798,
+   "movimento_mae_vs_anterior": 4.147,
+   "cor_media_rgb": [
+    52.9,
+    41.8,
+    48.5
+   ]
+  },
+  {
+   "frame": 213,
+   "tempo_s": 8.8333,
+   "arquivo": "frames/frame_0213.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01696,
+   "audio_pico": 0.05295,
+   "movimento_mae_vs_anterior": 4.418,
+   "cor_media_rgb": [
+    53.7,
+    42.2,
+    48.9
+   ]
+  },
+  {
+   "frame": 214,
+   "tempo_s": 8.875,
+   "arquivo": "frames/frame_0214.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01667,
+   "audio_pico": 0.04364,
+   "movimento_mae_vs_anterior": 4.89,
+   "cor_media_rgb": [
+    53.7,
+    42.2,
+    48.5
+   ]
+  },
+  {
+   "frame": 215,
+   "tempo_s": 8.9167,
+   "arquivo": "frames/frame_0215.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01994,
+   "audio_pico": 0.0715,
+   "movimento_mae_vs_anterior": 4.831,
+   "cor_media_rgb": [
+    53.6,
+    41.7,
+    48.1
+   ]
+  },
+  {
+   "frame": 216,
+   "tempo_s": 8.9583,
+   "arquivo": "frames/frame_0216.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01671,
+   "audio_pico": 0.04919,
+   "movimento_mae_vs_anterior": 4.788,
+   "cor_media_rgb": [
+    53.2,
+    41.3,
+    47.3
+   ]
+  },
+  {
+   "frame": 217,
+   "tempo_s": 9.0,
+   "arquivo": "frames/frame_0217.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.02035,
+   "audio_pico": 0.05399,
+   "movimento_mae_vs_anterior": 5.138,
+   "cor_media_rgb": [
+    53.7,
+    41.2,
+    47.4
+   ]
+  },
+  {
+   "frame": 218,
+   "tempo_s": 9.0417,
+   "arquivo": "frames/frame_0218.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01876,
+   "audio_pico": 0.05716,
+   "movimento_mae_vs_anterior": 5.185,
+   "cor_media_rgb": [
+    53.9,
+    41.3,
+    47.2
+   ]
+  },
+  {
+   "frame": 219,
+   "tempo_s": 9.0833,
+   "arquivo": "frames/frame_0219.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01758,
+   "audio_pico": 0.06534,
+   "movimento_mae_vs_anterior": 5.533,
+   "cor_media_rgb": [
+    54.3,
+    41.5,
+    47.5
+   ]
+  },
+  {
+   "frame": 220,
+   "tempo_s": 9.125,
+   "arquivo": "frames/frame_0220.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01542,
+   "audio_pico": 0.04459,
+   "movimento_mae_vs_anterior": 5.115,
+   "cor_media_rgb": [
+    54.4,
+    41.8,
+    47.6
+   ]
+  },
+  {
+   "frame": 221,
+   "tempo_s": 9.1667,
+   "arquivo": "frames/frame_0221.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01657,
+   "audio_pico": 0.05228,
+   "movimento_mae_vs_anterior": 5.154,
+   "cor_media_rgb": [
+    55.1,
+    42.3,
+    48.5
+   ]
+  },
+  {
+   "frame": 222,
+   "tempo_s": 9.2083,
+   "arquivo": "frames/frame_0222.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01855,
+   "audio_pico": 0.05762,
+   "movimento_mae_vs_anterior": 5.374,
+   "cor_media_rgb": [
+    55.1,
+    42.5,
+    48.6
+   ]
+  },
+  {
+   "frame": 223,
+   "tempo_s": 9.25,
+   "arquivo": "frames/frame_0223.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01645,
+   "audio_pico": 0.047,
+   "movimento_mae_vs_anterior": 5.193,
+   "cor_media_rgb": [
+    55.0,
+    42.6,
+    48.7
+   ]
+  },
+  {
+   "frame": 224,
+   "tempo_s": 9.2917,
+   "arquivo": "frames/frame_0224.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01779,
+   "audio_pico": 0.05066,
+   "movimento_mae_vs_anterior": 5.086,
+   "cor_media_rgb": [
+    54.8,
+    42.7,
+    48.5
+   ]
+  },
+  {
+   "frame": 225,
+   "tempo_s": 9.3333,
+   "arquivo": "frames/frame_0225.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01678,
+   "audio_pico": 0.05093,
+   "movimento_mae_vs_anterior": 4.911,
+   "cor_media_rgb": [
+    55.2,
+    42.8,
+    48.7
+   ]
+  },
+  {
+   "frame": 226,
+   "tempo_s": 9.375,
+   "arquivo": "frames/frame_0226.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01407,
+   "audio_pico": 0.06412,
+   "movimento_mae_vs_anterior": 4.873,
+   "cor_media_rgb": [
+    55.1,
+    42.9,
+    48.5
+   ]
+  },
+  {
+   "frame": 227,
+   "tempo_s": 9.4167,
+   "arquivo": "frames/frame_0227.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01641,
+   "audio_pico": 0.04288,
+   "movimento_mae_vs_anterior": 5.44,
+   "cor_media_rgb": [
+    55.3,
+    43.0,
+    48.7
+   ]
+  },
+  {
+   "frame": 228,
+   "tempo_s": 9.4583,
+   "arquivo": "frames/frame_0228.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01567,
+   "audio_pico": 0.04938,
+   "movimento_mae_vs_anterior": 5.41,
+   "cor_media_rgb": [
+    55.1,
+    43.0,
+    48.5
+   ]
+  },
+  {
+   "frame": 229,
+   "tempo_s": 9.5,
+   "arquivo": "frames/frame_0229.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01556,
+   "audio_pico": 0.06354,
+   "movimento_mae_vs_anterior": 5.18,
+   "cor_media_rgb": [
+    55.5,
+    43.1,
+    48.9
+   ]
+  },
+  {
+   "frame": 230,
+   "tempo_s": 9.5417,
+   "arquivo": "frames/frame_0230.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01682,
+   "audio_pico": 0.05157,
+   "movimento_mae_vs_anterior": 4.944,
+   "cor_media_rgb": [
+    55.2,
+    43.0,
+    48.4
+   ]
+  },
+  {
+   "frame": 231,
+   "tempo_s": 9.5833,
+   "arquivo": "frames/frame_0231.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01704,
+   "audio_pico": 0.04654,
+   "movimento_mae_vs_anterior": 4.719,
+   "cor_media_rgb": [
+    54.9,
+    42.6,
+    48.0
+   ]
+  },
+  {
+   "frame": 232,
+   "tempo_s": 9.625,
+   "arquivo": "frames/frame_0232.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01451,
+   "audio_pico": 0.04459,
+   "movimento_mae_vs_anterior": 4.476,
+   "cor_media_rgb": [
+    54.6,
+    42.2,
+    47.2
+   ]
+  },
+  {
+   "frame": 233,
+   "tempo_s": 9.6667,
+   "arquivo": "frames/frame_0233.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.0149,
+   "audio_pico": 0.0415,
+   "movimento_mae_vs_anterior": 4.401,
+   "cor_media_rgb": [
+    55.1,
+    42.2,
+    47.0
+   ]
+  },
+  {
+   "frame": 234,
+   "tempo_s": 9.7083,
+   "arquivo": "frames/frame_0234.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01678,
+   "audio_pico": 0.04816,
+   "movimento_mae_vs_anterior": 3.945,
+   "cor_media_rgb": [
+    55.3,
+    42.3,
+    46.6
+   ]
+  },
+  {
+   "frame": 235,
+   "tempo_s": 9.75,
+   "arquivo": "frames/frame_0235.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.02186,
+   "audio_pico": 0.06039,
+   "movimento_mae_vs_anterior": 4.184,
+   "cor_media_rgb": [
+    55.8,
+    42.5,
+    46.7
+   ]
+  },
+  {
+   "frame": 236,
+   "tempo_s": 9.7917,
+   "arquivo": "frames/frame_0236.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.0167,
+   "audio_pico": 0.04706,
+   "movimento_mae_vs_anterior": 4.136,
+   "cor_media_rgb": [
+    56.2,
+    43.0,
+    46.8
+   ]
+  },
+  {
+   "frame": 237,
+   "tempo_s": 9.8333,
+   "arquivo": "frames/frame_0237.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01644,
+   "audio_pico": 0.05002,
+   "movimento_mae_vs_anterior": 4.113,
+   "cor_media_rgb": [
+    56.9,
+    43.5,
+    47.5
+   ]
+  },
+  {
+   "frame": 238,
+   "tempo_s": 9.875,
+   "arquivo": "frames/frame_0238.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.0166,
+   "audio_pico": 0.04837,
+   "movimento_mae_vs_anterior": 3.886,
+   "cor_media_rgb": [
+    56.8,
+    43.7,
+    47.4
+   ]
+  },
+  {
+   "frame": 239,
+   "tempo_s": 9.9167,
+   "arquivo": "frames/frame_0239.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.017,
+   "audio_pico": 0.04562,
+   "movimento_mae_vs_anterior": 3.386,
+   "cor_media_rgb": [
+    56.6,
+    43.6,
+    47.4
+   ]
+  },
+  {
+   "frame": 240,
+   "tempo_s": 9.9583,
+   "arquivo": "frames/frame_0240.jpg",
+   "segmento": [
+    181,
+    240
+   ],
+   "enquadramento": "corpo inteiro de costas",
+   "pose": "vira e caminha p/ longe na orla",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "",
+   "camera": "estatica, ele se afasta",
+   "audio_rms": 0.01473,
+   "audio_pico": 0.06,
+   "movimento_mae_vs_anterior": 3.173,
+   "cor_media_rgb": [
+    56.1,
+    43.3,
+    46.9
+   ]
+  }
+ ]
+}

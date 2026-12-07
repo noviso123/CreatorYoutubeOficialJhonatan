@@ -1,0 +1,6024 @@
+{
+ "id": "noite2",
+ "transcricao": "Hoje foi corrido, galera. Organizei minhas redes, preparei meu primeiro post e finalmente cheguei por aqui. Top demais!",
+ "largura": 1080,
+ "altura": 1920,
+ "cenario": "orla noite, feira/luzes ao fundo",
+ "roupa": "camiseta azul-marinho + calca azul",
+ "luz": "noite, luzes quentes da orla",
+ "legenda_estilo": "rodape pequeno branco",
+ "segmentos": [
+  {
+   "frames": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "camera": "selfie estavel, leve balanco",
+   "legenda_texto": "frases da transcricao no rodape"
+  }
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "tempo_s": 0.0,
+   "arquivo": "frames/frame_0001.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 1e-05,
+   "audio_pico": 3e-05,
+   "movimento_mae_vs_anterior": 0.0,
+   "cor_media_rgb": [
+    56.1,
+    41.3,
+    50.1
+   ]
+  },
+  {
+   "frame": 2,
+   "tempo_s": 0.0417,
+   "arquivo": "frames/frame_0002.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.0043,
+   "audio_pico": 0.0188,
+   "movimento_mae_vs_anterior": 0.252,
+   "cor_media_rgb": [
+    56.2,
+    41.5,
+    50.3
+   ]
+  },
+  {
+   "frame": 3,
+   "tempo_s": 0.0833,
+   "arquivo": "frames/frame_0003.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.00667,
+   "audio_pico": 0.01965,
+   "movimento_mae_vs_anterior": 2.502,
+   "cor_media_rgb": [
+    57.3,
+    42.3,
+    51.6
+   ]
+  },
+  {
+   "frame": 4,
+   "tempo_s": 0.125,
+   "arquivo": "frames/frame_0004.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.00493,
+   "audio_pico": 0.01434,
+   "movimento_mae_vs_anterior": 2.974,
+   "cor_media_rgb": [
+    57.8,
+    43.0,
+    52.6
+   ]
+  },
+  {
+   "frame": 5,
+   "tempo_s": 0.1667,
+   "arquivo": "frames/frame_0005.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.00763,
+   "audio_pico": 0.02414,
+   "movimento_mae_vs_anterior": 3.045,
+   "cor_media_rgb": [
+    58.1,
+    43.5,
+    53.3
+   ]
+  },
+  {
+   "frame": 6,
+   "tempo_s": 0.2083,
+   "arquivo": "frames/frame_0006.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01217,
+   "audio_pico": 0.02734,
+   "movimento_mae_vs_anterior": 3.201,
+   "cor_media_rgb": [
+    58.2,
+    43.6,
+    53.8
+   ]
+  },
+  {
+   "frame": 7,
+   "tempo_s": 0.25,
+   "arquivo": "frames/frame_0007.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01436,
+   "audio_pico": 0.03528,
+   "movimento_mae_vs_anterior": 3.49,
+   "cor_media_rgb": [
+    57.6,
+    43.5,
+    53.7
+   ]
+  },
+  {
+   "frame": 8,
+   "tempo_s": 0.2917,
+   "arquivo": "frames/frame_0008.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01035,
+   "audio_pico": 0.02969,
+   "movimento_mae_vs_anterior": 3.045,
+   "cor_media_rgb": [
+    57.3,
+    43.4,
+    53.7
+   ]
+  },
+  {
+   "frame": 9,
+   "tempo_s": 0.3333,
+   "arquivo": "frames/frame_0009.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01122,
+   "audio_pico": 0.03503,
+   "movimento_mae_vs_anterior": 2.279,
+   "cor_media_rgb": [
+    57.3,
+    43.4,
+    53.9
+   ]
+  },
+  {
+   "frame": 10,
+   "tempo_s": 0.375,
+   "arquivo": "frames/frame_0010.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01157,
+   "audio_pico": 0.0303,
+   "movimento_mae_vs_anterior": 1.664,
+   "cor_media_rgb": [
+    57.7,
+    43.6,
+    54.3
+   ]
+  },
+  {
+   "frame": 11,
+   "tempo_s": 0.4167,
+   "arquivo": "frames/frame_0011.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01199,
+   "audio_pico": 0.0499,
+   "movimento_mae_vs_anterior": 2.404,
+   "cor_media_rgb": [
+    57.6,
+    43.6,
+    54.3
+   ]
+  },
+  {
+   "frame": 12,
+   "tempo_s": 0.4583,
+   "arquivo": "frames/frame_0012.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01065,
+   "audio_pico": 0.03168,
+   "movimento_mae_vs_anterior": 3.037,
+   "cor_media_rgb": [
+    57.6,
+    43.8,
+    54.7
+   ]
+  },
+  {
+   "frame": 13,
+   "tempo_s": 0.5,
+   "arquivo": "frames/frame_0013.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.0117,
+   "audio_pico": 0.03098,
+   "movimento_mae_vs_anterior": 3.141,
+   "cor_media_rgb": [
+    57.3,
+    43.9,
+    55.0
+   ]
+  },
+  {
+   "frame": 14,
+   "tempo_s": 0.5417,
+   "arquivo": "frames/frame_0014.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01105,
+   "audio_pico": 0.03027,
+   "movimento_mae_vs_anterior": 2.783,
+   "cor_media_rgb": [
+    57.1,
+    43.7,
+    55.1
+   ]
+  },
+  {
+   "frame": 15,
+   "tempo_s": 0.5833,
+   "arquivo": "frames/frame_0015.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.20953,
+   "audio_pico": 0.89764,
+   "movimento_mae_vs_anterior": 2.453,
+   "cor_media_rgb": [
+    56.5,
+    43.4,
+    54.4
+   ]
+  },
+  {
+   "frame": 16,
+   "tempo_s": 0.625,
+   "arquivo": "frames/frame_0016.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.4511,
+   "audio_pico": 0.91925,
+   "movimento_mae_vs_anterior": 2.101,
+   "cor_media_rgb": [
+    56.6,
+    43.2,
+    54.2
+   ]
+  },
+  {
+   "frame": 17,
+   "tempo_s": 0.6667,
+   "arquivo": "frames/frame_0017.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.43499,
+   "audio_pico": 0.89914,
+   "movimento_mae_vs_anterior": 2.638,
+   "cor_media_rgb": [
+    56.6,
+    43.2,
+    54.1
+   ]
+  },
+  {
+   "frame": 18,
+   "tempo_s": 0.7083,
+   "arquivo": "frames/frame_0018.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.36757,
+   "audio_pico": 0.79816,
+   "movimento_mae_vs_anterior": 2.731,
+   "cor_media_rgb": [
+    57.1,
+    43.4,
+    54.6
+   ]
+  },
+  {
+   "frame": 19,
+   "tempo_s": 0.75,
+   "arquivo": "frames/frame_0019.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.33193,
+   "audio_pico": 0.75131,
+   "movimento_mae_vs_anterior": 2.991,
+   "cor_media_rgb": [
+    57.3,
+    43.7,
+    54.7
+   ]
+  },
+  {
+   "frame": 20,
+   "tempo_s": 0.7917,
+   "arquivo": "frames/frame_0020.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.12309,
+   "audio_pico": 0.30771,
+   "movimento_mae_vs_anterior": 2.956,
+   "cor_media_rgb": [
+    58.1,
+    44.2,
+    55.2
+   ]
+  },
+  {
+   "frame": 21,
+   "tempo_s": 0.8333,
+   "arquivo": "frames/frame_0021.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.1503,
+   "audio_pico": 0.38644,
+   "movimento_mae_vs_anterior": 2.881,
+   "cor_media_rgb": [
+    58.4,
+    44.4,
+    55.6
+   ]
+  },
+  {
+   "frame": 22,
+   "tempo_s": 0.875,
+   "arquivo": "frames/frame_0022.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.11024,
+   "audio_pico": 0.33875,
+   "movimento_mae_vs_anterior": 3.007,
+   "cor_media_rgb": [
+    58.4,
+    44.4,
+    55.7
+   ]
+  },
+  {
+   "frame": 23,
+   "tempo_s": 0.9167,
+   "arquivo": "frames/frame_0023.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.0207,
+   "audio_pico": 0.0665,
+   "movimento_mae_vs_anterior": 3.569,
+   "cor_media_rgb": [
+    57.7,
+    44.0,
+    55.3
+   ]
+  },
+  {
+   "frame": 24,
+   "tempo_s": 0.9583,
+   "arquivo": "frames/frame_0024.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.08529,
+   "audio_pico": 0.54419,
+   "movimento_mae_vs_anterior": 3.745,
+   "cor_media_rgb": [
+    57.2,
+    43.6,
+    55.0
+   ]
+  },
+  {
+   "frame": 25,
+   "tempo_s": 1.0,
+   "arquivo": "frames/frame_0025.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.31434,
+   "audio_pico": 0.78702,
+   "movimento_mae_vs_anterior": 3.135,
+   "cor_media_rgb": [
+    57.1,
+    43.6,
+    54.9
+   ]
+  },
+  {
+   "frame": 26,
+   "tempo_s": 1.0417,
+   "arquivo": "frames/frame_0026.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.25099,
+   "audio_pico": 0.67783,
+   "movimento_mae_vs_anterior": 2.795,
+   "cor_media_rgb": [
+    57.5,
+    43.8,
+    55.3
+   ]
+  },
+  {
+   "frame": 27,
+   "tempo_s": 1.0833,
+   "arquivo": "frames/frame_0027.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01174,
+   "audio_pico": 0.03595,
+   "movimento_mae_vs_anterior": 2.857,
+   "cor_media_rgb": [
+    57.7,
+    44.0,
+    55.4
+   ]
+  },
+  {
+   "frame": 28,
+   "tempo_s": 1.125,
+   "arquivo": "frames/frame_0028.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.09739,
+   "audio_pico": 0.38211,
+   "movimento_mae_vs_anterior": 3.112,
+   "cor_media_rgb": [
+    58.1,
+    44.3,
+    55.7
+   ]
+  },
+  {
+   "frame": 29,
+   "tempo_s": 1.1667,
+   "arquivo": "frames/frame_0029.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.37545,
+   "audio_pico": 0.7984,
+   "movimento_mae_vs_anterior": 3.518,
+   "cor_media_rgb": [
+    58.2,
+    44.5,
+    55.9
+   ]
+  },
+  {
+   "frame": 30,
+   "tempo_s": 1.2083,
+   "arquivo": "frames/frame_0030.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.28383,
+   "audio_pico": 0.74185,
+   "movimento_mae_vs_anterior": 3.289,
+   "cor_media_rgb": [
+    58.1,
+    44.4,
+    55.9
+   ]
+  },
+  {
+   "frame": 31,
+   "tempo_s": 1.25,
+   "arquivo": "frames/frame_0031.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.16886,
+   "audio_pico": 0.50171,
+   "movimento_mae_vs_anterior": 2.858,
+   "cor_media_rgb": [
+    57.5,
+    44.1,
+    55.4
+   ]
+  },
+  {
+   "frame": 32,
+   "tempo_s": 1.2917,
+   "arquivo": "frames/frame_0032.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.20467,
+   "audio_pico": 0.42148,
+   "movimento_mae_vs_anterior": 1.985,
+   "cor_media_rgb": [
+    57.4,
+    44.0,
+    55.4
+   ]
+  },
+  {
+   "frame": 33,
+   "tempo_s": 1.3333,
+   "arquivo": "frames/frame_0033.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.33267,
+   "audio_pico": 0.82584,
+   "movimento_mae_vs_anterior": 2.245,
+   "cor_media_rgb": [
+    57.3,
+    43.9,
+    55.4
+   ]
+  },
+  {
+   "frame": 34,
+   "tempo_s": 1.375,
+   "arquivo": "frames/frame_0034.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.29992,
+   "audio_pico": 0.72208,
+   "movimento_mae_vs_anterior": 1.616,
+   "cor_media_rgb": [
+    57.5,
+    43.9,
+    55.7
+   ]
+  },
+  {
+   "frame": 35,
+   "tempo_s": 1.4167,
+   "arquivo": "frames/frame_0035.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.12886,
+   "audio_pico": 0.46973,
+   "movimento_mae_vs_anterior": 2.019,
+   "cor_media_rgb": [
+    57.3,
+    43.9,
+    55.5
+   ]
+  },
+  {
+   "frame": 36,
+   "tempo_s": 1.4583,
+   "arquivo": "frames/frame_0036.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.08819,
+   "audio_pico": 0.36472,
+   "movimento_mae_vs_anterior": 2.694,
+   "cor_media_rgb": [
+    57.6,
+    44.0,
+    55.7
+   ]
+  },
+  {
+   "frame": 37,
+   "tempo_s": 1.5,
+   "arquivo": "frames/frame_0037.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.18948,
+   "audio_pico": 0.50836,
+   "movimento_mae_vs_anterior": 3.184,
+   "cor_media_rgb": [
+    57.8,
+    44.2,
+    55.9
+   ]
+  },
+  {
+   "frame": 38,
+   "tempo_s": 1.5417,
+   "arquivo": "frames/frame_0038.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.10402,
+   "audio_pico": 0.37738,
+   "movimento_mae_vs_anterior": 3.174,
+   "cor_media_rgb": [
+    58.0,
+    44.4,
+    56.2
+   ]
+  },
+  {
+   "frame": 39,
+   "tempo_s": 1.5833,
+   "arquivo": "frames/frame_0039.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.24329,
+   "audio_pico": 0.82346,
+   "movimento_mae_vs_anterior": 3.265,
+   "cor_media_rgb": [
+    57.7,
+    44.3,
+    56.0
+   ]
+  },
+  {
+   "frame": 40,
+   "tempo_s": 1.625,
+   "arquivo": "frames/frame_0040.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.20703,
+   "audio_pico": 0.789,
+   "movimento_mae_vs_anterior": 4.197,
+   "cor_media_rgb": [
+    57.8,
+    44.2,
+    55.9
+   ]
+  },
+  {
+   "frame": 41,
+   "tempo_s": 1.6667,
+   "arquivo": "frames/frame_0041.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.17977,
+   "audio_pico": 0.57648,
+   "movimento_mae_vs_anterior": 4.027,
+   "cor_media_rgb": [
+    57.7,
+    44.1,
+    55.8
+   ]
+  },
+  {
+   "frame": 42,
+   "tempo_s": 1.7083,
+   "arquivo": "frames/frame_0042.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.21016,
+   "audio_pico": 0.71024,
+   "movimento_mae_vs_anterior": 3.644,
+   "cor_media_rgb": [
+    57.9,
+    44.1,
+    56.0
+   ]
+  },
+  {
+   "frame": 43,
+   "tempo_s": 1.75,
+   "arquivo": "frames/frame_0043.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.21606,
+   "audio_pico": 0.82043,
+   "movimento_mae_vs_anterior": 3.801,
+   "cor_media_rgb": [
+    56.6,
+    43.1,
+    55.2
+   ]
+  },
+  {
+   "frame": 44,
+   "tempo_s": 1.7917,
+   "arquivo": "frames/frame_0044.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.20129,
+   "audio_pico": 0.72369,
+   "movimento_mae_vs_anterior": 2.516,
+   "cor_media_rgb": [
+    56.8,
+    43.3,
+    55.4
+   ]
+  },
+  {
+   "frame": 45,
+   "tempo_s": 1.8333,
+   "arquivo": "frames/frame_0045.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.1189,
+   "audio_pico": 0.6517,
+   "movimento_mae_vs_anterior": 2.475,
+   "cor_media_rgb": [
+    57.0,
+    43.5,
+    55.6
+   ]
+  },
+  {
+   "frame": 46,
+   "tempo_s": 1.875,
+   "arquivo": "frames/frame_0046.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.13669,
+   "audio_pico": 0.66473,
+   "movimento_mae_vs_anterior": 2.887,
+   "cor_media_rgb": [
+    56.9,
+    43.4,
+    55.6
+   ]
+  },
+  {
+   "frame": 47,
+   "tempo_s": 1.9167,
+   "arquivo": "frames/frame_0047.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03358,
+   "audio_pico": 0.18231,
+   "movimento_mae_vs_anterior": 3.365,
+   "cor_media_rgb": [
+    56.0,
+    42.9,
+    55.0
+   ]
+  },
+  {
+   "frame": 48,
+   "tempo_s": 1.9583,
+   "arquivo": "frames/frame_0048.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01606,
+   "audio_pico": 0.04871,
+   "movimento_mae_vs_anterior": 3.119,
+   "cor_media_rgb": [
+    55.7,
+    42.7,
+    54.8
+   ]
+  },
+  {
+   "frame": 49,
+   "tempo_s": 2.0,
+   "arquivo": "frames/frame_0049.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.00999,
+   "audio_pico": 0.02991,
+   "movimento_mae_vs_anterior": 2.498,
+   "cor_media_rgb": [
+    55.3,
+    42.4,
+    54.6
+   ]
+  },
+  {
+   "frame": 50,
+   "tempo_s": 2.0417,
+   "arquivo": "frames/frame_0050.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01396,
+   "audio_pico": 0.03745,
+   "movimento_mae_vs_anterior": 1.96,
+   "cor_media_rgb": [
+    55.5,
+    42.4,
+    54.8
+   ]
+  },
+  {
+   "frame": 51,
+   "tempo_s": 2.0833,
+   "arquivo": "frames/frame_0051.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.0115,
+   "audio_pico": 0.03802,
+   "movimento_mae_vs_anterior": 1.81,
+   "cor_media_rgb": [
+    55.3,
+    42.4,
+    54.6
+   ]
+  },
+  {
+   "frame": 52,
+   "tempo_s": 2.125,
+   "arquivo": "frames/frame_0052.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01022,
+   "audio_pico": 0.03104,
+   "movimento_mae_vs_anterior": 1.849,
+   "cor_media_rgb": [
+    55.4,
+    42.4,
+    54.9
+   ]
+  },
+  {
+   "frame": 53,
+   "tempo_s": 2.1667,
+   "arquivo": "frames/frame_0053.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01144,
+   "audio_pico": 0.0343,
+   "movimento_mae_vs_anterior": 2.547,
+   "cor_media_rgb": [
+    55.4,
+    42.5,
+    54.9
+   ]
+  },
+  {
+   "frame": 54,
+   "tempo_s": 2.2083,
+   "arquivo": "frames/frame_0054.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01009,
+   "audio_pico": 0.03445,
+   "movimento_mae_vs_anterior": 4.023,
+   "cor_media_rgb": [
+    56.6,
+    43.5,
+    55.8
+   ]
+  },
+  {
+   "frame": 55,
+   "tempo_s": 2.25,
+   "arquivo": "frames/frame_0055.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01117,
+   "audio_pico": 0.03128,
+   "movimento_mae_vs_anterior": 2.978,
+   "cor_media_rgb": [
+    56.3,
+    43.3,
+    55.4
+   ]
+  },
+  {
+   "frame": 56,
+   "tempo_s": 2.2917,
+   "arquivo": "frames/frame_0056.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01274,
+   "audio_pico": 0.03732,
+   "movimento_mae_vs_anterior": 2.726,
+   "cor_media_rgb": [
+    56.2,
+    43.2,
+    55.3
+   ]
+  },
+  {
+   "frame": 57,
+   "tempo_s": 2.3333,
+   "arquivo": "frames/frame_0057.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01119,
+   "audio_pico": 0.03513,
+   "movimento_mae_vs_anterior": 3.241,
+   "cor_media_rgb": [
+    56.0,
+    43.0,
+    55.0
+   ]
+  },
+  {
+   "frame": 58,
+   "tempo_s": 2.375,
+   "arquivo": "frames/frame_0058.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01452,
+   "audio_pico": 0.04123,
+   "movimento_mae_vs_anterior": 3.929,
+   "cor_media_rgb": [
+    56.0,
+    43.0,
+    55.1
+   ]
+  },
+  {
+   "frame": 59,
+   "tempo_s": 2.4167,
+   "arquivo": "frames/frame_0059.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.07469,
+   "audio_pico": 0.32364,
+   "movimento_mae_vs_anterior": 4.2,
+   "cor_media_rgb": [
+    55.9,
+    43.0,
+    54.9
+   ]
+  },
+  {
+   "frame": 60,
+   "tempo_s": 2.4583,
+   "arquivo": "frames/frame_0060.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.31353,
+   "audio_pico": 0.85751,
+   "movimento_mae_vs_anterior": 3.407,
+   "cor_media_rgb": [
+    55.8,
+    43.1,
+    55.1
+   ]
+  },
+  {
+   "frame": 61,
+   "tempo_s": 2.5,
+   "arquivo": "frames/frame_0061.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.25128,
+   "audio_pico": 0.55066,
+   "movimento_mae_vs_anterior": 3.727,
+   "cor_media_rgb": [
+    55.9,
+    43.3,
+    55.6
+   ]
+  },
+  {
+   "frame": 62,
+   "tempo_s": 2.5417,
+   "arquivo": "frames/frame_0062.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.11238,
+   "audio_pico": 0.32385,
+   "movimento_mae_vs_anterior": 3.601,
+   "cor_media_rgb": [
+    56.6,
+    43.7,
+    55.7
+   ]
+  },
+  {
+   "frame": 63,
+   "tempo_s": 2.5833,
+   "arquivo": "frames/frame_0063.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.22359,
+   "audio_pico": 0.79761,
+   "movimento_mae_vs_anterior": 4.186,
+   "cor_media_rgb": [
+    57.8,
+    43.9,
+    55.3
+   ]
+  },
+  {
+   "frame": 64,
+   "tempo_s": 2.625,
+   "arquivo": "frames/frame_0064.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.21844,
+   "audio_pico": 0.69296,
+   "movimento_mae_vs_anterior": 6.707,
+   "cor_media_rgb": [
+    59.1,
+    44.2,
+    55.0
+   ]
+  },
+  {
+   "frame": 65,
+   "tempo_s": 2.6667,
+   "arquivo": "frames/frame_0065.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.12343,
+   "audio_pico": 0.31631,
+   "movimento_mae_vs_anterior": 7.636,
+   "cor_media_rgb": [
+    59.7,
+    44.1,
+    55.0
+   ]
+  },
+  {
+   "frame": 66,
+   "tempo_s": 2.7083,
+   "arquivo": "frames/frame_0066.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.18662,
+   "audio_pico": 0.5657,
+   "movimento_mae_vs_anterior": 6.262,
+   "cor_media_rgb": [
+    60.1,
+    44.2,
+    54.5
+   ]
+  },
+  {
+   "frame": 67,
+   "tempo_s": 2.75,
+   "arquivo": "frames/frame_0067.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.19004,
+   "audio_pico": 0.57349,
+   "movimento_mae_vs_anterior": 5.25,
+   "cor_media_rgb": [
+    60.6,
+    44.4,
+    54.5
+   ]
+  },
+  {
+   "frame": 68,
+   "tempo_s": 2.7917,
+   "arquivo": "frames/frame_0068.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.10301,
+   "audio_pico": 0.25562,
+   "movimento_mae_vs_anterior": 4.6,
+   "cor_media_rgb": [
+    61.4,
+    45.0,
+    54.9
+   ]
+  },
+  {
+   "frame": 69,
+   "tempo_s": 2.8333,
+   "arquivo": "frames/frame_0069.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.23369,
+   "audio_pico": 0.81662,
+   "movimento_mae_vs_anterior": 5.935,
+   "cor_media_rgb": [
+    61.7,
+    45.2,
+    55.2
+   ]
+  },
+  {
+   "frame": 70,
+   "tempo_s": 2.875,
+   "arquivo": "frames/frame_0070.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.26146,
+   "audio_pico": 0.76917,
+   "movimento_mae_vs_anterior": 5.914,
+   "cor_media_rgb": [
+    61.4,
+    45.2,
+    55.0
+   ]
+  },
+  {
+   "frame": 71,
+   "tempo_s": 2.9167,
+   "arquivo": "frames/frame_0071.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.27368,
+   "audio_pico": 0.71664,
+   "movimento_mae_vs_anterior": 5.069,
+   "cor_media_rgb": [
+    61.3,
+    45.0,
+    54.9
+   ]
+  },
+  {
+   "frame": 72,
+   "tempo_s": 2.9583,
+   "arquivo": "frames/frame_0072.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.11969,
+   "audio_pico": 0.28006,
+   "movimento_mae_vs_anterior": 4.605,
+   "cor_media_rgb": [
+    61.1,
+    45.0,
+    54.8
+   ]
+  },
+  {
+   "frame": 73,
+   "tempo_s": 3.0,
+   "arquivo": "frames/frame_0073.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.14346,
+   "audio_pico": 0.42166,
+   "movimento_mae_vs_anterior": 4.508,
+   "cor_media_rgb": [
+    61.0,
+    44.9,
+    54.9
+   ]
+  },
+  {
+   "frame": 74,
+   "tempo_s": 3.0417,
+   "arquivo": "frames/frame_0074.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.21751,
+   "audio_pico": 0.8324,
+   "movimento_mae_vs_anterior": 3.755,
+   "cor_media_rgb": [
+    60.7,
+    44.8,
+    54.8
+   ]
+  },
+  {
+   "frame": 75,
+   "tempo_s": 3.0833,
+   "arquivo": "frames/frame_0075.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.22903,
+   "audio_pico": 0.85422,
+   "movimento_mae_vs_anterior": 4.049,
+   "cor_media_rgb": [
+    60.5,
+    44.8,
+    55.0
+   ]
+  },
+  {
+   "frame": 76,
+   "tempo_s": 3.125,
+   "arquivo": "frames/frame_0076.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.09552,
+   "audio_pico": 0.32571,
+   "movimento_mae_vs_anterior": 4.849,
+   "cor_media_rgb": [
+    60.2,
+    44.9,
+    55.2
+   ]
+  },
+  {
+   "frame": 77,
+   "tempo_s": 3.1667,
+   "arquivo": "frames/frame_0077.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.05644,
+   "audio_pico": 0.20517,
+   "movimento_mae_vs_anterior": 4.872,
+   "cor_media_rgb": [
+    60.0,
+    45.0,
+    55.7
+   ]
+  },
+  {
+   "frame": 78,
+   "tempo_s": 3.2083,
+   "arquivo": "frames/frame_0078.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.10661,
+   "audio_pico": 0.27585,
+   "movimento_mae_vs_anterior": 4.081,
+   "cor_media_rgb": [
+    59.4,
+    44.8,
+    55.6
+   ]
+  },
+  {
+   "frame": 79,
+   "tempo_s": 3.25,
+   "arquivo": "frames/frame_0079.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.25996,
+   "audio_pico": 0.81879,
+   "movimento_mae_vs_anterior": 4.164,
+   "cor_media_rgb": [
+    59.0,
+    44.5,
+    55.5
+   ]
+  },
+  {
+   "frame": 80,
+   "tempo_s": 3.2917,
+   "arquivo": "frames/frame_0080.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.3007,
+   "audio_pico": 0.88004,
+   "movimento_mae_vs_anterior": 3.877,
+   "cor_media_rgb": [
+    58.6,
+    44.3,
+    55.3
+   ]
+  },
+  {
+   "frame": 81,
+   "tempo_s": 3.3333,
+   "arquivo": "frames/frame_0081.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.25399,
+   "audio_pico": 0.78647,
+   "movimento_mae_vs_anterior": 3.787,
+   "cor_media_rgb": [
+    58.5,
+    44.0,
+    55.3
+   ]
+  },
+  {
+   "frame": 82,
+   "tempo_s": 3.375,
+   "arquivo": "frames/frame_0082.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.23856,
+   "audio_pico": 0.60706,
+   "movimento_mae_vs_anterior": 4.115,
+   "cor_media_rgb": [
+    58.1,
+    43.9,
+    55.1
+   ]
+  },
+  {
+   "frame": 83,
+   "tempo_s": 3.4167,
+   "arquivo": "frames/frame_0083.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.09501,
+   "audio_pico": 0.39923,
+   "movimento_mae_vs_anterior": 4.49,
+   "cor_media_rgb": [
+    57.8,
+    43.7,
+    54.9
+   ]
+  },
+  {
+   "frame": 84,
+   "tempo_s": 3.4583,
+   "arquivo": "frames/frame_0084.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.05388,
+   "audio_pico": 0.18286,
+   "movimento_mae_vs_anterior": 4.216,
+   "cor_media_rgb": [
+    57.9,
+    43.7,
+    55.2
+   ]
+  },
+  {
+   "frame": 85,
+   "tempo_s": 3.5,
+   "arquivo": "frames/frame_0085.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.07979,
+   "audio_pico": 0.18335,
+   "movimento_mae_vs_anterior": 4.709,
+   "cor_media_rgb": [
+    57.2,
+    43.1,
+    54.8
+   ]
+  },
+  {
+   "frame": 86,
+   "tempo_s": 3.5417,
+   "arquivo": "frames/frame_0086.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.04594,
+   "audio_pico": 0.13593,
+   "movimento_mae_vs_anterior": 3.369,
+   "cor_media_rgb": [
+    57.3,
+    43.1,
+    55.1
+   ]
+  },
+  {
+   "frame": 87,
+   "tempo_s": 3.5833,
+   "arquivo": "frames/frame_0087.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03945,
+   "audio_pico": 0.13019,
+   "movimento_mae_vs_anterior": 3.096,
+   "cor_media_rgb": [
+    56.9,
+    42.8,
+    54.6
+   ]
+  },
+  {
+   "frame": 88,
+   "tempo_s": 3.625,
+   "arquivo": "frames/frame_0088.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.02691,
+   "audio_pico": 0.10275,
+   "movimento_mae_vs_anterior": 2.917,
+   "cor_media_rgb": [
+    56.8,
+    42.7,
+    54.5
+   ]
+  },
+  {
+   "frame": 89,
+   "tempo_s": 3.6667,
+   "arquivo": "frames/frame_0089.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01977,
+   "audio_pico": 0.0564,
+   "movimento_mae_vs_anterior": 3.318,
+   "cor_media_rgb": [
+    56.5,
+    42.5,
+    54.3
+   ]
+  },
+  {
+   "frame": 90,
+   "tempo_s": 3.7083,
+   "arquivo": "frames/frame_0090.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01397,
+   "audio_pico": 0.04028,
+   "movimento_mae_vs_anterior": 3.391,
+   "cor_media_rgb": [
+    56.7,
+    42.5,
+    54.6
+   ]
+  },
+  {
+   "frame": 91,
+   "tempo_s": 3.75,
+   "arquivo": "frames/frame_0091.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01797,
+   "audio_pico": 0.04416,
+   "movimento_mae_vs_anterior": 3.911,
+   "cor_media_rgb": [
+    56.5,
+    42.4,
+    54.4
+   ]
+  },
+  {
+   "frame": 92,
+   "tempo_s": 3.7917,
+   "arquivo": "frames/frame_0092.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01549,
+   "audio_pico": 0.05026,
+   "movimento_mae_vs_anterior": 3.962,
+   "cor_media_rgb": [
+    56.9,
+    42.9,
+    54.8
+   ]
+  },
+  {
+   "frame": 93,
+   "tempo_s": 3.8333,
+   "arquivo": "frames/frame_0093.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01872,
+   "audio_pico": 0.0546,
+   "movimento_mae_vs_anterior": 3.902,
+   "cor_media_rgb": [
+    57.1,
+    43.2,
+    55.2
+   ]
+  },
+  {
+   "frame": 94,
+   "tempo_s": 3.875,
+   "arquivo": "frames/frame_0094.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01271,
+   "audio_pico": 0.04266,
+   "movimento_mae_vs_anterior": 4.286,
+   "cor_media_rgb": [
+    57.0,
+    43.2,
+    55.3
+   ]
+  },
+  {
+   "frame": 95,
+   "tempo_s": 3.9167,
+   "arquivo": "frames/frame_0095.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.16605,
+   "audio_pico": 0.72998,
+   "movimento_mae_vs_anterior": 5.138,
+   "cor_media_rgb": [
+    57.3,
+    43.9,
+    55.7
+   ]
+  },
+  {
+   "frame": 96,
+   "tempo_s": 3.9583,
+   "arquivo": "frames/frame_0096.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.25287,
+   "audio_pico": 0.82986,
+   "movimento_mae_vs_anterior": 3.233,
+   "cor_media_rgb": [
+    57.4,
+    43.9,
+    55.6
+   ]
+  },
+  {
+   "frame": 97,
+   "tempo_s": 4.0,
+   "arquivo": "frames/frame_0097.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.0529,
+   "audio_pico": 0.30005,
+   "movimento_mae_vs_anterior": 3.972,
+   "cor_media_rgb": [
+    58.0,
+    44.1,
+    55.6
+   ]
+  },
+  {
+   "frame": 98,
+   "tempo_s": 4.0417,
+   "arquivo": "frames/frame_0098.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03613,
+   "audio_pico": 0.26761,
+   "movimento_mae_vs_anterior": 4.345,
+   "cor_media_rgb": [
+    59.3,
+    44.6,
+    55.9
+   ]
+  },
+  {
+   "frame": 99,
+   "tempo_s": 4.0833,
+   "arquivo": "frames/frame_0099.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.26534,
+   "audio_pico": 0.77118,
+   "movimento_mae_vs_anterior": 4.775,
+   "cor_media_rgb": [
+    60.1,
+    45.0,
+    55.8
+   ]
+  },
+  {
+   "frame": 100,
+   "tempo_s": 4.125,
+   "arquivo": "frames/frame_0100.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.22661,
+   "audio_pico": 0.68436,
+   "movimento_mae_vs_anterior": 6.54,
+   "cor_media_rgb": [
+    61.3,
+    45.4,
+    55.8
+   ]
+  },
+  {
+   "frame": 101,
+   "tempo_s": 4.1667,
+   "arquivo": "frames/frame_0101.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.14786,
+   "audio_pico": 0.50745,
+   "movimento_mae_vs_anterior": 7.672,
+   "cor_media_rgb": [
+    62.7,
+    46.2,
+    56.0
+   ]
+  },
+  {
+   "frame": 102,
+   "tempo_s": 4.2083,
+   "arquivo": "frames/frame_0102.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.2064,
+   "audio_pico": 0.57925,
+   "movimento_mae_vs_anterior": 8.328,
+   "cor_media_rgb": [
+    62.7,
+    45.9,
+    55.8
+   ]
+  },
+  {
+   "frame": 103,
+   "tempo_s": 4.25,
+   "arquivo": "frames/frame_0103.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.2747,
+   "audio_pico": 0.58044,
+   "movimento_mae_vs_anterior": 7.868,
+   "cor_media_rgb": [
+    62.0,
+    45.3,
+    54.7
+   ]
+  },
+  {
+   "frame": 104,
+   "tempo_s": 4.2917,
+   "arquivo": "frames/frame_0104.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.14219,
+   "audio_pico": 0.40781,
+   "movimento_mae_vs_anterior": 6.9,
+   "cor_media_rgb": [
+    62.1,
+    45.1,
+    54.5
+   ]
+  },
+  {
+   "frame": 105,
+   "tempo_s": 4.3333,
+   "arquivo": "frames/frame_0105.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.16748,
+   "audio_pico": 0.48111,
+   "movimento_mae_vs_anterior": 5.649,
+   "cor_media_rgb": [
+    62.1,
+    45.0,
+    54.4
+   ]
+  },
+  {
+   "frame": 106,
+   "tempo_s": 4.375,
+   "arquivo": "frames/frame_0106.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.22509,
+   "audio_pico": 0.61017,
+   "movimento_mae_vs_anterior": 4.318,
+   "cor_media_rgb": [
+    62.0,
+    44.8,
+    54.3
+   ]
+  },
+  {
+   "frame": 107,
+   "tempo_s": 4.4167,
+   "arquivo": "frames/frame_0107.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.04662,
+   "audio_pico": 0.13715,
+   "movimento_mae_vs_anterior": 3.954,
+   "cor_media_rgb": [
+    62.1,
+    44.9,
+    54.4
+   ]
+  },
+  {
+   "frame": 108,
+   "tempo_s": 4.4583,
+   "arquivo": "frames/frame_0108.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03267,
+   "audio_pico": 0.33453,
+   "movimento_mae_vs_anterior": 5.25,
+   "cor_media_rgb": [
+    62.7,
+    45.4,
+    54.8
+   ]
+  },
+  {
+   "frame": 109,
+   "tempo_s": 4.5,
+   "arquivo": "frames/frame_0109.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.1481,
+   "audio_pico": 0.51227,
+   "movimento_mae_vs_anterior": 6.733,
+   "cor_media_rgb": [
+    63.6,
+    46.0,
+    55.5
+   ]
+  },
+  {
+   "frame": 110,
+   "tempo_s": 4.5417,
+   "arquivo": "frames/frame_0110.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.21419,
+   "audio_pico": 0.56442,
+   "movimento_mae_vs_anterior": 7.942,
+   "cor_media_rgb": [
+    63.5,
+    45.8,
+    55.7
+   ]
+  },
+  {
+   "frame": 111,
+   "tempo_s": 4.5833,
+   "arquivo": "frames/frame_0111.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.14787,
+   "audio_pico": 0.3848,
+   "movimento_mae_vs_anterior": 8.697,
+   "cor_media_rgb": [
+    62.4,
+    45.3,
+    55.4
+   ]
+  },
+  {
+   "frame": 112,
+   "tempo_s": 4.625,
+   "arquivo": "frames/frame_0112.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.16009,
+   "audio_pico": 0.36438,
+   "movimento_mae_vs_anterior": 8.446,
+   "cor_media_rgb": [
+    60.4,
+    44.5,
+    55.3
+   ]
+  },
+  {
+   "frame": 113,
+   "tempo_s": 4.6667,
+   "arquivo": "frames/frame_0113.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.20133,
+   "audio_pico": 0.56009,
+   "movimento_mae_vs_anterior": 7.202,
+   "cor_media_rgb": [
+    59.7,
+    44.2,
+    55.3
+   ]
+  },
+  {
+   "frame": 114,
+   "tempo_s": 4.7083,
+   "arquivo": "frames/frame_0114.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.31559,
+   "audio_pico": 0.74603,
+   "movimento_mae_vs_anterior": 5.261,
+   "cor_media_rgb": [
+    60.0,
+    44.5,
+    55.6
+   ]
+  },
+  {
+   "frame": 115,
+   "tempo_s": 4.75,
+   "arquivo": "frames/frame_0115.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.35633,
+   "audio_pico": 0.7355,
+   "movimento_mae_vs_anterior": 4.027,
+   "cor_media_rgb": [
+    60.4,
+    44.7,
+    55.6
+   ]
+  },
+  {
+   "frame": 116,
+   "tempo_s": 4.7917,
+   "arquivo": "frames/frame_0116.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.19521,
+   "audio_pico": 0.52573,
+   "movimento_mae_vs_anterior": 3.448,
+   "cor_media_rgb": [
+    60.8,
+    45.1,
+    55.7
+   ]
+  },
+  {
+   "frame": 117,
+   "tempo_s": 4.8333,
+   "arquivo": "frames/frame_0117.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.06891,
+   "audio_pico": 0.21036,
+   "movimento_mae_vs_anterior": 3.173,
+   "cor_media_rgb": [
+    61.3,
+    45.5,
+    56.3
+   ]
+  },
+  {
+   "frame": 118,
+   "tempo_s": 4.875,
+   "arquivo": "frames/frame_0118.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01178,
+   "audio_pico": 0.03531,
+   "movimento_mae_vs_anterior": 3.69,
+   "cor_media_rgb": [
+    61.3,
+    45.4,
+    56.3
+   ]
+  },
+  {
+   "frame": 119,
+   "tempo_s": 4.9167,
+   "arquivo": "frames/frame_0119.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01402,
+   "audio_pico": 0.04028,
+   "movimento_mae_vs_anterior": 4.179,
+   "cor_media_rgb": [
+    60.8,
+    45.0,
+    56.0
+   ]
+  },
+  {
+   "frame": 120,
+   "tempo_s": 4.9583,
+   "arquivo": "frames/frame_0120.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03788,
+   "audio_pico": 0.27325,
+   "movimento_mae_vs_anterior": 4.044,
+   "cor_media_rgb": [
+    60.3,
+    44.7,
+    55.6
+   ]
+  },
+  {
+   "frame": 121,
+   "tempo_s": 5.0,
+   "arquivo": "frames/frame_0121.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.24323,
+   "audio_pico": 0.72375,
+   "movimento_mae_vs_anterior": 3.699,
+   "cor_media_rgb": [
+    60.2,
+    44.6,
+    55.8
+   ]
+  },
+  {
+   "frame": 122,
+   "tempo_s": 5.0417,
+   "arquivo": "frames/frame_0122.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.28991,
+   "audio_pico": 0.72559,
+   "movimento_mae_vs_anterior": 2.989,
+   "cor_media_rgb": [
+    60.3,
+    44.6,
+    56.1
+   ]
+  },
+  {
+   "frame": 123,
+   "tempo_s": 5.0833,
+   "arquivo": "frames/frame_0123.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.26303,
+   "audio_pico": 0.68634,
+   "movimento_mae_vs_anterior": 2.745,
+   "cor_media_rgb": [
+    60.1,
+    44.6,
+    56.1
+   ]
+  },
+  {
+   "frame": 124,
+   "tempo_s": 5.125,
+   "arquivo": "frames/frame_0124.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.14994,
+   "audio_pico": 0.44064,
+   "movimento_mae_vs_anterior": 2.675,
+   "cor_media_rgb": [
+    60.1,
+    44.7,
+    56.2
+   ]
+  },
+  {
+   "frame": 125,
+   "tempo_s": 5.1667,
+   "arquivo": "frames/frame_0125.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.04756,
+   "audio_pico": 0.1412,
+   "movimento_mae_vs_anterior": 3.602,
+   "cor_media_rgb": [
+    60.3,
+    44.9,
+    56.6
+   ]
+  },
+  {
+   "frame": 126,
+   "tempo_s": 5.2083,
+   "arquivo": "frames/frame_0126.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03997,
+   "audio_pico": 0.13257,
+   "movimento_mae_vs_anterior": 3.966,
+   "cor_media_rgb": [
+    60.3,
+    44.8,
+    56.8
+   ]
+  },
+  {
+   "frame": 127,
+   "tempo_s": 5.25,
+   "arquivo": "frames/frame_0127.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.02224,
+   "audio_pico": 0.07425,
+   "movimento_mae_vs_anterior": 3.719,
+   "cor_media_rgb": [
+    60.0,
+    44.6,
+    56.5
+   ]
+  },
+  {
+   "frame": 128,
+   "tempo_s": 5.2917,
+   "arquivo": "frames/frame_0128.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03015,
+   "audio_pico": 0.11798,
+   "movimento_mae_vs_anterior": 3.324,
+   "cor_media_rgb": [
+    59.6,
+    44.4,
+    56.3
+   ]
+  },
+  {
+   "frame": 129,
+   "tempo_s": 5.3333,
+   "arquivo": "frames/frame_0129.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.07189,
+   "audio_pico": 0.2063,
+   "movimento_mae_vs_anterior": 3.813,
+   "cor_media_rgb": [
+    59.4,
+    44.2,
+    56.2
+   ]
+  },
+  {
+   "frame": 130,
+   "tempo_s": 5.375,
+   "arquivo": "frames/frame_0130.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.06064,
+   "audio_pico": 0.16736,
+   "movimento_mae_vs_anterior": 4.371,
+   "cor_media_rgb": [
+    59.4,
+    44.1,
+    56.4
+   ]
+  },
+  {
+   "frame": 131,
+   "tempo_s": 5.4167,
+   "arquivo": "frames/frame_0131.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01333,
+   "audio_pico": 0.0386,
+   "movimento_mae_vs_anterior": 4.523,
+   "cor_media_rgb": [
+    59.3,
+    44.1,
+    56.2
+   ]
+  },
+  {
+   "frame": 132,
+   "tempo_s": 5.4583,
+   "arquivo": "frames/frame_0132.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01411,
+   "audio_pico": 0.04321,
+   "movimento_mae_vs_anterior": 3.587,
+   "cor_media_rgb": [
+    59.5,
+    44.2,
+    56.5
+   ]
+  },
+  {
+   "frame": 133,
+   "tempo_s": 5.5,
+   "arquivo": "frames/frame_0133.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01648,
+   "audio_pico": 0.04727,
+   "movimento_mae_vs_anterior": 3.774,
+   "cor_media_rgb": [
+    60.0,
+    44.8,
+    57.3
+   ]
+  },
+  {
+   "frame": 134,
+   "tempo_s": 5.5417,
+   "arquivo": "frames/frame_0134.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01254,
+   "audio_pico": 0.03015,
+   "movimento_mae_vs_anterior": 4.11,
+   "cor_media_rgb": [
+    60.5,
+    45.1,
+    57.3
+   ]
+  },
+  {
+   "frame": 135,
+   "tempo_s": 5.5833,
+   "arquivo": "frames/frame_0135.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01216,
+   "audio_pico": 0.03497,
+   "movimento_mae_vs_anterior": 4.87,
+   "cor_media_rgb": [
+    61.5,
+    45.2,
+    57.1
+   ]
+  },
+  {
+   "frame": 136,
+   "tempo_s": 5.625,
+   "arquivo": "frames/frame_0136.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01408,
+   "audio_pico": 0.04617,
+   "movimento_mae_vs_anterior": 7.199,
+   "cor_media_rgb": [
+    61.1,
+    44.5,
+    56.1
+   ]
+  },
+  {
+   "frame": 137,
+   "tempo_s": 5.6667,
+   "arquivo": "frames/frame_0137.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01608,
+   "audio_pico": 0.04651,
+   "movimento_mae_vs_anterior": 8.53,
+   "cor_media_rgb": [
+    62.4,
+    44.5,
+    55.9
+   ]
+  },
+  {
+   "frame": 138,
+   "tempo_s": 5.7083,
+   "arquivo": "frames/frame_0138.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01427,
+   "audio_pico": 0.0376,
+   "movimento_mae_vs_anterior": 8.369,
+   "cor_media_rgb": [
+    62.8,
+    44.5,
+    55.4
+   ]
+  },
+  {
+   "frame": 139,
+   "tempo_s": 5.75,
+   "arquivo": "frames/frame_0139.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01437,
+   "audio_pico": 0.03543,
+   "movimento_mae_vs_anterior": 6.923,
+   "cor_media_rgb": [
+    63.5,
+    44.6,
+    55.3
+   ]
+  },
+  {
+   "frame": 140,
+   "tempo_s": 5.7917,
+   "arquivo": "frames/frame_0140.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.05758,
+   "audio_pico": 0.19098,
+   "movimento_mae_vs_anterior": 7.072,
+   "cor_media_rgb": [
+    64.5,
+    45.4,
+    55.6
+   ]
+  },
+  {
+   "frame": 141,
+   "tempo_s": 5.8333,
+   "arquivo": "frames/frame_0141.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.16401,
+   "audio_pico": 0.36285,
+   "movimento_mae_vs_anterior": 5.47,
+   "cor_media_rgb": [
+    65.0,
+    45.8,
+    56.2
+   ]
+  },
+  {
+   "frame": 142,
+   "tempo_s": 5.875,
+   "arquivo": "frames/frame_0142.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.07739,
+   "audio_pico": 0.27136,
+   "movimento_mae_vs_anterior": 4.731,
+   "cor_media_rgb": [
+    64.5,
+    45.7,
+    56.0
+   ]
+  },
+  {
+   "frame": 143,
+   "tempo_s": 5.9167,
+   "arquivo": "frames/frame_0143.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01916,
+   "audio_pico": 0.07684,
+   "movimento_mae_vs_anterior": 5.708,
+   "cor_media_rgb": [
+    64.2,
+    45.4,
+    55.9
+   ]
+  },
+  {
+   "frame": 144,
+   "tempo_s": 5.9583,
+   "arquivo": "frames/frame_0144.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.02243,
+   "audio_pico": 0.06448,
+   "movimento_mae_vs_anterior": 7.396,
+   "cor_media_rgb": [
+    64.0,
+    45.1,
+    55.4
+   ]
+  },
+  {
+   "frame": 145,
+   "tempo_s": 6.0,
+   "arquivo": "frames/frame_0145.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01852,
+   "audio_pico": 0.05896,
+   "movimento_mae_vs_anterior": 8.129,
+   "cor_media_rgb": [
+    63.8,
+    44.9,
+    55.3
+   ]
+  },
+  {
+   "frame": 146,
+   "tempo_s": 6.0417,
+   "arquivo": "frames/frame_0146.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03084,
+   "audio_pico": 0.1113,
+   "movimento_mae_vs_anterior": 8.329,
+   "cor_media_rgb": [
+    63.3,
+    44.5,
+    55.2
+   ]
+  },
+  {
+   "frame": 147,
+   "tempo_s": 6.0833,
+   "arquivo": "frames/frame_0147.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.15566,
+   "audio_pico": 0.43317,
+   "movimento_mae_vs_anterior": 9.206,
+   "cor_media_rgb": [
+    61.7,
+    43.9,
+    54.6
+   ]
+  },
+  {
+   "frame": 148,
+   "tempo_s": 6.125,
+   "arquivo": "frames/frame_0148.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.18673,
+   "audio_pico": 0.45935,
+   "movimento_mae_vs_anterior": 8.061,
+   "cor_media_rgb": [
+    61.1,
+    44.0,
+    55.2
+   ]
+  },
+  {
+   "frame": 149,
+   "tempo_s": 6.1667,
+   "arquivo": "frames/frame_0149.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.16114,
+   "audio_pico": 0.35284,
+   "movimento_mae_vs_anterior": 5.512,
+   "cor_media_rgb": [
+    61.2,
+    44.2,
+    55.2
+   ]
+  },
+  {
+   "frame": 150,
+   "tempo_s": 6.2083,
+   "arquivo": "frames/frame_0150.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.23293,
+   "audio_pico": 0.74277,
+   "movimento_mae_vs_anterior": 4.489,
+   "cor_media_rgb": [
+    61.4,
+    44.3,
+    55.2
+   ]
+  },
+  {
+   "frame": 151,
+   "tempo_s": 6.25,
+   "arquivo": "frames/frame_0151.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.26908,
+   "audio_pico": 0.79706,
+   "movimento_mae_vs_anterior": 4.406,
+   "cor_media_rgb": [
+    61.3,
+    44.2,
+    54.5
+   ]
+  },
+  {
+   "frame": 152,
+   "tempo_s": 6.2917,
+   "arquivo": "frames/frame_0152.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.16332,
+   "audio_pico": 0.65976,
+   "movimento_mae_vs_anterior": 6.043,
+   "cor_media_rgb": [
+    61.9,
+    44.1,
+    54.9
+   ]
+  },
+  {
+   "frame": 153,
+   "tempo_s": 6.3333,
+   "arquivo": "frames/frame_0153.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.11311,
+   "audio_pico": 0.3273,
+   "movimento_mae_vs_anterior": 6.18,
+   "cor_media_rgb": [
+    61.3,
+    43.9,
+    54.7
+   ]
+  },
+  {
+   "frame": 154,
+   "tempo_s": 6.375,
+   "arquivo": "frames/frame_0154.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.17658,
+   "audio_pico": 0.6723,
+   "movimento_mae_vs_anterior": 5.806,
+   "cor_media_rgb": [
+    60.8,
+    43.7,
+    55.0
+   ]
+  },
+  {
+   "frame": 155,
+   "tempo_s": 6.4167,
+   "arquivo": "frames/frame_0155.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.16309,
+   "audio_pico": 0.71924,
+   "movimento_mae_vs_anterior": 5.569,
+   "cor_media_rgb": [
+    60.2,
+    43.7,
+    54.8
+   ]
+  },
+  {
+   "frame": 156,
+   "tempo_s": 6.4583,
+   "arquivo": "frames/frame_0156.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.12398,
+   "audio_pico": 0.50159,
+   "movimento_mae_vs_anterior": 4.783,
+   "cor_media_rgb": [
+    61.0,
+    44.1,
+    55.8
+   ]
+  },
+  {
+   "frame": 157,
+   "tempo_s": 6.5,
+   "arquivo": "frames/frame_0157.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.06143,
+   "audio_pico": 0.2023,
+   "movimento_mae_vs_anterior": 3.977,
+   "cor_media_rgb": [
+    60.9,
+    44.4,
+    56.1
+   ]
+  },
+  {
+   "frame": 158,
+   "tempo_s": 6.5417,
+   "arquivo": "frames/frame_0158.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03543,
+   "audio_pico": 0.13147,
+   "movimento_mae_vs_anterior": 4.086,
+   "cor_media_rgb": [
+    61.2,
+    44.5,
+    56.5
+   ]
+  },
+  {
+   "frame": 159,
+   "tempo_s": 6.5833,
+   "arquivo": "frames/frame_0159.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.04556,
+   "audio_pico": 0.14008,
+   "movimento_mae_vs_anterior": 4.22,
+   "cor_media_rgb": [
+    60.9,
+    44.4,
+    55.9
+   ]
+  },
+  {
+   "frame": 160,
+   "tempo_s": 6.625,
+   "arquivo": "frames/frame_0160.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.04025,
+   "audio_pico": 0.11243,
+   "movimento_mae_vs_anterior": 4.421,
+   "cor_media_rgb": [
+    61.6,
+    44.3,
+    56.5
+   ]
+  },
+  {
+   "frame": 161,
+   "tempo_s": 6.6667,
+   "arquivo": "frames/frame_0161.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.07557,
+   "audio_pico": 0.37381,
+   "movimento_mae_vs_anterior": 4.305,
+   "cor_media_rgb": [
+    61.3,
+    44.1,
+    56.1
+   ]
+  },
+  {
+   "frame": 162,
+   "tempo_s": 6.7083,
+   "arquivo": "frames/frame_0162.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.15872,
+   "audio_pico": 0.47678,
+   "movimento_mae_vs_anterior": 3.786,
+   "cor_media_rgb": [
+    61.3,
+    44.0,
+    56.4
+   ]
+  },
+  {
+   "frame": 163,
+   "tempo_s": 6.75,
+   "arquivo": "frames/frame_0163.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.08115,
+   "audio_pico": 0.3316,
+   "movimento_mae_vs_anterior": 4.365,
+   "cor_media_rgb": [
+    60.9,
+    44.0,
+    56.0
+   ]
+  },
+  {
+   "frame": 164,
+   "tempo_s": 6.7917,
+   "arquivo": "frames/frame_0164.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.08011,
+   "audio_pico": 0.35446,
+   "movimento_mae_vs_anterior": 4.111,
+   "cor_media_rgb": [
+    61.6,
+    44.4,
+    57.0
+   ]
+  },
+  {
+   "frame": 165,
+   "tempo_s": 6.8333,
+   "arquivo": "frames/frame_0165.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.23175,
+   "audio_pico": 0.61606,
+   "movimento_mae_vs_anterior": 3.835,
+   "cor_media_rgb": [
+    61.6,
+    44.7,
+    57.1
+   ]
+  },
+  {
+   "frame": 166,
+   "tempo_s": 6.875,
+   "arquivo": "frames/frame_0166.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.20963,
+   "audio_pico": 0.57748,
+   "movimento_mae_vs_anterior": 3.974,
+   "cor_media_rgb": [
+    61.8,
+    44.9,
+    57.5
+   ]
+  },
+  {
+   "frame": 167,
+   "tempo_s": 6.9167,
+   "arquivo": "frames/frame_0167.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.04437,
+   "audio_pico": 0.16434,
+   "movimento_mae_vs_anterior": 3.213,
+   "cor_media_rgb": [
+    61.4,
+    44.9,
+    57.0
+   ]
+  },
+  {
+   "frame": 168,
+   "tempo_s": 6.9583,
+   "arquivo": "frames/frame_0168.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01712,
+   "audio_pico": 0.1178,
+   "movimento_mae_vs_anterior": 2.682,
+   "cor_media_rgb": [
+    62.3,
+    45.1,
+    57.5
+   ]
+  },
+  {
+   "frame": 169,
+   "tempo_s": 7.0,
+   "arquivo": "frames/frame_0169.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.10447,
+   "audio_pico": 0.45691,
+   "movimento_mae_vs_anterior": 3.502,
+   "cor_media_rgb": [
+    62.5,
+    45.1,
+    57.3
+   ]
+  },
+  {
+   "frame": 170,
+   "tempo_s": 7.0417,
+   "arquivo": "frames/frame_0170.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.20244,
+   "audio_pico": 0.6553,
+   "movimento_mae_vs_anterior": 3.446,
+   "cor_media_rgb": [
+    62.7,
+    45.1,
+    57.4
+   ]
+  },
+  {
+   "frame": 171,
+   "tempo_s": 7.0833,
+   "arquivo": "frames/frame_0171.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.27002,
+   "audio_pico": 0.86725,
+   "movimento_mae_vs_anterior": 3.442,
+   "cor_media_rgb": [
+    62.5,
+    45.0,
+    56.8
+   ]
+  },
+  {
+   "frame": 172,
+   "tempo_s": 7.125,
+   "arquivo": "frames/frame_0172.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.09958,
+   "audio_pico": 0.44067,
+   "movimento_mae_vs_anterior": 3.193,
+   "cor_media_rgb": [
+    63.4,
+    45.4,
+    57.7
+   ]
+  },
+  {
+   "frame": 173,
+   "tempo_s": 7.1667,
+   "arquivo": "frames/frame_0173.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01419,
+   "audio_pico": 0.05179,
+   "movimento_mae_vs_anterior": 2.753,
+   "cor_media_rgb": [
+    63.4,
+    45.6,
+    57.8
+   ]
+  },
+  {
+   "frame": 174,
+   "tempo_s": 7.2083,
+   "arquivo": "frames/frame_0174.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.02118,
+   "audio_pico": 0.17551,
+   "movimento_mae_vs_anterior": 2.603,
+   "cor_media_rgb": [
+    63.5,
+    45.6,
+    58.0
+   ]
+  },
+  {
+   "frame": 175,
+   "tempo_s": 7.25,
+   "arquivo": "frames/frame_0175.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.0547,
+   "audio_pico": 0.2478,
+   "movimento_mae_vs_anterior": 4.046,
+   "cor_media_rgb": [
+    62.6,
+    45.2,
+    57.4
+   ]
+  },
+  {
+   "frame": 176,
+   "tempo_s": 7.2917,
+   "arquivo": "frames/frame_0176.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.14425,
+   "audio_pico": 0.36771,
+   "movimento_mae_vs_anterior": 4.86,
+   "cor_media_rgb": [
+    62.5,
+    44.9,
+    57.7
+   ]
+  },
+  {
+   "frame": 177,
+   "tempo_s": 7.3333,
+   "arquivo": "frames/frame_0177.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.08946,
+   "audio_pico": 0.27853,
+   "movimento_mae_vs_anterior": 4.637,
+   "cor_media_rgb": [
+    62.1,
+    44.8,
+    57.5
+   ]
+  },
+  {
+   "frame": 178,
+   "tempo_s": 7.375,
+   "arquivo": "frames/frame_0178.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.02314,
+   "audio_pico": 0.04971,
+   "movimento_mae_vs_anterior": 5.298,
+   "cor_media_rgb": [
+    60.6,
+    43.4,
+    56.7
+   ]
+  },
+  {
+   "frame": 179,
+   "tempo_s": 7.4167,
+   "arquivo": "frames/frame_0179.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01359,
+   "audio_pico": 0.04929,
+   "movimento_mae_vs_anterior": 4.361,
+   "cor_media_rgb": [
+    59.4,
+    43.0,
+    56.1
+   ]
+  },
+  {
+   "frame": 180,
+   "tempo_s": 7.4583,
+   "arquivo": "frames/frame_0180.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01537,
+   "audio_pico": 0.05612,
+   "movimento_mae_vs_anterior": 5.018,
+   "cor_media_rgb": [
+    59.4,
+    43.1,
+    56.9
+   ]
+  },
+  {
+   "frame": 181,
+   "tempo_s": 7.5,
+   "arquivo": "frames/frame_0181.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01682,
+   "audio_pico": 0.05118,
+   "movimento_mae_vs_anterior": 4.722,
+   "cor_media_rgb": [
+    59.3,
+    43.5,
+    57.2
+   ]
+  },
+  {
+   "frame": 182,
+   "tempo_s": 7.5417,
+   "arquivo": "frames/frame_0182.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.0147,
+   "audio_pico": 0.04364,
+   "movimento_mae_vs_anterior": 5.099,
+   "cor_media_rgb": [
+    60.2,
+    43.8,
+    57.5
+   ]
+  },
+  {
+   "frame": 183,
+   "tempo_s": 7.5833,
+   "arquivo": "frames/frame_0183.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01655,
+   "audio_pico": 0.04385,
+   "movimento_mae_vs_anterior": 7.002,
+   "cor_media_rgb": [
+    59.9,
+    43.3,
+    56.5
+   ]
+  },
+  {
+   "frame": 184,
+   "tempo_s": 7.625,
+   "arquivo": "frames/frame_0184.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01526,
+   "audio_pico": 0.03946,
+   "movimento_mae_vs_anterior": 9.718,
+   "cor_media_rgb": [
+    56.4,
+    40.4,
+    55.1
+   ]
+  },
+  {
+   "frame": 185,
+   "tempo_s": 7.6667,
+   "arquivo": "frames/frame_0185.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.02639,
+   "audio_pico": 0.10834,
+   "movimento_mae_vs_anterior": 9.339,
+   "cor_media_rgb": [
+    56.5,
+    39.9,
+    54.2
+   ]
+  },
+  {
+   "frame": 186,
+   "tempo_s": 7.7083,
+   "arquivo": "frames/frame_0186.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.02245,
+   "audio_pico": 0.09927,
+   "movimento_mae_vs_anterior": 8.855,
+   "cor_media_rgb": [
+    58.0,
+    40.5,
+    54.3
+   ]
+  },
+  {
+   "frame": 187,
+   "tempo_s": 7.75,
+   "arquivo": "frames/frame_0187.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.02157,
+   "audio_pico": 0.06808,
+   "movimento_mae_vs_anterior": 7.968,
+   "cor_media_rgb": [
+    58.8,
+    41.1,
+    54.1
+   ]
+  },
+  {
+   "frame": 188,
+   "tempo_s": 7.7917,
+   "arquivo": "frames/frame_0188.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01772,
+   "audio_pico": 0.05713,
+   "movimento_mae_vs_anterior": 6.326,
+   "cor_media_rgb": [
+    60.0,
+    41.7,
+    54.6
+   ]
+  },
+  {
+   "frame": 189,
+   "tempo_s": 7.8333,
+   "arquivo": "frames/frame_0189.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01268,
+   "audio_pico": 0.0322,
+   "movimento_mae_vs_anterior": 5.912,
+   "cor_media_rgb": [
+    61.3,
+    43.0,
+    55.3
+   ]
+  },
+  {
+   "frame": 190,
+   "tempo_s": 7.875,
+   "arquivo": "frames/frame_0190.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.26378,
+   "audio_pico": 0.89908,
+   "movimento_mae_vs_anterior": 8.247,
+   "cor_media_rgb": [
+    63.0,
+    44.0,
+    56.0
+   ]
+  },
+  {
+   "frame": 191,
+   "tempo_s": 7.9167,
+   "arquivo": "frames/frame_0191.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.05224,
+   "audio_pico": 0.17291,
+   "movimento_mae_vs_anterior": 10.407,
+   "cor_media_rgb": [
+    62.6,
+    44.0,
+    55.2
+   ]
+  },
+  {
+   "frame": 192,
+   "tempo_s": 7.9583,
+   "arquivo": "frames/frame_0192.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01189,
+   "audio_pico": 0.03497,
+   "movimento_mae_vs_anterior": 8.964,
+   "cor_media_rgb": [
+    59.5,
+    42.6,
+    55.0
+   ]
+  },
+  {
+   "frame": 193,
+   "tempo_s": 8.0,
+   "arquivo": "frames/frame_0193.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.02284,
+   "audio_pico": 0.05884,
+   "movimento_mae_vs_anterior": 6.803,
+   "cor_media_rgb": [
+    57.0,
+    41.6,
+    54.4
+   ]
+  },
+  {
+   "frame": 194,
+   "tempo_s": 8.0417,
+   "arquivo": "frames/frame_0194.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01592,
+   "audio_pico": 0.04379,
+   "movimento_mae_vs_anterior": 5.051,
+   "cor_media_rgb": [
+    58.1,
+    42.2,
+    55.0
+   ]
+  },
+  {
+   "frame": 195,
+   "tempo_s": 8.0833,
+   "arquivo": "frames/frame_0195.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.22443,
+   "audio_pico": 0.76382,
+   "movimento_mae_vs_anterior": 7.028,
+   "cor_media_rgb": [
+    58.8,
+    42.6,
+    54.7
+   ]
+  },
+  {
+   "frame": 196,
+   "tempo_s": 8.125,
+   "arquivo": "frames/frame_0196.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.09766,
+   "audio_pico": 0.32953,
+   "movimento_mae_vs_anterior": 5.139,
+   "cor_media_rgb": [
+    59.5,
+    43.1,
+    55.4
+   ]
+  },
+  {
+   "frame": 197,
+   "tempo_s": 8.1667,
+   "arquivo": "frames/frame_0197.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01894,
+   "audio_pico": 0.0506,
+   "movimento_mae_vs_anterior": 5.136,
+   "cor_media_rgb": [
+    59.4,
+    43.3,
+    55.5
+   ]
+  },
+  {
+   "frame": 198,
+   "tempo_s": 8.2083,
+   "arquivo": "frames/frame_0198.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01716,
+   "audio_pico": 0.07019,
+   "movimento_mae_vs_anterior": 5.33,
+   "cor_media_rgb": [
+    59.3,
+    43.2,
+    55.9
+   ]
+  },
+  {
+   "frame": 199,
+   "tempo_s": 8.25,
+   "arquivo": "frames/frame_0199.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.06243,
+   "audio_pico": 0.16815,
+   "movimento_mae_vs_anterior": 4.29,
+   "cor_media_rgb": [
+    59.1,
+    42.8,
+    55.3
+   ]
+  },
+  {
+   "frame": 200,
+   "tempo_s": 8.2917,
+   "arquivo": "frames/frame_0200.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.05806,
+   "audio_pico": 0.15726,
+   "movimento_mae_vs_anterior": 4.931,
+   "cor_media_rgb": [
+    59.1,
+    42.4,
+    54.9
+   ]
+  },
+  {
+   "frame": 201,
+   "tempo_s": 8.3333,
+   "arquivo": "frames/frame_0201.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.05091,
+   "audio_pico": 0.15845,
+   "movimento_mae_vs_anterior": 5.362,
+   "cor_media_rgb": [
+    59.1,
+    42.0,
+    54.3
+   ]
+  },
+  {
+   "frame": 202,
+   "tempo_s": 8.375,
+   "arquivo": "frames/frame_0202.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.04785,
+   "audio_pico": 0.13419,
+   "movimento_mae_vs_anterior": 6.466,
+   "cor_media_rgb": [
+    59.7,
+    41.9,
+    54.3
+   ]
+  },
+  {
+   "frame": 203,
+   "tempo_s": 8.4167,
+   "arquivo": "frames/frame_0203.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.05002,
+   "audio_pico": 0.13785,
+   "movimento_mae_vs_anterior": 7.179,
+   "cor_media_rgb": [
+    61.3,
+    43.0,
+    54.6
+   ]
+  },
+  {
+   "frame": 204,
+   "tempo_s": 8.4583,
+   "arquivo": "frames/frame_0204.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.04066,
+   "audio_pico": 0.10474,
+   "movimento_mae_vs_anterior": 10.473,
+   "cor_media_rgb": [
+    62.9,
+    44.1,
+    55.5
+   ]
+  },
+  {
+   "frame": 205,
+   "tempo_s": 8.5,
+   "arquivo": "frames/frame_0205.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03609,
+   "audio_pico": 0.09885,
+   "movimento_mae_vs_anterior": 11.537,
+   "cor_media_rgb": [
+    63.3,
+    44.7,
+    55.8
+   ]
+  },
+  {
+   "frame": 206,
+   "tempo_s": 8.5417,
+   "arquivo": "frames/frame_0206.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.02162,
+   "audio_pico": 0.06851,
+   "movimento_mae_vs_anterior": 10.73,
+   "cor_media_rgb": [
+    63.9,
+    45.3,
+    56.8
+   ]
+  },
+  {
+   "frame": 207,
+   "tempo_s": 8.5833,
+   "arquivo": "frames/frame_0207.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01548,
+   "audio_pico": 0.0451,
+   "movimento_mae_vs_anterior": 8.616,
+   "cor_media_rgb": [
+    63.0,
+    45.2,
+    56.3
+   ]
+  },
+  {
+   "frame": 208,
+   "tempo_s": 8.625,
+   "arquivo": "frames/frame_0208.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01655,
+   "audio_pico": 0.04575,
+   "movimento_mae_vs_anterior": 6.405,
+   "cor_media_rgb": [
+    63.0,
+    45.1,
+    56.7
+   ]
+  },
+  {
+   "frame": 209,
+   "tempo_s": 8.6667,
+   "arquivo": "frames/frame_0209.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01129,
+   "audio_pico": 0.03311,
+   "movimento_mae_vs_anterior": 6.011,
+   "cor_media_rgb": [
+    61.3,
+    44.2,
+    56.2
+   ]
+  },
+  {
+   "frame": 210,
+   "tempo_s": 8.7083,
+   "arquivo": "frames/frame_0210.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.07236,
+   "audio_pico": 0.3934,
+   "movimento_mae_vs_anterior": 5.888,
+   "cor_media_rgb": [
+    60.8,
+    43.9,
+    56.7
+   ]
+  },
+  {
+   "frame": 211,
+   "tempo_s": 8.75,
+   "arquivo": "frames/frame_0211.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.28045,
+   "audio_pico": 0.99051,
+   "movimento_mae_vs_anterior": 5.535,
+   "cor_media_rgb": [
+    60.2,
+    43.7,
+    56.5
+   ]
+  },
+  {
+   "frame": 212,
+   "tempo_s": 8.7917,
+   "arquivo": "frames/frame_0212.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.25919,
+   "audio_pico": 0.69897,
+   "movimento_mae_vs_anterior": 5.158,
+   "cor_media_rgb": [
+    60.2,
+    43.8,
+    57.1
+   ]
+  },
+  {
+   "frame": 213,
+   "tempo_s": 8.8333,
+   "arquivo": "frames/frame_0213.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.20019,
+   "audio_pico": 0.67526,
+   "movimento_mae_vs_anterior": 5.141,
+   "cor_media_rgb": [
+    59.8,
+    44.0,
+    57.2
+   ]
+  },
+  {
+   "frame": 214,
+   "tempo_s": 8.875,
+   "arquivo": "frames/frame_0214.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.00898,
+   "audio_pico": 0.03125,
+   "movimento_mae_vs_anterior": 4.9,
+   "cor_media_rgb": [
+    59.5,
+    43.8,
+    57.3
+   ]
+  },
+  {
+   "frame": 215,
+   "tempo_s": 8.9167,
+   "arquivo": "frames/frame_0215.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01336,
+   "audio_pico": 0.09109,
+   "movimento_mae_vs_anterior": 5.097,
+   "cor_media_rgb": [
+    58.4,
+    43.1,
+    56.4
+   ]
+  },
+  {
+   "frame": 216,
+   "tempo_s": 8.9583,
+   "arquivo": "frames/frame_0216.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.07735,
+   "audio_pico": 0.18286,
+   "movimento_mae_vs_anterior": 4.54,
+   "cor_media_rgb": [
+    58.1,
+    42.8,
+    56.3
+   ]
+  },
+  {
+   "frame": 217,
+   "tempo_s": 9.0,
+   "arquivo": "frames/frame_0217.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.08884,
+   "audio_pico": 0.20901,
+   "movimento_mae_vs_anterior": 3.692,
+   "cor_media_rgb": [
+    57.4,
+    42.5,
+    55.8
+   ]
+  },
+  {
+   "frame": 218,
+   "tempo_s": 9.0417,
+   "arquivo": "frames/frame_0218.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.19165,
+   "audio_pico": 0.65204,
+   "movimento_mae_vs_anterior": 2.609,
+   "cor_media_rgb": [
+    57.6,
+    42.5,
+    56.2
+   ]
+  },
+  {
+   "frame": 219,
+   "tempo_s": 9.0833,
+   "arquivo": "frames/frame_0219.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.21055,
+   "audio_pico": 0.67886,
+   "movimento_mae_vs_anterior": 2.384,
+   "cor_media_rgb": [
+    57.2,
+    42.4,
+    55.9
+   ]
+  },
+  {
+   "frame": 220,
+   "tempo_s": 9.125,
+   "arquivo": "frames/frame_0220.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.15491,
+   "audio_pico": 0.41653,
+   "movimento_mae_vs_anterior": 2.375,
+   "cor_media_rgb": [
+    57.2,
+    42.6,
+    56.3
+   ]
+  },
+  {
+   "frame": 221,
+   "tempo_s": 9.1667,
+   "arquivo": "frames/frame_0221.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.21381,
+   "audio_pico": 0.87912,
+   "movimento_mae_vs_anterior": 2.99,
+   "cor_media_rgb": [
+    56.8,
+    42.7,
+    56.2
+   ]
+  },
+  {
+   "frame": 222,
+   "tempo_s": 9.2083,
+   "arquivo": "frames/frame_0222.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.18779,
+   "audio_pico": 0.84897,
+   "movimento_mae_vs_anterior": 3.351,
+   "cor_media_rgb": [
+    57.0,
+    42.8,
+    56.8
+   ]
+  },
+  {
+   "frame": 223,
+   "tempo_s": 9.25,
+   "arquivo": "frames/frame_0223.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.1511,
+   "audio_pico": 0.81519,
+   "movimento_mae_vs_anterior": 2.942,
+   "cor_media_rgb": [
+    56.5,
+    42.7,
+    56.4
+   ]
+  },
+  {
+   "frame": 224,
+   "tempo_s": 9.2917,
+   "arquivo": "frames/frame_0224.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.14198,
+   "audio_pico": 0.7666,
+   "movimento_mae_vs_anterior": 3.557,
+   "cor_media_rgb": [
+    55.9,
+    42.2,
+    56.1
+   ]
+  },
+  {
+   "frame": 225,
+   "tempo_s": 9.3333,
+   "arquivo": "frames/frame_0225.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.11575,
+   "audio_pico": 0.4707,
+   "movimento_mae_vs_anterior": 4.271,
+   "cor_media_rgb": [
+    55.3,
+    42.0,
+    55.4
+   ]
+  },
+  {
+   "frame": 226,
+   "tempo_s": 9.375,
+   "arquivo": "frames/frame_0226.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.09904,
+   "audio_pico": 0.32733,
+   "movimento_mae_vs_anterior": 4.573,
+   "cor_media_rgb": [
+    55.6,
+    42.2,
+    55.7
+   ]
+  },
+  {
+   "frame": 227,
+   "tempo_s": 9.4167,
+   "arquivo": "frames/frame_0227.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03904,
+   "audio_pico": 0.14362,
+   "movimento_mae_vs_anterior": 4.112,
+   "cor_media_rgb": [
+    55.9,
+    42.3,
+    55.2
+   ]
+  },
+  {
+   "frame": 228,
+   "tempo_s": 9.4583,
+   "arquivo": "frames/frame_0228.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.04864,
+   "audio_pico": 0.16708,
+   "movimento_mae_vs_anterior": 3.636,
+   "cor_media_rgb": [
+    56.8,
+    42.7,
+    55.5
+   ]
+  },
+  {
+   "frame": 229,
+   "tempo_s": 9.5,
+   "arquivo": "frames/frame_0229.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.05731,
+   "audio_pico": 0.20026,
+   "movimento_mae_vs_anterior": 3.783,
+   "cor_media_rgb": [
+    57.5,
+    43.0,
+    55.3
+   ]
+  },
+  {
+   "frame": 230,
+   "tempo_s": 9.5417,
+   "arquivo": "frames/frame_0230.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.07108,
+   "audio_pico": 0.25421,
+   "movimento_mae_vs_anterior": 3.228,
+   "cor_media_rgb": [
+    58.2,
+    43.0,
+    55.3
+   ]
+  },
+  {
+   "frame": 231,
+   "tempo_s": 9.5833,
+   "arquivo": "frames/frame_0231.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03222,
+   "audio_pico": 0.13657,
+   "movimento_mae_vs_anterior": 4.143,
+   "cor_media_rgb": [
+    58.3,
+    42.8,
+    54.4
+   ]
+  },
+  {
+   "frame": 232,
+   "tempo_s": 9.625,
+   "arquivo": "frames/frame_0232.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01804,
+   "audio_pico": 0.05338,
+   "movimento_mae_vs_anterior": 4.21,
+   "cor_media_rgb": [
+    58.9,
+    42.9,
+    54.3
+   ]
+  },
+  {
+   "frame": 233,
+   "tempo_s": 9.6667,
+   "arquivo": "frames/frame_0233.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.01336,
+   "audio_pico": 0.03601,
+   "movimento_mae_vs_anterior": 3.466,
+   "cor_media_rgb": [
+    59.0,
+    42.9,
+    53.7
+   ]
+  },
+  {
+   "frame": 234,
+   "tempo_s": 9.7083,
+   "arquivo": "frames/frame_0234.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03601,
+   "audio_pico": 0.45584,
+   "movimento_mae_vs_anterior": 3.0,
+   "cor_media_rgb": [
+    59.7,
+    43.1,
+    54.1
+   ]
+  },
+  {
+   "frame": 235,
+   "tempo_s": 9.75,
+   "arquivo": "frames/frame_0235.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.19843,
+   "audio_pico": 0.73746,
+   "movimento_mae_vs_anterior": 3.034,
+   "cor_media_rgb": [
+    59.5,
+    43.1,
+    53.8
+   ]
+  },
+  {
+   "frame": 236,
+   "tempo_s": 9.7917,
+   "arquivo": "frames/frame_0236.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.03008,
+   "audio_pico": 0.1156,
+   "movimento_mae_vs_anterior": 4.161,
+   "cor_media_rgb": [
+    59.5,
+    43.3,
+    54.5
+   ]
+  },
+  {
+   "frame": 237,
+   "tempo_s": 9.8333,
+   "arquivo": "frames/frame_0237.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.00084,
+   "audio_pico": 0.01273,
+   "movimento_mae_vs_anterior": 5.247,
+   "cor_media_rgb": [
+    58.6,
+    43.2,
+    54.5
+   ]
+  },
+  {
+   "frame": 238,
+   "tempo_s": 9.875,
+   "arquivo": "frames/frame_0238.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 3e-05,
+   "audio_pico": 0.00018,
+   "movimento_mae_vs_anterior": 5.565,
+   "cor_media_rgb": [
+    57.7,
+    42.8,
+    54.5
+   ]
+  },
+  {
+   "frame": 239,
+   "tempo_s": 9.9167,
+   "arquivo": "frames/frame_0239.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.0,
+   "audio_pico": 0.0,
+   "movimento_mae_vs_anterior": 5.546,
+   "cor_media_rgb": [
+    56.9,
+    42.3,
+    54.4
+   ]
+  },
+  {
+   "frame": 240,
+   "tempo_s": 9.9583,
+   "arquivo": "frames/frame_0240.jpg",
+   "segmento": [
+    1,
+    240
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando p/ camera, gestos com as maos",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "frases da transcricao no rodape",
+   "camera": "selfie estavel, leve balanco",
+   "audio_rms": 0.0,
+   "audio_pico": 0.0,
+   "movimento_mae_vs_anterior": 5.454,
+   "cor_media_rgb": [
+    56.4,
+    42.0,
+    54.1
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6044 @@
+{
+ "id": "noite1",
+ "transcricao": "Boa noite, galera! Cheguei em Vitória. Tá nublado, mas a noite tá top demais. Bora viver esse dia comigo? Lá ele!",
+ "largura": 1080,
+ "altura": 1920,
+ "cenario": "orla noite, ponte iluminada ao fundo",
+ "roupa": "camiseta azul-marinho + calca azul",
+ "luz": "noite nublada, luzes da ponte/orla",
+ "legenda_estilo": "rodape pequeno branco",
+ "segmentos": [
+  {
+   "frames": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "camera": "push-in continuo",
+   "legenda_texto": "Boa noite, galera!"
+  },
+  {
+   "frames": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "camera": "push-in continuo",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite"
+  },
+  {
+   "frames": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "camera": "push-in ate close",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!"
+  }
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "tempo_s": 0.0,
+   "arquivo": "frames/frame_0001.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02306,
+   "audio_pico": 0.10043,
+   "movimento_mae_vs_anterior": 0.0,
+   "cor_media_rgb": [
+    53.7,
+    45.8,
+    62.5
+   ]
+  },
+  {
+   "frame": 2,
+   "tempo_s": 0.0417,
+   "arquivo": "frames/frame_0002.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.03646,
+   "audio_pico": 0.11832,
+   "movimento_mae_vs_anterior": 1.327,
+   "cor_media_rgb": [
+    54.2,
+    46.0,
+    62.9
+   ]
+  },
+  {
+   "frame": 3,
+   "tempo_s": 0.0833,
+   "arquivo": "frames/frame_0003.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.03369,
+   "audio_pico": 0.09274,
+   "movimento_mae_vs_anterior": 1.738,
+   "cor_media_rgb": [
+    54.6,
+    46.3,
+    63.2
+   ]
+  },
+  {
+   "frame": 4,
+   "tempo_s": 0.125,
+   "arquivo": "frames/frame_0004.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.03323,
+   "audio_pico": 0.09799,
+   "movimento_mae_vs_anterior": 1.756,
+   "cor_media_rgb": [
+    55.1,
+    46.6,
+    63.7
+   ]
+  },
+  {
+   "frame": 5,
+   "tempo_s": 0.1667,
+   "arquivo": "frames/frame_0005.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02291,
+   "audio_pico": 0.06778,
+   "movimento_mae_vs_anterior": 1.85,
+   "cor_media_rgb": [
+    55.5,
+    47.0,
+    64.2
+   ]
+  },
+  {
+   "frame": 6,
+   "tempo_s": 0.2083,
+   "arquivo": "frames/frame_0006.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02652,
+   "audio_pico": 0.07431,
+   "movimento_mae_vs_anterior": 1.784,
+   "cor_media_rgb": [
+    56.0,
+    47.1,
+    64.6
+   ]
+  },
+  {
+   "frame": 7,
+   "tempo_s": 0.25,
+   "arquivo": "frames/frame_0007.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02799,
+   "audio_pico": 0.07407,
+   "movimento_mae_vs_anterior": 1.725,
+   "cor_media_rgb": [
+    56.0,
+    47.1,
+    64.5
+   ]
+  },
+  {
+   "frame": 8,
+   "tempo_s": 0.2917,
+   "arquivo": "frames/frame_0008.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.03234,
+   "audio_pico": 0.16064,
+   "movimento_mae_vs_anterior": 1.766,
+   "cor_media_rgb": [
+    55.8,
+    47.0,
+    64.4
+   ]
+  },
+  {
+   "frame": 9,
+   "tempo_s": 0.3333,
+   "arquivo": "frames/frame_0009.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02674,
+   "audio_pico": 0.07401,
+   "movimento_mae_vs_anterior": 1.86,
+   "cor_media_rgb": [
+    55.7,
+    46.9,
+    64.3
+   ]
+  },
+  {
+   "frame": 10,
+   "tempo_s": 0.375,
+   "arquivo": "frames/frame_0010.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02497,
+   "audio_pico": 0.06799,
+   "movimento_mae_vs_anterior": 1.836,
+   "cor_media_rgb": [
+    55.9,
+    46.9,
+    64.7
+   ]
+  },
+  {
+   "frame": 11,
+   "tempo_s": 0.4167,
+   "arquivo": "frames/frame_0011.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02834,
+   "audio_pico": 0.08481,
+   "movimento_mae_vs_anterior": 1.984,
+   "cor_media_rgb": [
+    55.9,
+    47.0,
+    64.8
+   ]
+  },
+  {
+   "frame": 12,
+   "tempo_s": 0.4583,
+   "arquivo": "frames/frame_0012.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02902,
+   "audio_pico": 0.09802,
+   "movimento_mae_vs_anterior": 2.095,
+   "cor_media_rgb": [
+    56.0,
+    47.2,
+    65.2
+   ]
+  },
+  {
+   "frame": 13,
+   "tempo_s": 0.5,
+   "arquivo": "frames/frame_0013.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01984,
+   "audio_pico": 0.05423,
+   "movimento_mae_vs_anterior": 2.108,
+   "cor_media_rgb": [
+    56.1,
+    47.3,
+    65.6
+   ]
+  },
+  {
+   "frame": 14,
+   "tempo_s": 0.5417,
+   "arquivo": "frames/frame_0014.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02079,
+   "audio_pico": 0.05838,
+   "movimento_mae_vs_anterior": 2.115,
+   "cor_media_rgb": [
+    56.3,
+    47.4,
+    66.0
+   ]
+  },
+  {
+   "frame": 15,
+   "tempo_s": 0.5833,
+   "arquivo": "frames/frame_0015.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02663,
+   "audio_pico": 0.07181,
+   "movimento_mae_vs_anterior": 2.054,
+   "cor_media_rgb": [
+    56.0,
+    47.2,
+    65.7
+   ]
+  },
+  {
+   "frame": 16,
+   "tempo_s": 0.625,
+   "arquivo": "frames/frame_0016.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02093,
+   "audio_pico": 0.06149,
+   "movimento_mae_vs_anterior": 1.944,
+   "cor_media_rgb": [
+    55.9,
+    47.2,
+    65.5
+   ]
+  },
+  {
+   "frame": 17,
+   "tempo_s": 0.6667,
+   "arquivo": "frames/frame_0017.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02192,
+   "audio_pico": 0.06393,
+   "movimento_mae_vs_anterior": 2.143,
+   "cor_media_rgb": [
+    55.8,
+    47.1,
+    65.3
+   ]
+  },
+  {
+   "frame": 18,
+   "tempo_s": 0.7083,
+   "arquivo": "frames/frame_0018.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0183,
+   "audio_pico": 0.05136,
+   "movimento_mae_vs_anterior": 2.298,
+   "cor_media_rgb": [
+    56.2,
+    47.3,
+    65.7
+   ]
+  },
+  {
+   "frame": 19,
+   "tempo_s": 0.75,
+   "arquivo": "frames/frame_0019.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0654,
+   "audio_pico": 0.18195,
+   "movimento_mae_vs_anterior": 2.309,
+   "cor_media_rgb": [
+    56.2,
+    47.3,
+    65.6
+   ]
+  },
+  {
+   "frame": 20,
+   "tempo_s": 0.7917,
+   "arquivo": "frames/frame_0020.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.09372,
+   "audio_pico": 0.22198,
+   "movimento_mae_vs_anterior": 2.34,
+   "cor_media_rgb": [
+    56.3,
+    47.5,
+    65.8
+   ]
+  },
+  {
+   "frame": 21,
+   "tempo_s": 0.8333,
+   "arquivo": "frames/frame_0021.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.26782,
+   "audio_pico": 0.63272,
+   "movimento_mae_vs_anterior": 2.299,
+   "cor_media_rgb": [
+    56.2,
+    47.6,
+    65.8
+   ]
+  },
+  {
+   "frame": 22,
+   "tempo_s": 0.875,
+   "arquivo": "frames/frame_0022.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.29623,
+   "audio_pico": 0.55838,
+   "movimento_mae_vs_anterior": 2.439,
+   "cor_media_rgb": [
+    56.2,
+    47.6,
+    66.0
+   ]
+  },
+  {
+   "frame": 23,
+   "tempo_s": 0.9167,
+   "arquivo": "frames/frame_0023.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.28827,
+   "audio_pico": 0.70621,
+   "movimento_mae_vs_anterior": 2.487,
+   "cor_media_rgb": [
+    55.7,
+    47.3,
+    65.5
+   ]
+  },
+  {
+   "frame": 24,
+   "tempo_s": 0.9583,
+   "arquivo": "frames/frame_0024.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.16293,
+   "audio_pico": 0.40192,
+   "movimento_mae_vs_anterior": 2.439,
+   "cor_media_rgb": [
+    55.8,
+    47.3,
+    65.5
+   ]
+  },
+  {
+   "frame": 25,
+   "tempo_s": 1.0,
+   "arquivo": "frames/frame_0025.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.12294,
+   "audio_pico": 0.3541,
+   "movimento_mae_vs_anterior": 2.493,
+   "cor_media_rgb": [
+    55.7,
+    47.2,
+    65.4
+   ]
+  },
+  {
+   "frame": 26,
+   "tempo_s": 1.0417,
+   "arquivo": "frames/frame_0026.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.15844,
+   "audio_pico": 0.431,
+   "movimento_mae_vs_anterior": 2.512,
+   "cor_media_rgb": [
+    56.1,
+    47.4,
+    66.0
+   ]
+  },
+  {
+   "frame": 27,
+   "tempo_s": 1.0833,
+   "arquivo": "frames/frame_0027.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.26918,
+   "audio_pico": 0.66046,
+   "movimento_mae_vs_anterior": 2.718,
+   "cor_media_rgb": [
+    56.0,
+    47.5,
+    65.9
+   ]
+  },
+  {
+   "frame": 28,
+   "tempo_s": 1.125,
+   "arquivo": "frames/frame_0028.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.32452,
+   "audio_pico": 0.71527,
+   "movimento_mae_vs_anterior": 2.891,
+   "cor_media_rgb": [
+    56.3,
+    47.7,
+    66.2
+   ]
+  },
+  {
+   "frame": 29,
+   "tempo_s": 1.1667,
+   "arquivo": "frames/frame_0029.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.37174,
+   "audio_pico": 0.75174,
+   "movimento_mae_vs_anterior": 2.93,
+   "cor_media_rgb": [
+    56.3,
+    47.8,
+    66.4
+   ]
+  },
+  {
+   "frame": 30,
+   "tempo_s": 1.2083,
+   "arquivo": "frames/frame_0030.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.37925,
+   "audio_pico": 0.6886,
+   "movimento_mae_vs_anterior": 3.13,
+   "cor_media_rgb": [
+    56.6,
+    47.9,
+    66.8
+   ]
+  },
+  {
+   "frame": 31,
+   "tempo_s": 1.25,
+   "arquivo": "frames/frame_0031.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.21846,
+   "audio_pico": 0.65207,
+   "movimento_mae_vs_anterior": 3.314,
+   "cor_media_rgb": [
+    56.2,
+    47.7,
+    66.4
+   ]
+  },
+  {
+   "frame": 32,
+   "tempo_s": 1.2917,
+   "arquivo": "frames/frame_0032.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.05261,
+   "audio_pico": 0.21432,
+   "movimento_mae_vs_anterior": 3.534,
+   "cor_media_rgb": [
+    56.2,
+    47.6,
+    66.3
+   ]
+  },
+  {
+   "frame": 33,
+   "tempo_s": 1.3333,
+   "arquivo": "frames/frame_0033.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.08719,
+   "audio_pico": 0.33508,
+   "movimento_mae_vs_anterior": 3.734,
+   "cor_media_rgb": [
+    55.9,
+    47.4,
+    65.9
+   ]
+  },
+  {
+   "frame": 34,
+   "tempo_s": 1.375,
+   "arquivo": "frames/frame_0034.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.11172,
+   "audio_pico": 0.33817,
+   "movimento_mae_vs_anterior": 3.488,
+   "cor_media_rgb": [
+    56.2,
+    47.5,
+    66.3
+   ]
+  },
+  {
+   "frame": 35,
+   "tempo_s": 1.4167,
+   "arquivo": "frames/frame_0035.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.07667,
+   "audio_pico": 0.34579,
+   "movimento_mae_vs_anterior": 3.381,
+   "cor_media_rgb": [
+    55.8,
+    47.4,
+    66.1
+   ]
+  },
+  {
+   "frame": 36,
+   "tempo_s": 1.4583,
+   "arquivo": "frames/frame_0036.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.1871,
+   "audio_pico": 0.63522,
+   "movimento_mae_vs_anterior": 3.146,
+   "cor_media_rgb": [
+    55.8,
+    47.5,
+    66.2
+   ]
+  },
+  {
+   "frame": 37,
+   "tempo_s": 1.5,
+   "arquivo": "frames/frame_0037.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.23928,
+   "audio_pico": 0.64908,
+   "movimento_mae_vs_anterior": 3.045,
+   "cor_media_rgb": [
+    55.6,
+    47.5,
+    66.1
+   ]
+  },
+  {
+   "frame": 38,
+   "tempo_s": 1.5417,
+   "arquivo": "frames/frame_0038.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.20835,
+   "audio_pico": 0.63031,
+   "movimento_mae_vs_anterior": 2.984,
+   "cor_media_rgb": [
+    55.5,
+    47.4,
+    66.2
+   ]
+  },
+  {
+   "frame": 39,
+   "tempo_s": 1.5833,
+   "arquivo": "frames/frame_0039.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.14665,
+   "audio_pico": 0.44089,
+   "movimento_mae_vs_anterior": 2.939,
+   "cor_media_rgb": [
+    55.1,
+    47.2,
+    65.8
+   ]
+  },
+  {
+   "frame": 40,
+   "tempo_s": 1.625,
+   "arquivo": "frames/frame_0040.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.20835,
+   "audio_pico": 0.58585,
+   "movimento_mae_vs_anterior": 3.007,
+   "cor_media_rgb": [
+    54.9,
+    47.0,
+    65.5
+   ]
+  },
+  {
+   "frame": 41,
+   "tempo_s": 1.6667,
+   "arquivo": "frames/frame_0041.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.26135,
+   "audio_pico": 0.62521,
+   "movimento_mae_vs_anterior": 3.949,
+   "cor_media_rgb": [
+    53.8,
+    46.1,
+    64.7
+   ]
+  },
+  {
+   "frame": 42,
+   "tempo_s": 1.7083,
+   "arquivo": "frames/frame_0042.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.25234,
+   "audio_pico": 0.48566,
+   "movimento_mae_vs_anterior": 3.426,
+   "cor_media_rgb": [
+    53.9,
+    46.0,
+    65.0
+   ]
+  },
+  {
+   "frame": 43,
+   "tempo_s": 1.75,
+   "arquivo": "frames/frame_0043.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.22037,
+   "audio_pico": 0.51468,
+   "movimento_mae_vs_anterior": 3.79,
+   "cor_media_rgb": [
+    53.9,
+    46.1,
+    64.9
+   ]
+  },
+  {
+   "frame": 44,
+   "tempo_s": 1.7917,
+   "arquivo": "frames/frame_0044.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.16735,
+   "audio_pico": 0.51227,
+   "movimento_mae_vs_anterior": 3.881,
+   "cor_media_rgb": [
+    54.0,
+    46.3,
+    65.2
+   ]
+  },
+  {
+   "frame": 45,
+   "tempo_s": 1.8333,
+   "arquivo": "frames/frame_0045.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe na orla, olhando p/ camera",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Boa noite, galera!",
+   "camera": "push-in continuo",
+   "audio_rms": 0.20372,
+   "audio_pico": 0.46042,
+   "movimento_mae_vs_anterior": 3.711,
+   "cor_media_rgb": [
+    54.0,
+    46.4,
+    65.3
+   ]
+  },
+  {
+   "frame": 46,
+   "tempo_s": 1.875,
+   "arquivo": "frames/frame_0046.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.24714,
+   "audio_pico": 0.59595,
+   "movimento_mae_vs_anterior": 3.653,
+   "cor_media_rgb": [
+    54.1,
+    46.4,
+    65.6
+   ]
+  },
+  {
+   "frame": 47,
+   "tempo_s": 1.9167,
+   "arquivo": "frames/frame_0047.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.15863,
+   "audio_pico": 0.47443,
+   "movimento_mae_vs_anterior": 4.027,
+   "cor_media_rgb": [
+    53.8,
+    46.3,
+    65.3
+   ]
+  },
+  {
+   "frame": 48,
+   "tempo_s": 1.9583,
+   "arquivo": "frames/frame_0048.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.07862,
+   "audio_pico": 0.33447,
+   "movimento_mae_vs_anterior": 4.27,
+   "cor_media_rgb": [
+    53.7,
+    46.3,
+    65.2
+   ]
+  },
+  {
+   "frame": 49,
+   "tempo_s": 2.0,
+   "arquivo": "frames/frame_0049.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02088,
+   "audio_pico": 0.06125,
+   "movimento_mae_vs_anterior": 4.075,
+   "cor_media_rgb": [
+    53.5,
+    46.3,
+    65.1
+   ]
+  },
+  {
+   "frame": 50,
+   "tempo_s": 2.0417,
+   "arquivo": "frames/frame_0050.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01873,
+   "audio_pico": 0.05554,
+   "movimento_mae_vs_anterior": 3.853,
+   "cor_media_rgb": [
+    53.9,
+    46.5,
+    65.4
+   ]
+  },
+  {
+   "frame": 51,
+   "tempo_s": 2.0833,
+   "arquivo": "frames/frame_0051.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02116,
+   "audio_pico": 0.0647,
+   "movimento_mae_vs_anterior": 3.818,
+   "cor_media_rgb": [
+    53.7,
+    46.5,
+    65.2
+   ]
+  },
+  {
+   "frame": 52,
+   "tempo_s": 2.125,
+   "arquivo": "frames/frame_0052.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02209,
+   "audio_pico": 0.06665,
+   "movimento_mae_vs_anterior": 3.803,
+   "cor_media_rgb": [
+    53.6,
+    46.6,
+    65.4
+   ]
+  },
+  {
+   "frame": 53,
+   "tempo_s": 2.1667,
+   "arquivo": "frames/frame_0053.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01858,
+   "audio_pico": 0.05478,
+   "movimento_mae_vs_anterior": 3.819,
+   "cor_media_rgb": [
+    53.2,
+    46.4,
+    65.4
+   ]
+  },
+  {
+   "frame": 54,
+   "tempo_s": 2.2083,
+   "arquivo": "frames/frame_0054.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02613,
+   "audio_pico": 0.06964,
+   "movimento_mae_vs_anterior": 3.971,
+   "cor_media_rgb": [
+    52.8,
+    46.2,
+    65.6
+   ]
+  },
+  {
+   "frame": 55,
+   "tempo_s": 2.25,
+   "arquivo": "frames/frame_0055.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01888,
+   "audio_pico": 0.06036,
+   "movimento_mae_vs_anterior": 4.166,
+   "cor_media_rgb": [
+    51.7,
+    45.7,
+    65.4
+   ]
+  },
+  {
+   "frame": 56,
+   "tempo_s": 2.2917,
+   "arquivo": "frames/frame_0056.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02228,
+   "audio_pico": 0.06998,
+   "movimento_mae_vs_anterior": 4.37,
+   "cor_media_rgb": [
+    51.1,
+    45.3,
+    65.2
+   ]
+  },
+  {
+   "frame": 57,
+   "tempo_s": 2.3333,
+   "arquivo": "frames/frame_0057.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01947,
+   "audio_pico": 0.05997,
+   "movimento_mae_vs_anterior": 4.925,
+   "cor_media_rgb": [
+    50.9,
+    44.8,
+    64.5
+   ]
+  },
+  {
+   "frame": 58,
+   "tempo_s": 2.375,
+   "arquivo": "frames/frame_0058.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02063,
+   "audio_pico": 0.0647,
+   "movimento_mae_vs_anterior": 5.247,
+   "cor_media_rgb": [
+    51.7,
+    45.1,
+    64.3
+   ]
+  },
+  {
+   "frame": 59,
+   "tempo_s": 2.4167,
+   "arquivo": "frames/frame_0059.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02549,
+   "audio_pico": 0.07364,
+   "movimento_mae_vs_anterior": 5.735,
+   "cor_media_rgb": [
+    52.4,
+    45.4,
+    64.3
+   ]
+  },
+  {
+   "frame": 60,
+   "tempo_s": 2.4583,
+   "arquivo": "frames/frame_0060.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02067,
+   "audio_pico": 0.06079,
+   "movimento_mae_vs_anterior": 5.771,
+   "cor_media_rgb": [
+    53.4,
+    46.1,
+    64.6
+   ]
+  },
+  {
+   "frame": 61,
+   "tempo_s": 2.5,
+   "arquivo": "frames/frame_0061.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01863,
+   "audio_pico": 0.05051,
+   "movimento_mae_vs_anterior": 6.396,
+   "cor_media_rgb": [
+    55.2,
+    47.4,
+    65.3
+   ]
+  },
+  {
+   "frame": 62,
+   "tempo_s": 2.5417,
+   "arquivo": "frames/frame_0062.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01827,
+   "audio_pico": 0.04398,
+   "movimento_mae_vs_anterior": 5.635,
+   "cor_media_rgb": [
+    55.7,
+    47.8,
+    65.6
+   ]
+  },
+  {
+   "frame": 63,
+   "tempo_s": 2.5833,
+   "arquivo": "frames/frame_0063.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.04613,
+   "audio_pico": 0.19046,
+   "movimento_mae_vs_anterior": 5.538,
+   "cor_media_rgb": [
+    55.6,
+    47.7,
+    65.1
+   ]
+  },
+  {
+   "frame": 64,
+   "tempo_s": 2.625,
+   "arquivo": "frames/frame_0064.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.13007,
+   "audio_pico": 0.48602,
+   "movimento_mae_vs_anterior": 4.933,
+   "cor_media_rgb": [
+    55.8,
+    47.7,
+    64.8
+   ]
+  },
+  {
+   "frame": 65,
+   "tempo_s": 2.6667,
+   "arquivo": "frames/frame_0065.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.1221,
+   "audio_pico": 0.48102,
+   "movimento_mae_vs_anterior": 4.19,
+   "cor_media_rgb": [
+    56.2,
+    47.7,
+    64.6
+   ]
+  },
+  {
+   "frame": 66,
+   "tempo_s": 2.7083,
+   "arquivo": "frames/frame_0066.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.31089,
+   "audio_pico": 0.7439,
+   "movimento_mae_vs_anterior": 4.156,
+   "cor_media_rgb": [
+    56.6,
+    47.9,
+    64.6
+   ]
+  },
+  {
+   "frame": 67,
+   "tempo_s": 2.75,
+   "arquivo": "frames/frame_0067.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.19099,
+   "audio_pico": 0.55798,
+   "movimento_mae_vs_anterior": 4.321,
+   "cor_media_rgb": [
+    56.4,
+    47.9,
+    64.4
+   ]
+  },
+  {
+   "frame": 68,
+   "tempo_s": 2.7917,
+   "arquivo": "frames/frame_0068.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.06607,
+   "audio_pico": 0.15707,
+   "movimento_mae_vs_anterior": 4.134,
+   "cor_media_rgb": [
+    56.3,
+    47.9,
+    64.7
+   ]
+  },
+  {
+   "frame": 69,
+   "tempo_s": 2.8333,
+   "arquivo": "frames/frame_0069.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.10991,
+   "audio_pico": 0.42194,
+   "movimento_mae_vs_anterior": 4.314,
+   "cor_media_rgb": [
+    55.8,
+    47.8,
+    64.8
+   ]
+  },
+  {
+   "frame": 70,
+   "tempo_s": 2.875,
+   "arquivo": "frames/frame_0070.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.29736,
+   "audio_pico": 0.81564,
+   "movimento_mae_vs_anterior": 4.761,
+   "cor_media_rgb": [
+    55.2,
+    47.4,
+    64.9
+   ]
+  },
+  {
+   "frame": 71,
+   "tempo_s": 2.9167,
+   "arquivo": "frames/frame_0071.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.19416,
+   "audio_pico": 0.4455,
+   "movimento_mae_vs_anterior": 5.35,
+   "cor_media_rgb": [
+    54.6,
+    47.1,
+    64.6
+   ]
+  },
+  {
+   "frame": 72,
+   "tempo_s": 2.9583,
+   "arquivo": "frames/frame_0072.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.14574,
+   "audio_pico": 0.33194,
+   "movimento_mae_vs_anterior": 5.844,
+   "cor_media_rgb": [
+    54.4,
+    46.9,
+    64.5
+   ]
+  },
+  {
+   "frame": 73,
+   "tempo_s": 3.0,
+   "arquivo": "frames/frame_0073.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.21693,
+   "audio_pico": 0.427,
+   "movimento_mae_vs_anterior": 6.165,
+   "cor_media_rgb": [
+    54.3,
+    46.6,
+    64.3
+   ]
+  },
+  {
+   "frame": 74,
+   "tempo_s": 3.0417,
+   "arquivo": "frames/frame_0074.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.13939,
+   "audio_pico": 0.38547,
+   "movimento_mae_vs_anterior": 6.142,
+   "cor_media_rgb": [
+    54.4,
+    46.7,
+    64.7
+   ]
+  },
+  {
+   "frame": 75,
+   "tempo_s": 3.0833,
+   "arquivo": "frames/frame_0075.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.13677,
+   "audio_pico": 0.33911,
+   "movimento_mae_vs_anterior": 6.208,
+   "cor_media_rgb": [
+    54.2,
+    46.7,
+    64.8
+   ]
+  },
+  {
+   "frame": 76,
+   "tempo_s": 3.125,
+   "arquivo": "frames/frame_0076.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.16263,
+   "audio_pico": 0.45544,
+   "movimento_mae_vs_anterior": 6.195,
+   "cor_media_rgb": [
+    54.2,
+    46.9,
+    65.3
+   ]
+  },
+  {
+   "frame": 77,
+   "tempo_s": 3.1667,
+   "arquivo": "frames/frame_0077.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02445,
+   "audio_pico": 0.07462,
+   "movimento_mae_vs_anterior": 6.209,
+   "cor_media_rgb": [
+    54.1,
+    47.1,
+    65.8
+   ]
+  },
+  {
+   "frame": 78,
+   "tempo_s": 3.2083,
+   "arquivo": "frames/frame_0078.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02658,
+   "audio_pico": 0.08649,
+   "movimento_mae_vs_anterior": 6.067,
+   "cor_media_rgb": [
+    53.8,
+    47.0,
+    66.0
+   ]
+  },
+  {
+   "frame": 79,
+   "tempo_s": 3.25,
+   "arquivo": "frames/frame_0079.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.15911,
+   "audio_pico": 0.78271,
+   "movimento_mae_vs_anterior": 5.862,
+   "cor_media_rgb": [
+    53.2,
+    46.7,
+    65.4
+   ]
+  },
+  {
+   "frame": 80,
+   "tempo_s": 3.2917,
+   "arquivo": "frames/frame_0080.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.23429,
+   "audio_pico": 0.72729,
+   "movimento_mae_vs_anterior": 5.137,
+   "cor_media_rgb": [
+    53.1,
+    46.5,
+    65.1
+   ]
+  },
+  {
+   "frame": 81,
+   "tempo_s": 3.3333,
+   "arquivo": "frames/frame_0081.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.23804,
+   "audio_pico": 0.70581,
+   "movimento_mae_vs_anterior": 4.017,
+   "cor_media_rgb": [
+    53.0,
+    46.4,
+    64.8
+   ]
+  },
+  {
+   "frame": 82,
+   "tempo_s": 3.375,
+   "arquivo": "frames/frame_0082.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.20702,
+   "audio_pico": 0.60812,
+   "movimento_mae_vs_anterior": 3.316,
+   "cor_media_rgb": [
+    52.7,
+    46.2,
+    64.7
+   ]
+  },
+  {
+   "frame": 83,
+   "tempo_s": 3.4167,
+   "arquivo": "frames/frame_0083.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.18407,
+   "audio_pico": 0.56998,
+   "movimento_mae_vs_anterior": 3.309,
+   "cor_media_rgb": [
+    52.3,
+    46.1,
+    64.5
+   ]
+  },
+  {
+   "frame": 84,
+   "tempo_s": 3.4583,
+   "arquivo": "frames/frame_0084.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.11615,
+   "audio_pico": 0.42801,
+   "movimento_mae_vs_anterior": 3.029,
+   "cor_media_rgb": [
+    52.1,
+    46.2,
+    64.6
+   ]
+  },
+  {
+   "frame": 85,
+   "tempo_s": 3.5,
+   "arquivo": "frames/frame_0085.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.12606,
+   "audio_pico": 0.48337,
+   "movimento_mae_vs_anterior": 3.188,
+   "cor_media_rgb": [
+    52.1,
+    46.4,
+    64.9
+   ]
+  },
+  {
+   "frame": 86,
+   "tempo_s": 3.5417,
+   "arquivo": "frames/frame_0086.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.06724,
+   "audio_pico": 0.31491,
+   "movimento_mae_vs_anterior": 4.477,
+   "cor_media_rgb": [
+    51.3,
+    45.7,
+    64.7
+   ]
+  },
+  {
+   "frame": 87,
+   "tempo_s": 3.5833,
+   "arquivo": "frames/frame_0087.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02729,
+   "audio_pico": 0.0842,
+   "movimento_mae_vs_anterior": 4.267,
+   "cor_media_rgb": [
+    51.1,
+    45.5,
+    64.5
+   ]
+  },
+  {
+   "frame": 88,
+   "tempo_s": 3.625,
+   "arquivo": "frames/frame_0088.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01746,
+   "audio_pico": 0.06561,
+   "movimento_mae_vs_anterior": 4.799,
+   "cor_media_rgb": [
+    51.0,
+    45.3,
+    64.4
+   ]
+  },
+  {
+   "frame": 89,
+   "tempo_s": 3.6667,
+   "arquivo": "frames/frame_0089.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02667,
+   "audio_pico": 0.07303,
+   "movimento_mae_vs_anterior": 5.064,
+   "cor_media_rgb": [
+    50.3,
+    45.0,
+    63.9
+   ]
+  },
+  {
+   "frame": 90,
+   "tempo_s": 3.7083,
+   "arquivo": "frames/frame_0090.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02284,
+   "audio_pico": 0.08813,
+   "movimento_mae_vs_anterior": 5.079,
+   "cor_media_rgb": [
+    50.3,
+    44.8,
+    64.1
+   ]
+  },
+  {
+   "frame": 91,
+   "tempo_s": 3.75,
+   "arquivo": "frames/frame_0091.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.03282,
+   "audio_pico": 0.07739,
+   "movimento_mae_vs_anterior": 5.324,
+   "cor_media_rgb": [
+    49.9,
+    44.7,
+    63.7
+   ]
+  },
+  {
+   "frame": 92,
+   "tempo_s": 3.7917,
+   "arquivo": "frames/frame_0092.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02266,
+   "audio_pico": 0.06595,
+   "movimento_mae_vs_anterior": 5.476,
+   "cor_media_rgb": [
+    50.6,
+    45.2,
+    64.4
+   ]
+  },
+  {
+   "frame": 93,
+   "tempo_s": 3.8333,
+   "arquivo": "frames/frame_0093.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0277,
+   "audio_pico": 0.08521,
+   "movimento_mae_vs_anterior": 5.929,
+   "cor_media_rgb": [
+    51.3,
+    45.9,
+    64.6
+   ]
+  },
+  {
+   "frame": 94,
+   "tempo_s": 3.875,
+   "arquivo": "frames/frame_0094.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02192,
+   "audio_pico": 0.05762,
+   "movimento_mae_vs_anterior": 5.952,
+   "cor_media_rgb": [
+    52.0,
+    46.2,
+    65.1
+   ]
+  },
+  {
+   "frame": 95,
+   "tempo_s": 3.9167,
+   "arquivo": "frames/frame_0095.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02387,
+   "audio_pico": 0.06668,
+   "movimento_mae_vs_anterior": 5.427,
+   "cor_media_rgb": [
+    51.8,
+    45.9,
+    64.4
+   ]
+  },
+  {
+   "frame": 96,
+   "tempo_s": 3.9583,
+   "arquivo": "frames/frame_0096.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.03299,
+   "audio_pico": 0.11148,
+   "movimento_mae_vs_anterior": 3.794,
+   "cor_media_rgb": [
+    52.2,
+    45.6,
+    64.3
+   ]
+  },
+  {
+   "frame": 97,
+   "tempo_s": 4.0,
+   "arquivo": "frames/frame_0097.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02079,
+   "audio_pico": 0.06726,
+   "movimento_mae_vs_anterior": 2.455,
+   "cor_media_rgb": [
+    51.8,
+    45.3,
+    63.8
+   ]
+  },
+  {
+   "frame": 98,
+   "tempo_s": 4.0417,
+   "arquivo": "frames/frame_0098.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02778,
+   "audio_pico": 0.08209,
+   "movimento_mae_vs_anterior": 2.748,
+   "cor_media_rgb": [
+    52.7,
+    45.9,
+    64.6
+   ]
+  },
+  {
+   "frame": 99,
+   "tempo_s": 4.0833,
+   "arquivo": "frames/frame_0099.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01764,
+   "audio_pico": 0.05191,
+   "movimento_mae_vs_anterior": 1.736,
+   "cor_media_rgb": [
+    52.1,
+    45.7,
+    64.2
+   ]
+  },
+  {
+   "frame": 100,
+   "tempo_s": 4.125,
+   "arquivo": "frames/frame_0100.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.03246,
+   "audio_pico": 0.06967,
+   "movimento_mae_vs_anterior": 2.925,
+   "cor_media_rgb": [
+    52.3,
+    45.8,
+    64.7
+   ]
+  },
+  {
+   "frame": 101,
+   "tempo_s": 4.1667,
+   "arquivo": "frames/frame_0101.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02847,
+   "audio_pico": 0.0795,
+   "movimento_mae_vs_anterior": 3.213,
+   "cor_media_rgb": [
+    51.9,
+    46.0,
+    64.9
+   ]
+  },
+  {
+   "frame": 102,
+   "tempo_s": 4.2083,
+   "arquivo": "frames/frame_0102.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02529,
+   "audio_pico": 0.07294,
+   "movimento_mae_vs_anterior": 3.394,
+   "cor_media_rgb": [
+    52.0,
+    46.1,
+    65.3
+   ]
+  },
+  {
+   "frame": 103,
+   "tempo_s": 4.25,
+   "arquivo": "frames/frame_0103.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02499,
+   "audio_pico": 0.07651,
+   "movimento_mae_vs_anterior": 3.747,
+   "cor_media_rgb": [
+    51.8,
+    46.1,
+    65.2
+   ]
+  },
+  {
+   "frame": 104,
+   "tempo_s": 4.2917,
+   "arquivo": "frames/frame_0104.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02979,
+   "audio_pico": 0.07883,
+   "movimento_mae_vs_anterior": 3.671,
+   "cor_media_rgb": [
+    52.5,
+    46.4,
+    65.7
+   ]
+  },
+  {
+   "frame": 105,
+   "tempo_s": 4.3333,
+   "arquivo": "frames/frame_0105.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.09755,
+   "audio_pico": 0.66022,
+   "movimento_mae_vs_anterior": 3.061,
+   "cor_media_rgb": [
+    52.5,
+    46.5,
+    65.5
+   ]
+  },
+  {
+   "frame": 106,
+   "tempo_s": 4.375,
+   "arquivo": "frames/frame_0106.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.22754,
+   "audio_pico": 0.84171,
+   "movimento_mae_vs_anterior": 2.72,
+   "cor_media_rgb": [
+    52.8,
+    46.6,
+    65.8
+   ]
+  },
+  {
+   "frame": 107,
+   "tempo_s": 4.4167,
+   "arquivo": "frames/frame_0107.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.13592,
+   "audio_pico": 0.45844,
+   "movimento_mae_vs_anterior": 2.326,
+   "cor_media_rgb": [
+    52.5,
+    46.8,
+    65.6
+   ]
+  },
+  {
+   "frame": 108,
+   "tempo_s": 4.4583,
+   "arquivo": "frames/frame_0108.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.17004,
+   "audio_pico": 0.4288,
+   "movimento_mae_vs_anterior": 2.16,
+   "cor_media_rgb": [
+    53.0,
+    47.0,
+    66.1
+   ]
+  },
+  {
+   "frame": 109,
+   "tempo_s": 4.5,
+   "arquivo": "frames/frame_0109.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.1913,
+   "audio_pico": 0.44806,
+   "movimento_mae_vs_anterior": 2.081,
+   "cor_media_rgb": [
+    52.7,
+    47.0,
+    66.0
+   ]
+  },
+  {
+   "frame": 110,
+   "tempo_s": 4.5417,
+   "arquivo": "frames/frame_0110.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.09814,
+   "audio_pico": 0.22305,
+   "movimento_mae_vs_anterior": 1.819,
+   "cor_media_rgb": [
+    52.9,
+    47.1,
+    66.2
+   ]
+  },
+  {
+   "frame": 111,
+   "tempo_s": 4.5833,
+   "arquivo": "frames/frame_0111.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.12853,
+   "audio_pico": 0.60999,
+   "movimento_mae_vs_anterior": 1.517,
+   "cor_media_rgb": [
+    52.5,
+    47.0,
+    66.0
+   ]
+  },
+  {
+   "frame": 112,
+   "tempo_s": 4.625,
+   "arquivo": "frames/frame_0112.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.25566,
+   "audio_pico": 0.68665,
+   "movimento_mae_vs_anterior": 1.057,
+   "cor_media_rgb": [
+    52.9,
+    46.9,
+    66.2
+   ]
+  },
+  {
+   "frame": 113,
+   "tempo_s": 4.6667,
+   "arquivo": "frames/frame_0113.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.24567,
+   "audio_pico": 0.65311,
+   "movimento_mae_vs_anterior": 0.918,
+   "cor_media_rgb": [
+    52.5,
+    46.8,
+    65.7
+   ]
+  },
+  {
+   "frame": 114,
+   "tempo_s": 4.7083,
+   "arquivo": "frames/frame_0114.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.24224,
+   "audio_pico": 0.64594,
+   "movimento_mae_vs_anterior": 0.685,
+   "cor_media_rgb": [
+    52.8,
+    46.8,
+    65.9
+   ]
+  },
+  {
+   "frame": 115,
+   "tempo_s": 4.75,
+   "arquivo": "frames/frame_0115.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.26985,
+   "audio_pico": 0.6774,
+   "movimento_mae_vs_anterior": 0.974,
+   "cor_media_rgb": [
+    52.6,
+    46.8,
+    65.6
+   ]
+  },
+  {
+   "frame": 116,
+   "tempo_s": 4.7917,
+   "arquivo": "frames/frame_0116.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.20062,
+   "audio_pico": 0.6033,
+   "movimento_mae_vs_anterior": 0.776,
+   "cor_media_rgb": [
+    52.9,
+    46.9,
+    65.9
+   ]
+  },
+  {
+   "frame": 117,
+   "tempo_s": 4.8333,
+   "arquivo": "frames/frame_0117.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.04727,
+   "audio_pico": 0.08945,
+   "movimento_mae_vs_anterior": 0.82,
+   "cor_media_rgb": [
+    52.6,
+    46.9,
+    65.7
+   ]
+  },
+  {
+   "frame": 118,
+   "tempo_s": 4.875,
+   "arquivo": "frames/frame_0118.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.09839,
+   "audio_pico": 0.28217,
+   "movimento_mae_vs_anterior": 1.073,
+   "cor_media_rgb": [
+    52.6,
+    46.8,
+    65.9
+   ]
+  },
+  {
+   "frame": 119,
+   "tempo_s": 4.9167,
+   "arquivo": "frames/frame_0119.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.07623,
+   "audio_pico": 0.23553,
+   "movimento_mae_vs_anterior": 1.22,
+   "cor_media_rgb": [
+    52.0,
+    46.7,
+    65.6
+   ]
+  },
+  {
+   "frame": 120,
+   "tempo_s": 4.9583,
+   "arquivo": "frames/frame_0120.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.13954,
+   "audio_pico": 0.54321,
+   "movimento_mae_vs_anterior": 1.345,
+   "cor_media_rgb": [
+    52.3,
+    46.7,
+    66.0
+   ]
+  },
+  {
+   "frame": 121,
+   "tempo_s": 5.0,
+   "arquivo": "frames/frame_0121.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.16869,
+   "audio_pico": 0.49585,
+   "movimento_mae_vs_anterior": 1.717,
+   "cor_media_rgb": [
+    51.9,
+    46.6,
+    65.7
+   ]
+  },
+  {
+   "frame": 122,
+   "tempo_s": 5.0417,
+   "arquivo": "frames/frame_0122.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.06564,
+   "audio_pico": 0.23758,
+   "movimento_mae_vs_anterior": 2.294,
+   "cor_media_rgb": [
+    52.3,
+    46.7,
+    66.0
+   ]
+  },
+  {
+   "frame": 123,
+   "tempo_s": 5.0833,
+   "arquivo": "frames/frame_0123.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.17179,
+   "audio_pico": 0.66629,
+   "movimento_mae_vs_anterior": 3.54,
+   "cor_media_rgb": [
+    53.3,
+    47.4,
+    66.1
+   ]
+  },
+  {
+   "frame": 124,
+   "tempo_s": 5.125,
+   "arquivo": "frames/frame_0124.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.19494,
+   "audio_pico": 0.5816,
+   "movimento_mae_vs_anterior": 5.673,
+   "cor_media_rgb": [
+    58.0,
+    49.4,
+    67.0
+   ]
+  },
+  {
+   "frame": 125,
+   "tempo_s": 5.1667,
+   "arquivo": "frames/frame_0125.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.10521,
+   "audio_pico": 0.28647,
+   "movimento_mae_vs_anterior": 7.265,
+   "cor_media_rgb": [
+    58.3,
+    49.5,
+    66.8
+   ]
+  },
+  {
+   "frame": 126,
+   "tempo_s": 5.2083,
+   "arquivo": "frames/frame_0126.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.16904,
+   "audio_pico": 0.46304,
+   "movimento_mae_vs_anterior": 5.993,
+   "cor_media_rgb": [
+    59.4,
+    50.0,
+    66.8
+   ]
+  },
+  {
+   "frame": 127,
+   "tempo_s": 5.25,
+   "arquivo": "frames/frame_0127.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.22686,
+   "audio_pico": 0.55548,
+   "movimento_mae_vs_anterior": 5.254,
+   "cor_media_rgb": [
+    59.4,
+    49.9,
+    66.2
+   ]
+  },
+  {
+   "frame": 128,
+   "tempo_s": 5.2917,
+   "arquivo": "frames/frame_0128.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0944,
+   "audio_pico": 0.42395,
+   "movimento_mae_vs_anterior": 3.973,
+   "cor_media_rgb": [
+    59.5,
+    49.8,
+    66.2
+   ]
+  },
+  {
+   "frame": 129,
+   "tempo_s": 5.3333,
+   "arquivo": "frames/frame_0129.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.06595,
+   "audio_pico": 0.25143,
+   "movimento_mae_vs_anterior": 5.787,
+   "cor_media_rgb": [
+    59.1,
+    49.3,
+    66.4
+   ]
+  },
+  {
+   "frame": 130,
+   "tempo_s": 5.375,
+   "arquivo": "frames/frame_0130.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.04868,
+   "audio_pico": 0.18243,
+   "movimento_mae_vs_anterior": 7.248,
+   "cor_media_rgb": [
+    58.8,
+    49.2,
+    66.7
+   ]
+  },
+  {
+   "frame": 131,
+   "tempo_s": 5.4167,
+   "arquivo": "frames/frame_0131.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02781,
+   "audio_pico": 0.11954,
+   "movimento_mae_vs_anterior": 8.253,
+   "cor_media_rgb": [
+    58.4,
+    49.1,
+    67.3
+   ]
+  },
+  {
+   "frame": 132,
+   "tempo_s": 5.4583,
+   "arquivo": "frames/frame_0132.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.20502,
+   "audio_pico": 0.71521,
+   "movimento_mae_vs_anterior": 7.484,
+   "cor_media_rgb": [
+    56.1,
+    48.5,
+    67.7
+   ]
+  },
+  {
+   "frame": 133,
+   "tempo_s": 5.5,
+   "arquivo": "frames/frame_0133.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.06659,
+   "audio_pico": 0.42175,
+   "movimento_mae_vs_anterior": 5.214,
+   "cor_media_rgb": [
+    52.2,
+    46.9,
+    67.4
+   ]
+  },
+  {
+   "frame": 134,
+   "tempo_s": 5.5417,
+   "arquivo": "frames/frame_0134.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01665,
+   "audio_pico": 0.04871,
+   "movimento_mae_vs_anterior": 3.055,
+   "cor_media_rgb": [
+    51.5,
+    46.5,
+    67.3
+   ]
+  },
+  {
+   "frame": 135,
+   "tempo_s": 5.5833,
+   "arquivo": "frames/frame_0135.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02171,
+   "audio_pico": 0.06009,
+   "movimento_mae_vs_anterior": 2.238,
+   "cor_media_rgb": [
+    50.9,
+    46.2,
+    67.0
+   ]
+  },
+  {
+   "frame": 136,
+   "tempo_s": 5.625,
+   "arquivo": "frames/frame_0136.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.1719,
+   "audio_pico": 0.86371,
+   "movimento_mae_vs_anterior": 1.292,
+   "cor_media_rgb": [
+    51.1,
+    46.1,
+    66.9
+   ]
+  },
+  {
+   "frame": 137,
+   "tempo_s": 5.6667,
+   "arquivo": "frames/frame_0137.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.27072,
+   "audio_pico": 0.74973,
+   "movimento_mae_vs_anterior": 1.224,
+   "cor_media_rgb": [
+    51.5,
+    46.2,
+    66.9
+   ]
+  },
+  {
+   "frame": 138,
+   "tempo_s": 5.7083,
+   "arquivo": "frames/frame_0138.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.17396,
+   "audio_pico": 0.59433,
+   "movimento_mae_vs_anterior": 1.038,
+   "cor_media_rgb": [
+    51.8,
+    46.2,
+    67.0
+   ]
+  },
+  {
+   "frame": 139,
+   "tempo_s": 5.75,
+   "arquivo": "frames/frame_0139.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0175,
+   "audio_pico": 0.0448,
+   "movimento_mae_vs_anterior": 1.089,
+   "cor_media_rgb": [
+    51.5,
+    46.3,
+    66.9
+   ]
+  },
+  {
+   "frame": 140,
+   "tempo_s": 5.7917,
+   "arquivo": "frames/frame_0140.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.03602,
+   "audio_pico": 0.1687,
+   "movimento_mae_vs_anterior": 0.96,
+   "cor_media_rgb": [
+    51.8,
+    46.4,
+    67.1
+   ]
+  },
+  {
+   "frame": 141,
+   "tempo_s": 5.8333,
+   "arquivo": "frames/frame_0141.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.06026,
+   "audio_pico": 0.12897,
+   "movimento_mae_vs_anterior": 0.841,
+   "cor_media_rgb": [
+    51.8,
+    46.6,
+    67.2
+   ]
+  },
+  {
+   "frame": 142,
+   "tempo_s": 5.875,
+   "arquivo": "frames/frame_0142.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.09947,
+   "audio_pico": 0.29095,
+   "movimento_mae_vs_anterior": 1.186,
+   "cor_media_rgb": [
+    51.9,
+    46.6,
+    67.3
+   ]
+  },
+  {
+   "frame": 143,
+   "tempo_s": 5.9167,
+   "arquivo": "frames/frame_0143.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.16477,
+   "audio_pico": 0.43823,
+   "movimento_mae_vs_anterior": 1.429,
+   "cor_media_rgb": [
+    51.9,
+    46.5,
+    67.1
+   ]
+  },
+  {
+   "frame": 144,
+   "tempo_s": 5.9583,
+   "arquivo": "frames/frame_0144.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.10877,
+   "audio_pico": 0.27496,
+   "movimento_mae_vs_anterior": 1.832,
+   "cor_media_rgb": [
+    51.9,
+    46.4,
+    67.0
+   ]
+  },
+  {
+   "frame": 145,
+   "tempo_s": 6.0,
+   "arquivo": "frames/frame_0145.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.17006,
+   "audio_pico": 0.76477,
+   "movimento_mae_vs_anterior": 2.325,
+   "cor_media_rgb": [
+    51.8,
+    46.4,
+    66.9
+   ]
+  },
+  {
+   "frame": 146,
+   "tempo_s": 6.0417,
+   "arquivo": "frames/frame_0146.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.15359,
+   "audio_pico": 0.73282,
+   "movimento_mae_vs_anterior": 2.117,
+   "cor_media_rgb": [
+    51.9,
+    46.4,
+    67.0
+   ]
+  },
+  {
+   "frame": 147,
+   "tempo_s": 6.0833,
+   "arquivo": "frames/frame_0147.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.13213,
+   "audio_pico": 0.69861,
+   "movimento_mae_vs_anterior": 2.656,
+   "cor_media_rgb": [
+    50.8,
+    45.9,
+    66.7
+   ]
+  },
+  {
+   "frame": 148,
+   "tempo_s": 6.125,
+   "arquivo": "frames/frame_0148.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.11059,
+   "audio_pico": 0.56317,
+   "movimento_mae_vs_anterior": 2.449,
+   "cor_media_rgb": [
+    51.0,
+    46.1,
+    66.9
+   ]
+  },
+  {
+   "frame": 149,
+   "tempo_s": 6.1667,
+   "arquivo": "frames/frame_0149.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.07037,
+   "audio_pico": 0.28146,
+   "movimento_mae_vs_anterior": 2.789,
+   "cor_media_rgb": [
+    50.6,
+    46.2,
+    67.1
+   ]
+  },
+  {
+   "frame": 150,
+   "tempo_s": 6.2083,
+   "arquivo": "frames/frame_0150.jpg",
+   "segmento": [
+    46,
+    150
+   ],
+   "enquadramento": "medio selfie",
+   "pose": "falando, acena/gesticula",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite",
+   "camera": "push-in continuo",
+   "audio_rms": 0.03578,
+   "audio_pico": 0.12585,
+   "movimento_mae_vs_anterior": 3.062,
+   "cor_media_rgb": [
+    50.8,
+    46.4,
+    67.2
+   ]
+  },
+  {
+   "frame": 151,
+   "tempo_s": 6.25,
+   "arquivo": "frames/frame_0151.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04074,
+   "audio_pico": 0.14145,
+   "movimento_mae_vs_anterior": 4.015,
+   "cor_media_rgb": [
+    50.8,
+    46.5,
+    67.0
+   ]
+  },
+  {
+   "frame": 152,
+   "tempo_s": 6.2917,
+   "arquivo": "frames/frame_0152.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03998,
+   "audio_pico": 0.14908,
+   "movimento_mae_vs_anterior": 4.821,
+   "cor_media_rgb": [
+    51.7,
+    46.8,
+    66.9
+   ]
+  },
+  {
+   "frame": 153,
+   "tempo_s": 6.3333,
+   "arquivo": "frames/frame_0153.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03153,
+   "audio_pico": 0.11829,
+   "movimento_mae_vs_anterior": 5.529,
+   "cor_media_rgb": [
+    52.7,
+    47.2,
+    66.6
+   ]
+  },
+  {
+   "frame": 154,
+   "tempo_s": 6.375,
+   "arquivo": "frames/frame_0154.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02697,
+   "audio_pico": 0.08188,
+   "movimento_mae_vs_anterior": 5.902,
+   "cor_media_rgb": [
+    53.5,
+    47.5,
+    66.5
+   ]
+  },
+  {
+   "frame": 155,
+   "tempo_s": 6.4167,
+   "arquivo": "frames/frame_0155.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0221,
+   "audio_pico": 0.06766,
+   "movimento_mae_vs_anterior": 6.026,
+   "cor_media_rgb": [
+    53.8,
+    47.5,
+    66.1
+   ]
+  },
+  {
+   "frame": 156,
+   "tempo_s": 6.4583,
+   "arquivo": "frames/frame_0156.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02766,
+   "audio_pico": 0.08215,
+   "movimento_mae_vs_anterior": 6.197,
+   "cor_media_rgb": [
+    53.7,
+    47.5,
+    66.0
+   ]
+  },
+  {
+   "frame": 157,
+   "tempo_s": 6.5,
+   "arquivo": "frames/frame_0157.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02118,
+   "audio_pico": 0.06284,
+   "movimento_mae_vs_anterior": 6.441,
+   "cor_media_rgb": [
+    53.1,
+    47.1,
+    65.6
+   ]
+  },
+  {
+   "frame": 158,
+   "tempo_s": 6.5417,
+   "arquivo": "frames/frame_0158.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02477,
+   "audio_pico": 0.0723,
+   "movimento_mae_vs_anterior": 6.037,
+   "cor_media_rgb": [
+    51.7,
+    46.4,
+    65.2
+   ]
+  },
+  {
+   "frame": 159,
+   "tempo_s": 6.5833,
+   "arquivo": "frames/frame_0159.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01994,
+   "audio_pico": 0.05438,
+   "movimento_mae_vs_anterior": 5.772,
+   "cor_media_rgb": [
+    50.7,
+    45.6,
+    64.6
+   ]
+  },
+  {
+   "frame": 160,
+   "tempo_s": 6.625,
+   "arquivo": "frames/frame_0160.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02405,
+   "audio_pico": 0.0723,
+   "movimento_mae_vs_anterior": 5.258,
+   "cor_media_rgb": [
+    50.7,
+    45.3,
+    64.1
+   ]
+  },
+  {
+   "frame": 161,
+   "tempo_s": 6.6667,
+   "arquivo": "frames/frame_0161.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02501,
+   "audio_pico": 0.08447,
+   "movimento_mae_vs_anterior": 5.091,
+   "cor_media_rgb": [
+    50.5,
+    44.9,
+    63.8
+   ]
+  },
+  {
+   "frame": 162,
+   "tempo_s": 6.7083,
+   "arquivo": "frames/frame_0162.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02747,
+   "audio_pico": 0.0813,
+   "movimento_mae_vs_anterior": 4.716,
+   "cor_media_rgb": [
+    50.0,
+    44.3,
+    63.5
+   ]
+  },
+  {
+   "frame": 163,
+   "tempo_s": 6.75,
+   "arquivo": "frames/frame_0163.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02128,
+   "audio_pico": 0.09259,
+   "movimento_mae_vs_anterior": 4.569,
+   "cor_media_rgb": [
+    50.1,
+    44.1,
+    63.5
+   ]
+  },
+  {
+   "frame": 164,
+   "tempo_s": 6.7917,
+   "arquivo": "frames/frame_0164.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02238,
+   "audio_pico": 0.06079,
+   "movimento_mae_vs_anterior": 4.476,
+   "cor_media_rgb": [
+    50.3,
+    44.1,
+    63.8
+   ]
+  },
+  {
+   "frame": 165,
+   "tempo_s": 6.8333,
+   "arquivo": "frames/frame_0165.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02396,
+   "audio_pico": 0.0629,
+   "movimento_mae_vs_anterior": 4.129,
+   "cor_media_rgb": [
+    50.5,
+    44.4,
+    64.4
+   ]
+  },
+  {
+   "frame": 166,
+   "tempo_s": 6.875,
+   "arquivo": "frames/frame_0166.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0292,
+   "audio_pico": 0.06793,
+   "movimento_mae_vs_anterior": 3.323,
+   "cor_media_rgb": [
+    50.3,
+    44.4,
+    64.4
+   ]
+  },
+  {
+   "frame": 167,
+   "tempo_s": 6.9167,
+   "arquivo": "frames/frame_0167.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02178,
+   "audio_pico": 0.06677,
+   "movimento_mae_vs_anterior": 2.961,
+   "cor_media_rgb": [
+    50.3,
+    44.2,
+    64.5
+   ]
+  },
+  {
+   "frame": 168,
+   "tempo_s": 6.9583,
+   "arquivo": "frames/frame_0168.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03541,
+   "audio_pico": 0.08377,
+   "movimento_mae_vs_anterior": 2.506,
+   "cor_media_rgb": [
+    50.2,
+    44.2,
+    64.2
+   ]
+  },
+  {
+   "frame": 169,
+   "tempo_s": 7.0,
+   "arquivo": "frames/frame_0169.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02586,
+   "audio_pico": 0.07434,
+   "movimento_mae_vs_anterior": 1.996,
+   "cor_media_rgb": [
+    50.7,
+    44.3,
+    64.6
+   ]
+  },
+  {
+   "frame": 170,
+   "tempo_s": 7.0417,
+   "arquivo": "frames/frame_0170.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03177,
+   "audio_pico": 0.08795,
+   "movimento_mae_vs_anterior": 1.709,
+   "cor_media_rgb": [
+    50.7,
+    44.3,
+    64.5
+   ]
+  },
+  {
+   "frame": 171,
+   "tempo_s": 7.0833,
+   "arquivo": "frames/frame_0171.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02753,
+   "audio_pico": 0.07245,
+   "movimento_mae_vs_anterior": 1.672,
+   "cor_media_rgb": [
+    50.9,
+    44.4,
+    64.7
+   ]
+  },
+  {
+   "frame": 172,
+   "tempo_s": 7.125,
+   "arquivo": "frames/frame_0172.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02246,
+   "audio_pico": 0.06961,
+   "movimento_mae_vs_anterior": 1.459,
+   "cor_media_rgb": [
+    50.8,
+    44.5,
+    64.5
+   ]
+  },
+  {
+   "frame": 173,
+   "tempo_s": 7.1667,
+   "arquivo": "frames/frame_0173.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02293,
+   "audio_pico": 0.07718,
+   "movimento_mae_vs_anterior": 1.434,
+   "cor_media_rgb": [
+    51.3,
+    44.7,
+    65.0
+   ]
+  },
+  {
+   "frame": 174,
+   "tempo_s": 7.2083,
+   "arquivo": "frames/frame_0174.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02709,
+   "audio_pico": 0.08014,
+   "movimento_mae_vs_anterior": 1.882,
+   "cor_media_rgb": [
+    51.6,
+    44.9,
+    64.9
+   ]
+  },
+  {
+   "frame": 175,
+   "tempo_s": 7.25,
+   "arquivo": "frames/frame_0175.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02357,
+   "audio_pico": 0.06488,
+   "movimento_mae_vs_anterior": 3.63,
+   "cor_media_rgb": [
+    53.4,
+    46.3,
+    65.8
+   ]
+  },
+  {
+   "frame": 176,
+   "tempo_s": 7.2917,
+   "arquivo": "frames/frame_0176.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01908,
+   "audio_pico": 0.05481,
+   "movimento_mae_vs_anterior": 3.236,
+   "cor_media_rgb": [
+    54.4,
+    46.9,
+    66.0
+   ]
+  },
+  {
+   "frame": 177,
+   "tempo_s": 7.3333,
+   "arquivo": "frames/frame_0177.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02257,
+   "audio_pico": 0.05701,
+   "movimento_mae_vs_anterior": 3.732,
+   "cor_media_rgb": [
+    55.5,
+    47.5,
+    66.6
+   ]
+  },
+  {
+   "frame": 178,
+   "tempo_s": 7.375,
+   "arquivo": "frames/frame_0178.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0626,
+   "audio_pico": 0.1734,
+   "movimento_mae_vs_anterior": 4.047,
+   "cor_media_rgb": [
+    56.0,
+    47.9,
+    67.1
+   ]
+  },
+  {
+   "frame": 179,
+   "tempo_s": 7.4167,
+   "arquivo": "frames/frame_0179.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.27728,
+   "audio_pico": 0.78033,
+   "movimento_mae_vs_anterior": 3.829,
+   "cor_media_rgb": [
+    56.1,
+    48.2,
+    67.5
+   ]
+  },
+  {
+   "frame": 180,
+   "tempo_s": 7.4583,
+   "arquivo": "frames/frame_0180.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.22845,
+   "audio_pico": 0.64291,
+   "movimento_mae_vs_anterior": 3.361,
+   "cor_media_rgb": [
+    56.1,
+    48.4,
+    67.7
+   ]
+  },
+  {
+   "frame": 181,
+   "tempo_s": 7.5,
+   "arquivo": "frames/frame_0181.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.18031,
+   "audio_pico": 0.547,
+   "movimento_mae_vs_anterior": 2.714,
+   "cor_media_rgb": [
+    56.0,
+    48.5,
+    68.1
+   ]
+  },
+  {
+   "frame": 182,
+   "tempo_s": 7.5417,
+   "arquivo": "frames/frame_0182.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.11992,
+   "audio_pico": 0.44772,
+   "movimento_mae_vs_anterior": 2.887,
+   "cor_media_rgb": [
+    55.7,
+    48.4,
+    68.0
+   ]
+  },
+  {
+   "frame": 183,
+   "tempo_s": 7.5833,
+   "arquivo": "frames/frame_0183.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13301,
+   "audio_pico": 0.30392,
+   "movimento_mae_vs_anterior": 3.443,
+   "cor_media_rgb": [
+    55.2,
+    48.1,
+    67.9
+   ]
+  },
+  {
+   "frame": 184,
+   "tempo_s": 7.625,
+   "arquivo": "frames/frame_0184.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.14829,
+   "audio_pico": 0.32581,
+   "movimento_mae_vs_anterior": 3.525,
+   "cor_media_rgb": [
+    54.7,
+    47.8,
+    67.4
+   ]
+  },
+  {
+   "frame": 185,
+   "tempo_s": 7.6667,
+   "arquivo": "frames/frame_0185.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0905,
+   "audio_pico": 0.24863,
+   "movimento_mae_vs_anterior": 3.399,
+   "cor_media_rgb": [
+    54.5,
+    47.5,
+    67.4
+   ]
+  },
+  {
+   "frame": 186,
+   "tempo_s": 7.7083,
+   "arquivo": "frames/frame_0186.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.25969,
+   "audio_pico": 0.67108,
+   "movimento_mae_vs_anterior": 2.886,
+   "cor_media_rgb": [
+    54.4,
+    47.5,
+    67.3
+   ]
+  },
+  {
+   "frame": 187,
+   "tempo_s": 7.75,
+   "arquivo": "frames/frame_0187.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.32779,
+   "audio_pico": 0.65027,
+   "movimento_mae_vs_anterior": 2.373,
+   "cor_media_rgb": [
+    54.4,
+    47.5,
+    67.4
+   ]
+  },
+  {
+   "frame": 188,
+   "tempo_s": 7.7917,
+   "arquivo": "frames/frame_0188.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.14247,
+   "audio_pico": 0.51379,
+   "movimento_mae_vs_anterior": 1.617,
+   "cor_media_rgb": [
+    54.5,
+    47.7,
+    67.5
+   ]
+  },
+  {
+   "frame": 189,
+   "tempo_s": 7.8333,
+   "arquivo": "frames/frame_0189.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.05591,
+   "audio_pico": 0.17084,
+   "movimento_mae_vs_anterior": 1.262,
+   "cor_media_rgb": [
+    54.7,
+    47.8,
+    67.7
+   ]
+  },
+  {
+   "frame": 190,
+   "tempo_s": 7.875,
+   "arquivo": "frames/frame_0190.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08985,
+   "audio_pico": 0.241,
+   "movimento_mae_vs_anterior": 1.136,
+   "cor_media_rgb": [
+    54.6,
+    47.8,
+    67.6
+   ]
+  },
+  {
+   "frame": 191,
+   "tempo_s": 7.9167,
+   "arquivo": "frames/frame_0191.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0798,
+   "audio_pico": 0.23224,
+   "movimento_mae_vs_anterior": 0.985,
+   "cor_media_rgb": [
+    54.5,
+    47.8,
+    67.5
+   ]
+  },
+  {
+   "frame": 192,
+   "tempo_s": 7.9583,
+   "arquivo": "frames/frame_0192.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08755,
+   "audio_pico": 0.26324,
+   "movimento_mae_vs_anterior": 0.939,
+   "cor_media_rgb": [
+    54.5,
+    47.7,
+    67.3
+   ]
+  },
+  {
+   "frame": 193,
+   "tempo_s": 8.0,
+   "arquivo": "frames/frame_0193.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.26521,
+   "audio_pico": 0.67578,
+   "movimento_mae_vs_anterior": 0.925,
+   "cor_media_rgb": [
+    54.8,
+    47.7,
+    67.4
+   ]
+  },
+  {
+   "frame": 194,
+   "tempo_s": 8.0417,
+   "arquivo": "frames/frame_0194.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.21292,
+   "audio_pico": 0.78918,
+   "movimento_mae_vs_anterior": 0.82,
+   "cor_media_rgb": [
+    54.9,
+    47.7,
+    67.3
+   ]
+  },
+  {
+   "frame": 195,
+   "tempo_s": 8.0833,
+   "arquivo": "frames/frame_0195.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01419,
+   "audio_pico": 0.05276,
+   "movimento_mae_vs_anterior": 0.854,
+   "cor_media_rgb": [
+    54.9,
+    47.8,
+    67.3
+   ]
+  },
+  {
+   "frame": 196,
+   "tempo_s": 8.125,
+   "arquivo": "frames/frame_0196.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08006,
+   "audio_pico": 0.35107,
+   "movimento_mae_vs_anterior": 0.918,
+   "cor_media_rgb": [
+    55.0,
+    47.8,
+    67.1
+   ]
+  },
+  {
+   "frame": 197,
+   "tempo_s": 8.1667,
+   "arquivo": "frames/frame_0197.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.18991,
+   "audio_pico": 0.54501,
+   "movimento_mae_vs_anterior": 0.911,
+   "cor_media_rgb": [
+    55.2,
+    47.8,
+    67.3
+   ]
+  },
+  {
+   "frame": 198,
+   "tempo_s": 8.2083,
+   "arquivo": "frames/frame_0198.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15121,
+   "audio_pico": 0.33508,
+   "movimento_mae_vs_anterior": 0.962,
+   "cor_media_rgb": [
+    55.0,
+    47.7,
+    67.1
+   ]
+  },
+  {
+   "frame": 199,
+   "tempo_s": 8.25,
+   "arquivo": "frames/frame_0199.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.21115,
+   "audio_pico": 0.55112,
+   "movimento_mae_vs_anterior": 0.961,
+   "cor_media_rgb": [
+    54.8,
+    47.6,
+    67.0
+   ]
+  },
+  {
+   "frame": 200,
+   "tempo_s": 8.2917,
+   "arquivo": "frames/frame_0200.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.19904,
+   "audio_pico": 0.50018,
+   "movimento_mae_vs_anterior": 2.048,
+   "cor_media_rgb": [
+    53.7,
+    46.5,
+    66.1
+   ]
+  },
+  {
+   "frame": 201,
+   "tempo_s": 8.3333,
+   "arquivo": "frames/frame_0201.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.18532,
+   "audio_pico": 0.46774,
+   "movimento_mae_vs_anterior": 0.968,
+   "cor_media_rgb": [
+    53.9,
+    46.5,
+    66.2
+   ]
+  },
+  {
+   "frame": 202,
+   "tempo_s": 8.375,
+   "arquivo": "frames/frame_0202.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.07606,
+   "audio_pico": 0.27148,
+   "movimento_mae_vs_anterior": 0.716,
+   "cor_media_rgb": [
+    53.9,
+    46.5,
+    66.1
+   ]
+  },
+  {
+   "frame": 203,
+   "tempo_s": 8.4167,
+   "arquivo": "frames/frame_0203.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.19459,
+   "audio_pico": 0.48346,
+   "movimento_mae_vs_anterior": 0.771,
+   "cor_media_rgb": [
+    54.0,
+    46.5,
+    66.1
+   ]
+  },
+  {
+   "frame": 204,
+   "tempo_s": 8.4583,
+   "arquivo": "frames/frame_0204.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13949,
+   "audio_pico": 0.44424,
+   "movimento_mae_vs_anterior": 0.79,
+   "cor_media_rgb": [
+    54.0,
+    46.6,
+    66.1
+   ]
+  },
+  {
+   "frame": 205,
+   "tempo_s": 8.5,
+   "arquivo": "frames/frame_0205.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01746,
+   "audio_pico": 0.05734,
+   "movimento_mae_vs_anterior": 0.859,
+   "cor_media_rgb": [
+    54.3,
+    46.7,
+    66.4
+   ]
+  },
+  {
+   "frame": 206,
+   "tempo_s": 8.5417,
+   "arquivo": "frames/frame_0206.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02275,
+   "audio_pico": 0.06949,
+   "movimento_mae_vs_anterior": 0.787,
+   "cor_media_rgb": [
+    54.3,
+    46.7,
+    66.3
+   ]
+  },
+  {
+   "frame": 207,
+   "tempo_s": 8.5833,
+   "arquivo": "frames/frame_0207.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01702,
+   "audio_pico": 0.05856,
+   "movimento_mae_vs_anterior": 0.784,
+   "cor_media_rgb": [
+    54.1,
+    46.6,
+    66.1
+   ]
+  },
+  {
+   "frame": 208,
+   "tempo_s": 8.625,
+   "arquivo": "frames/frame_0208.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01969,
+   "audio_pico": 0.06955,
+   "movimento_mae_vs_anterior": 0.777,
+   "cor_media_rgb": [
+    54.0,
+    46.5,
+    65.8
+   ]
+  },
+  {
+   "frame": 209,
+   "tempo_s": 8.6667,
+   "arquivo": "frames/frame_0209.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02204,
+   "audio_pico": 0.06076,
+   "movimento_mae_vs_anterior": 0.806,
+   "cor_media_rgb": [
+    54.3,
+    46.5,
+    66.0
+   ]
+  },
+  {
+   "frame": 210,
+   "tempo_s": 8.7083,
+   "arquivo": "frames/frame_0210.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02641,
+   "audio_pico": 0.06927,
+   "movimento_mae_vs_anterior": 0.766,
+   "cor_media_rgb": [
+    54.3,
+    46.5,
+    65.9
+   ]
+  },
+  {
+   "frame": 211,
+   "tempo_s": 8.75,
+   "arquivo": "frames/frame_0211.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02087,
+   "audio_pico": 0.05588,
+   "movimento_mae_vs_anterior": 1.022,
+   "cor_media_rgb": [
+    54.1,
+    46.6,
+    65.8
+   ]
+  },
+  {
+   "frame": 212,
+   "tempo_s": 8.7917,
+   "arquivo": "frames/frame_0212.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02526,
+   "audio_pico": 0.0675,
+   "movimento_mae_vs_anterior": 1.086,
+   "cor_media_rgb": [
+    54.0,
+    46.6,
+    65.6
+   ]
+  },
+  {
+   "frame": 213,
+   "tempo_s": 8.8333,
+   "arquivo": "frames/frame_0213.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02119,
+   "audio_pico": 0.05771,
+   "movimento_mae_vs_anterior": 1.432,
+   "cor_media_rgb": [
+    54.2,
+    46.6,
+    65.9
+   ]
+  },
+  {
+   "frame": 214,
+   "tempo_s": 8.875,
+   "arquivo": "frames/frame_0214.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02726,
+   "audio_pico": 0.0816,
+   "movimento_mae_vs_anterior": 1.834,
+   "cor_media_rgb": [
+    54.1,
+    46.6,
+    65.7
+   ]
+  },
+  {
+   "frame": 215,
+   "tempo_s": 8.9167,
+   "arquivo": "frames/frame_0215.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02391,
+   "audio_pico": 0.06903,
+   "movimento_mae_vs_anterior": 2.372,
+   "cor_media_rgb": [
+    53.8,
+    46.6,
+    65.5
+   ]
+  },
+  {
+   "frame": 216,
+   "tempo_s": 8.9583,
+   "arquivo": "frames/frame_0216.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02289,
+   "audio_pico": 0.06158,
+   "movimento_mae_vs_anterior": 2.708,
+   "cor_media_rgb": [
+    53.7,
+    46.7,
+    65.2
+   ]
+  },
+  {
+   "frame": 217,
+   "tempo_s": 9.0,
+   "arquivo": "frames/frame_0217.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03065,
+   "audio_pico": 0.08795,
+   "movimento_mae_vs_anterior": 2.876,
+   "cor_media_rgb": [
+    54.2,
+    47.0,
+    65.4
+   ]
+  },
+  {
+   "frame": 218,
+   "tempo_s": 9.0417,
+   "arquivo": "frames/frame_0218.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02398,
+   "audio_pico": 0.07684,
+   "movimento_mae_vs_anterior": 3.143,
+   "cor_media_rgb": [
+    55.2,
+    47.7,
+    65.7
+   ]
+  },
+  {
+   "frame": 219,
+   "tempo_s": 9.0833,
+   "arquivo": "frames/frame_0219.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02868,
+   "audio_pico": 0.07309,
+   "movimento_mae_vs_anterior": 4.101,
+   "cor_media_rgb": [
+    55.5,
+    48.2,
+    65.8
+   ]
+  },
+  {
+   "frame": 220,
+   "tempo_s": 9.125,
+   "arquivo": "frames/frame_0220.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02276,
+   "audio_pico": 0.06274,
+   "movimento_mae_vs_anterior": 5.038,
+   "cor_media_rgb": [
+    55.9,
+    48.7,
+    66.5
+   ]
+  },
+  {
+   "frame": 221,
+   "tempo_s": 9.1667,
+   "arquivo": "frames/frame_0221.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02842,
+   "audio_pico": 0.09845,
+   "movimento_mae_vs_anterior": 5.967,
+   "cor_media_rgb": [
+    57.0,
+    49.4,
+    67.1
+   ]
+  },
+  {
+   "frame": 222,
+   "tempo_s": 9.2083,
+   "arquivo": "frames/frame_0222.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02579,
+   "audio_pico": 0.0856,
+   "movimento_mae_vs_anterior": 7.366,
+   "cor_media_rgb": [
+    57.4,
+    49.9,
+    67.6
+   ]
+  },
+  {
+   "frame": 223,
+   "tempo_s": 9.25,
+   "arquivo": "frames/frame_0223.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02062,
+   "audio_pico": 0.06067,
+   "movimento_mae_vs_anterior": 7.454,
+   "cor_media_rgb": [
+    55.9,
+    49.1,
+    67.0
+   ]
+  },
+  {
+   "frame": 224,
+   "tempo_s": 9.2917,
+   "arquivo": "frames/frame_0224.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02341,
+   "audio_pico": 0.07004,
+   "movimento_mae_vs_anterior": 7.6,
+   "cor_media_rgb": [
+    56.1,
+    48.6,
+    66.8
+   ]
+  },
+  {
+   "frame": 225,
+   "tempo_s": 9.3333,
+   "arquivo": "frames/frame_0225.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02004,
+   "audio_pico": 0.12054,
+   "movimento_mae_vs_anterior": 9.602,
+   "cor_media_rgb": [
+    58.4,
+    48.9,
+    66.1
+   ]
+  },
+  {
+   "frame": 226,
+   "tempo_s": 9.375,
+   "arquivo": "frames/frame_0226.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15566,
+   "audio_pico": 0.51837,
+   "movimento_mae_vs_anterior": 9.696,
+   "cor_media_rgb": [
+    56.7,
+    47.7,
+    65.1
+   ]
+  },
+  {
+   "frame": 227,
+   "tempo_s": 9.4167,
+   "arquivo": "frames/frame_0227.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.25982,
+   "audio_pico": 0.72763,
+   "movimento_mae_vs_anterior": 8.825,
+   "cor_media_rgb": [
+    54.1,
+    46.4,
+    64.2
+   ]
+  },
+  {
+   "frame": 228,
+   "tempo_s": 9.4583,
+   "arquivo": "frames/frame_0228.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.25796,
+   "audio_pico": 0.66776,
+   "movimento_mae_vs_anterior": 7.886,
+   "cor_media_rgb": [
+    52.6,
+    45.7,
+    64.0
+   ]
+  },
+  {
+   "frame": 229,
+   "tempo_s": 9.5,
+   "arquivo": "frames/frame_0229.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.22675,
+   "audio_pico": 0.64502,
+   "movimento_mae_vs_anterior": 7.461,
+   "cor_media_rgb": [
+    51.8,
+    45.7,
+    64.2
+   ]
+  },
+  {
+   "frame": 230,
+   "tempo_s": 9.5417,
+   "arquivo": "frames/frame_0230.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.18968,
+   "audio_pico": 0.44528,
+   "movimento_mae_vs_anterior": 6.966,
+   "cor_media_rgb": [
+    51.5,
+    45.5,
+    64.0
+   ]
+  },
+  {
+   "frame": 231,
+   "tempo_s": 9.5833,
+   "arquivo": "frames/frame_0231.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.33857,
+   "audio_pico": 0.65216,
+   "movimento_mae_vs_anterior": 6.571,
+   "cor_media_rgb": [
+    51.1,
+    45.1,
+    63.4
+   ]
+  },
+  {
+   "frame": 232,
+   "tempo_s": 9.625,
+   "arquivo": "frames/frame_0232.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.38848,
+   "audio_pico": 0.67963,
+   "movimento_mae_vs_anterior": 5.807,
+   "cor_media_rgb": [
+    51.3,
+    44.9,
+    63.1
+   ]
+  },
+  {
+   "frame": 233,
+   "tempo_s": 9.6667,
+   "arquivo": "frames/frame_0233.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.32666,
+   "audio_pico": 0.61896,
+   "movimento_mae_vs_anterior": 4.838,
+   "cor_media_rgb": [
+    51.6,
+    44.9,
+    62.8
+   ]
+  },
+  {
+   "frame": 234,
+   "tempo_s": 9.7083,
+   "arquivo": "frames/frame_0234.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.24427,
+   "audio_pico": 0.56366,
+   "movimento_mae_vs_anterior": 3.956,
+   "cor_media_rgb": [
+    51.9,
+    44.9,
+    62.7
+   ]
+  },
+  {
+   "frame": 235,
+   "tempo_s": 9.75,
+   "arquivo": "frames/frame_0235.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.09264,
+   "audio_pico": 0.27631,
+   "movimento_mae_vs_anterior": 3.903,
+   "cor_media_rgb": [
+    51.8,
+    44.9,
+    62.4
+   ]
+  },
+  {
+   "frame": 236,
+   "tempo_s": 9.7917,
+   "arquivo": "frames/frame_0236.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15326,
+   "audio_pico": 0.44958,
+   "movimento_mae_vs_anterior": 3.985,
+   "cor_media_rgb": [
+    52.1,
+    45.1,
+    62.6
+   ]
+  },
+  {
+   "frame": 237,
+   "tempo_s": 9.8333,
+   "arquivo": "frames/frame_0237.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08153,
+   "audio_pico": 0.30219,
+   "movimento_mae_vs_anterior": 4.835,
+   "cor_media_rgb": [
+    52.2,
+    45.3,
+    62.9
+   ]
+  },
+  {
+   "frame": 238,
+   "tempo_s": 9.875,
+   "arquivo": "frames/frame_0238.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02299,
+   "audio_pico": 0.05777,
+   "movimento_mae_vs_anterior": 5.243,
+   "cor_media_rgb": [
+    52.5,
+    45.7,
+    63.0
+   ]
+  },
+  {
+   "frame": 239,
+   "tempo_s": 9.9167,
+   "arquivo": "frames/frame_0239.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02362,
+   "audio_pico": 0.06372,
+   "movimento_mae_vs_anterior": 5.886,
+   "cor_media_rgb": [
+    53.0,
+    45.9,
+    62.9
+   ]
+  },
+  {
+   "frame": 240,
+   "tempo_s": 9.9583,
+   "arquivo": "frames/frame_0240.jpg",
+   "segmento": [
+    151,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "aponta p/ o lado, sorri",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "legenda_texto": "Bora viver esse dia comigo? La ele!",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01799,
+   "audio_pico": 0.05612,
+   "movimento_mae_vs_anterior": 6.408,
+   "cor_media_rgb": [
+    54.1,
+    46.4,
+    62.9
+   ]
+  }
+ ]
+}

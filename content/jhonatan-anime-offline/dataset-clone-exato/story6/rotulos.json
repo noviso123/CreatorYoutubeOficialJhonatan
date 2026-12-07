@@ -1,0 +1,6044 @@
+{
+ "id": "story6",
+ "transcricao": "Café tomado, agora bora pra academia. Vem comigo que o dia só tá começando.",
+ "largura": 720,
+ "altura": 1280,
+ "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+ "roupa": "camiseta azul-marinho + calca azul",
+ "luz": "manha nublada clara",
+ "legenda_estilo": "faixa translucida texto completo",
+ "segmentos": [
+  {
+   "frames": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "camera": "push-in continuo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia."
+  },
+  {
+   "frames": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "camera": "push-in continuo",
+   "legenda_texto": "texto completo na faixa"
+  },
+  {
+   "frames": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "camera": "push-in ate close",
+   "legenda_texto": "texto completo na faixa"
+  }
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "tempo_s": 0.0,
+   "arquivo": "frames/frame_0001.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0,
+   "audio_pico": 3e-05,
+   "movimento_mae_vs_anterior": 0.0,
+   "cor_media_rgb": [
+    114.8,
+    101.3,
+    94.8
+   ]
+  },
+  {
+   "frame": 2,
+   "tempo_s": 0.0417,
+   "arquivo": "frames/frame_0002.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00197,
+   "audio_pico": 0.00702,
+   "movimento_mae_vs_anterior": 0.22,
+   "cor_media_rgb": [
+    114.8,
+    101.4,
+    94.9
+   ]
+  },
+  {
+   "frame": 3,
+   "tempo_s": 0.0833,
+   "arquivo": "frames/frame_0003.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00227,
+   "audio_pico": 0.00708,
+   "movimento_mae_vs_anterior": 3.94,
+   "cor_media_rgb": [
+    115.2,
+    101.8,
+    95.4
+   ]
+  },
+  {
+   "frame": 4,
+   "tempo_s": 0.125,
+   "arquivo": "frames/frame_0004.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00171,
+   "audio_pico": 0.00546,
+   "movimento_mae_vs_anterior": 5.738,
+   "cor_media_rgb": [
+    114.9,
+    101.8,
+    95.8
+   ]
+  },
+  {
+   "frame": 5,
+   "tempo_s": 0.1667,
+   "arquivo": "frames/frame_0005.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00151,
+   "audio_pico": 0.00528,
+   "movimento_mae_vs_anterior": 9.58,
+   "cor_media_rgb": [
+    114.3,
+    101.8,
+    96.1
+   ]
+  },
+  {
+   "frame": 6,
+   "tempo_s": 0.2083,
+   "arquivo": "frames/frame_0006.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0013,
+   "audio_pico": 0.00385,
+   "movimento_mae_vs_anterior": 3.946,
+   "cor_media_rgb": [
+    114.8,
+    102.2,
+    96.7
+   ]
+  },
+  {
+   "frame": 7,
+   "tempo_s": 0.25,
+   "arquivo": "frames/frame_0007.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00174,
+   "audio_pico": 0.0051,
+   "movimento_mae_vs_anterior": 3.779,
+   "cor_media_rgb": [
+    115.0,
+    102.5,
+    96.9
+   ]
+  },
+  {
+   "frame": 8,
+   "tempo_s": 0.2917,
+   "arquivo": "frames/frame_0008.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0017,
+   "audio_pico": 0.00482,
+   "movimento_mae_vs_anterior": 9.472,
+   "cor_media_rgb": [
+    113.7,
+    101.1,
+    96.2
+   ]
+  },
+  {
+   "frame": 9,
+   "tempo_s": 0.3333,
+   "arquivo": "frames/frame_0009.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.06278,
+   "audio_pico": 0.4213,
+   "movimento_mae_vs_anterior": 3.85,
+   "cor_media_rgb": [
+    114.1,
+    101.5,
+    96.4
+   ]
+  },
+  {
+   "frame": 10,
+   "tempo_s": 0.375,
+   "arquivo": "frames/frame_0010.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.18438,
+   "audio_pico": 0.95023,
+   "movimento_mae_vs_anterior": 3.684,
+   "cor_media_rgb": [
+    114.5,
+    101.9,
+    96.9
+   ]
+  },
+  {
+   "frame": 11,
+   "tempo_s": 0.4167,
+   "arquivo": "frames/frame_0011.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.14258,
+   "audio_pico": 0.73663,
+   "movimento_mae_vs_anterior": 12.534,
+   "cor_media_rgb": [
+    111.6,
+    99.6,
+    95.2
+   ]
+  },
+  {
+   "frame": 12,
+   "tempo_s": 0.4583,
+   "arquivo": "frames/frame_0012.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.03649,
+   "audio_pico": 0.11758,
+   "movimento_mae_vs_anterior": 4.158,
+   "cor_media_rgb": [
+    112.2,
+    100.1,
+    95.9
+   ]
+  },
+  {
+   "frame": 13,
+   "tempo_s": 0.5,
+   "arquivo": "frames/frame_0013.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01694,
+   "audio_pico": 0.07306,
+   "movimento_mae_vs_anterior": 4.005,
+   "cor_media_rgb": [
+    112.3,
+    100.4,
+    96.0
+   ]
+  },
+  {
+   "frame": 14,
+   "tempo_s": 0.5417,
+   "arquivo": "frames/frame_0014.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01746,
+   "audio_pico": 0.06934,
+   "movimento_mae_vs_anterior": 11.834,
+   "cor_media_rgb": [
+    109.4,
+    98.3,
+    95.1
+   ]
+  },
+  {
+   "frame": 15,
+   "tempo_s": 0.5833,
+   "arquivo": "frames/frame_0015.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.22463,
+   "audio_pico": 0.9057,
+   "movimento_mae_vs_anterior": 3.922,
+   "cor_media_rgb": [
+    109.3,
+    98.3,
+    95.0
+   ]
+  },
+  {
+   "frame": 16,
+   "tempo_s": 0.625,
+   "arquivo": "frames/frame_0016.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.24735,
+   "audio_pico": 0.78452,
+   "movimento_mae_vs_anterior": 4.252,
+   "cor_media_rgb": [
+    109.6,
+    98.6,
+    95.6
+   ]
+  },
+  {
+   "frame": 17,
+   "tempo_s": 0.6667,
+   "arquivo": "frames/frame_0017.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0406,
+   "audio_pico": 0.27081,
+   "movimento_mae_vs_anterior": 11.361,
+   "cor_media_rgb": [
+    109.3,
+    98.5,
+    95.5
+   ]
+  },
+  {
+   "frame": 18,
+   "tempo_s": 0.7083,
+   "arquivo": "frames/frame_0018.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00887,
+   "audio_pico": 0.0321,
+   "movimento_mae_vs_anterior": 3.908,
+   "cor_media_rgb": [
+    109.9,
+    98.9,
+    96.1
+   ]
+  },
+  {
+   "frame": 19,
+   "tempo_s": 0.75,
+   "arquivo": "frames/frame_0019.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.21732,
+   "audio_pico": 0.90079,
+   "movimento_mae_vs_anterior": 3.758,
+   "cor_media_rgb": [
+    109.9,
+    99.1,
+    96.2
+   ]
+  },
+  {
+   "frame": 20,
+   "tempo_s": 0.7917,
+   "arquivo": "frames/frame_0020.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.20213,
+   "audio_pico": 0.70215,
+   "movimento_mae_vs_anterior": 10.119,
+   "cor_media_rgb": [
+    109.8,
+    99.2,
+    96.8
+   ]
+  },
+  {
+   "frame": 21,
+   "tempo_s": 0.8333,
+   "arquivo": "frames/frame_0021.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.15485,
+   "audio_pico": 0.65231,
+   "movimento_mae_vs_anterior": 3.526,
+   "cor_media_rgb": [
+    109.8,
+    99.4,
+    96.8
+   ]
+  },
+  {
+   "frame": 22,
+   "tempo_s": 0.875,
+   "arquivo": "frames/frame_0022.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.17642,
+   "audio_pico": 0.67123,
+   "movimento_mae_vs_anterior": 3.74,
+   "cor_media_rgb": [
+    110.3,
+    99.7,
+    97.5
+   ]
+  },
+  {
+   "frame": 23,
+   "tempo_s": 0.9167,
+   "arquivo": "frames/frame_0023.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.20015,
+   "audio_pico": 0.78363,
+   "movimento_mae_vs_anterior": 7.911,
+   "cor_media_rgb": [
+    109.7,
+    99.2,
+    96.9
+   ]
+  },
+  {
+   "frame": 24,
+   "tempo_s": 0.9583,
+   "arquivo": "frames/frame_0024.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.19671,
+   "audio_pico": 0.82809,
+   "movimento_mae_vs_anterior": 3.79,
+   "cor_media_rgb": [
+    110.1,
+    99.4,
+    97.4
+   ]
+  },
+  {
+   "frame": 25,
+   "tempo_s": 1.0,
+   "arquivo": "frames/frame_0025.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.18379,
+   "audio_pico": 0.73587,
+   "movimento_mae_vs_anterior": 3.61,
+   "cor_media_rgb": [
+    110.2,
+    99.7,
+    97.4
+   ]
+  },
+  {
+   "frame": 26,
+   "tempo_s": 1.0417,
+   "arquivo": "frames/frame_0026.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.19554,
+   "audio_pico": 0.70511,
+   "movimento_mae_vs_anterior": 6.992,
+   "cor_media_rgb": [
+    110.6,
+    99.8,
+    97.9
+   ]
+  },
+  {
+   "frame": 27,
+   "tempo_s": 1.0833,
+   "arquivo": "frames/frame_0027.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.14639,
+   "audio_pico": 0.59375,
+   "movimento_mae_vs_anterior": 3.412,
+   "cor_media_rgb": [
+    110.7,
+    100.0,
+    98.0
+   ]
+  },
+  {
+   "frame": 28,
+   "tempo_s": 1.125,
+   "arquivo": "frames/frame_0028.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.05062,
+   "audio_pico": 0.12106,
+   "movimento_mae_vs_anterior": 3.767,
+   "cor_media_rgb": [
+    111.1,
+    100.3,
+    98.5
+   ]
+  },
+  {
+   "frame": 29,
+   "tempo_s": 1.1667,
+   "arquivo": "frames/frame_0029.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.09893,
+   "audio_pico": 0.28253,
+   "movimento_mae_vs_anterior": 7.604,
+   "cor_media_rgb": [
+    109.8,
+    99.6,
+    98.2
+   ]
+  },
+  {
+   "frame": 30,
+   "tempo_s": 1.2083,
+   "arquivo": "frames/frame_0030.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.11418,
+   "audio_pico": 0.27325,
+   "movimento_mae_vs_anterior": 3.363,
+   "cor_media_rgb": [
+    110.4,
+    99.9,
+    98.8
+   ]
+  },
+  {
+   "frame": 31,
+   "tempo_s": 1.25,
+   "arquivo": "frames/frame_0031.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.05339,
+   "audio_pico": 0.13232,
+   "movimento_mae_vs_anterior": 3.358,
+   "cor_media_rgb": [
+    110.2,
+    99.9,
+    98.6
+   ]
+  },
+  {
+   "frame": 32,
+   "tempo_s": 1.2917,
+   "arquivo": "frames/frame_0032.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00917,
+   "audio_pico": 0.02933,
+   "movimento_mae_vs_anterior": 7.981,
+   "cor_media_rgb": [
+    109.5,
+    99.2,
+    98.3
+   ]
+  },
+  {
+   "frame": 33,
+   "tempo_s": 1.3333,
+   "arquivo": "frames/frame_0033.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00341,
+   "audio_pico": 0.00754,
+   "movimento_mae_vs_anterior": 3.824,
+   "cor_media_rgb": [
+    109.4,
+    99.3,
+    98.3
+   ]
+  },
+  {
+   "frame": 34,
+   "tempo_s": 1.375,
+   "arquivo": "frames/frame_0034.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00154,
+   "audio_pico": 0.00522,
+   "movimento_mae_vs_anterior": 3.457,
+   "cor_media_rgb": [
+    109.7,
+    99.4,
+    98.7
+   ]
+  },
+  {
+   "frame": 35,
+   "tempo_s": 1.4167,
+   "arquivo": "frames/frame_0035.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00149,
+   "audio_pico": 0.00443,
+   "movimento_mae_vs_anterior": 6.988,
+   "cor_media_rgb": [
+    109.7,
+    99.5,
+    98.7
+   ]
+  },
+  {
+   "frame": 36,
+   "tempo_s": 1.4583,
+   "arquivo": "frames/frame_0036.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00119,
+   "audio_pico": 0.00461,
+   "movimento_mae_vs_anterior": 3.455,
+   "cor_media_rgb": [
+    110.0,
+    99.7,
+    99.1
+   ]
+  },
+  {
+   "frame": 37,
+   "tempo_s": 1.5,
+   "arquivo": "frames/frame_0037.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00131,
+   "audio_pico": 0.00415,
+   "movimento_mae_vs_anterior": 3.37,
+   "cor_media_rgb": [
+    109.9,
+    99.7,
+    99.0
+   ]
+  },
+  {
+   "frame": 38,
+   "tempo_s": 1.5417,
+   "arquivo": "frames/frame_0038.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00169,
+   "audio_pico": 0.0047,
+   "movimento_mae_vs_anterior": 6.794,
+   "cor_media_rgb": [
+    110.4,
+    99.8,
+    99.3
+   ]
+  },
+  {
+   "frame": 39,
+   "tempo_s": 1.5833,
+   "arquivo": "frames/frame_0039.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00148,
+   "audio_pico": 0.00412,
+   "movimento_mae_vs_anterior": 3.226,
+   "cor_media_rgb": [
+    110.1,
+    99.6,
+    99.0
+   ]
+  },
+  {
+   "frame": 40,
+   "tempo_s": 1.625,
+   "arquivo": "frames/frame_0040.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00174,
+   "audio_pico": 0.00641,
+   "movimento_mae_vs_anterior": 3.54,
+   "cor_media_rgb": [
+    110.3,
+    99.7,
+    99.2
+   ]
+  },
+  {
+   "frame": 41,
+   "tempo_s": 1.6667,
+   "arquivo": "frames/frame_0041.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00133,
+   "audio_pico": 0.00369,
+   "movimento_mae_vs_anterior": 7.977,
+   "cor_media_rgb": [
+    110.4,
+    99.7,
+    98.9
+   ]
+  },
+  {
+   "frame": 42,
+   "tempo_s": 1.7083,
+   "arquivo": "frames/frame_0042.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00152,
+   "audio_pico": 0.00345,
+   "movimento_mae_vs_anterior": 3.233,
+   "cor_media_rgb": [
+    110.8,
+    99.9,
+    99.4
+   ]
+  },
+  {
+   "frame": 43,
+   "tempo_s": 1.75,
+   "arquivo": "frames/frame_0043.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00195,
+   "audio_pico": 0.00583,
+   "movimento_mae_vs_anterior": 2.973,
+   "cor_media_rgb": [
+    110.7,
+    99.9,
+    99.2
+   ]
+  },
+  {
+   "frame": 44,
+   "tempo_s": 1.7917,
+   "arquivo": "frames/frame_0044.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00172,
+   "audio_pico": 0.00537,
+   "movimento_mae_vs_anterior": 9.31,
+   "cor_media_rgb": [
+    111.4,
+    100.4,
+    99.8
+   ]
+  },
+  {
+   "frame": 45,
+   "tempo_s": 1.8333,
+   "arquivo": "frames/frame_0045.jpg",
+   "segmento": [
+    1,
+    45
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "em pe no quarto",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "Cafe tomado, agora bora pra academia.",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00208,
+   "audio_pico": 0.00598,
+   "movimento_mae_vs_anterior": 2.678,
+   "cor_media_rgb": [
+    111.3,
+    100.4,
+    99.7
+   ]
+  },
+  {
+   "frame": 46,
+   "tempo_s": 1.875,
+   "arquivo": "frames/frame_0046.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0019,
+   "audio_pico": 0.00583,
+   "movimento_mae_vs_anterior": 2.885,
+   "cor_media_rgb": [
+    111.6,
+    100.7,
+    100.1
+   ]
+  },
+  {
+   "frame": 47,
+   "tempo_s": 1.9167,
+   "arquivo": "frames/frame_0047.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00205,
+   "audio_pico": 0.00623,
+   "movimento_mae_vs_anterior": 10.966,
+   "cor_media_rgb": [
+    111.4,
+    100.2,
+    99.4
+   ]
+  },
+  {
+   "frame": 48,
+   "tempo_s": 1.9583,
+   "arquivo": "frames/frame_0048.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00253,
+   "audio_pico": 0.00699,
+   "movimento_mae_vs_anterior": 3.063,
+   "cor_media_rgb": [
+    111.6,
+    100.2,
+    99.5
+   ]
+  },
+  {
+   "frame": 49,
+   "tempo_s": 2.0,
+   "arquivo": "frames/frame_0049.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00324,
+   "audio_pico": 0.01074,
+   "movimento_mae_vs_anterior": 3.25,
+   "cor_media_rgb": [
+    111.8,
+    100.4,
+    99.6
+   ]
+  },
+  {
+   "frame": 50,
+   "tempo_s": 2.0417,
+   "arquivo": "frames/frame_0050.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0021,
+   "audio_pico": 0.00558,
+   "movimento_mae_vs_anterior": 14.258,
+   "cor_media_rgb": [
+    111.9,
+    99.7,
+    98.9
+   ]
+  },
+  {
+   "frame": 51,
+   "tempo_s": 2.0833,
+   "arquivo": "frames/frame_0051.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00206,
+   "audio_pico": 0.00598,
+   "movimento_mae_vs_anterior": 2.794,
+   "cor_media_rgb": [
+    111.9,
+    99.7,
+    98.9
+   ]
+  },
+  {
+   "frame": 52,
+   "tempo_s": 2.125,
+   "arquivo": "frames/frame_0052.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00222,
+   "audio_pico": 0.00702,
+   "movimento_mae_vs_anterior": 3.138,
+   "cor_media_rgb": [
+    112.0,
+    99.8,
+    99.0
+   ]
+  },
+  {
+   "frame": 53,
+   "tempo_s": 2.1667,
+   "arquivo": "frames/frame_0053.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00219,
+   "audio_pico": 0.00644,
+   "movimento_mae_vs_anterior": 14.573,
+   "cor_media_rgb": [
+    112.0,
+    99.7,
+    98.4
+   ]
+  },
+  {
+   "frame": 54,
+   "tempo_s": 2.2083,
+   "arquivo": "frames/frame_0054.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00222,
+   "audio_pico": 0.00589,
+   "movimento_mae_vs_anterior": 3.053,
+   "cor_media_rgb": [
+    112.2,
+    99.7,
+    98.6
+   ]
+  },
+  {
+   "frame": 55,
+   "tempo_s": 2.25,
+   "arquivo": "frames/frame_0055.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00164,
+   "audio_pico": 0.00607,
+   "movimento_mae_vs_anterior": 3.148,
+   "cor_media_rgb": [
+    112.1,
+    99.6,
+    98.4
+   ]
+  },
+  {
+   "frame": 56,
+   "tempo_s": 2.2917,
+   "arquivo": "frames/frame_0056.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.002,
+   "audio_pico": 0.00586,
+   "movimento_mae_vs_anterior": 13.38,
+   "cor_media_rgb": [
+    112.1,
+    98.7,
+    97.0
+   ]
+  },
+  {
+   "frame": 57,
+   "tempo_s": 2.3333,
+   "arquivo": "frames/frame_0057.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00194,
+   "audio_pico": 0.0054,
+   "movimento_mae_vs_anterior": 3.475,
+   "cor_media_rgb": [
+    112.2,
+    98.9,
+    96.9
+   ]
+  },
+  {
+   "frame": 58,
+   "tempo_s": 2.375,
+   "arquivo": "frames/frame_0058.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00165,
+   "audio_pico": 0.00473,
+   "movimento_mae_vs_anterior": 3.138,
+   "cor_media_rgb": [
+    112.5,
+    99.0,
+    97.2
+   ]
+  },
+  {
+   "frame": 59,
+   "tempo_s": 2.4167,
+   "arquivo": "frames/frame_0059.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00188,
+   "audio_pico": 0.00504,
+   "movimento_mae_vs_anterior": 11.121,
+   "cor_media_rgb": [
+    112.1,
+    98.6,
+    96.6
+   ]
+  },
+  {
+   "frame": 60,
+   "tempo_s": 2.4583,
+   "arquivo": "frames/frame_0060.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00157,
+   "audio_pico": 0.00516,
+   "movimento_mae_vs_anterior": 3.328,
+   "cor_media_rgb": [
+    112.4,
+    98.9,
+    97.0
+   ]
+  },
+  {
+   "frame": 61,
+   "tempo_s": 2.5,
+   "arquivo": "frames/frame_0061.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00131,
+   "audio_pico": 0.00476,
+   "movimento_mae_vs_anterior": 3.244,
+   "cor_media_rgb": [
+    112.4,
+    99.0,
+    97.0
+   ]
+  },
+  {
+   "frame": 62,
+   "tempo_s": 2.5417,
+   "arquivo": "frames/frame_0062.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00148,
+   "audio_pico": 0.00412,
+   "movimento_mae_vs_anterior": 8.229,
+   "cor_media_rgb": [
+    112.0,
+    98.4,
+    96.8
+   ]
+  },
+  {
+   "frame": 63,
+   "tempo_s": 2.5833,
+   "arquivo": "frames/frame_0063.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00173,
+   "audio_pico": 0.00555,
+   "movimento_mae_vs_anterior": 2.955,
+   "cor_media_rgb": [
+    111.8,
+    98.3,
+    96.6
+   ]
+  },
+  {
+   "frame": 64,
+   "tempo_s": 2.625,
+   "arquivo": "frames/frame_0064.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00183,
+   "audio_pico": 0.00482,
+   "movimento_mae_vs_anterior": 3.262,
+   "cor_media_rgb": [
+    111.6,
+    98.1,
+    96.5
+   ]
+  },
+  {
+   "frame": 65,
+   "tempo_s": 2.6667,
+   "arquivo": "frames/frame_0065.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00164,
+   "audio_pico": 0.00418,
+   "movimento_mae_vs_anterior": 8.886,
+   "cor_media_rgb": [
+    110.7,
+    96.9,
+    95.5
+   ]
+  },
+  {
+   "frame": 66,
+   "tempo_s": 2.7083,
+   "arquivo": "frames/frame_0066.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00148,
+   "audio_pico": 0.00504,
+   "movimento_mae_vs_anterior": 4.561,
+   "cor_media_rgb": [
+    111.1,
+    96.8,
+    95.7
+   ]
+  },
+  {
+   "frame": 67,
+   "tempo_s": 2.75,
+   "arquivo": "frames/frame_0067.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00156,
+   "audio_pico": 0.00461,
+   "movimento_mae_vs_anterior": 3.183,
+   "cor_media_rgb": [
+    111.1,
+    96.8,
+    95.7
+   ]
+  },
+  {
+   "frame": 68,
+   "tempo_s": 2.7917,
+   "arquivo": "frames/frame_0068.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00148,
+   "audio_pico": 0.00491,
+   "movimento_mae_vs_anterior": 11.785,
+   "cor_media_rgb": [
+    111.0,
+    96.4,
+    95.2
+   ]
+  },
+  {
+   "frame": 69,
+   "tempo_s": 2.8333,
+   "arquivo": "frames/frame_0069.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00111,
+   "audio_pico": 0.00366,
+   "movimento_mae_vs_anterior": 2.86,
+   "cor_media_rgb": [
+    111.0,
+    96.5,
+    95.3
+   ]
+  },
+  {
+   "frame": 70,
+   "tempo_s": 2.875,
+   "arquivo": "frames/frame_0070.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00131,
+   "audio_pico": 0.00339,
+   "movimento_mae_vs_anterior": 2.923,
+   "cor_media_rgb": [
+    111.0,
+    96.6,
+    95.4
+   ]
+  },
+  {
+   "frame": 71,
+   "tempo_s": 2.9167,
+   "arquivo": "frames/frame_0071.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00106,
+   "audio_pico": 0.00299,
+   "movimento_mae_vs_anterior": 13.894,
+   "cor_media_rgb": [
+    109.9,
+    95.2,
+    94.1
+   ]
+  },
+  {
+   "frame": 72,
+   "tempo_s": 2.9583,
+   "arquivo": "frames/frame_0072.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00142,
+   "audio_pico": 0.00806,
+   "movimento_mae_vs_anterior": 2.654,
+   "cor_media_rgb": [
+    109.9,
+    95.1,
+    94.1
+   ]
+  },
+  {
+   "frame": 73,
+   "tempo_s": 3.0,
+   "arquivo": "frames/frame_0073.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02676,
+   "audio_pico": 0.19666,
+   "movimento_mae_vs_anterior": 2.728,
+   "cor_media_rgb": [
+    110.2,
+    95.4,
+    94.2
+   ]
+  },
+  {
+   "frame": 74,
+   "tempo_s": 3.0417,
+   "arquivo": "frames/frame_0074.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.20028,
+   "audio_pico": 0.82556,
+   "movimento_mae_vs_anterior": 14.46,
+   "cor_media_rgb": [
+    110.1,
+    94.9,
+    93.6
+   ]
+  },
+  {
+   "frame": 75,
+   "tempo_s": 3.0833,
+   "arquivo": "frames/frame_0075.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.13966,
+   "audio_pico": 0.75024,
+   "movimento_mae_vs_anterior": 5.557,
+   "cor_media_rgb": [
+    110.6,
+    95.8,
+    94.1
+   ]
+  },
+  {
+   "frame": 76,
+   "tempo_s": 3.125,
+   "arquivo": "frames/frame_0076.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.04551,
+   "audio_pico": 0.09787,
+   "movimento_mae_vs_anterior": 2.487,
+   "cor_media_rgb": [
+    110.7,
+    96.0,
+    94.2
+   ]
+  },
+  {
+   "frame": 77,
+   "tempo_s": 3.1667,
+   "arquivo": "frames/frame_0077.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.07323,
+   "audio_pico": 0.33597,
+   "movimento_mae_vs_anterior": 12.465,
+   "cor_media_rgb": [
+    111.2,
+    96.4,
+    94.6
+   ]
+  },
+  {
+   "frame": 78,
+   "tempo_s": 3.2083,
+   "arquivo": "frames/frame_0078.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.25677,
+   "audio_pico": 0.83661,
+   "movimento_mae_vs_anterior": 2.269,
+   "cor_media_rgb": [
+    111.5,
+    96.4,
+    94.7
+   ]
+  },
+  {
+   "frame": 79,
+   "tempo_s": 3.25,
+   "arquivo": "frames/frame_0079.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.27872,
+   "audio_pico": 0.82385,
+   "movimento_mae_vs_anterior": 2.527,
+   "cor_media_rgb": [
+    111.3,
+    96.4,
+    94.5
+   ]
+  },
+  {
+   "frame": 80,
+   "tempo_s": 3.2917,
+   "arquivo": "frames/frame_0080.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.27403,
+   "audio_pico": 0.77365,
+   "movimento_mae_vs_anterior": 7.701,
+   "cor_media_rgb": [
+    110.9,
+    95.7,
+    93.9
+   ]
+  },
+  {
+   "frame": 81,
+   "tempo_s": 3.3333,
+   "arquivo": "frames/frame_0081.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.18233,
+   "audio_pico": 0.69031,
+   "movimento_mae_vs_anterior": 3.14,
+   "cor_media_rgb": [
+    111.3,
+    96.0,
+    94.0
+   ]
+  },
+  {
+   "frame": 82,
+   "tempo_s": 3.375,
+   "arquivo": "frames/frame_0082.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.18812,
+   "audio_pico": 0.67981,
+   "movimento_mae_vs_anterior": 2.398,
+   "cor_media_rgb": [
+    111.5,
+    96.0,
+    94.1
+   ]
+  },
+  {
+   "frame": 83,
+   "tempo_s": 3.4167,
+   "arquivo": "frames/frame_0083.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.14083,
+   "audio_pico": 0.54807,
+   "movimento_mae_vs_anterior": 14.952,
+   "cor_media_rgb": [
+    115.8,
+    98.5,
+    94.8
+   ]
+  },
+  {
+   "frame": 84,
+   "tempo_s": 3.4583,
+   "arquivo": "frames/frame_0084.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.03759,
+   "audio_pico": 0.10251,
+   "movimento_mae_vs_anterior": 2.632,
+   "cor_media_rgb": [
+    116.0,
+    98.7,
+    95.0
+   ]
+  },
+  {
+   "frame": 85,
+   "tempo_s": 3.5,
+   "arquivo": "frames/frame_0085.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.02703,
+   "audio_pico": 0.06204,
+   "movimento_mae_vs_anterior": 2.841,
+   "cor_media_rgb": [
+    116.2,
+    98.9,
+    95.2
+   ]
+  },
+  {
+   "frame": 86,
+   "tempo_s": 3.5417,
+   "arquivo": "frames/frame_0086.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.14197,
+   "audio_pico": 0.74408,
+   "movimento_mae_vs_anterior": 14.544,
+   "cor_media_rgb": [
+    104.8,
+    93.5,
+    94.5
+   ]
+  },
+  {
+   "frame": 87,
+   "tempo_s": 3.5833,
+   "arquivo": "frames/frame_0087.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.27489,
+   "audio_pico": 0.80746,
+   "movimento_mae_vs_anterior": 2.082,
+   "cor_media_rgb": [
+    104.8,
+    93.5,
+    94.6
+   ]
+  },
+  {
+   "frame": 88,
+   "tempo_s": 3.625,
+   "arquivo": "frames/frame_0088.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.28228,
+   "audio_pico": 0.78391,
+   "movimento_mae_vs_anterior": 2.436,
+   "cor_media_rgb": [
+    104.5,
+    93.3,
+    94.3
+   ]
+  },
+  {
+   "frame": 89,
+   "tempo_s": 3.6667,
+   "arquivo": "frames/frame_0089.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.20469,
+   "audio_pico": 0.64148,
+   "movimento_mae_vs_anterior": 12.621,
+   "cor_media_rgb": [
+    106.0,
+    93.5,
+    93.8
+   ]
+  },
+  {
+   "frame": 90,
+   "tempo_s": 3.7083,
+   "arquivo": "frames/frame_0090.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.16565,
+   "audio_pico": 0.61823,
+   "movimento_mae_vs_anterior": 2.091,
+   "cor_media_rgb": [
+    106.0,
+    93.5,
+    93.9
+   ]
+  },
+  {
+   "frame": 91,
+   "tempo_s": 3.75,
+   "arquivo": "frames/frame_0091.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0934,
+   "audio_pico": 0.47516,
+   "movimento_mae_vs_anterior": 2.077,
+   "cor_media_rgb": [
+    106.2,
+    93.6,
+    94.0
+   ]
+  },
+  {
+   "frame": 92,
+   "tempo_s": 3.7917,
+   "arquivo": "frames/frame_0092.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00905,
+   "audio_pico": 0.02988,
+   "movimento_mae_vs_anterior": 15.133,
+   "cor_media_rgb": [
+    106.1,
+    93.4,
+    93.4
+   ]
+  },
+  {
+   "frame": 93,
+   "tempo_s": 3.8333,
+   "arquivo": "frames/frame_0093.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.10062,
+   "audio_pico": 0.62082,
+   "movimento_mae_vs_anterior": 1.824,
+   "cor_media_rgb": [
+    106.3,
+    93.5,
+    93.6
+   ]
+  },
+  {
+   "frame": 94,
+   "tempo_s": 3.875,
+   "arquivo": "frames/frame_0094.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.1352,
+   "audio_pico": 0.78171,
+   "movimento_mae_vs_anterior": 2.131,
+   "cor_media_rgb": [
+    106.2,
+    93.6,
+    93.6
+   ]
+  },
+  {
+   "frame": 95,
+   "tempo_s": 3.9167,
+   "arquivo": "frames/frame_0095.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01471,
+   "audio_pico": 0.05768,
+   "movimento_mae_vs_anterior": 15.79,
+   "cor_media_rgb": [
+    103.7,
+    92.1,
+    92.9
+   ]
+  },
+  {
+   "frame": 96,
+   "tempo_s": 3.9583,
+   "arquivo": "frames/frame_0096.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.03164,
+   "audio_pico": 0.18832,
+   "movimento_mae_vs_anterior": 2.088,
+   "cor_media_rgb": [
+    103.8,
+    92.1,
+    93.0
+   ]
+  },
+  {
+   "frame": 97,
+   "tempo_s": 4.0,
+   "arquivo": "frames/frame_0097.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.16454,
+   "audio_pico": 0.64932,
+   "movimento_mae_vs_anterior": 2.485,
+   "cor_media_rgb": [
+    104.1,
+    92.3,
+    93.1
+   ]
+  },
+  {
+   "frame": 98,
+   "tempo_s": 4.0417,
+   "arquivo": "frames/frame_0098.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.07953,
+   "audio_pico": 0.46606,
+   "movimento_mae_vs_anterior": 13.215,
+   "cor_media_rgb": [
+    102.9,
+    91.7,
+    92.8
+   ]
+  },
+  {
+   "frame": 99,
+   "tempo_s": 4.0833,
+   "arquivo": "frames/frame_0099.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.17937,
+   "audio_pico": 0.61032,
+   "movimento_mae_vs_anterior": 1.924,
+   "cor_media_rgb": [
+    103.0,
+    91.8,
+    92.8
+   ]
+  },
+  {
+   "frame": 100,
+   "tempo_s": 4.125,
+   "arquivo": "frames/frame_0100.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.22579,
+   "audio_pico": 0.59634,
+   "movimento_mae_vs_anterior": 2.358,
+   "cor_media_rgb": [
+    103.1,
+    91.8,
+    92.9
+   ]
+  },
+  {
+   "frame": 101,
+   "tempo_s": 4.1667,
+   "arquivo": "frames/frame_0101.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.16939,
+   "audio_pico": 0.39233,
+   "movimento_mae_vs_anterior": 6.488,
+   "cor_media_rgb": [
+    103.0,
+    91.9,
+    93.1
+   ]
+  },
+  {
+   "frame": 102,
+   "tempo_s": 4.2083,
+   "arquivo": "frames/frame_0102.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.15289,
+   "audio_pico": 0.30673,
+   "movimento_mae_vs_anterior": 1.991,
+   "cor_media_rgb": [
+    103.0,
+    91.9,
+    93.0
+   ]
+  },
+  {
+   "frame": 103,
+   "tempo_s": 4.25,
+   "arquivo": "frames/frame_0103.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.12965,
+   "audio_pico": 0.39841,
+   "movimento_mae_vs_anterior": 1.981,
+   "cor_media_rgb": [
+    102.8,
+    91.8,
+    92.9
+   ]
+  },
+  {
+   "frame": 104,
+   "tempo_s": 4.2917,
+   "arquivo": "frames/frame_0104.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.10336,
+   "audio_pico": 0.26755,
+   "movimento_mae_vs_anterior": 6.169,
+   "cor_media_rgb": [
+    103.7,
+    92.2,
+    93.2
+   ]
+  },
+  {
+   "frame": 105,
+   "tempo_s": 4.3333,
+   "arquivo": "frames/frame_0105.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.07514,
+   "audio_pico": 0.23846,
+   "movimento_mae_vs_anterior": 1.375,
+   "cor_media_rgb": [
+    103.9,
+    92.3,
+    93.2
+   ]
+  },
+  {
+   "frame": 106,
+   "tempo_s": 4.375,
+   "arquivo": "frames/frame_0106.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.0583,
+   "audio_pico": 0.20584,
+   "movimento_mae_vs_anterior": 0.223,
+   "cor_media_rgb": [
+    103.9,
+    92.3,
+    93.2
+   ]
+  },
+  {
+   "frame": 107,
+   "tempo_s": 4.4167,
+   "arquivo": "frames/frame_0107.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.01835,
+   "audio_pico": 0.07468,
+   "movimento_mae_vs_anterior": 8.225,
+   "cor_media_rgb": [
+    104.8,
+    92.8,
+    93.0
+   ]
+  },
+  {
+   "frame": 108,
+   "tempo_s": 4.4583,
+   "arquivo": "frames/frame_0108.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00553,
+   "audio_pico": 0.02374,
+   "movimento_mae_vs_anterior": 0.305,
+   "cor_media_rgb": [
+    104.9,
+    92.9,
+    93.1
+   ]
+  },
+  {
+   "frame": 109,
+   "tempo_s": 4.5,
+   "arquivo": "frames/frame_0109.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00105,
+   "audio_pico": 0.00385,
+   "movimento_mae_vs_anterior": 0.253,
+   "cor_media_rgb": [
+    104.9,
+    92.9,
+    93.1
+   ]
+  },
+  {
+   "frame": 110,
+   "tempo_s": 4.5417,
+   "arquivo": "frames/frame_0110.jpg",
+   "segmento": [
+    46,
+    110
+   ],
+   "enquadramento": "medio",
+   "pose": "gesticula falando",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in continuo",
+   "audio_rms": 0.00077,
+   "audio_pico": 0.00253,
+   "movimento_mae_vs_anterior": 9.86,
+   "cor_media_rgb": [
+    105.3,
+    93.3,
+    93.3
+   ]
+  },
+  {
+   "frame": 111,
+   "tempo_s": 4.5833,
+   "arquivo": "frames/frame_0111.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00094,
+   "audio_pico": 0.00381,
+   "movimento_mae_vs_anterior": 0.238,
+   "cor_media_rgb": [
+    105.1,
+    93.3,
+    93.2
+   ]
+  },
+  {
+   "frame": 112,
+   "tempo_s": 4.625,
+   "arquivo": "frames/frame_0112.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00105,
+   "audio_pico": 0.00269,
+   "movimento_mae_vs_anterior": 0.253,
+   "cor_media_rgb": [
+    105.2,
+    93.3,
+    93.2
+   ]
+  },
+  {
+   "frame": 113,
+   "tempo_s": 4.6667,
+   "arquivo": "frames/frame_0113.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00127,
+   "audio_pico": 0.00378,
+   "movimento_mae_vs_anterior": 10.188,
+   "cor_media_rgb": [
+    105.3,
+    93.4,
+    93.6
+   ]
+  },
+  {
+   "frame": 114,
+   "tempo_s": 4.7083,
+   "arquivo": "frames/frame_0114.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00111,
+   "audio_pico": 0.00311,
+   "movimento_mae_vs_anterior": 0.216,
+   "cor_media_rgb": [
+    105.3,
+    93.4,
+    93.7
+   ]
+  },
+  {
+   "frame": 115,
+   "tempo_s": 4.75,
+   "arquivo": "frames/frame_0115.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00109,
+   "audio_pico": 0.0036,
+   "movimento_mae_vs_anterior": 0.301,
+   "cor_media_rgb": [
+    105.2,
+    93.4,
+    93.6
+   ]
+  },
+  {
+   "frame": 116,
+   "tempo_s": 4.7917,
+   "arquivo": "frames/frame_0116.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00131,
+   "audio_pico": 0.00397,
+   "movimento_mae_vs_anterior": 10.646,
+   "cor_media_rgb": [
+    105.0,
+    93.9,
+    94.1
+   ]
+  },
+  {
+   "frame": 117,
+   "tempo_s": 4.8333,
+   "arquivo": "frames/frame_0117.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0011,
+   "audio_pico": 0.00272,
+   "movimento_mae_vs_anterior": 0.283,
+   "cor_media_rgb": [
+    105.0,
+    94.0,
+    94.2
+   ]
+  },
+  {
+   "frame": 118,
+   "tempo_s": 4.875,
+   "arquivo": "frames/frame_0118.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00108,
+   "audio_pico": 0.00314,
+   "movimento_mae_vs_anterior": 0.262,
+   "cor_media_rgb": [
+    105.0,
+    93.9,
+    94.2
+   ]
+  },
+  {
+   "frame": 119,
+   "tempo_s": 4.9167,
+   "arquivo": "frames/frame_0119.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00126,
+   "audio_pico": 0.00397,
+   "movimento_mae_vs_anterior": 9.433,
+   "cor_media_rgb": [
+    104.5,
+    93.3,
+    93.6
+   ]
+  },
+  {
+   "frame": 120,
+   "tempo_s": 4.9583,
+   "arquivo": "frames/frame_0120.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00108,
+   "audio_pico": 0.00269,
+   "movimento_mae_vs_anterior": 0.258,
+   "cor_media_rgb": [
+    104.5,
+    93.3,
+    93.6
+   ]
+  },
+  {
+   "frame": 121,
+   "tempo_s": 5.0,
+   "arquivo": "frames/frame_0121.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00122,
+   "audio_pico": 0.00348,
+   "movimento_mae_vs_anterior": 0.492,
+   "cor_media_rgb": [
+    104.7,
+    93.4,
+    93.7
+   ]
+  },
+  {
+   "frame": 122,
+   "tempo_s": 5.0417,
+   "arquivo": "frames/frame_0122.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00114,
+   "audio_pico": 0.00299,
+   "movimento_mae_vs_anterior": 5.925,
+   "cor_media_rgb": [
+    104.7,
+    93.2,
+    93.4
+   ]
+  },
+  {
+   "frame": 123,
+   "tempo_s": 5.0833,
+   "arquivo": "frames/frame_0123.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00142,
+   "audio_pico": 0.00412,
+   "movimento_mae_vs_anterior": 0.406,
+   "cor_media_rgb": [
+    104.7,
+    93.2,
+    93.4
+   ]
+  },
+  {
+   "frame": 124,
+   "tempo_s": 5.125,
+   "arquivo": "frames/frame_0124.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0015,
+   "audio_pico": 0.00546,
+   "movimento_mae_vs_anterior": 0.279,
+   "cor_media_rgb": [
+    104.8,
+    93.3,
+    93.5
+   ]
+  },
+  {
+   "frame": 125,
+   "tempo_s": 5.1667,
+   "arquivo": "frames/frame_0125.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0015,
+   "audio_pico": 0.0047,
+   "movimento_mae_vs_anterior": 3.15,
+   "cor_media_rgb": [
+    104.5,
+    92.9,
+    93.0
+   ]
+  },
+  {
+   "frame": 126,
+   "tempo_s": 5.2083,
+   "arquivo": "frames/frame_0126.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00126,
+   "audio_pico": 0.00467,
+   "movimento_mae_vs_anterior": 0.178,
+   "cor_media_rgb": [
+    104.4,
+    92.9,
+    92.9
+   ]
+  },
+  {
+   "frame": 127,
+   "tempo_s": 5.25,
+   "arquivo": "frames/frame_0127.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00141,
+   "audio_pico": 0.00458,
+   "movimento_mae_vs_anterior": 0.312,
+   "cor_media_rgb": [
+    104.4,
+    92.8,
+    92.9
+   ]
+  },
+  {
+   "frame": 128,
+   "tempo_s": 5.2917,
+   "arquivo": "frames/frame_0128.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0011,
+   "audio_pico": 0.00366,
+   "movimento_mae_vs_anterior": 0.255,
+   "cor_media_rgb": [
+    104.4,
+    92.8,
+    92.8
+   ]
+  },
+  {
+   "frame": 129,
+   "tempo_s": 5.3333,
+   "arquivo": "frames/frame_0129.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00125,
+   "audio_pico": 0.00354,
+   "movimento_mae_vs_anterior": 3.71,
+   "cor_media_rgb": [
+    104.0,
+    92.4,
+    92.3
+   ]
+  },
+  {
+   "frame": 130,
+   "tempo_s": 5.375,
+   "arquivo": "frames/frame_0130.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00138,
+   "audio_pico": 0.00446,
+   "movimento_mae_vs_anterior": 0.165,
+   "cor_media_rgb": [
+    104.0,
+    92.3,
+    92.3
+   ]
+  },
+  {
+   "frame": 131,
+   "tempo_s": 5.4167,
+   "arquivo": "frames/frame_0131.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00113,
+   "audio_pico": 0.00348,
+   "movimento_mae_vs_anterior": 0.287,
+   "cor_media_rgb": [
+    103.9,
+    92.3,
+    92.3
+   ]
+  },
+  {
+   "frame": 132,
+   "tempo_s": 5.4583,
+   "arquivo": "frames/frame_0132.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00156,
+   "audio_pico": 0.00485,
+   "movimento_mae_vs_anterior": 4.454,
+   "cor_media_rgb": [
+    104.0,
+    92.2,
+    92.2
+   ]
+  },
+  {
+   "frame": 133,
+   "tempo_s": 5.5,
+   "arquivo": "frames/frame_0133.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00154,
+   "audio_pico": 0.00479,
+   "movimento_mae_vs_anterior": 0.186,
+   "cor_media_rgb": [
+    104.0,
+    92.2,
+    92.3
+   ]
+  },
+  {
+   "frame": 134,
+   "tempo_s": 5.5417,
+   "arquivo": "frames/frame_0134.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0015,
+   "audio_pico": 0.00482,
+   "movimento_mae_vs_anterior": 0.192,
+   "cor_media_rgb": [
+    103.9,
+    92.2,
+    92.3
+   ]
+  },
+  {
+   "frame": 135,
+   "tempo_s": 5.5833,
+   "arquivo": "frames/frame_0135.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00128,
+   "audio_pico": 0.00488,
+   "movimento_mae_vs_anterior": 3.876,
+   "cor_media_rgb": [
+    103.6,
+    91.8,
+    91.9
+   ]
+  },
+  {
+   "frame": 136,
+   "tempo_s": 5.625,
+   "arquivo": "frames/frame_0136.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00115,
+   "audio_pico": 0.00381,
+   "movimento_mae_vs_anterior": 0.224,
+   "cor_media_rgb": [
+    103.6,
+    91.8,
+    91.9
+   ]
+  },
+  {
+   "frame": 137,
+   "tempo_s": 5.6667,
+   "arquivo": "frames/frame_0137.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00097,
+   "audio_pico": 0.00424,
+   "movimento_mae_vs_anterior": 0.477,
+   "cor_media_rgb": [
+    103.6,
+    91.7,
+    91.9
+   ]
+  },
+  {
+   "frame": 138,
+   "tempo_s": 5.7083,
+   "arquivo": "frames/frame_0138.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03208,
+   "audio_pico": 0.0914,
+   "movimento_mae_vs_anterior": 4.147,
+   "cor_media_rgb": [
+    103.9,
+    91.6,
+    92.0
+   ]
+  },
+  {
+   "frame": 139,
+   "tempo_s": 5.75,
+   "arquivo": "frames/frame_0139.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.11915,
+   "audio_pico": 0.67734,
+   "movimento_mae_vs_anterior": 0.435,
+   "cor_media_rgb": [
+    103.8,
+    91.6,
+    92.0
+   ]
+  },
+  {
+   "frame": 140,
+   "tempo_s": 5.7917,
+   "arquivo": "frames/frame_0140.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.22653,
+   "audio_pico": 0.82657,
+   "movimento_mae_vs_anterior": 0.325,
+   "cor_media_rgb": [
+    103.9,
+    91.7,
+    92.1
+   ]
+  },
+  {
+   "frame": 141,
+   "tempo_s": 5.8333,
+   "arquivo": "frames/frame_0141.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15507,
+   "audio_pico": 0.36945,
+   "movimento_mae_vs_anterior": 3.512,
+   "cor_media_rgb": [
+    103.7,
+    91.7,
+    92.1
+   ]
+  },
+  {
+   "frame": 142,
+   "tempo_s": 5.875,
+   "arquivo": "frames/frame_0142.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08034,
+   "audio_pico": 0.27762,
+   "movimento_mae_vs_anterior": 0.201,
+   "cor_media_rgb": [
+    103.6,
+    91.6,
+    92.1
+   ]
+  },
+  {
+   "frame": 143,
+   "tempo_s": 5.9167,
+   "arquivo": "frames/frame_0143.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.05155,
+   "audio_pico": 0.26453,
+   "movimento_mae_vs_anterior": 0.342,
+   "cor_media_rgb": [
+    103.5,
+    91.6,
+    92.0
+   ]
+  },
+  {
+   "frame": 144,
+   "tempo_s": 5.9583,
+   "arquivo": "frames/frame_0144.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.19223,
+   "audio_pico": 0.4332,
+   "movimento_mae_vs_anterior": 4.379,
+   "cor_media_rgb": [
+    103.2,
+    91.2,
+    91.7
+   ]
+  },
+  {
+   "frame": 145,
+   "tempo_s": 6.0,
+   "arquivo": "frames/frame_0145.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13921,
+   "audio_pico": 0.33121,
+   "movimento_mae_vs_anterior": 0.511,
+   "cor_media_rgb": [
+    103.3,
+    91.3,
+    91.8
+   ]
+  },
+  {
+   "frame": 146,
+   "tempo_s": 6.0417,
+   "arquivo": "frames/frame_0146.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.18026,
+   "audio_pico": 0.51233,
+   "movimento_mae_vs_anterior": 0.242,
+   "cor_media_rgb": [
+    103.3,
+    91.3,
+    91.7
+   ]
+  },
+  {
+   "frame": 147,
+   "tempo_s": 6.0833,
+   "arquivo": "frames/frame_0147.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.20093,
+   "audio_pico": 0.46274,
+   "movimento_mae_vs_anterior": 3.704,
+   "cor_media_rgb": [
+    103.1,
+    91.3,
+    91.8
+   ]
+  },
+  {
+   "frame": 148,
+   "tempo_s": 6.125,
+   "arquivo": "frames/frame_0148.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.16387,
+   "audio_pico": 0.4278,
+   "movimento_mae_vs_anterior": 0.302,
+   "cor_media_rgb": [
+    103.3,
+    91.4,
+    91.9
+   ]
+  },
+  {
+   "frame": 149,
+   "tempo_s": 6.1667,
+   "arquivo": "frames/frame_0149.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.05019,
+   "audio_pico": 0.14801,
+   "movimento_mae_vs_anterior": 0.207,
+   "cor_media_rgb": [
+    103.3,
+    91.4,
+    92.0
+   ]
+  },
+  {
+   "frame": 150,
+   "tempo_s": 6.2083,
+   "arquivo": "frames/frame_0150.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.11599,
+   "audio_pico": 0.25394,
+   "movimento_mae_vs_anterior": 1.726,
+   "cor_media_rgb": [
+    103.2,
+    91.4,
+    91.8
+   ]
+  },
+  {
+   "frame": 151,
+   "tempo_s": 6.25,
+   "arquivo": "frames/frame_0151.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0344,
+   "audio_pico": 0.12747,
+   "movimento_mae_vs_anterior": 0.347,
+   "cor_media_rgb": [
+    103.2,
+    91.4,
+    91.8
+   ]
+  },
+  {
+   "frame": 152,
+   "tempo_s": 6.2917,
+   "arquivo": "frames/frame_0152.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01332,
+   "audio_pico": 0.09268,
+   "movimento_mae_vs_anterior": 0.274,
+   "cor_media_rgb": [
+    103.2,
+    91.4,
+    91.8
+   ]
+  },
+  {
+   "frame": 153,
+   "tempo_s": 6.3333,
+   "arquivo": "frames/frame_0153.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.14204,
+   "audio_pico": 0.38596,
+   "movimento_mae_vs_anterior": 1.398,
+   "cor_media_rgb": [
+    103.3,
+    91.4,
+    91.7
+   ]
+  },
+  {
+   "frame": 154,
+   "tempo_s": 6.375,
+   "arquivo": "frames/frame_0154.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15943,
+   "audio_pico": 0.40268,
+   "movimento_mae_vs_anterior": 0.206,
+   "cor_media_rgb": [
+    103.2,
+    91.3,
+    91.6
+   ]
+  },
+  {
+   "frame": 155,
+   "tempo_s": 6.4167,
+   "arquivo": "frames/frame_0155.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03951,
+   "audio_pico": 0.09491,
+   "movimento_mae_vs_anterior": 0.24,
+   "cor_media_rgb": [
+    103.3,
+    91.4,
+    91.7
+   ]
+  },
+  {
+   "frame": 156,
+   "tempo_s": 6.4583,
+   "arquivo": "frames/frame_0156.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.06021,
+   "audio_pico": 0.20529,
+   "movimento_mae_vs_anterior": 1.004,
+   "cor_media_rgb": [
+    103.5,
+    91.5,
+    91.9
+   ]
+  },
+  {
+   "frame": 157,
+   "tempo_s": 6.5,
+   "arquivo": "frames/frame_0157.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.19407,
+   "audio_pico": 0.50034,
+   "movimento_mae_vs_anterior": 0.176,
+   "cor_media_rgb": [
+    103.5,
+    91.6,
+    92.0
+   ]
+  },
+  {
+   "frame": 158,
+   "tempo_s": 6.5417,
+   "arquivo": "frames/frame_0158.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.1943,
+   "audio_pico": 0.55661,
+   "movimento_mae_vs_anterior": 0.187,
+   "cor_media_rgb": [
+    103.4,
+    91.6,
+    92.0
+   ]
+  },
+  {
+   "frame": 159,
+   "tempo_s": 6.5833,
+   "arquivo": "frames/frame_0159.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.06854,
+   "audio_pico": 0.22217,
+   "movimento_mae_vs_anterior": 1.231,
+   "cor_media_rgb": [
+    103.5,
+    91.5,
+    91.9
+   ]
+  },
+  {
+   "frame": 160,
+   "tempo_s": 6.625,
+   "arquivo": "frames/frame_0160.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.05781,
+   "audio_pico": 0.21887,
+   "movimento_mae_vs_anterior": 0.245,
+   "cor_media_rgb": [
+    103.5,
+    91.5,
+    91.9
+   ]
+  },
+  {
+   "frame": 161,
+   "tempo_s": 6.6667,
+   "arquivo": "frames/frame_0161.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04972,
+   "audio_pico": 0.20706,
+   "movimento_mae_vs_anterior": 0.367,
+   "cor_media_rgb": [
+    103.5,
+    91.5,
+    91.9
+   ]
+  },
+  {
+   "frame": 162,
+   "tempo_s": 6.7083,
+   "arquivo": "frames/frame_0162.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.18525,
+   "audio_pico": 0.66257,
+   "movimento_mae_vs_anterior": 1.545,
+   "cor_media_rgb": [
+    103.7,
+    91.7,
+    92.0
+   ]
+  },
+  {
+   "frame": 163,
+   "tempo_s": 6.75,
+   "arquivo": "frames/frame_0163.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.07804,
+   "audio_pico": 0.48697,
+   "movimento_mae_vs_anterior": 0.366,
+   "cor_media_rgb": [
+    103.6,
+    91.7,
+    92.1
+   ]
+  },
+  {
+   "frame": 164,
+   "tempo_s": 6.7917,
+   "arquivo": "frames/frame_0164.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00828,
+   "audio_pico": 0.03604,
+   "movimento_mae_vs_anterior": 0.294,
+   "cor_media_rgb": [
+    103.8,
+    91.7,
+    92.1
+   ]
+  },
+  {
+   "frame": 165,
+   "tempo_s": 6.8333,
+   "arquivo": "frames/frame_0165.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00253,
+   "audio_pico": 0.01016,
+   "movimento_mae_vs_anterior": 2.243,
+   "cor_media_rgb": [
+    104.1,
+    92.1,
+    92.5
+   ]
+  },
+  {
+   "frame": 166,
+   "tempo_s": 6.875,
+   "arquivo": "frames/frame_0166.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.14457,
+   "audio_pico": 0.84302,
+   "movimento_mae_vs_anterior": 0.174,
+   "cor_media_rgb": [
+    104.0,
+    92.1,
+    92.5
+   ]
+  },
+  {
+   "frame": 167,
+   "tempo_s": 6.9167,
+   "arquivo": "frames/frame_0167.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15476,
+   "audio_pico": 0.75577,
+   "movimento_mae_vs_anterior": 0.305,
+   "cor_media_rgb": [
+    103.9,
+    92.1,
+    92.4
+   ]
+  },
+  {
+   "frame": 168,
+   "tempo_s": 6.9583,
+   "arquivo": "frames/frame_0168.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02138,
+   "audio_pico": 0.09671,
+   "movimento_mae_vs_anterior": 3.166,
+   "cor_media_rgb": [
+    104.1,
+    92.0,
+    92.3
+   ]
+  },
+  {
+   "frame": 169,
+   "tempo_s": 7.0,
+   "arquivo": "frames/frame_0169.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00952,
+   "audio_pico": 0.07352,
+   "movimento_mae_vs_anterior": 0.453,
+   "cor_media_rgb": [
+    104.0,
+    92.0,
+    92.3
+   ]
+  },
+  {
+   "frame": 170,
+   "tempo_s": 7.0417,
+   "arquivo": "frames/frame_0170.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.12136,
+   "audio_pico": 0.52325,
+   "movimento_mae_vs_anterior": 0.225,
+   "cor_media_rgb": [
+    104.0,
+    91.9,
+    92.3
+   ]
+  },
+  {
+   "frame": 171,
+   "tempo_s": 7.0833,
+   "arquivo": "frames/frame_0171.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08879,
+   "audio_pico": 0.23663,
+   "movimento_mae_vs_anterior": 2.422,
+   "cor_media_rgb": [
+    103.7,
+    91.9,
+    92.2
+   ]
+  },
+  {
+   "frame": 172,
+   "tempo_s": 7.125,
+   "arquivo": "frames/frame_0172.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13662,
+   "audio_pico": 0.4382,
+   "movimento_mae_vs_anterior": 0.193,
+   "cor_media_rgb": [
+    103.8,
+    91.9,
+    92.2
+   ]
+  },
+  {
+   "frame": 173,
+   "tempo_s": 7.1667,
+   "arquivo": "frames/frame_0173.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13369,
+   "audio_pico": 0.39642,
+   "movimento_mae_vs_anterior": 0.183,
+   "cor_media_rgb": [
+    103.8,
+    91.9,
+    92.3
+   ]
+  },
+  {
+   "frame": 174,
+   "tempo_s": 7.2083,
+   "arquivo": "frames/frame_0174.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.06263,
+   "audio_pico": 0.22946,
+   "movimento_mae_vs_anterior": 1.709,
+   "cor_media_rgb": [
+    103.7,
+    92.0,
+    92.3
+   ]
+  },
+  {
+   "frame": 175,
+   "tempo_s": 7.25,
+   "arquivo": "frames/frame_0175.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.06693,
+   "audio_pico": 0.20721,
+   "movimento_mae_vs_anterior": 0.338,
+   "cor_media_rgb": [
+    103.7,
+    91.9,
+    92.3
+   ]
+  },
+  {
+   "frame": 176,
+   "tempo_s": 7.2917,
+   "arquivo": "frames/frame_0176.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.05694,
+   "audio_pico": 0.27097,
+   "movimento_mae_vs_anterior": 0.266,
+   "cor_media_rgb": [
+    103.7,
+    91.9,
+    92.3
+   ]
+  },
+  {
+   "frame": 177,
+   "tempo_s": 7.3333,
+   "arquivo": "frames/frame_0177.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.10211,
+   "audio_pico": 0.49261,
+   "movimento_mae_vs_anterior": 1.443,
+   "cor_media_rgb": [
+    103.6,
+    91.8,
+    92.2
+   ]
+  },
+  {
+   "frame": 178,
+   "tempo_s": 7.375,
+   "arquivo": "frames/frame_0178.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.12931,
+   "audio_pico": 0.48846,
+   "movimento_mae_vs_anterior": 0.146,
+   "cor_media_rgb": [
+    103.6,
+    91.8,
+    92.2
+   ]
+  },
+  {
+   "frame": 179,
+   "tempo_s": 7.4167,
+   "arquivo": "frames/frame_0179.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.11049,
+   "audio_pico": 0.38934,
+   "movimento_mae_vs_anterior": 0.252,
+   "cor_media_rgb": [
+    103.6,
+    91.8,
+    92.2
+   ]
+  },
+  {
+   "frame": 180,
+   "tempo_s": 7.4583,
+   "arquivo": "frames/frame_0180.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08547,
+   "audio_pico": 0.33441,
+   "movimento_mae_vs_anterior": 0.632,
+   "cor_media_rgb": [
+    103.8,
+    91.8,
+    92.2
+   ]
+  },
+  {
+   "frame": 181,
+   "tempo_s": 7.5,
+   "arquivo": "frames/frame_0181.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.06317,
+   "audio_pico": 0.18289,
+   "movimento_mae_vs_anterior": 0.157,
+   "cor_media_rgb": [
+    103.8,
+    91.9,
+    92.2
+   ]
+  },
+  {
+   "frame": 182,
+   "tempo_s": 7.5417,
+   "arquivo": "frames/frame_0182.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03074,
+   "audio_pico": 0.09756,
+   "movimento_mae_vs_anterior": 0.183,
+   "cor_media_rgb": [
+    103.7,
+    91.8,
+    92.2
+   ]
+  },
+  {
+   "frame": 183,
+   "tempo_s": 7.5833,
+   "arquivo": "frames/frame_0183.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02103,
+   "audio_pico": 0.06079,
+   "movimento_mae_vs_anterior": 0.54,
+   "cor_media_rgb": [
+    103.8,
+    91.9,
+    92.3
+   ]
+  },
+  {
+   "frame": 184,
+   "tempo_s": 7.625,
+   "arquivo": "frames/frame_0184.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00387,
+   "audio_pico": 0.01178,
+   "movimento_mae_vs_anterior": 0.252,
+   "cor_media_rgb": [
+    103.8,
+    91.9,
+    92.2
+   ]
+  },
+  {
+   "frame": 185,
+   "tempo_s": 7.6667,
+   "arquivo": "frames/frame_0185.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00141,
+   "audio_pico": 0.00391,
+   "movimento_mae_vs_anterior": 0.333,
+   "cor_media_rgb": [
+    103.8,
+    91.8,
+    92.2
+   ]
+  },
+  {
+   "frame": 186,
+   "tempo_s": 7.7083,
+   "arquivo": "frames/frame_0186.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00093,
+   "audio_pico": 0.00311,
+   "movimento_mae_vs_anterior": 0.703,
+   "cor_media_rgb": [
+    104.0,
+    91.9,
+    92.1
+   ]
+  },
+  {
+   "frame": 187,
+   "tempo_s": 7.75,
+   "arquivo": "frames/frame_0187.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00163,
+   "audio_pico": 0.00516,
+   "movimento_mae_vs_anterior": 0.321,
+   "cor_media_rgb": [
+    103.9,
+    91.9,
+    92.2
+   ]
+  },
+  {
+   "frame": 188,
+   "tempo_s": 7.7917,
+   "arquivo": "frames/frame_0188.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00088,
+   "audio_pico": 0.00247,
+   "movimento_mae_vs_anterior": 0.252,
+   "cor_media_rgb": [
+    104.1,
+    92.0,
+    92.2
+   ]
+  },
+  {
+   "frame": 189,
+   "tempo_s": 7.8333,
+   "arquivo": "frames/frame_0189.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00079,
+   "audio_pico": 0.00232,
+   "movimento_mae_vs_anterior": 0.69,
+   "cor_media_rgb": [
+    104.0,
+    92.0,
+    92.2
+   ]
+  },
+  {
+   "frame": 190,
+   "tempo_s": 7.875,
+   "arquivo": "frames/frame_0190.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00088,
+   "audio_pico": 0.00256,
+   "movimento_mae_vs_anterior": 0.183,
+   "cor_media_rgb": [
+    104.0,
+    92.0,
+    92.2
+   ]
+  },
+  {
+   "frame": 191,
+   "tempo_s": 7.9167,
+   "arquivo": "frames/frame_0191.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00113,
+   "audio_pico": 0.00336,
+   "movimento_mae_vs_anterior": 0.283,
+   "cor_media_rgb": [
+    103.9,
+    92.0,
+    92.2
+   ]
+  },
+  {
+   "frame": 192,
+   "tempo_s": 7.9583,
+   "arquivo": "frames/frame_0192.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00101,
+   "audio_pico": 0.00311,
+   "movimento_mae_vs_anterior": 0.549,
+   "cor_media_rgb": [
+    104.0,
+    92.0,
+    92.2
+   ]
+  },
+  {
+   "frame": 193,
+   "tempo_s": 8.0,
+   "arquivo": "frames/frame_0193.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00067,
+   "audio_pico": 0.00266,
+   "movimento_mae_vs_anterior": 0.269,
+   "cor_media_rgb": [
+    104.0,
+    92.0,
+    92.2
+   ]
+  },
+  {
+   "frame": 194,
+   "tempo_s": 8.0417,
+   "arquivo": "frames/frame_0194.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00096,
+   "audio_pico": 0.0029,
+   "movimento_mae_vs_anterior": 0.259,
+   "cor_media_rgb": [
+    104.1,
+    92.0,
+    92.1
+   ]
+  },
+  {
+   "frame": 195,
+   "tempo_s": 8.0833,
+   "arquivo": "frames/frame_0195.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00108,
+   "audio_pico": 0.00351,
+   "movimento_mae_vs_anterior": 0.762,
+   "cor_media_rgb": [
+    104.1,
+    92.1,
+    92.3
+   ]
+  },
+  {
+   "frame": 196,
+   "tempo_s": 8.125,
+   "arquivo": "frames/frame_0196.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00106,
+   "audio_pico": 0.00284,
+   "movimento_mae_vs_anterior": 0.222,
+   "cor_media_rgb": [
+    104.2,
+    92.1,
+    92.3
+   ]
+  },
+  {
+   "frame": 197,
+   "tempo_s": 8.1667,
+   "arquivo": "frames/frame_0197.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0011,
+   "audio_pico": 0.00272,
+   "movimento_mae_vs_anterior": 0.2,
+   "cor_media_rgb": [
+    104.2,
+    92.2,
+    92.4
+   ]
+  },
+  {
+   "frame": 198,
+   "tempo_s": 8.2083,
+   "arquivo": "frames/frame_0198.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00102,
+   "audio_pico": 0.00311,
+   "movimento_mae_vs_anterior": 0.574,
+   "cor_media_rgb": [
+    104.2,
+    92.2,
+    92.3
+   ]
+  },
+  {
+   "frame": 199,
+   "tempo_s": 8.25,
+   "arquivo": "frames/frame_0199.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00111,
+   "audio_pico": 0.00418,
+   "movimento_mae_vs_anterior": 0.309,
+   "cor_media_rgb": [
+    104.1,
+    92.1,
+    92.3
+   ]
+  },
+  {
+   "frame": 200,
+   "tempo_s": 8.2917,
+   "arquivo": "frames/frame_0200.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00103,
+   "audio_pico": 0.00375,
+   "movimento_mae_vs_anterior": 0.271,
+   "cor_media_rgb": [
+    104.2,
+    92.1,
+    92.3
+   ]
+  },
+  {
+   "frame": 201,
+   "tempo_s": 8.3333,
+   "arquivo": "frames/frame_0201.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00069,
+   "audio_pico": 0.00256,
+   "movimento_mae_vs_anterior": 0.709,
+   "cor_media_rgb": [
+    104.2,
+    92.1,
+    92.3
+   ]
+  },
+  {
+   "frame": 202,
+   "tempo_s": 8.375,
+   "arquivo": "frames/frame_0202.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.001,
+   "audio_pico": 0.00449,
+   "movimento_mae_vs_anterior": 0.176,
+   "cor_media_rgb": [
+    104.2,
+    92.1,
+    92.3
+   ]
+  },
+  {
+   "frame": 203,
+   "tempo_s": 8.4167,
+   "arquivo": "frames/frame_0203.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00094,
+   "audio_pico": 0.00302,
+   "movimento_mae_vs_anterior": 0.226,
+   "cor_media_rgb": [
+    104.2,
+    92.1,
+    92.3
+   ]
+  },
+  {
+   "frame": 204,
+   "tempo_s": 8.4583,
+   "arquivo": "frames/frame_0204.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0009,
+   "audio_pico": 0.00314,
+   "movimento_mae_vs_anterior": 0.625,
+   "cor_media_rgb": [
+    104.3,
+    92.2,
+    92.4
+   ]
+  },
+  {
+   "frame": 205,
+   "tempo_s": 8.5,
+   "arquivo": "frames/frame_0205.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00096,
+   "audio_pico": 0.00284,
+   "movimento_mae_vs_anterior": 0.215,
+   "cor_media_rgb": [
+    104.2,
+    92.2,
+    92.4
+   ]
+  },
+  {
+   "frame": 206,
+   "tempo_s": 8.5417,
+   "arquivo": "frames/frame_0206.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00085,
+   "audio_pico": 0.00293,
+   "movimento_mae_vs_anterior": 0.221,
+   "cor_media_rgb": [
+    104.2,
+    92.2,
+    92.3
+   ]
+  },
+  {
+   "frame": 207,
+   "tempo_s": 8.5833,
+   "arquivo": "frames/frame_0207.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00098,
+   "audio_pico": 0.00308,
+   "movimento_mae_vs_anterior": 0.811,
+   "cor_media_rgb": [
+    104.1,
+    92.0,
+    92.2
+   ]
+  },
+  {
+   "frame": 208,
+   "tempo_s": 8.625,
+   "arquivo": "frames/frame_0208.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00108,
+   "audio_pico": 0.004,
+   "movimento_mae_vs_anterior": 0.293,
+   "cor_media_rgb": [
+    104.2,
+    92.0,
+    92.2
+   ]
+  },
+  {
+   "frame": 209,
+   "tempo_s": 8.6667,
+   "arquivo": "frames/frame_0209.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00099,
+   "audio_pico": 0.00275,
+   "movimento_mae_vs_anterior": 0.303,
+   "cor_media_rgb": [
+    104.2,
+    92.0,
+    92.2
+   ]
+  },
+  {
+   "frame": 210,
+   "tempo_s": 8.7083,
+   "arquivo": "frames/frame_0210.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00085,
+   "audio_pico": 0.00269,
+   "movimento_mae_vs_anterior": 0.846,
+   "cor_media_rgb": [
+    104.2,
+    91.9,
+    91.9
+   ]
+  },
+  {
+   "frame": 211,
+   "tempo_s": 8.75,
+   "arquivo": "frames/frame_0211.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00106,
+   "audio_pico": 0.00302,
+   "movimento_mae_vs_anterior": 0.325,
+   "cor_media_rgb": [
+    104.1,
+    91.9,
+    91.9
+   ]
+  },
+  {
+   "frame": 212,
+   "tempo_s": 8.7917,
+   "arquivo": "frames/frame_0212.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00101,
+   "audio_pico": 0.00281,
+   "movimento_mae_vs_anterior": 3.168,
+   "cor_media_rgb": [
+    102.3,
+    90.7,
+    92.0
+   ]
+  },
+  {
+   "frame": 213,
+   "tempo_s": 8.8333,
+   "arquivo": "frames/frame_0213.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00107,
+   "audio_pico": 0.00345,
+   "movimento_mae_vs_anterior": 2.035,
+   "cor_media_rgb": [
+    102.1,
+    90.8,
+    92.2
+   ]
+  },
+  {
+   "frame": 214,
+   "tempo_s": 8.875,
+   "arquivo": "frames/frame_0214.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0015,
+   "audio_pico": 0.00568,
+   "movimento_mae_vs_anterior": 0.195,
+   "cor_media_rgb": [
+    102.0,
+    90.8,
+    92.2
+   ]
+  },
+  {
+   "frame": 215,
+   "tempo_s": 8.9167,
+   "arquivo": "frames/frame_0215.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00514,
+   "audio_pico": 0.02951,
+   "movimento_mae_vs_anterior": 0.35,
+   "cor_media_rgb": [
+    101.9,
+    90.7,
+    92.1
+   ]
+  },
+  {
+   "frame": 216,
+   "tempo_s": 8.9583,
+   "arquivo": "frames/frame_0216.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01584,
+   "audio_pico": 0.06851,
+   "movimento_mae_vs_anterior": 1.635,
+   "cor_media_rgb": [
+    101.9,
+    90.6,
+    92.0
+   ]
+  },
+  {
+   "frame": 217,
+   "tempo_s": 9.0,
+   "arquivo": "frames/frame_0217.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03518,
+   "audio_pico": 0.1279,
+   "movimento_mae_vs_anterior": 0.446,
+   "cor_media_rgb": [
+    102.0,
+    90.7,
+    92.0
+   ]
+  },
+  {
+   "frame": 218,
+   "tempo_s": 9.0417,
+   "arquivo": "frames/frame_0218.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03011,
+   "audio_pico": 0.09531,
+   "movimento_mae_vs_anterior": 0.251,
+   "cor_media_rgb": [
+    102.1,
+    90.7,
+    92.1
+   ]
+  },
+  {
+   "frame": 219,
+   "tempo_s": 9.0833,
+   "arquivo": "frames/frame_0219.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02453,
+   "audio_pico": 0.07565,
+   "movimento_mae_vs_anterior": 1.528,
+   "cor_media_rgb": [
+    101.9,
+    90.6,
+    92.0
+   ]
+  },
+  {
+   "frame": 220,
+   "tempo_s": 9.125,
+   "arquivo": "frames/frame_0220.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01997,
+   "audio_pico": 0.06601,
+   "movimento_mae_vs_anterior": 0.222,
+   "cor_media_rgb": [
+    102.0,
+    90.6,
+    92.1
+   ]
+  },
+  {
+   "frame": 221,
+   "tempo_s": 9.1667,
+   "arquivo": "frames/frame_0221.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01253,
+   "audio_pico": 0.0498,
+   "movimento_mae_vs_anterior": 0.179,
+   "cor_media_rgb": [
+    102.0,
+    90.7,
+    92.1
+   ]
+  },
+  {
+   "frame": 222,
+   "tempo_s": 9.2083,
+   "arquivo": "frames/frame_0222.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00808,
+   "audio_pico": 0.02573,
+   "movimento_mae_vs_anterior": 1.173,
+   "cor_media_rgb": [
+    101.8,
+    90.6,
+    91.9
+   ]
+  },
+  {
+   "frame": 223,
+   "tempo_s": 9.25,
+   "arquivo": "frames/frame_0223.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00509,
+   "audio_pico": 0.01651,
+   "movimento_mae_vs_anterior": 0.269,
+   "cor_media_rgb": [
+    101.9,
+    90.6,
+    91.9
+   ]
+  },
+  {
+   "frame": 224,
+   "tempo_s": 9.2917,
+   "arquivo": "frames/frame_0224.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.004,
+   "audio_pico": 0.01071,
+   "movimento_mae_vs_anterior": 0.259,
+   "cor_media_rgb": [
+    101.8,
+    90.5,
+    91.8
+   ]
+  },
+  {
+   "frame": 225,
+   "tempo_s": 9.3333,
+   "arquivo": "frames/frame_0225.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00314,
+   "audio_pico": 0.01071,
+   "movimento_mae_vs_anterior": 0.925,
+   "cor_media_rgb": [
+    101.7,
+    90.4,
+    91.7
+   ]
+  },
+  {
+   "frame": 226,
+   "tempo_s": 9.375,
+   "arquivo": "frames/frame_0226.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00196,
+   "audio_pico": 0.00598,
+   "movimento_mae_vs_anterior": 0.258,
+   "cor_media_rgb": [
+    101.5,
+    90.4,
+    91.6
+   ]
+  },
+  {
+   "frame": 227,
+   "tempo_s": 9.4167,
+   "arquivo": "frames/frame_0227.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00126,
+   "audio_pico": 0.00345,
+   "movimento_mae_vs_anterior": 0.356,
+   "cor_media_rgb": [
+    101.9,
+    90.4,
+    91.7
+   ]
+  },
+  {
+   "frame": 228,
+   "tempo_s": 9.4583,
+   "arquivo": "frames/frame_0228.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00068,
+   "audio_pico": 0.0025,
+   "movimento_mae_vs_anterior": 1.065,
+   "cor_media_rgb": [
+    101.7,
+    90.4,
+    91.6
+   ]
+  },
+  {
+   "frame": 229,
+   "tempo_s": 9.5,
+   "arquivo": "frames/frame_0229.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00096,
+   "audio_pico": 0.00336,
+   "movimento_mae_vs_anterior": 0.23,
+   "cor_media_rgb": [
+    101.8,
+    90.4,
+    91.7
+   ]
+  },
+  {
+   "frame": 230,
+   "tempo_s": 9.5417,
+   "arquivo": "frames/frame_0230.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00072,
+   "audio_pico": 0.00211,
+   "movimento_mae_vs_anterior": 0.266,
+   "cor_media_rgb": [
+    101.6,
+    90.4,
+    91.6
+   ]
+  },
+  {
+   "frame": 231,
+   "tempo_s": 9.5833,
+   "arquivo": "frames/frame_0231.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00091,
+   "audio_pico": 0.00269,
+   "movimento_mae_vs_anterior": 0.968,
+   "cor_media_rgb": [
+    101.7,
+    90.3,
+    91.6
+   ]
+  },
+  {
+   "frame": 232,
+   "tempo_s": 9.625,
+   "arquivo": "frames/frame_0232.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00098,
+   "audio_pico": 0.0029,
+   "movimento_mae_vs_anterior": 0.267,
+   "cor_media_rgb": [
+    101.6,
+    90.2,
+    91.5
+   ]
+  },
+  {
+   "frame": 233,
+   "tempo_s": 9.6667,
+   "arquivo": "frames/frame_0233.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00116,
+   "audio_pico": 0.00296,
+   "movimento_mae_vs_anterior": 0.294,
+   "cor_media_rgb": [
+    101.7,
+    90.2,
+    91.6
+   ]
+  },
+  {
+   "frame": 234,
+   "tempo_s": 9.7083,
+   "arquivo": "frames/frame_0234.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00087,
+   "audio_pico": 0.00266,
+   "movimento_mae_vs_anterior": 0.814,
+   "cor_media_rgb": [
+    101.4,
+    90.1,
+    91.3
+   ]
+  },
+  {
+   "frame": 235,
+   "tempo_s": 9.75,
+   "arquivo": "frames/frame_0235.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00096,
+   "audio_pico": 0.00317,
+   "movimento_mae_vs_anterior": 0.328,
+   "cor_media_rgb": [
+    101.7,
+    90.2,
+    91.5
+   ]
+  },
+  {
+   "frame": 236,
+   "tempo_s": 9.7917,
+   "arquivo": "frames/frame_0236.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00115,
+   "audio_pico": 0.00327,
+   "movimento_mae_vs_anterior": 0.181,
+   "cor_media_rgb": [
+    101.6,
+    90.2,
+    91.5
+   ]
+  },
+  {
+   "frame": 237,
+   "tempo_s": 9.8333,
+   "arquivo": "frames/frame_0237.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0001,
+   "audio_pico": 0.00143,
+   "movimento_mae_vs_anterior": 0.789,
+   "cor_media_rgb": [
+    101.7,
+    90.3,
+    91.6
+   ]
+  },
+  {
+   "frame": 238,
+   "tempo_s": 9.875,
+   "arquivo": "frames/frame_0238.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 1e-05,
+   "audio_pico": 6e-05,
+   "movimento_mae_vs_anterior": 0.229,
+   "cor_media_rgb": [
+    101.6,
+    90.2,
+    91.5
+   ]
+  },
+  {
+   "frame": 239,
+   "tempo_s": 9.9167,
+   "arquivo": "frames/frame_0239.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0,
+   "audio_pico": 0.0,
+   "movimento_mae_vs_anterior": 0.255,
+   "cor_media_rgb": [
+    101.6,
+    90.2,
+    91.5
+   ]
+  },
+  {
+   "frame": 240,
+   "tempo_s": 9.9583,
+   "arquivo": "frames/frame_0240.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "falando p/ camera, sorri",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0,
+   "audio_pico": 0.0,
+   "movimento_mae_vs_anterior": 0.612,
+   "cor_media_rgb": [
+    101.4,
+    90.1,
+    91.4
+   ]
+  }
+ ]
+}

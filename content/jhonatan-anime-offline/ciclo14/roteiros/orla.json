@@ -1,0 +1,82 @@
+{
+ "texto": "Café tomado, agora caminhando aqui pelo calçadão, indo treinar. Hoje é bíceps, tríceps e peito, bora comigo.",
+ "audio": "content/jhonatan-anime-offline/ciclo13/voz/orla-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "rodape",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "caminhando_34_regata",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.385,
+   "fundo_y": 0.0,
+   "fundo_zoom": 1.42,
+   "painel": "orla_seq_passo1",
+   "cenario": "orla_parallax"
+  },
+  {
+   "t": 2.5,
+   "pose": "caminhando_34_regata",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.385,
+   "fundo_y": 0.0,
+   "fundo_zoom": 1.44,
+   "painel": "orla_seq_passo2",
+   "cenario": "orla_parallax",
+   "transicao": 0.12
+  },
+  {
+   "t": 5.0,
+   "pose": "caminhando_perfil_v9",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.385,
+   "fundo_y": 0.0,
+   "fundo_zoom": 1.46,
+   "painel": "orla_seq_passo1",
+   "cenario": "orla_parallax",
+   "transicao": 0.12
+  },
+  {
+   "t": 7.5,
+   "pose": "caminhando_perfil_v9",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.385,
+   "fundo_y": 0.0,
+   "fundo_zoom": 1.48,
+   "painel": "orla_seq_passo1",
+   "cenario": "orla_parallax",
+   "transicao": 0.12
+  }
+ ],
+ "legenda_frases": [
+  [
+   0,
+   2.5,
+   "Café tomado, agora caminhando aqui pelo calçadão,"
+  ],
+  [
+   2.5,
+   5.0,
+   "indo treinar."
+  ],
+  [
+   5.0,
+   8.5,
+   "Hoje é bíceps, tríceps e peito,"
+  ],
+  [
+   8.5,
+   10,
+   "bora comigo."
+  ]
+ ],
+ "alinhamento_visema": "content/jhonatan-anime-offline/ciclo13/voz/alinhamento-orla.json"
+}

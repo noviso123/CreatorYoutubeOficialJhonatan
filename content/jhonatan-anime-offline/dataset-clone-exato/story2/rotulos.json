@@ -1,0 +1,6044 @@
+{
+ "id": "story2",
+ "transcricao": "Primeira missão do dia: fazer meu café. Vou esquentar a água aqui rapidinho, galera.",
+ "largura": 720,
+ "altura": 1280,
+ "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+ "roupa": "camiseta azul-marinho + calca azul",
+ "luz": "manha clara",
+ "legenda_estilo": "faixa translucida texto completo",
+ "segmentos": [
+  {
+   "frames": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "camera": "acompanha/push-in",
+   "legenda_texto": ""
+  },
+  {
+   "frames": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "camera": "push-in",
+   "legenda_texto": "texto completo na faixa"
+  },
+  {
+   "frames": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "camera": "push-in ate close",
+   "legenda_texto": "texto completo na faixa"
+  }
+ ],
+ "frames": [
+  {
+   "frame": 1,
+   "tempo_s": 0.0,
+   "arquivo": "frames/frame_0001.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.0169,
+   "audio_pico": 0.09042,
+   "movimento_mae_vs_anterior": 0.0,
+   "cor_media_rgb": [
+    124.9,
+    122.0,
+    122.8
+   ]
+  },
+  {
+   "frame": 2,
+   "tempo_s": 0.0417,
+   "arquivo": "frames/frame_0002.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.02262,
+   "audio_pico": 0.05875,
+   "movimento_mae_vs_anterior": 1.498,
+   "cor_media_rgb": [
+    124.7,
+    121.7,
+    122.7
+   ]
+  },
+  {
+   "frame": 3,
+   "tempo_s": 0.0833,
+   "arquivo": "frames/frame_0003.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01678,
+   "audio_pico": 0.04822,
+   "movimento_mae_vs_anterior": 0.22,
+   "cor_media_rgb": [
+    124.7,
+    121.8,
+    122.7
+   ]
+  },
+  {
+   "frame": 4,
+   "tempo_s": 0.125,
+   "arquivo": "frames/frame_0004.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01966,
+   "audio_pico": 0.05585,
+   "movimento_mae_vs_anterior": 4.134,
+   "cor_media_rgb": [
+    124.0,
+    121.0,
+    122.2
+   ]
+  },
+  {
+   "frame": 5,
+   "tempo_s": 0.1667,
+   "arquivo": "frames/frame_0005.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01555,
+   "audio_pico": 0.04059,
+   "movimento_mae_vs_anterior": 2.881,
+   "cor_media_rgb": [
+    123.1,
+    120.3,
+    121.5
+   ]
+  },
+  {
+   "frame": 6,
+   "tempo_s": 0.2083,
+   "arquivo": "frames/frame_0006.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.02372,
+   "audio_pico": 0.06479,
+   "movimento_mae_vs_anterior": 0.319,
+   "cor_media_rgb": [
+    123.2,
+    120.4,
+    121.7
+   ]
+  },
+  {
+   "frame": 7,
+   "tempo_s": 0.25,
+   "arquivo": "frames/frame_0007.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01977,
+   "audio_pico": 0.05652,
+   "movimento_mae_vs_anterior": 6.041,
+   "cor_media_rgb": [
+    121.4,
+    118.5,
+    120.2
+   ]
+  },
+  {
+   "frame": 8,
+   "tempo_s": 0.2917,
+   "arquivo": "frames/frame_0008.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.02215,
+   "audio_pico": 0.05817,
+   "movimento_mae_vs_anterior": 3.951,
+   "cor_media_rgb": [
+    120.5,
+    117.7,
+    119.4
+   ]
+  },
+  {
+   "frame": 9,
+   "tempo_s": 0.3333,
+   "arquivo": "frames/frame_0009.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.02391,
+   "audio_pico": 0.05518,
+   "movimento_mae_vs_anterior": 0.724,
+   "cor_media_rgb": [
+    120.3,
+    117.6,
+    119.2
+   ]
+  },
+  {
+   "frame": 10,
+   "tempo_s": 0.375,
+   "arquivo": "frames/frame_0010.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.07258,
+   "audio_pico": 0.27539,
+   "movimento_mae_vs_anterior": 7.451,
+   "cor_media_rgb": [
+    119.2,
+    116.1,
+    118.1
+   ]
+  },
+  {
+   "frame": 11,
+   "tempo_s": 0.4167,
+   "arquivo": "frames/frame_0011.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.03126,
+   "audio_pico": 0.09372,
+   "movimento_mae_vs_anterior": 5.296,
+   "cor_media_rgb": [
+    118.4,
+    115.3,
+    117.4
+   ]
+  },
+  {
+   "frame": 12,
+   "tempo_s": 0.4583,
+   "arquivo": "frames/frame_0012.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.0215,
+   "audio_pico": 0.10123,
+   "movimento_mae_vs_anterior": 0.227,
+   "cor_media_rgb": [
+    118.4,
+    115.3,
+    117.4
+   ]
+  },
+  {
+   "frame": 13,
+   "tempo_s": 0.5,
+   "arquivo": "frames/frame_0013.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01923,
+   "audio_pico": 0.04343,
+   "movimento_mae_vs_anterior": 11.937,
+   "cor_media_rgb": [
+    116.5,
+    113.7,
+    116.1
+   ]
+  },
+  {
+   "frame": 14,
+   "tempo_s": 0.5417,
+   "arquivo": "frames/frame_0014.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.02552,
+   "audio_pico": 0.06927,
+   "movimento_mae_vs_anterior": 7.145,
+   "cor_media_rgb": [
+    115.4,
+    112.5,
+    115.2
+   ]
+  },
+  {
+   "frame": 15,
+   "tempo_s": 0.5833,
+   "arquivo": "frames/frame_0015.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.02355,
+   "audio_pico": 0.05249,
+   "movimento_mae_vs_anterior": 0.368,
+   "cor_media_rgb": [
+    115.3,
+    112.5,
+    115.0
+   ]
+  },
+  {
+   "frame": 16,
+   "tempo_s": 0.625,
+   "arquivo": "frames/frame_0016.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.02161,
+   "audio_pico": 0.05527,
+   "movimento_mae_vs_anterior": 13.437,
+   "cor_media_rgb": [
+    112.6,
+    109.5,
+    112.3
+   ]
+  },
+  {
+   "frame": 17,
+   "tempo_s": 0.6667,
+   "arquivo": "frames/frame_0017.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01626,
+   "audio_pico": 0.04111,
+   "movimento_mae_vs_anterior": 8.907,
+   "cor_media_rgb": [
+    109.9,
+    107.0,
+    109.7
+   ]
+  },
+  {
+   "frame": 18,
+   "tempo_s": 0.7083,
+   "arquivo": "frames/frame_0018.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01667,
+   "audio_pico": 0.04471,
+   "movimento_mae_vs_anterior": 0.438,
+   "cor_media_rgb": [
+    109.9,
+    107.0,
+    109.9
+   ]
+  },
+  {
+   "frame": 19,
+   "tempo_s": 0.75,
+   "arquivo": "frames/frame_0019.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01643,
+   "audio_pico": 0.04199,
+   "movimento_mae_vs_anterior": 14.988,
+   "cor_media_rgb": [
+    106.1,
+    103.2,
+    106.4
+   ]
+  },
+  {
+   "frame": 20,
+   "tempo_s": 0.7917,
+   "arquivo": "frames/frame_0020.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01912,
+   "audio_pico": 0.05783,
+   "movimento_mae_vs_anterior": 8.735,
+   "cor_media_rgb": [
+    104.9,
+    101.9,
+    105.3
+   ]
+  },
+  {
+   "frame": 21,
+   "tempo_s": 0.8333,
+   "arquivo": "frames/frame_0021.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.02425,
+   "audio_pico": 0.05499,
+   "movimento_mae_vs_anterior": 0.464,
+   "cor_media_rgb": [
+    104.8,
+    101.9,
+    105.2
+   ]
+  },
+  {
+   "frame": 22,
+   "tempo_s": 0.875,
+   "arquivo": "frames/frame_0022.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.05476,
+   "audio_pico": 0.22882,
+   "movimento_mae_vs_anterior": 14.259,
+   "cor_media_rgb": [
+    103.3,
+    100.2,
+    103.4
+   ]
+  },
+  {
+   "frame": 23,
+   "tempo_s": 0.9167,
+   "arquivo": "frames/frame_0023.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.03333,
+   "audio_pico": 0.11383,
+   "movimento_mae_vs_anterior": 9.148,
+   "cor_media_rgb": [
+    102.6,
+    99.3,
+    102.4
+   ]
+  },
+  {
+   "frame": 24,
+   "tempo_s": 0.9583,
+   "arquivo": "frames/frame_0024.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.02113,
+   "audio_pico": 0.08246,
+   "movimento_mae_vs_anterior": 0.557,
+   "cor_media_rgb": [
+    102.4,
+    99.1,
+    102.2
+   ]
+  },
+  {
+   "frame": 25,
+   "tempo_s": 1.0,
+   "arquivo": "frames/frame_0025.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01647,
+   "audio_pico": 0.04572,
+   "movimento_mae_vs_anterior": 15.06,
+   "cor_media_rgb": [
+    101.9,
+    97.9,
+    101.2
+   ]
+  },
+  {
+   "frame": 26,
+   "tempo_s": 1.0417,
+   "arquivo": "frames/frame_0026.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01738,
+   "audio_pico": 0.05664,
+   "movimento_mae_vs_anterior": 8.986,
+   "cor_media_rgb": [
+    101.0,
+    96.9,
+    100.2
+   ]
+  },
+  {
+   "frame": 27,
+   "tempo_s": 1.0833,
+   "arquivo": "frames/frame_0027.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01765,
+   "audio_pico": 0.0412,
+   "movimento_mae_vs_anterior": 0.356,
+   "cor_media_rgb": [
+    101.0,
+    96.9,
+    100.2
+   ]
+  },
+  {
+   "frame": 28,
+   "tempo_s": 1.125,
+   "arquivo": "frames/frame_0028.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01477,
+   "audio_pico": 0.03473,
+   "movimento_mae_vs_anterior": 16.806,
+   "cor_media_rgb": [
+    97.8,
+    93.9,
+    97.6
+   ]
+  },
+  {
+   "frame": 29,
+   "tempo_s": 1.1667,
+   "arquivo": "frames/frame_0029.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01826,
+   "audio_pico": 0.04852,
+   "movimento_mae_vs_anterior": 10.526,
+   "cor_media_rgb": [
+    96.3,
+    92.7,
+    96.9
+   ]
+  },
+  {
+   "frame": 30,
+   "tempo_s": 1.2083,
+   "arquivo": "frames/frame_0030.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01794,
+   "audio_pico": 0.0444,
+   "movimento_mae_vs_anterior": 0.45,
+   "cor_media_rgb": [
+    96.1,
+    92.7,
+    96.8
+   ]
+  },
+  {
+   "frame": 31,
+   "tempo_s": 1.25,
+   "arquivo": "frames/frame_0031.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.02429,
+   "audio_pico": 0.05856,
+   "movimento_mae_vs_anterior": 17.055,
+   "cor_media_rgb": [
+    94.3,
+    91.1,
+    95.5
+   ]
+  },
+  {
+   "frame": 32,
+   "tempo_s": 1.2917,
+   "arquivo": "frames/frame_0032.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01533,
+   "audio_pico": 0.04251,
+   "movimento_mae_vs_anterior": 11.635,
+   "cor_media_rgb": [
+    93.8,
+    90.6,
+    94.9
+   ]
+  },
+  {
+   "frame": 33,
+   "tempo_s": 1.3333,
+   "arquivo": "frames/frame_0033.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01649,
+   "audio_pico": 0.04443,
+   "movimento_mae_vs_anterior": 1.269,
+   "cor_media_rgb": [
+    93.6,
+    90.4,
+    94.9
+   ]
+  },
+  {
+   "frame": 34,
+   "tempo_s": 1.375,
+   "arquivo": "frames/frame_0034.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01367,
+   "audio_pico": 0.04285,
+   "movimento_mae_vs_anterior": 17.522,
+   "cor_media_rgb": [
+    94.3,
+    90.4,
+    94.2
+   ]
+  },
+  {
+   "frame": 35,
+   "tempo_s": 1.4167,
+   "arquivo": "frames/frame_0035.jpg",
+   "segmento": [
+    1,
+    35
+   ],
+   "enquadramento": "corpo inteiro",
+   "pose": "entra na cozinha",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "",
+   "camera": "acompanha/push-in",
+   "audio_rms": 0.01825,
+   "audio_pico": 0.0498,
+   "movimento_mae_vs_anterior": 12.63,
+   "cor_media_rgb": [
+    94.8,
+    90.3,
+    93.7
+   ]
+  },
+  {
+   "frame": 36,
+   "tempo_s": 1.4583,
+   "arquivo": "frames/frame_0036.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01323,
+   "audio_pico": 0.04303,
+   "movimento_mae_vs_anterior": 0.344,
+   "cor_media_rgb": [
+    94.7,
+    90.3,
+    93.7
+   ]
+  },
+  {
+   "frame": 37,
+   "tempo_s": 1.5,
+   "arquivo": "frames/frame_0037.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.06048,
+   "audio_pico": 0.20071,
+   "movimento_mae_vs_anterior": 20.55,
+   "cor_media_rgb": [
+    96.1,
+    91.2,
+    94.4
+   ]
+  },
+  {
+   "frame": 38,
+   "tempo_s": 1.5417,
+   "arquivo": "frames/frame_0038.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03243,
+   "audio_pico": 0.10129,
+   "movimento_mae_vs_anterior": 14.636,
+   "cor_media_rgb": [
+    96.2,
+    91.3,
+    94.5
+   ]
+  },
+  {
+   "frame": 39,
+   "tempo_s": 1.5833,
+   "arquivo": "frames/frame_0039.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.02547,
+   "audio_pico": 0.07898,
+   "movimento_mae_vs_anterior": 0.414,
+   "cor_media_rgb": [
+    96.2,
+    91.3,
+    94.5
+   ]
+  },
+  {
+   "frame": 40,
+   "tempo_s": 1.625,
+   "arquivo": "frames/frame_0040.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0209,
+   "audio_pico": 0.05771,
+   "movimento_mae_vs_anterior": 23.797,
+   "cor_media_rgb": [
+    96.2,
+    90.8,
+    93.8
+   ]
+  },
+  {
+   "frame": 41,
+   "tempo_s": 1.6667,
+   "arquivo": "frames/frame_0041.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01174,
+   "audio_pico": 0.02985,
+   "movimento_mae_vs_anterior": 16.085,
+   "cor_media_rgb": [
+    96.4,
+    91.1,
+    94.2
+   ]
+  },
+  {
+   "frame": 42,
+   "tempo_s": 1.7083,
+   "arquivo": "frames/frame_0042.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01312,
+   "audio_pico": 0.04709,
+   "movimento_mae_vs_anterior": 0.315,
+   "cor_media_rgb": [
+    96.4,
+    91.2,
+    94.2
+   ]
+  },
+  {
+   "frame": 43,
+   "tempo_s": 1.75,
+   "arquivo": "frames/frame_0043.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0159,
+   "audio_pico": 0.04791,
+   "movimento_mae_vs_anterior": 24.036,
+   "cor_media_rgb": [
+    98.7,
+    93.5,
+    97.0
+   ]
+  },
+  {
+   "frame": 44,
+   "tempo_s": 1.7917,
+   "arquivo": "frames/frame_0044.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01817,
+   "audio_pico": 0.04236,
+   "movimento_mae_vs_anterior": 15.041,
+   "cor_media_rgb": [
+    100.1,
+    94.8,
+    98.3
+   ]
+  },
+  {
+   "frame": 45,
+   "tempo_s": 1.8333,
+   "arquivo": "frames/frame_0045.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01662,
+   "audio_pico": 0.04041,
+   "movimento_mae_vs_anterior": 0.363,
+   "cor_media_rgb": [
+    100.1,
+    94.8,
+    98.3
+   ]
+  },
+  {
+   "frame": 46,
+   "tempo_s": 1.875,
+   "arquivo": "frames/frame_0046.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01751,
+   "audio_pico": 0.05936,
+   "movimento_mae_vs_anterior": 20.537,
+   "cor_media_rgb": [
+    98.2,
+    93.2,
+    97.0
+   ]
+  },
+  {
+   "frame": 47,
+   "tempo_s": 1.9167,
+   "arquivo": "frames/frame_0047.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01446,
+   "audio_pico": 0.03888,
+   "movimento_mae_vs_anterior": 13.167,
+   "cor_media_rgb": [
+    96.1,
+    91.1,
+    94.8
+   ]
+  },
+  {
+   "frame": 48,
+   "tempo_s": 1.9583,
+   "arquivo": "frames/frame_0048.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01556,
+   "audio_pico": 0.03638,
+   "movimento_mae_vs_anterior": 0.267,
+   "cor_media_rgb": [
+    96.1,
+    91.1,
+    94.8
+   ]
+  },
+  {
+   "frame": 49,
+   "tempo_s": 2.0,
+   "arquivo": "frames/frame_0049.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01389,
+   "audio_pico": 0.034,
+   "movimento_mae_vs_anterior": 19.076,
+   "cor_media_rgb": [
+    94.9,
+    89.0,
+    93.0
+   ]
+  },
+  {
+   "frame": 50,
+   "tempo_s": 2.0417,
+   "arquivo": "frames/frame_0050.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01337,
+   "audio_pico": 0.04398,
+   "movimento_mae_vs_anterior": 13.081,
+   "cor_media_rgb": [
+    94.8,
+    88.6,
+    92.4
+   ]
+  },
+  {
+   "frame": 51,
+   "tempo_s": 2.0833,
+   "arquivo": "frames/frame_0051.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01295,
+   "audio_pico": 0.03284,
+   "movimento_mae_vs_anterior": 0.287,
+   "cor_media_rgb": [
+    94.9,
+    88.6,
+    92.4
+   ]
+  },
+  {
+   "frame": 52,
+   "tempo_s": 2.125,
+   "arquivo": "frames/frame_0052.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.05438,
+   "audio_pico": 0.27347,
+   "movimento_mae_vs_anterior": 20.111,
+   "cor_media_rgb": [
+    93.0,
+    86.9,
+    90.5
+   ]
+  },
+  {
+   "frame": 53,
+   "tempo_s": 2.1667,
+   "arquivo": "frames/frame_0053.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01712,
+   "audio_pico": 0.04572,
+   "movimento_mae_vs_anterior": 12.82,
+   "cor_media_rgb": [
+    92.9,
+    86.9,
+    90.8
+   ]
+  },
+  {
+   "frame": 54,
+   "tempo_s": 2.2083,
+   "arquivo": "frames/frame_0054.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01784,
+   "audio_pico": 0.10437,
+   "movimento_mae_vs_anterior": 0.227,
+   "cor_media_rgb": [
+    93.0,
+    87.0,
+    90.8
+   ]
+  },
+  {
+   "frame": 55,
+   "tempo_s": 2.25,
+   "arquivo": "frames/frame_0055.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01419,
+   "audio_pico": 0.04504,
+   "movimento_mae_vs_anterior": 15.709,
+   "cor_media_rgb": [
+    92.4,
+    85.4,
+    89.2
+   ]
+  },
+  {
+   "frame": 56,
+   "tempo_s": 2.2917,
+   "arquivo": "frames/frame_0056.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01036,
+   "audio_pico": 0.02798,
+   "movimento_mae_vs_anterior": 9.248,
+   "cor_media_rgb": [
+    91.1,
+    83.7,
+    87.5
+   ]
+  },
+  {
+   "frame": 57,
+   "tempo_s": 2.3333,
+   "arquivo": "frames/frame_0057.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0091,
+   "audio_pico": 0.02924,
+   "movimento_mae_vs_anterior": 1.669,
+   "cor_media_rgb": [
+    91.1,
+    83.6,
+    87.4
+   ]
+  },
+  {
+   "frame": 58,
+   "tempo_s": 2.375,
+   "arquivo": "frames/frame_0058.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01046,
+   "audio_pico": 0.0322,
+   "movimento_mae_vs_anterior": 13.833,
+   "cor_media_rgb": [
+    91.0,
+    82.9,
+    86.7
+   ]
+  },
+  {
+   "frame": 59,
+   "tempo_s": 2.4167,
+   "arquivo": "frames/frame_0059.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01206,
+   "audio_pico": 0.03101,
+   "movimento_mae_vs_anterior": 8.307,
+   "cor_media_rgb": [
+    91.5,
+    83.3,
+    87.3
+   ]
+  },
+  {
+   "frame": 60,
+   "tempo_s": 2.4583,
+   "arquivo": "frames/frame_0060.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00994,
+   "audio_pico": 0.02664,
+   "movimento_mae_vs_anterior": 0.188,
+   "cor_media_rgb": [
+    91.5,
+    83.3,
+    87.3
+   ]
+  },
+  {
+   "frame": 61,
+   "tempo_s": 2.5,
+   "arquivo": "frames/frame_0061.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01197,
+   "audio_pico": 0.04126,
+   "movimento_mae_vs_anterior": 14.582,
+   "cor_media_rgb": [
+    92.1,
+    84.3,
+    88.7
+   ]
+  },
+  {
+   "frame": 62,
+   "tempo_s": 2.5417,
+   "arquivo": "frames/frame_0062.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.012,
+   "audio_pico": 0.0296,
+   "movimento_mae_vs_anterior": 9.372,
+   "cor_media_rgb": [
+    91.5,
+    83.6,
+    88.1
+   ]
+  },
+  {
+   "frame": 63,
+   "tempo_s": 2.5833,
+   "arquivo": "frames/frame_0063.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00989,
+   "audio_pico": 0.02673,
+   "movimento_mae_vs_anterior": 0.315,
+   "cor_media_rgb": [
+    91.5,
+    83.6,
+    88.1
+   ]
+  },
+  {
+   "frame": 64,
+   "tempo_s": 2.625,
+   "arquivo": "frames/frame_0064.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01097,
+   "audio_pico": 0.03186,
+   "movimento_mae_vs_anterior": 16.475,
+   "cor_media_rgb": [
+    88.7,
+    80.8,
+    85.7
+   ]
+  },
+  {
+   "frame": 65,
+   "tempo_s": 2.6667,
+   "arquivo": "frames/frame_0065.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01009,
+   "audio_pico": 0.02695,
+   "movimento_mae_vs_anterior": 11.609,
+   "cor_media_rgb": [
+    88.8,
+    81.2,
+    86.2
+   ]
+  },
+  {
+   "frame": 66,
+   "tempo_s": 2.7083,
+   "arquivo": "frames/frame_0066.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00896,
+   "audio_pico": 0.02411,
+   "movimento_mae_vs_anterior": 0.251,
+   "cor_media_rgb": [
+    88.7,
+    81.1,
+    86.2
+   ]
+  },
+  {
+   "frame": 67,
+   "tempo_s": 2.75,
+   "arquivo": "frames/frame_0067.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01192,
+   "audio_pico": 0.03882,
+   "movimento_mae_vs_anterior": 21.539,
+   "cor_media_rgb": [
+    88.1,
+    82.2,
+    87.2
+   ]
+  },
+  {
+   "frame": 68,
+   "tempo_s": 2.7917,
+   "arquivo": "frames/frame_0068.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.04437,
+   "audio_pico": 0.18164,
+   "movimento_mae_vs_anterior": 15.02,
+   "cor_media_rgb": [
+    88.9,
+    83.1,
+    88.0
+   ]
+  },
+  {
+   "frame": 69,
+   "tempo_s": 2.8333,
+   "arquivo": "frames/frame_0069.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01774,
+   "audio_pico": 0.08594,
+   "movimento_mae_vs_anterior": 0.281,
+   "cor_media_rgb": [
+    88.9,
+    83.1,
+    88.0
+   ]
+  },
+  {
+   "frame": 70,
+   "tempo_s": 2.875,
+   "arquivo": "frames/frame_0070.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01085,
+   "audio_pico": 0.03134,
+   "movimento_mae_vs_anterior": 23.27,
+   "cor_media_rgb": [
+    92.9,
+    86.8,
+    89.8
+   ]
+  },
+  {
+   "frame": 71,
+   "tempo_s": 2.9167,
+   "arquivo": "frames/frame_0071.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00745,
+   "audio_pico": 0.02335,
+   "movimento_mae_vs_anterior": 15.413,
+   "cor_media_rgb": [
+    93.5,
+    87.1,
+    89.1
+   ]
+  },
+  {
+   "frame": 72,
+   "tempo_s": 2.9583,
+   "arquivo": "frames/frame_0072.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00536,
+   "audio_pico": 0.0162,
+   "movimento_mae_vs_anterior": 0.254,
+   "cor_media_rgb": [
+    93.5,
+    87.1,
+    89.1
+   ]
+  },
+  {
+   "frame": 73,
+   "tempo_s": 3.0,
+   "arquivo": "frames/frame_0073.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0076,
+   "audio_pico": 0.02295,
+   "movimento_mae_vs_anterior": 22.269,
+   "cor_media_rgb": [
+    94.3,
+    87.2,
+    88.0
+   ]
+  },
+  {
+   "frame": 74,
+   "tempo_s": 3.0417,
+   "arquivo": "frames/frame_0074.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0056,
+   "audio_pico": 0.01569,
+   "movimento_mae_vs_anterior": 0.252,
+   "cor_media_rgb": [
+    94.2,
+    87.1,
+    88.0
+   ]
+  },
+  {
+   "frame": 75,
+   "tempo_s": 3.0833,
+   "arquivo": "frames/frame_0075.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00542,
+   "audio_pico": 0.01505,
+   "movimento_mae_vs_anterior": 20.138,
+   "cor_media_rgb": [
+    93.5,
+    87.1,
+    87.5
+   ]
+  },
+  {
+   "frame": 76,
+   "tempo_s": 3.125,
+   "arquivo": "frames/frame_0076.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00754,
+   "audio_pico": 0.02002,
+   "movimento_mae_vs_anterior": 13.324,
+   "cor_media_rgb": [
+    93.6,
+    87.0,
+    87.7
+   ]
+  },
+  {
+   "frame": 77,
+   "tempo_s": 3.1667,
+   "arquivo": "frames/frame_0077.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00697,
+   "audio_pico": 0.01785,
+   "movimento_mae_vs_anterior": 0.448,
+   "cor_media_rgb": [
+    93.5,
+    87.0,
+    87.7
+   ]
+  },
+  {
+   "frame": 78,
+   "tempo_s": 3.2083,
+   "arquivo": "frames/frame_0078.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0061,
+   "audio_pico": 0.01541,
+   "movimento_mae_vs_anterior": 18.589,
+   "cor_media_rgb": [
+    93.7,
+    87.9,
+    88.7
+   ]
+  },
+  {
+   "frame": 79,
+   "tempo_s": 3.25,
+   "arquivo": "frames/frame_0079.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00822,
+   "audio_pico": 0.02054,
+   "movimento_mae_vs_anterior": 12.539,
+   "cor_media_rgb": [
+    93.7,
+    88.0,
+    88.8
+   ]
+  },
+  {
+   "frame": 80,
+   "tempo_s": 3.2917,
+   "arquivo": "frames/frame_0080.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00692,
+   "audio_pico": 0.01999,
+   "movimento_mae_vs_anterior": 0.462,
+   "cor_media_rgb": [
+    93.5,
+    87.8,
+    88.6
+   ]
+  },
+  {
+   "frame": 81,
+   "tempo_s": 3.3333,
+   "arquivo": "frames/frame_0081.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00574,
+   "audio_pico": 0.01431,
+   "movimento_mae_vs_anterior": 16.331,
+   "cor_media_rgb": [
+    94.6,
+    88.8,
+    89.9
+   ]
+  },
+  {
+   "frame": 82,
+   "tempo_s": 3.375,
+   "arquivo": "frames/frame_0082.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00507,
+   "audio_pico": 0.01505,
+   "movimento_mae_vs_anterior": 9.033,
+   "cor_media_rgb": [
+    95.3,
+    89.4,
+    90.6
+   ]
+  },
+  {
+   "frame": 83,
+   "tempo_s": 3.4167,
+   "arquivo": "frames/frame_0083.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00992,
+   "audio_pico": 0.0484,
+   "movimento_mae_vs_anterior": 0.275,
+   "cor_media_rgb": [
+    95.3,
+    89.4,
+    90.6
+   ]
+  },
+  {
+   "frame": 84,
+   "tempo_s": 3.4583,
+   "arquivo": "frames/frame_0084.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00901,
+   "audio_pico": 0.04492,
+   "movimento_mae_vs_anterior": 14.41,
+   "cor_media_rgb": [
+    97.1,
+    91.2,
+    92.6
+   ]
+  },
+  {
+   "frame": 85,
+   "tempo_s": 3.5,
+   "arquivo": "frames/frame_0085.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00645,
+   "audio_pico": 0.01929,
+   "movimento_mae_vs_anterior": 7.62,
+   "cor_media_rgb": [
+    98.2,
+    92.4,
+    93.5
+   ]
+  },
+  {
+   "frame": 86,
+   "tempo_s": 3.5417,
+   "arquivo": "frames/frame_0086.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00435,
+   "audio_pico": 0.01279,
+   "movimento_mae_vs_anterior": 0.307,
+   "cor_media_rgb": [
+    98.3,
+    92.3,
+    93.5
+   ]
+  },
+  {
+   "frame": 87,
+   "tempo_s": 3.5833,
+   "arquivo": "frames/frame_0087.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03473,
+   "audio_pico": 0.1069,
+   "movimento_mae_vs_anterior": 13.037,
+   "cor_media_rgb": [
+    101.1,
+    94.6,
+    94.8
+   ]
+  },
+  {
+   "frame": 88,
+   "tempo_s": 3.625,
+   "arquivo": "frames/frame_0088.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01656,
+   "audio_pico": 0.05035,
+   "movimento_mae_vs_anterior": 7.128,
+   "cor_media_rgb": [
+    102.1,
+    95.3,
+    95.1
+   ]
+  },
+  {
+   "frame": 89,
+   "tempo_s": 3.6667,
+   "arquivo": "frames/frame_0089.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0083,
+   "audio_pico": 0.03116,
+   "movimento_mae_vs_anterior": 0.805,
+   "cor_media_rgb": [
+    102.0,
+    95.2,
+    94.9
+   ]
+  },
+  {
+   "frame": 90,
+   "tempo_s": 3.7083,
+   "arquivo": "frames/frame_0090.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0085,
+   "audio_pico": 0.02292,
+   "movimento_mae_vs_anterior": 10.793,
+   "cor_media_rgb": [
+    103.8,
+    96.5,
+    95.8
+   ]
+  },
+  {
+   "frame": 91,
+   "tempo_s": 3.75,
+   "arquivo": "frames/frame_0091.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00504,
+   "audio_pico": 0.01617,
+   "movimento_mae_vs_anterior": 5.291,
+   "cor_media_rgb": [
+    104.2,
+    96.9,
+    95.9
+   ]
+  },
+  {
+   "frame": 92,
+   "tempo_s": 3.7917,
+   "arquivo": "frames/frame_0092.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.0054,
+   "audio_pico": 0.01462,
+   "movimento_mae_vs_anterior": 0.286,
+   "cor_media_rgb": [
+    104.2,
+    96.9,
+    96.0
+   ]
+  },
+  {
+   "frame": 93,
+   "tempo_s": 3.8333,
+   "arquivo": "frames/frame_0093.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.04037,
+   "audio_pico": 0.26022,
+   "movimento_mae_vs_anterior": 10.944,
+   "cor_media_rgb": [
+    104.4,
+    97.5,
+    96.8
+   ]
+  },
+  {
+   "frame": 94,
+   "tempo_s": 3.875,
+   "arquivo": "frames/frame_0094.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.05468,
+   "audio_pico": 0.21317,
+   "movimento_mae_vs_anterior": 2.699,
+   "cor_media_rgb": [
+    104.5,
+    97.6,
+    97.0
+   ]
+  },
+  {
+   "frame": 95,
+   "tempo_s": 3.9167,
+   "arquivo": "frames/frame_0095.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01874,
+   "audio_pico": 0.05151,
+   "movimento_mae_vs_anterior": 0.376,
+   "cor_media_rgb": [
+    104.3,
+    97.4,
+    96.8
+   ]
+  },
+  {
+   "frame": 96,
+   "tempo_s": 3.9583,
+   "arquivo": "frames/frame_0096.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00893,
+   "audio_pico": 0.02557,
+   "movimento_mae_vs_anterior": 4.851,
+   "cor_media_rgb": [
+    103.9,
+    97.3,
+    97.0
+   ]
+  },
+  {
+   "frame": 97,
+   "tempo_s": 4.0,
+   "arquivo": "frames/frame_0097.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03012,
+   "audio_pico": 0.14087,
+   "movimento_mae_vs_anterior": 2.514,
+   "cor_media_rgb": [
+    103.3,
+    96.9,
+    96.7
+   ]
+  },
+  {
+   "frame": 98,
+   "tempo_s": 4.0417,
+   "arquivo": "frames/frame_0098.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.04897,
+   "audio_pico": 0.15753,
+   "movimento_mae_vs_anterior": 0.355,
+   "cor_media_rgb": [
+    103.4,
+    96.9,
+    96.7
+   ]
+  },
+  {
+   "frame": 99,
+   "tempo_s": 4.0833,
+   "arquivo": "frames/frame_0099.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01174,
+   "audio_pico": 0.03394,
+   "movimento_mae_vs_anterior": 5.11,
+   "cor_media_rgb": [
+    102.5,
+    96.5,
+    96.7
+   ]
+  },
+  {
+   "frame": 100,
+   "tempo_s": 4.125,
+   "arquivo": "frames/frame_0100.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.01869,
+   "audio_pico": 0.05032,
+   "movimento_mae_vs_anterior": 0.345,
+   "cor_media_rgb": [
+    102.5,
+    96.4,
+    96.7
+   ]
+  },
+  {
+   "frame": 101,
+   "tempo_s": 4.1667,
+   "arquivo": "frames/frame_0101.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00505,
+   "audio_pico": 0.0148,
+   "movimento_mae_vs_anterior": 5.157,
+   "cor_media_rgb": [
+    101.8,
+    96.1,
+    96.7
+   ]
+  },
+  {
+   "frame": 102,
+   "tempo_s": 4.2083,
+   "arquivo": "frames/frame_0102.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00553,
+   "audio_pico": 0.01706,
+   "movimento_mae_vs_anterior": 2.649,
+   "cor_media_rgb": [
+    101.5,
+    95.9,
+    96.4
+   ]
+  },
+  {
+   "frame": 103,
+   "tempo_s": 4.25,
+   "arquivo": "frames/frame_0103.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00663,
+   "audio_pico": 0.02158,
+   "movimento_mae_vs_anterior": 0.315,
+   "cor_media_rgb": [
+    101.5,
+    95.9,
+    96.4
+   ]
+  },
+  {
+   "frame": 104,
+   "tempo_s": 4.2917,
+   "arquivo": "frames/frame_0104.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00524,
+   "audio_pico": 0.01501,
+   "movimento_mae_vs_anterior": 4.095,
+   "cor_media_rgb": [
+    101.5,
+    95.6,
+    96.0
+   ]
+  },
+  {
+   "frame": 105,
+   "tempo_s": 4.3333,
+   "arquivo": "frames/frame_0105.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00407,
+   "audio_pico": 0.01282,
+   "movimento_mae_vs_anterior": 2.0,
+   "cor_media_rgb": [
+    101.8,
+    95.7,
+    95.9
+   ]
+  },
+  {
+   "frame": 106,
+   "tempo_s": 4.375,
+   "arquivo": "frames/frame_0106.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00563,
+   "audio_pico": 0.01337,
+   "movimento_mae_vs_anterior": 0.155,
+   "cor_media_rgb": [
+    101.8,
+    95.7,
+    95.9
+   ]
+  },
+  {
+   "frame": 107,
+   "tempo_s": 4.4167,
+   "arquivo": "frames/frame_0107.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.00554,
+   "audio_pico": 0.01318,
+   "movimento_mae_vs_anterior": 2.83,
+   "cor_media_rgb": [
+    102.2,
+    95.8,
+    95.9
+   ]
+  },
+  {
+   "frame": 108,
+   "tempo_s": 4.4583,
+   "arquivo": "frames/frame_0108.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.03186,
+   "audio_pico": 0.16211,
+   "movimento_mae_vs_anterior": 1.884,
+   "cor_media_rgb": [
+    102.3,
+    95.8,
+    95.7
+   ]
+  },
+  {
+   "frame": 109,
+   "tempo_s": 4.5,
+   "arquivo": "frames/frame_0109.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.16289,
+   "audio_pico": 0.64896,
+   "movimento_mae_vs_anterior": 0.312,
+   "cor_media_rgb": [
+    102.4,
+    95.9,
+    95.9
+   ]
+  },
+  {
+   "frame": 110,
+   "tempo_s": 4.5417,
+   "arquivo": "frames/frame_0110.jpg",
+   "segmento": [
+    36,
+    110
+   ],
+   "enquadramento": "medio perfil",
+   "pose": "mexe na panela/fogao de perfil",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in",
+   "audio_rms": 0.21051,
+   "audio_pico": 0.5672,
+   "movimento_mae_vs_anterior": 3.384,
+   "cor_media_rgb": [
+    102.7,
+    96.1,
+    96.1
+   ]
+  },
+  {
+   "frame": 111,
+   "tempo_s": 4.5833,
+   "arquivo": "frames/frame_0111.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15013,
+   "audio_pico": 0.34595,
+   "movimento_mae_vs_anterior": 2.246,
+   "cor_media_rgb": [
+    102.6,
+    96.2,
+    96.0
+   ]
+  },
+  {
+   "frame": 112,
+   "tempo_s": 4.625,
+   "arquivo": "frames/frame_0112.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.19011,
+   "audio_pico": 0.55081,
+   "movimento_mae_vs_anterior": 0.302,
+   "cor_media_rgb": [
+    102.5,
+    96.1,
+    95.9
+   ]
+  },
+  {
+   "frame": 113,
+   "tempo_s": 4.6667,
+   "arquivo": "frames/frame_0113.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.28428,
+   "audio_pico": 0.70178,
+   "movimento_mae_vs_anterior": 3.346,
+   "cor_media_rgb": [
+    102.5,
+    96.1,
+    96.1
+   ]
+  },
+  {
+   "frame": 114,
+   "tempo_s": 4.7083,
+   "arquivo": "frames/frame_0114.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.24048,
+   "audio_pico": 0.58966,
+   "movimento_mae_vs_anterior": 2.068,
+   "cor_media_rgb": [
+    102.3,
+    96.1,
+    96.0
+   ]
+  },
+  {
+   "frame": 115,
+   "tempo_s": 4.75,
+   "arquivo": "frames/frame_0115.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.23608,
+   "audio_pico": 0.60443,
+   "movimento_mae_vs_anterior": 0.55,
+   "cor_media_rgb": [
+    102.3,
+    96.0,
+    96.0
+   ]
+  },
+  {
+   "frame": 116,
+   "tempo_s": 4.7917,
+   "arquivo": "frames/frame_0116.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.16617,
+   "audio_pico": 0.37817,
+   "movimento_mae_vs_anterior": 3.879,
+   "cor_media_rgb": [
+    102.3,
+    96.2,
+    96.3
+   ]
+  },
+  {
+   "frame": 117,
+   "tempo_s": 4.8333,
+   "arquivo": "frames/frame_0117.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.1653,
+   "audio_pico": 0.2822,
+   "movimento_mae_vs_anterior": 2.058,
+   "cor_media_rgb": [
+    102.1,
+    96.2,
+    96.3
+   ]
+  },
+  {
+   "frame": 118,
+   "tempo_s": 4.875,
+   "arquivo": "frames/frame_0118.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15831,
+   "audio_pico": 0.38562,
+   "movimento_mae_vs_anterior": 0.181,
+   "cor_media_rgb": [
+    102.1,
+    96.1,
+    96.3
+   ]
+  },
+  {
+   "frame": 119,
+   "tempo_s": 4.9167,
+   "arquivo": "frames/frame_0119.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08377,
+   "audio_pico": 0.27121,
+   "movimento_mae_vs_anterior": 3.504,
+   "cor_media_rgb": [
+    101.7,
+    95.9,
+    96.3
+   ]
+  },
+  {
+   "frame": 120,
+   "tempo_s": 4.9583,
+   "arquivo": "frames/frame_0120.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04543,
+   "audio_pico": 0.18137,
+   "movimento_mae_vs_anterior": 1.696,
+   "cor_media_rgb": [
+    101.5,
+    95.8,
+    96.1
+   ]
+  },
+  {
+   "frame": 121,
+   "tempo_s": 5.0,
+   "arquivo": "frames/frame_0121.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.05736,
+   "audio_pico": 0.22998,
+   "movimento_mae_vs_anterior": 0.74,
+   "cor_media_rgb": [
+    101.6,
+    95.8,
+    96.2
+   ]
+  },
+  {
+   "frame": 122,
+   "tempo_s": 5.0417,
+   "arquivo": "frames/frame_0122.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.17097,
+   "audio_pico": 0.57373,
+   "movimento_mae_vs_anterior": 2.132,
+   "cor_media_rgb": [
+    101.5,
+    95.7,
+    96.2
+   ]
+  },
+  {
+   "frame": 123,
+   "tempo_s": 5.0833,
+   "arquivo": "frames/frame_0123.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.14998,
+   "audio_pico": 0.48691,
+   "movimento_mae_vs_anterior": 0.982,
+   "cor_media_rgb": [
+    101.4,
+    95.7,
+    96.2
+   ]
+  },
+  {
+   "frame": 124,
+   "tempo_s": 5.125,
+   "arquivo": "frames/frame_0124.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15381,
+   "audio_pico": 0.38452,
+   "movimento_mae_vs_anterior": 0.429,
+   "cor_media_rgb": [
+    101.4,
+    95.7,
+    96.1
+   ]
+  },
+  {
+   "frame": 125,
+   "tempo_s": 5.1667,
+   "arquivo": "frames/frame_0125.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.09464,
+   "audio_pico": 0.30905,
+   "movimento_mae_vs_anterior": 2.333,
+   "cor_media_rgb": [
+    102.4,
+    96.4,
+    96.8
+   ]
+  },
+  {
+   "frame": 126,
+   "tempo_s": 5.2083,
+   "arquivo": "frames/frame_0126.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15771,
+   "audio_pico": 0.36383,
+   "movimento_mae_vs_anterior": 1.882,
+   "cor_media_rgb": [
+    102.7,
+    96.7,
+    96.9
+   ]
+  },
+  {
+   "frame": 127,
+   "tempo_s": 5.25,
+   "arquivo": "frames/frame_0127.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.12148,
+   "audio_pico": 0.35904,
+   "movimento_mae_vs_anterior": 0.203,
+   "cor_media_rgb": [
+    102.7,
+    96.7,
+    96.9
+   ]
+  },
+  {
+   "frame": 128,
+   "tempo_s": 5.2917,
+   "arquivo": "frames/frame_0128.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04981,
+   "audio_pico": 0.11615,
+   "movimento_mae_vs_anterior": 3.909,
+   "cor_media_rgb": [
+    103.5,
+    97.2,
+    97.1
+   ]
+  },
+  {
+   "frame": 129,
+   "tempo_s": 5.3333,
+   "arquivo": "frames/frame_0129.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.09015,
+   "audio_pico": 0.31717,
+   "movimento_mae_vs_anterior": 2.551,
+   "cor_media_rgb": [
+    103.7,
+    97.2,
+    97.2
+   ]
+  },
+  {
+   "frame": 130,
+   "tempo_s": 5.375,
+   "arquivo": "frames/frame_0130.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13936,
+   "audio_pico": 0.38361,
+   "movimento_mae_vs_anterior": 0.278,
+   "cor_media_rgb": [
+    103.6,
+    97.2,
+    97.1
+   ]
+  },
+  {
+   "frame": 131,
+   "tempo_s": 5.4167,
+   "arquivo": "frames/frame_0131.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.22716,
+   "audio_pico": 0.58777,
+   "movimento_mae_vs_anterior": 4.599,
+   "cor_media_rgb": [
+    103.9,
+    97.2,
+    97.2
+   ]
+  },
+  {
+   "frame": 132,
+   "tempo_s": 5.4583,
+   "arquivo": "frames/frame_0132.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.2248,
+   "audio_pico": 0.57431,
+   "movimento_mae_vs_anterior": 2.471,
+   "cor_media_rgb": [
+    103.5,
+    97.0,
+    97.0
+   ]
+  },
+  {
+   "frame": 133,
+   "tempo_s": 5.5,
+   "arquivo": "frames/frame_0133.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.17938,
+   "audio_pico": 0.54187,
+   "movimento_mae_vs_anterior": 0.208,
+   "cor_media_rgb": [
+    103.6,
+    97.1,
+    97.1
+   ]
+  },
+  {
+   "frame": 134,
+   "tempo_s": 5.5417,
+   "arquivo": "frames/frame_0134.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.14139,
+   "audio_pico": 0.47192,
+   "movimento_mae_vs_anterior": 4.888,
+   "cor_media_rgb": [
+    102.8,
+    96.3,
+    96.7
+   ]
+  },
+  {
+   "frame": 135,
+   "tempo_s": 5.5833,
+   "arquivo": "frames/frame_0135.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.07173,
+   "audio_pico": 0.32895,
+   "movimento_mae_vs_anterior": 3.232,
+   "cor_media_rgb": [
+    101.9,
+    95.6,
+    96.0
+   ]
+  },
+  {
+   "frame": 136,
+   "tempo_s": 5.625,
+   "arquivo": "frames/frame_0136.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02487,
+   "audio_pico": 0.05792,
+   "movimento_mae_vs_anterior": 0.249,
+   "cor_media_rgb": [
+    101.8,
+    95.6,
+    96.0
+   ]
+  },
+  {
+   "frame": 137,
+   "tempo_s": 5.6667,
+   "arquivo": "frames/frame_0137.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00989,
+   "audio_pico": 0.03067,
+   "movimento_mae_vs_anterior": 7.454,
+   "cor_media_rgb": [
+    100.6,
+    94.4,
+    95.5
+   ]
+  },
+  {
+   "frame": 138,
+   "tempo_s": 5.7083,
+   "arquivo": "frames/frame_0138.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00524,
+   "audio_pico": 0.01477,
+   "movimento_mae_vs_anterior": 4.315,
+   "cor_media_rgb": [
+    99.5,
+    93.7,
+    94.8
+   ]
+  },
+  {
+   "frame": 139,
+   "tempo_s": 5.75,
+   "arquivo": "frames/frame_0139.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00482,
+   "audio_pico": 0.01651,
+   "movimento_mae_vs_anterior": 0.325,
+   "cor_media_rgb": [
+    99.5,
+    93.6,
+    94.8
+   ]
+  },
+  {
+   "frame": 140,
+   "tempo_s": 5.7917,
+   "arquivo": "frames/frame_0140.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00445,
+   "audio_pico": 0.01248,
+   "movimento_mae_vs_anterior": 9.792,
+   "cor_media_rgb": [
+    97.9,
+    92.7,
+    95.0
+   ]
+  },
+  {
+   "frame": 141,
+   "tempo_s": 5.8333,
+   "arquivo": "frames/frame_0141.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00514,
+   "audio_pico": 0.0141,
+   "movimento_mae_vs_anterior": 6.189,
+   "cor_media_rgb": [
+    96.8,
+    92.4,
+    95.0
+   ]
+  },
+  {
+   "frame": 142,
+   "tempo_s": 5.875,
+   "arquivo": "frames/frame_0142.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00436,
+   "audio_pico": 0.01392,
+   "movimento_mae_vs_anterior": 0.245,
+   "cor_media_rgb": [
+    96.8,
+    92.4,
+    94.9
+   ]
+  },
+  {
+   "frame": 143,
+   "tempo_s": 5.9167,
+   "arquivo": "frames/frame_0143.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00513,
+   "audio_pico": 0.01596,
+   "movimento_mae_vs_anterior": 11.288,
+   "cor_media_rgb": [
+    95.0,
+    91.2,
+    94.5
+   ]
+  },
+  {
+   "frame": 144,
+   "tempo_s": 5.9583,
+   "arquivo": "frames/frame_0144.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00926,
+   "audio_pico": 0.03531,
+   "movimento_mae_vs_anterior": 7.621,
+   "cor_media_rgb": [
+    95.2,
+    91.1,
+    94.0
+   ]
+  },
+  {
+   "frame": 145,
+   "tempo_s": 6.0,
+   "arquivo": "frames/frame_0145.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.16795,
+   "audio_pico": 0.57751,
+   "movimento_mae_vs_anterior": 1.015,
+   "cor_media_rgb": [
+    95.2,
+    91.0,
+    94.0
+   ]
+  },
+  {
+   "frame": 146,
+   "tempo_s": 6.0417,
+   "arquivo": "frames/frame_0146.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.12214,
+   "audio_pico": 0.50497,
+   "movimento_mae_vs_anterior": 11.423,
+   "cor_media_rgb": [
+    96.4,
+    91.2,
+    93.4
+   ]
+  },
+  {
+   "frame": 147,
+   "tempo_s": 6.0833,
+   "arquivo": "frames/frame_0147.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04716,
+   "audio_pico": 0.13596,
+   "movimento_mae_vs_anterior": 6.832,
+   "cor_media_rgb": [
+    97.1,
+    91.6,
+    93.6
+   ]
+  },
+  {
+   "frame": 148,
+   "tempo_s": 6.125,
+   "arquivo": "frames/frame_0148.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.12978,
+   "audio_pico": 0.58096,
+   "movimento_mae_vs_anterior": 0.261,
+   "cor_media_rgb": [
+    97.1,
+    91.6,
+    93.6
+   ]
+  },
+  {
+   "frame": 149,
+   "tempo_s": 6.1667,
+   "arquivo": "frames/frame_0149.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.17291,
+   "audio_pico": 0.63373,
+   "movimento_mae_vs_anterior": 11.976,
+   "cor_media_rgb": [
+    98.4,
+    92.5,
+    94.5
+   ]
+  },
+  {
+   "frame": 150,
+   "tempo_s": 6.2083,
+   "arquivo": "frames/frame_0150.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.10281,
+   "audio_pico": 0.2533,
+   "movimento_mae_vs_anterior": 7.156,
+   "cor_media_rgb": [
+    98.9,
+    92.7,
+    94.4
+   ]
+  },
+  {
+   "frame": 151,
+   "tempo_s": 6.25,
+   "arquivo": "frames/frame_0151.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15093,
+   "audio_pico": 0.45132,
+   "movimento_mae_vs_anterior": 0.37,
+   "cor_media_rgb": [
+    99.0,
+    92.8,
+    94.4
+   ]
+  },
+  {
+   "frame": 152,
+   "tempo_s": 6.2917,
+   "arquivo": "frames/frame_0152.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13749,
+   "audio_pico": 0.44543,
+   "movimento_mae_vs_anterior": 12.676,
+   "cor_media_rgb": [
+    100.2,
+    93.0,
+    93.8
+   ]
+  },
+  {
+   "frame": 153,
+   "tempo_s": 6.3333,
+   "arquivo": "frames/frame_0153.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08623,
+   "audio_pico": 0.42926,
+   "movimento_mae_vs_anterior": 8.1,
+   "cor_media_rgb": [
+    100.5,
+    93.1,
+    93.5
+   ]
+  },
+  {
+   "frame": 154,
+   "tempo_s": 6.375,
+   "arquivo": "frames/frame_0154.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.03192,
+   "audio_pico": 0.15649,
+   "movimento_mae_vs_anterior": 0.261,
+   "cor_media_rgb": [
+    100.5,
+    93.1,
+    93.5
+   ]
+  },
+  {
+   "frame": 155,
+   "tempo_s": 6.4167,
+   "arquivo": "frames/frame_0155.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.12744,
+   "audio_pico": 0.57819,
+   "movimento_mae_vs_anterior": 12.474,
+   "cor_media_rgb": [
+    100.7,
+    93.2,
+    93.6
+   ]
+  },
+  {
+   "frame": 156,
+   "tempo_s": 6.4583,
+   "arquivo": "frames/frame_0156.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.06959,
+   "audio_pico": 0.44165,
+   "movimento_mae_vs_anterior": 8.329,
+   "cor_media_rgb": [
+    100.7,
+    93.1,
+    93.7
+   ]
+  },
+  {
+   "frame": 157,
+   "tempo_s": 6.5,
+   "arquivo": "frames/frame_0157.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01443,
+   "audio_pico": 0.04968,
+   "movimento_mae_vs_anterior": 0.279,
+   "cor_media_rgb": [
+    100.6,
+    93.1,
+    93.7
+   ]
+  },
+  {
+   "frame": 158,
+   "tempo_s": 6.5417,
+   "arquivo": "frames/frame_0158.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01325,
+   "audio_pico": 0.04681,
+   "movimento_mae_vs_anterior": 11.476,
+   "cor_media_rgb": [
+    99.3,
+    92.1,
+    93.7
+   ]
+  },
+  {
+   "frame": 159,
+   "tempo_s": 6.5833,
+   "arquivo": "frames/frame_0159.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04196,
+   "audio_pico": 0.33682,
+   "movimento_mae_vs_anterior": 4.946,
+   "cor_media_rgb": [
+    98.6,
+    91.4,
+    93.2
+   ]
+  },
+  {
+   "frame": 160,
+   "tempo_s": 6.625,
+   "arquivo": "frames/frame_0160.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.14284,
+   "audio_pico": 0.52951,
+   "movimento_mae_vs_anterior": 0.327,
+   "cor_media_rgb": [
+    98.6,
+    91.4,
+    93.2
+   ]
+  },
+  {
+   "frame": 161,
+   "tempo_s": 6.6667,
+   "arquivo": "frames/frame_0161.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.11417,
+   "audio_pico": 0.46793,
+   "movimento_mae_vs_anterior": 8.007,
+   "cor_media_rgb": [
+    98.1,
+    90.9,
+    93.2
+   ]
+  },
+  {
+   "frame": 162,
+   "tempo_s": 6.7083,
+   "arquivo": "frames/frame_0162.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04522,
+   "audio_pico": 0.21686,
+   "movimento_mae_vs_anterior": 3.917,
+   "cor_media_rgb": [
+    98.0,
+    90.8,
+    93.3
+   ]
+  },
+  {
+   "frame": 163,
+   "tempo_s": 6.75,
+   "arquivo": "frames/frame_0163.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01307,
+   "audio_pico": 0.03754,
+   "movimento_mae_vs_anterior": 0.376,
+   "cor_media_rgb": [
+    98.0,
+    90.7,
+    93.2
+   ]
+  },
+  {
+   "frame": 164,
+   "tempo_s": 6.7917,
+   "arquivo": "frames/frame_0164.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00689,
+   "audio_pico": 0.02386,
+   "movimento_mae_vs_anterior": 7.892,
+   "cor_media_rgb": [
+    98.1,
+    91.0,
+    93.7
+   ]
+  },
+  {
+   "frame": 165,
+   "tempo_s": 6.8333,
+   "arquivo": "frames/frame_0165.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00431,
+   "audio_pico": 0.01367,
+   "movimento_mae_vs_anterior": 3.856,
+   "cor_media_rgb": [
+    97.9,
+    91.1,
+    93.7
+   ]
+  },
+  {
+   "frame": 166,
+   "tempo_s": 6.875,
+   "arquivo": "frames/frame_0166.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00599,
+   "audio_pico": 0.01669,
+   "movimento_mae_vs_anterior": 0.261,
+   "cor_media_rgb": [
+    98.0,
+    91.2,
+    93.8
+   ]
+  },
+  {
+   "frame": 167,
+   "tempo_s": 6.9167,
+   "arquivo": "frames/frame_0167.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0068,
+   "audio_pico": 0.01959,
+   "movimento_mae_vs_anterior": 5.746,
+   "cor_media_rgb": [
+    98.1,
+    91.2,
+    93.9
+   ]
+  },
+  {
+   "frame": 168,
+   "tempo_s": 6.9583,
+   "arquivo": "frames/frame_0168.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00675,
+   "audio_pico": 0.02051,
+   "movimento_mae_vs_anterior": 2.721,
+   "cor_media_rgb": [
+    98.1,
+    91.3,
+    93.9
+   ]
+  },
+  {
+   "frame": 169,
+   "tempo_s": 7.0,
+   "arquivo": "frames/frame_0169.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00597,
+   "audio_pico": 0.01758,
+   "movimento_mae_vs_anterior": 0.643,
+   "cor_media_rgb": [
+    98.0,
+    91.2,
+    93.8
+   ]
+  },
+  {
+   "frame": 170,
+   "tempo_s": 7.0417,
+   "arquivo": "frames/frame_0170.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0053,
+   "audio_pico": 0.01584,
+   "movimento_mae_vs_anterior": 3.272,
+   "cor_media_rgb": [
+    98.8,
+    91.7,
+    94.2
+   ]
+  },
+  {
+   "frame": 171,
+   "tempo_s": 7.0833,
+   "arquivo": "frames/frame_0171.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00602,
+   "audio_pico": 0.01672,
+   "movimento_mae_vs_anterior": 1.594,
+   "cor_media_rgb": [
+    99.0,
+    91.8,
+    94.2
+   ]
+  },
+  {
+   "frame": 172,
+   "tempo_s": 7.125,
+   "arquivo": "frames/frame_0172.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00658,
+   "audio_pico": 0.01898,
+   "movimento_mae_vs_anterior": 0.172,
+   "cor_media_rgb": [
+    99.1,
+    91.9,
+    94.3
+   ]
+  },
+  {
+   "frame": 173,
+   "tempo_s": 7.1667,
+   "arquivo": "frames/frame_0173.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00837,
+   "audio_pico": 0.02618,
+   "movimento_mae_vs_anterior": 2.59,
+   "cor_media_rgb": [
+    99.7,
+    92.4,
+    94.7
+   ]
+  },
+  {
+   "frame": 174,
+   "tempo_s": 7.2083,
+   "arquivo": "frames/frame_0174.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00949,
+   "audio_pico": 0.0351,
+   "movimento_mae_vs_anterior": 0.986,
+   "cor_media_rgb": [
+    99.9,
+    92.6,
+    94.9
+   ]
+  },
+  {
+   "frame": 175,
+   "tempo_s": 7.25,
+   "arquivo": "frames/frame_0175.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00617,
+   "audio_pico": 0.01904,
+   "movimento_mae_vs_anterior": 0.23,
+   "cor_media_rgb": [
+    99.9,
+    92.5,
+    94.8
+   ]
+  },
+  {
+   "frame": 176,
+   "tempo_s": 7.2917,
+   "arquivo": "frames/frame_0176.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00764,
+   "audio_pico": 0.02277,
+   "movimento_mae_vs_anterior": 1.447,
+   "cor_media_rgb": [
+    99.9,
+    92.5,
+    94.8
+   ]
+  },
+  {
+   "frame": 177,
+   "tempo_s": 7.3333,
+   "arquivo": "frames/frame_0177.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0066,
+   "audio_pico": 0.02319,
+   "movimento_mae_vs_anterior": 0.922,
+   "cor_media_rgb": [
+    99.5,
+    92.3,
+    94.5
+   ]
+  },
+  {
+   "frame": 178,
+   "tempo_s": 7.375,
+   "arquivo": "frames/frame_0178.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00859,
+   "audio_pico": 0.02701,
+   "movimento_mae_vs_anterior": 0.255,
+   "cor_media_rgb": [
+    99.6,
+    92.4,
+    94.6
+   ]
+  },
+  {
+   "frame": 179,
+   "tempo_s": 7.4167,
+   "arquivo": "frames/frame_0179.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00708,
+   "audio_pico": 0.01883,
+   "movimento_mae_vs_anterior": 1.59,
+   "cor_media_rgb": [
+    99.2,
+    92.2,
+    94.7
+   ]
+  },
+  {
+   "frame": 180,
+   "tempo_s": 7.4583,
+   "arquivo": "frames/frame_0180.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00679,
+   "audio_pico": 0.01965,
+   "movimento_mae_vs_anterior": 1.044,
+   "cor_media_rgb": [
+    99.1,
+    92.3,
+    94.9
+   ]
+  },
+  {
+   "frame": 181,
+   "tempo_s": 7.5,
+   "arquivo": "frames/frame_0181.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00775,
+   "audio_pico": 0.01926,
+   "movimento_mae_vs_anterior": 0.257,
+   "cor_media_rgb": [
+    99.1,
+    92.3,
+    94.9
+   ]
+  },
+  {
+   "frame": 182,
+   "tempo_s": 7.5417,
+   "arquivo": "frames/frame_0182.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00618,
+   "audio_pico": 0.0184,
+   "movimento_mae_vs_anterior": 1.881,
+   "cor_media_rgb": [
+    98.7,
+    92.1,
+    95.1
+   ]
+  },
+  {
+   "frame": 183,
+   "tempo_s": 7.5833,
+   "arquivo": "frames/frame_0183.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00586,
+   "audio_pico": 0.0181,
+   "movimento_mae_vs_anterior": 1.502,
+   "cor_media_rgb": [
+    98.4,
+    91.9,
+    94.8
+   ]
+  },
+  {
+   "frame": 184,
+   "tempo_s": 7.625,
+   "arquivo": "frames/frame_0184.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0069,
+   "audio_pico": 0.01929,
+   "movimento_mae_vs_anterior": 0.21,
+   "cor_media_rgb": [
+    98.4,
+    91.9,
+    94.9
+   ]
+  },
+  {
+   "frame": 185,
+   "tempo_s": 7.6667,
+   "arquivo": "frames/frame_0185.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02311,
+   "audio_pico": 0.06693,
+   "movimento_mae_vs_anterior": 3.373,
+   "cor_media_rgb": [
+    98.3,
+    91.8,
+    94.7
+   ]
+  },
+  {
+   "frame": 186,
+   "tempo_s": 7.7083,
+   "arquivo": "frames/frame_0186.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.14802,
+   "audio_pico": 0.63907,
+   "movimento_mae_vs_anterior": 0.33,
+   "cor_media_rgb": [
+    98.4,
+    91.9,
+    94.8
+   ]
+  },
+  {
+   "frame": 187,
+   "tempo_s": 7.75,
+   "arquivo": "frames/frame_0187.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.21835,
+   "audio_pico": 0.61224,
+   "movimento_mae_vs_anterior": 2.444,
+   "cor_media_rgb": [
+    98.8,
+    92.0,
+    94.7
+   ]
+  },
+  {
+   "frame": 188,
+   "tempo_s": 7.7917,
+   "arquivo": "frames/frame_0188.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13965,
+   "audio_pico": 0.58194,
+   "movimento_mae_vs_anterior": 7.801,
+   "cor_media_rgb": [
+    106.5,
+    96.2,
+    96.0
+   ]
+  },
+  {
+   "frame": 189,
+   "tempo_s": 7.8333,
+   "arquivo": "frames/frame_0189.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.06784,
+   "audio_pico": 0.23938,
+   "movimento_mae_vs_anterior": 8.406,
+   "cor_media_rgb": [
+    107.6,
+    96.7,
+    95.8
+   ]
+  },
+  {
+   "frame": 190,
+   "tempo_s": 7.875,
+   "arquivo": "frames/frame_0190.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01428,
+   "audio_pico": 0.08929,
+   "movimento_mae_vs_anterior": 0.261,
+   "cor_media_rgb": [
+    107.7,
+    96.7,
+    95.9
+   ]
+  },
+  {
+   "frame": 191,
+   "tempo_s": 7.9167,
+   "arquivo": "frames/frame_0191.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.10145,
+   "audio_pico": 0.49969,
+   "movimento_mae_vs_anterior": 10.248,
+   "cor_media_rgb": [
+    109.7,
+    97.6,
+    95.7
+   ]
+  },
+  {
+   "frame": 192,
+   "tempo_s": 7.9583,
+   "arquivo": "frames/frame_0192.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.12651,
+   "audio_pico": 0.4837,
+   "movimento_mae_vs_anterior": 2.506,
+   "cor_media_rgb": [
+    109.6,
+    97.5,
+    95.5
+   ]
+  },
+  {
+   "frame": 193,
+   "tempo_s": 8.0,
+   "arquivo": "frames/frame_0193.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04503,
+   "audio_pico": 0.16428,
+   "movimento_mae_vs_anterior": 0.887,
+   "cor_media_rgb": [
+    109.3,
+    97.3,
+    95.2
+   ]
+  },
+  {
+   "frame": 194,
+   "tempo_s": 8.0417,
+   "arquivo": "frames/frame_0194.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04575,
+   "audio_pico": 0.33893,
+   "movimento_mae_vs_anterior": 5.372,
+   "cor_media_rgb": [
+    109.1,
+    97.1,
+    95.3
+   ]
+  },
+  {
+   "frame": 195,
+   "tempo_s": 8.0833,
+   "arquivo": "frames/frame_0195.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.14331,
+   "audio_pico": 0.56165,
+   "movimento_mae_vs_anterior": 2.814,
+   "cor_media_rgb": [
+    109.1,
+    97.2,
+    95.3
+   ]
+  },
+  {
+   "frame": 196,
+   "tempo_s": 8.125,
+   "arquivo": "frames/frame_0196.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13257,
+   "audio_pico": 0.58041,
+   "movimento_mae_vs_anterior": 0.515,
+   "cor_media_rgb": [
+    109.3,
+    97.3,
+    95.5
+   ]
+  },
+  {
+   "frame": 197,
+   "tempo_s": 8.1667,
+   "arquivo": "frames/frame_0197.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13428,
+   "audio_pico": 0.60403,
+   "movimento_mae_vs_anterior": 4.233,
+   "cor_media_rgb": [
+    109.7,
+    97.7,
+    95.8
+   ]
+  },
+  {
+   "frame": 198,
+   "tempo_s": 8.2083,
+   "arquivo": "frames/frame_0198.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.15928,
+   "audio_pico": 0.62756,
+   "movimento_mae_vs_anterior": 1.615,
+   "cor_media_rgb": [
+    109.8,
+    97.7,
+    95.8
+   ]
+  },
+  {
+   "frame": 199,
+   "tempo_s": 8.25,
+   "arquivo": "frames/frame_0199.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.05599,
+   "audio_pico": 0.28912,
+   "movimento_mae_vs_anterior": 0.262,
+   "cor_media_rgb": [
+    109.8,
+    97.7,
+    95.7
+   ]
+  },
+  {
+   "frame": 200,
+   "tempo_s": 8.2917,
+   "arquivo": "frames/frame_0200.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.09997,
+   "audio_pico": 0.41275,
+   "movimento_mae_vs_anterior": 2.333,
+   "cor_media_rgb": [
+    109.7,
+    97.5,
+    95.5
+   ]
+  },
+  {
+   "frame": 201,
+   "tempo_s": 8.3333,
+   "arquivo": "frames/frame_0201.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13524,
+   "audio_pico": 0.52771,
+   "movimento_mae_vs_anterior": 1.31,
+   "cor_media_rgb": [
+    109.5,
+    97.4,
+    95.2
+   ]
+  },
+  {
+   "frame": 202,
+   "tempo_s": 8.375,
+   "arquivo": "frames/frame_0202.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02038,
+   "audio_pico": 0.07639,
+   "movimento_mae_vs_anterior": 0.34,
+   "cor_media_rgb": [
+    109.5,
+    97.4,
+    95.2
+   ]
+  },
+  {
+   "frame": 203,
+   "tempo_s": 8.4167,
+   "arquivo": "frames/frame_0203.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01439,
+   "audio_pico": 0.0614,
+   "movimento_mae_vs_anterior": 1.407,
+   "cor_media_rgb": [
+    109.6,
+    97.4,
+    95.2
+   ]
+  },
+  {
+   "frame": 204,
+   "tempo_s": 8.4583,
+   "arquivo": "frames/frame_0204.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.11078,
+   "audio_pico": 0.32312,
+   "movimento_mae_vs_anterior": 0.75,
+   "cor_media_rgb": [
+    109.5,
+    97.4,
+    95.2
+   ]
+  },
+  {
+   "frame": 205,
+   "tempo_s": 8.5,
+   "arquivo": "frames/frame_0205.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.09256,
+   "audio_pico": 0.34006,
+   "movimento_mae_vs_anterior": 0.284,
+   "cor_media_rgb": [
+    109.5,
+    97.4,
+    95.1
+   ]
+  },
+  {
+   "frame": 206,
+   "tempo_s": 8.5417,
+   "arquivo": "frames/frame_0206.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.08775,
+   "audio_pico": 0.55386,
+   "movimento_mae_vs_anterior": 3.24,
+   "cor_media_rgb": [
+    109.8,
+    97.6,
+    95.3
+   ]
+  },
+  {
+   "frame": 207,
+   "tempo_s": 8.5833,
+   "arquivo": "frames/frame_0207.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13065,
+   "audio_pico": 0.6073,
+   "movimento_mae_vs_anterior": 4.548,
+   "cor_media_rgb": [
+    109.5,
+    97.4,
+    95.2
+   ]
+  },
+  {
+   "frame": 208,
+   "tempo_s": 8.625,
+   "arquivo": "frames/frame_0208.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01311,
+   "audio_pico": 0.03253,
+   "movimento_mae_vs_anterior": 0.269,
+   "cor_media_rgb": [
+    109.4,
+    97.4,
+    95.2
+   ]
+  },
+  {
+   "frame": 209,
+   "tempo_s": 8.6667,
+   "arquivo": "frames/frame_0209.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02188,
+   "audio_pico": 0.10126,
+   "movimento_mae_vs_anterior": 12.253,
+   "cor_media_rgb": [
+    106.3,
+    95.6,
+    94.8
+   ]
+  },
+  {
+   "frame": 210,
+   "tempo_s": 8.7083,
+   "arquivo": "frames/frame_0210.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.12194,
+   "audio_pico": 0.30228,
+   "movimento_mae_vs_anterior": 4.576,
+   "cor_media_rgb": [
+    102.2,
+    93.3,
+    94.2
+   ]
+  },
+  {
+   "frame": 211,
+   "tempo_s": 8.75,
+   "arquivo": "frames/frame_0211.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04635,
+   "audio_pico": 0.09863,
+   "movimento_mae_vs_anterior": 0.421,
+   "cor_media_rgb": [
+    102.2,
+    93.2,
+    94.0
+   ]
+  },
+  {
+   "frame": 212,
+   "tempo_s": 8.7917,
+   "arquivo": "frames/frame_0212.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04744,
+   "audio_pico": 0.12723,
+   "movimento_mae_vs_anterior": 5.94,
+   "cor_media_rgb": [
+    97.8,
+    90.9,
+    93.6
+   ]
+  },
+  {
+   "frame": 213,
+   "tempo_s": 8.8333,
+   "arquivo": "frames/frame_0213.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.10928,
+   "audio_pico": 0.32993,
+   "movimento_mae_vs_anterior": 2.115,
+   "cor_media_rgb": [
+    98.0,
+    91.2,
+    93.8
+   ]
+  },
+  {
+   "frame": 214,
+   "tempo_s": 8.875,
+   "arquivo": "frames/frame_0214.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.17682,
+   "audio_pico": 0.47617,
+   "movimento_mae_vs_anterior": 0.278,
+   "cor_media_rgb": [
+    98.1,
+    91.2,
+    93.9
+   ]
+  },
+  {
+   "frame": 215,
+   "tempo_s": 8.9167,
+   "arquivo": "frames/frame_0215.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.14479,
+   "audio_pico": 0.44464,
+   "movimento_mae_vs_anterior": 4.029,
+   "cor_media_rgb": [
+    99.2,
+    91.9,
+    94.3
+   ]
+  },
+  {
+   "frame": 216,
+   "tempo_s": 8.9583,
+   "arquivo": "frames/frame_0216.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.1071,
+   "audio_pico": 0.30777,
+   "movimento_mae_vs_anterior": 2.582,
+   "cor_media_rgb": [
+    99.0,
+    91.9,
+    94.4
+   ]
+  },
+  {
+   "frame": 217,
+   "tempo_s": 9.0,
+   "arquivo": "frames/frame_0217.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.07476,
+   "audio_pico": 0.20688,
+   "movimento_mae_vs_anterior": 0.795,
+   "cor_media_rgb": [
+    98.9,
+    91.9,
+    94.3
+   ]
+  },
+  {
+   "frame": 218,
+   "tempo_s": 9.0417,
+   "arquivo": "frames/frame_0218.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13991,
+   "audio_pico": 0.57562,
+   "movimento_mae_vs_anterior": 4.191,
+   "cor_media_rgb": [
+    98.5,
+    91.7,
+    94.6
+   ]
+  },
+  {
+   "frame": 219,
+   "tempo_s": 9.0833,
+   "arquivo": "frames/frame_0219.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13144,
+   "audio_pico": 0.49066,
+   "movimento_mae_vs_anterior": 3.167,
+   "cor_media_rgb": [
+    98.2,
+    91.6,
+    94.5
+   ]
+  },
+  {
+   "frame": 220,
+   "tempo_s": 9.125,
+   "arquivo": "frames/frame_0220.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.09255,
+   "audio_pico": 0.29242,
+   "movimento_mae_vs_anterior": 0.204,
+   "cor_media_rgb": [
+    98.2,
+    91.6,
+    94.5
+   ]
+  },
+  {
+   "frame": 221,
+   "tempo_s": 9.1667,
+   "arquivo": "frames/frame_0221.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.13073,
+   "audio_pico": 0.41974,
+   "movimento_mae_vs_anterior": 6.338,
+   "cor_media_rgb": [
+    97.9,
+    91.6,
+    94.5
+   ]
+  },
+  {
+   "frame": 222,
+   "tempo_s": 9.2083,
+   "arquivo": "frames/frame_0222.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.11106,
+   "audio_pico": 0.42734,
+   "movimento_mae_vs_anterior": 0.341,
+   "cor_media_rgb": [
+    98.0,
+    91.6,
+    94.6
+   ]
+  },
+  {
+   "frame": 223,
+   "tempo_s": 9.25,
+   "arquivo": "frames/frame_0223.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.1129,
+   "audio_pico": 0.44632,
+   "movimento_mae_vs_anterior": 3.025,
+   "cor_media_rgb": [
+    97.9,
+    91.4,
+    94.4
+   ]
+  },
+  {
+   "frame": 224,
+   "tempo_s": 9.2917,
+   "arquivo": "frames/frame_0224.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.04651,
+   "audio_pico": 0.24899,
+   "movimento_mae_vs_anterior": 3.003,
+   "cor_media_rgb": [
+    97.7,
+    91.0,
+    93.8
+   ]
+  },
+  {
+   "frame": 225,
+   "tempo_s": 9.3333,
+   "arquivo": "frames/frame_0225.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0241,
+   "audio_pico": 0.12054,
+   "movimento_mae_vs_anterior": 1.967,
+   "cor_media_rgb": [
+    97.5,
+    90.8,
+    93.3
+   ]
+  },
+  {
+   "frame": 226,
+   "tempo_s": 9.375,
+   "arquivo": "frames/frame_0226.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01019,
+   "audio_pico": 0.03845,
+   "movimento_mae_vs_anterior": 0.231,
+   "cor_media_rgb": [
+    97.6,
+    90.9,
+    93.4
+   ]
+  },
+  {
+   "frame": 227,
+   "tempo_s": 9.4167,
+   "arquivo": "frames/frame_0227.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00611,
+   "audio_pico": 0.02072,
+   "movimento_mae_vs_anterior": 4.616,
+   "cor_media_rgb": [
+    97.9,
+    90.8,
+    92.9
+   ]
+  },
+  {
+   "frame": 228,
+   "tempo_s": 9.4583,
+   "arquivo": "frames/frame_0228.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0064,
+   "audio_pico": 0.01849,
+   "movimento_mae_vs_anterior": 8.158,
+   "cor_media_rgb": [
+    96.4,
+    89.0,
+    91.8
+   ]
+  },
+  {
+   "frame": 229,
+   "tempo_s": 9.5,
+   "arquivo": "frames/frame_0229.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00723,
+   "audio_pico": 0.02393,
+   "movimento_mae_vs_anterior": 0.307,
+   "cor_media_rgb": [
+    96.4,
+    89.0,
+    91.8
+   ]
+  },
+  {
+   "frame": 230,
+   "tempo_s": 9.5417,
+   "arquivo": "frames/frame_0230.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01271,
+   "audio_pico": 0.04367,
+   "movimento_mae_vs_anterior": 7.143,
+   "cor_media_rgb": [
+    96.3,
+    88.5,
+    91.1
+   ]
+  },
+  {
+   "frame": 231,
+   "tempo_s": 9.5833,
+   "arquivo": "frames/frame_0231.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01238,
+   "audio_pico": 0.04779,
+   "movimento_mae_vs_anterior": 4.366,
+   "cor_media_rgb": [
+    95.9,
+    87.8,
+    89.8
+   ]
+  },
+  {
+   "frame": 232,
+   "tempo_s": 9.625,
+   "arquivo": "frames/frame_0232.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.00924,
+   "audio_pico": 0.03088,
+   "movimento_mae_vs_anterior": 0.258,
+   "cor_media_rgb": [
+    95.9,
+    87.8,
+    89.8
+   ]
+  },
+  {
+   "frame": 233,
+   "tempo_s": 9.6667,
+   "arquivo": "frames/frame_0233.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.21087,
+   "audio_pico": 0.69806,
+   "movimento_mae_vs_anterior": 9.023,
+   "cor_media_rgb": [
+    96.1,
+    86.9,
+    88.3
+   ]
+  },
+  {
+   "frame": 234,
+   "tempo_s": 9.7083,
+   "arquivo": "frames/frame_0234.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.0989,
+   "audio_pico": 0.30212,
+   "movimento_mae_vs_anterior": 5.135,
+   "cor_media_rgb": [
+    96.5,
+    86.7,
+    87.9
+   ]
+  },
+  {
+   "frame": 235,
+   "tempo_s": 9.75,
+   "arquivo": "frames/frame_0235.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02276,
+   "audio_pico": 0.05334,
+   "movimento_mae_vs_anterior": 0.27,
+   "cor_media_rgb": [
+    96.4,
+    86.7,
+    87.8
+   ]
+  },
+  {
+   "frame": 236,
+   "tempo_s": 9.7917,
+   "arquivo": "frames/frame_0236.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02005,
+   "audio_pico": 0.05399,
+   "movimento_mae_vs_anterior": 8.588,
+   "cor_media_rgb": [
+    97.5,
+    86.9,
+    87.4
+   ]
+  },
+  {
+   "frame": 237,
+   "tempo_s": 9.8333,
+   "arquivo": "frames/frame_0237.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.02197,
+   "audio_pico": 0.06332,
+   "movimento_mae_vs_anterior": 4.193,
+   "cor_media_rgb": [
+    97.8,
+    87.1,
+    87.0
+   ]
+  },
+  {
+   "frame": 238,
+   "tempo_s": 9.875,
+   "arquivo": "frames/frame_0238.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01123,
+   "audio_pico": 0.03101,
+   "movimento_mae_vs_anterior": 0.306,
+   "cor_media_rgb": [
+    97.8,
+    87.1,
+    87.0
+   ]
+  },
+  {
+   "frame": 239,
+   "tempo_s": 9.9167,
+   "arquivo": "frames/frame_0239.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01173,
+   "audio_pico": 0.03302,
+   "movimento_mae_vs_anterior": 7.401,
+   "cor_media_rgb": [
+    98.1,
+    86.7,
+    86.2
+   ]
+  },
+  {
+   "frame": 240,
+   "tempo_s": 9.9583,
+   "arquivo": "frames/frame_0240.jpg",
+   "segmento": [
+    111,
+    240
+   ],
+   "enquadramento": "close selfie",
+   "pose": "vira p/ camera, gesto com a mao",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "legenda_texto": "texto completo na faixa",
+   "camera": "push-in ate close",
+   "audio_rms": 0.01863,
+   "audio_pico": 0.06253,
+   "movimento_mae_vs_anterior": 3.715,
+   "cor_media_rgb": [
+    98.1,
+    86.5,
+    85.6
+   ]
+  }
+ ]
+}

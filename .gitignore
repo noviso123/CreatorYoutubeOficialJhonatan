@@ -41,3 +41,5 @@ content/voz-miles-cache/
 content/voz-miles-dataset/*.wav
 content/jhonatan-anime-offline/**/frames/
 content/jhonatan-anime-offline/**/frames-*/
+
+.venv/
