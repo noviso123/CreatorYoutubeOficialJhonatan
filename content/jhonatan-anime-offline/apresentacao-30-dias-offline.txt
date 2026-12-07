@@ -1,0 +1,7 @@
+file 'apresentacao-30-dias-offline.seg0.wav'
+file 'apresentacao-30-dias-offline.seg1.wav'
+file 'apresentacao-30-dias-offline.seg2.wav'
+file 'apresentacao-30-dias-offline.seg3.wav'
+file 'apresentacao-30-dias-offline.seg4.wav'
+file 'apresentacao-30-dias-offline.seg5.wav'
+file 'apresentacao-30-dias-offline.seg6.wav'

@@ -1,7 +1,31 @@
-edge-tts>=7.0
-imageio-ffmpeg
+# CreatorYoutube — dependências Python do ambiente principal (offline após instalar).
+# Python 3.12 (testado com 3.12.3). Instalar com:
+#   python -m venv .venv && .venv\Scripts\activate (Windows)
+#   python3 -m venv .venv && source .venv/bin/activate (Linux)
+#   pip install -r requirements.txt
+# Versões fixadas = as que estão instaladas e validadas nesta VM (06/12/2026).
+# Nada aqui usa IA local, Ollama ou API com chave externa.
+
+# Núcleo (roteiro/visual/thumbnail determinísticos, sem IA)
+numpy==2.5.5
+pillow==13.0.0
 opencv-python>=4.8,<5
-ddgs
-pillow
-numpy
-playwright
+requests
+imageio-ffmpeg==0.8.2
+
+# Busca de temas (DuckDuckGo) e TTS de demonstração em nuvem (nunca é fallback)
+ddgs==9.16.1
+edge-tts==7.4.2
+
+# Download de referências / materiais (import preguiçoso em robots/materiais.py)
+yt-dlp==2026.12.6
+
+# Catálogo audiovisual procedural (import preguiçoso em robots/mega_catalogo_audiovisual.py)
+scipy
+
+# Vozes Piper OFFLINE (motor padrão de TTS do projeto)
+piper-tts==1.9.0
+onnxruntime==1.32.0
+
+# Automação de navegador (radar/materiais; rode `playwright install chromium` uma vez)
+playwright==1.65.3

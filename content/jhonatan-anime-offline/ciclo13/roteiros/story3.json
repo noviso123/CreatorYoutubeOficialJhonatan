@@ -1,0 +1,42 @@
+{
+ "texto": "Água quente, agora é só passar o café e colocar na garrafa. Cheirinho top demais, né?",
+ "audio": "content/jhonatan-anime-offline/ciclo13/voz/story3-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "faixa",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "perfil_despejando_v9",
+   "cenario": "cozinha_bancada_cafe",
+   "altura_frac": 1.02,
+   "topo_frac": -0.015,
+   "desloc_x": -0.032,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.1,
+   "fundo_x": 0.65
+  },
+  {
+   "t": 5.0,
+   "pose": "perfil_despejando_v9",
+   "cenario": "cozinha_bancada_cafe",
+   "altura_frac": 1.14,
+   "topo_frac": -0.045,
+   "desloc_x": 0.008,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.18,
+   "fundo_x": 0.65
+  },
+  {
+   "t": 8.5,
+   "pose": "perfil_despejando_v9",
+   "cenario": "cozinha_bancada_cafe",
+   "altura_frac": 1.2,
+   "topo_frac": -0.055,
+   "desloc_x": 0.028,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.22,
+   "fundo_x": 0.65
+  }
+ ],
+ "alinhamento_visema": "content/jhonatan-anime-offline/ciclo13/voz/alinhamento-story3.json"
+}

@@ -126,8 +126,8 @@ class TestRegrasCriticas(unittest.TestCase):
             # REMOVIDO em 2026-12-06: robots/avaliador_shorts.py (apagado).
             "robots/validador_pre_render.py",
             "robots/novela_regras_3d.py",
-            "robots/insert_3d.py",
-            "robots/gerar_episodio_piloto_threejs.py",
+            # REMOVIDO em 2026-12-06 (limpeza paralela): robots/insert_3d.py e
+            # robots/gerar_episodio_piloto_threejs.py (3D descartado, direção só 2D).
             "robots/aprendizado_roteiro.py",
             "robots/studio_layouts.py",
             "robots/agendador_grade_completa.py",
@@ -263,11 +263,8 @@ class TestRegrasCriticas(unittest.TestCase):
         self.assertIn("30", str(r6.get("regime_drama", "")))
         self.assertIn("push-in", str(r6.get("regime_drama", "")).lower())
 
-    def test_insert_3d_limites(self):
-        from robots.insert_3d import custo_estimado_min, gerar_insert_3d
-        self.assertAlmostEqual(custo_estimado_min(5.0), 5.0 * 24 * 7.1 / 60.0, places=1)
-        with self.assertRaises(ValueError):
-            gerar_insert_3d("Teste de insert curto.", "/tmp/insert_teste.mp4", duracao_s=10.0)
+    # REMOVIDO em 2026-12-06 (limpeza paralela): test_insert_3d_limites apagado
+    # junto com robots/insert_3d.py — 3D descartado, direção só 2D.
 
     def test_metas_por_nicho_no_aprendizado(self):
         data = json.loads(read_text("content/aprendizado-canais.json"))

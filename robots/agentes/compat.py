@@ -11,7 +11,7 @@ perfil pedido — nunca levanta exceção por falta de serviço externo.
 
 Perfis:
 - ``radar``         -> ``{"temas": [{tema, prefixo, gancho, angulo, fonte}]}``
-- ``roteiro_short`` -> ``{"blocos": [{fase, texto}]}`` (8 fases: gancho/contexto/evidencia_1/evidencia_2/contraponto/virada/consequencia/cta)
+- ``roteiro_short`` -> ``{"blocos": [{fase, texto, falas, cena}]}`` (8 fases: gancho/contexto/evidencia_1/evidencia_2/contraponto/virada/consequencia/cta). Nicho drama: blocos de novela com diálogo — ``falas`` é ``[{personagem, personagem_slug, fala}]`` e ``cena`` é a direção de cena; demais nichos: narração, com ``falas``/``cena`` vazios. Novela: ~160–195 palavras faladas (~60 s); demais: ~244–300 palavras (~85–120 s).
 - ``roteiro_longo`` -> ``{"title", "description", "tags", "headlineThumb", "sentences": [...]}``
 - ``visual``        -> ``{"cenas": [{indice, busca_visual, tipo_preferido, ...}]}``
 - ``padrao``        -> ``{"temas": [...], "cenas": [...], "queries": [...], "palavras_proibidas": [...]}``
@@ -29,6 +29,7 @@ from .bancos import (
     FASES_SHORT,
     PALAVRAS_PROIBIDAS_GLOBAIS,
     bloco_short,
+    bloco_short_estruturado,
     cena_longa,
     compor_gancho,
     listar_angulos,
@@ -454,20 +455,34 @@ def _gerar_radar(prompt: str, tema: str, canal: str = "", registrar: bool = True
     return {"temas": itens[:quantidade]}
 
 
+def _extrair_proxima_parte(prompt: str, padrao: int = 3) -> int:
+    """Próxima parte da saga pedida no prompt ("parte 2" -> 3).
+
+    O piloto validado em S3 é a parte 2, por isso o padrão é 3. Sem
+    "parte N" no prompt, vale o padrão.
+    """
+    m = re.search(r"\bparte\s+(\d+)\b", str(prompt or ""), flags=re.I)
+    if m:
+        try:
+            return max(2, int(m.group(1)) + 1)
+        except ValueError:
+            pass
+    return padrao
+
+
 def _gerar_roteiro_short(prompt: str, tema: str, canal: str = "") -> dict:
     base = _indice_base(tema, 3)
     # Semente do canal: canais diferentes rotacionam os templates de
     # fase de forma diferente para o mesmo tema.
     semente_canal = _indice_base(canal, 3) if canal else 0
     fatos = extrair_fatos(tema)
+    proxima_parte = _extrair_proxima_parte(prompt)
     blocos = [
-        {
-            "fase": fase,
-            "texto": bloco_short(
-                fase, tema, base + i,
-                semente=semente_canal, canal=canal, fatos=fatos,
-            ),
-        }
+        bloco_short_estruturado(
+            fase, tema, base + i,
+            semente=semente_canal, canal=canal, fatos=fatos,
+            proxima_parte=proxima_parte,
+        )
         for i, fase in enumerate(FASES_SHORT)
     ]
     if canal and blocos:

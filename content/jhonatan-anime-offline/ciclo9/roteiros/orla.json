@@ -1,0 +1,105 @@
+{
+ "texto": "Café tomado, agora caminhando aqui pelo calçadão, indo treinar. Hoje é bíceps, tríceps e peito, bora comigo.",
+ "audio": "content/jhonatan-anime-offline/ciclo9/voz/orla-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "rodape",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "caminhando_34_regata",
+   "cenario": "orla_parallax",
+   "altura_frac": 0.88,
+   "topo_frac": 0.03,
+   "desloc_x": -0.08,
+   "fundo_zoom": 1.28,
+   "fundo_y": 0.1,
+   "fundo_x": 0.12,
+   "parallax_frac": 0.3,
+   "parallax_zoom": 1.45,
+   "parallax_vel": 1.9,
+   "parallax_y": 1.0
+  },
+  {
+   "t": 2.5,
+   "pose": "caminhando_34_regata",
+   "cenario": "orla_parallax",
+   "altura_frac": 0.9,
+   "topo_frac": 0.03,
+   "desloc_x": -0.04,
+   "fundo_zoom": 1.3,
+   "fundo_y": 0.1,
+   "fundo_x": 0.35,
+   "parallax_frac": 0.3,
+   "parallax_zoom": 1.45,
+   "parallax_vel": 1.9,
+   "parallax_y": 1.0
+  },
+  {
+   "t": 5.0,
+   "pose": "caminhando_perfil_v9",
+   "cenario": "orla_parallax",
+   "altura_frac": 0.92,
+   "topo_frac": 0.03,
+   "desloc_x": 0.0,
+   "fundo_zoom": 1.3,
+   "fundo_y": 0.1,
+   "fundo_x": 0.58,
+   "parallax_frac": 0.26,
+   "parallax_zoom": 1.45,
+   "parallax_vel": 1.9,
+   "parallax_y": 1.0
+  },
+  {
+   "t": 7.5,
+   "pose": "caminhando_perfil_v9",
+   "cenario": "orla_parallax",
+   "altura_frac": 0.92,
+   "topo_frac": 0.03,
+   "desloc_x": 0.02,
+   "fundo_zoom": 1.32,
+   "fundo_y": 0.1,
+   "fundo_x": 0.78,
+   "parallax_frac": 0.18,
+   "parallax_zoom": 1.45,
+   "parallax_vel": 1.9,
+   "parallax_y": 1.0
+  },
+  {
+   "t": 9.0,
+   "pose": "caminhando_perfil_v9",
+   "cenario": "orla_parallax",
+   "altura_frac": 0.92,
+   "topo_frac": 0.03,
+   "desloc_x": 0.02,
+   "fundo_zoom": 1.32,
+   "fundo_y": 0.1,
+   "fundo_x": 0.9,
+   "parallax_frac": 0.1,
+   "parallax_zoom": 1.45,
+   "parallax_vel": 1.9,
+   "parallax_y": 1.0
+  }
+ ],
+ "legenda_frases": [
+  [
+   0,
+   2.5,
+   "Café tomado, agora caminhando aqui pelo calçadão,"
+  ],
+  [
+   2.5,
+   5.0,
+   "indo treinar."
+  ],
+  [
+   5.0,
+   8.5,
+   "Hoje é bíceps, tríceps e peito,"
+  ],
+  [
+   8.5,
+   10,
+   "bora comigo."
+  ]
+ ]
+}

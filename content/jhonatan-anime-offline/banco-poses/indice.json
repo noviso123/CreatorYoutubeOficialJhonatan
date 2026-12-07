@@ -1,0 +1,850 @@
+{
+  "descricao": "Banco de poses/referencias: frames 1/s dos videos aprovados do Jhonatan Anime (2D, mesmo personagem).",
+  "limite": "Frame de video aprovado nao e sprite limpo: sem canal alfa, com cenario/legenda fundidos. Referencia de pose/cenario/roupa e alvo de comparacao, nao recorte direto.",
+  "amostragem": "ffmpeg fps=1 (frame i ~= t=i segundos)",
+  "videos": [
+    {
+      "id": "story1-manha",
+      "rotulo": "Story 1 manha - acordando",
+      "arquivo_origem": "jhonatan-anime-perfis/vlog-manha-2026-12-07/media-generation-video1-opcao2-melhorada-1-0-7629ec42-043a-4562-b469-257003fd7645.mp4",
+      "identificacao": "memoria-jhonatan-anime/memoria.json canonical_assets video1_manha_aprovado",
+      "duracao_s": 10.0,
+      "tamanho_bytes": 4333559,
+      "video": {
+        "codec": "h264",
+        "largura": 720,
+        "altura": 1280,
+        "fps": 24.0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 24000,
+        "canais": 1
+      },
+      "n_frames": 10
+    },
+    {
+      "id": "story2-manha",
+      "rotulo": "Story 2 manha - esquentando a agua",
+      "arquivo_origem": "jhonatan-anime-perfis/vlog-manha-2026-12-07/media-generation-story2-opcao1-esquentando-agua-0-82945cc4-73c9-4ac8-a1ff-96874c0dcb0a.mp4",
+      "identificacao": "memoria.json canonical_assets story2_manha_aprovado",
+      "duracao_s": 10.0,
+      "tamanho_bytes": 4998878,
+      "video": {
+        "codec": "h264",
+        "largura": 720,
+        "altura": 1280,
+        "fps": 24.0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 24000,
+        "canais": 1
+      },
+      "n_frames": 10
+    },
+    {
+      "id": "story3-manha",
+      "rotulo": "Story 3 manha - passando o cafe",
+      "arquivo_origem": "jhonatan-anime-perfis/vlog-manha-2026-12-07/media-generation-story3-opcao1-melhorada-1-0-266c94f7-93ba-4f7b-906b-45c98eb901d0.mp4",
+      "identificacao": "memoria.json canonical_assets story3_manha_aprovado",
+      "duracao_s": 10.0,
+      "tamanho_bytes": 4515350,
+      "video": {
+        "codec": "h264",
+        "largura": 720,
+        "altura": 1280,
+        "fps": 24.0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 24000,
+        "canais": 1
+      },
+      "n_frames": 10
+    },
+    {
+      "id": "story4-manha",
+      "rotulo": "Story 4 manha - dois ovos com queijo",
+      "arquivo_origem": "jhonatan-anime-perfis/vlog-manha-2026-12-07/media-generation-story4-opcao3-dois-ovos-queijo-0-34ddc63c-f86e-42d3-b51a-22fd13fcd6f1.mp4",
+      "identificacao": "memoria.json canonical_assets story4_manha_aprovado",
+      "duracao_s": 10.0,
+      "tamanho_bytes": 4926272,
+      "video": {
+        "codec": "h264",
+        "largura": 720,
+        "altura": 1280,
+        "fps": 24.0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 24000,
+        "canais": 1
+      },
+      "n_frames": 10
+    },
+    {
+      "id": "story5-manha",
+      "rotulo": "Story 5 manha - comendo na cama",
+      "arquivo_origem": "jhonatan-anime-perfis/vlog-manha-2026-12-07/media-generation-story5-opcao2-comendo-na-cama-0-e6318e55-3b70-4dc3-a9e7-02490b608243.mp4",
+      "identificacao": "memoria.json canonical_assets story5_manha_aprovado",
+      "duracao_s": 10.0,
+      "tamanho_bytes": 3929326,
+      "video": {
+        "codec": "h264",
+        "largura": 720,
+        "altura": 1280,
+        "fps": 24.0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 24000,
+        "canais": 1
+      },
+      "n_frames": 10
+    },
+    {
+      "id": "story6-manha",
+      "rotulo": "Story 6 manha - chamada academia",
+      "arquivo_origem": "jhonatan-anime-perfis/vlog-manha-2026-12-07/media-generation-story6-anime2d-1-0-5c0d2649-e756-4a03-9819-c2c1ef4c7133.mp4",
+      "identificacao": "memoria.json canonical_assets story6_manha_aprovado",
+      "duracao_s": 10.0,
+      "tamanho_bytes": 3442929,
+      "video": {
+        "codec": "h264",
+        "largura": 720,
+        "altura": 1280,
+        "fps": 24.0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 24000,
+        "canais": 1
+      },
+      "n_frames": 10
+    },
+    {
+      "id": "orla-v6",
+      "rotulo": "Orla Camburi vertical v6",
+      "arquivo_origem": "jhonatan-anime-perfis/vlog-manha-2026-12-07/media-generation-story-vertical-orla-2d-v6-0-56f7b291-a13f-49b0-b331-c7bc4cfe8ebf.mp4",
+      "identificacao": "nome do arquivo (v6 unico)",
+      "duracao_s": 10.0,
+      "tamanho_bytes": 9934726,
+      "video": {
+        "codec": "h264",
+        "largura": 720,
+        "altura": 1280,
+        "fps": 24.0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 24000,
+        "canais": 1
+      },
+      "n_frames": 10
+    },
+    {
+      "id": "treino-opcao2",
+      "rotulo": "Treino academia opcao 2",
+      "arquivo_origem": "jhonatan-anime-perfis/vlog-manha-2026-12-07/media-generation-story-academia-treino-aprovado-0-7a6a6e77-9c20-4bc4-9e26-24f33731ae8a.mp4",
+      "identificacao": "INFERIDO: nome truncado sem 'opcao'; ordem json->mp4 (json opcao2 mais antigo, mp4 mais antigo dos 3), padrao confirmado nos trios story2/4/5",
+      "duracao_s": 10.0,
+      "tamanho_bytes": 7120378,
+      "video": {
+        "codec": "h264",
+        "largura": 720,
+        "altura": 1280,
+        "fps": 24.0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 24000,
+        "canais": 1
+      },
+      "n_frames": 10
+    },
+    {
+      "id": "apresentacao-praia-mais-longa",
+      "rotulo": "Apresentacao praia 2D mais longa",
+      "arquivo_origem": "jhonatan-anime-perfis/vlog-manha-2026-12-07/media-generation-apresentacao-praia-2d-mais-lon-0-4fbec1ca-2947-4925-ac5e-0bb038ce294b.mp4",
+      "identificacao": "nome do arquivo (mais-lon[go] unico)",
+      "duracao_s": 10.0,
+      "tamanho_bytes": 4086233,
+      "video": {
+        "codec": "h264",
+        "largura": 720,
+        "altura": 1280,
+        "fps": 24.0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 24000,
+        "canais": 1
+      },
+      "n_frames": 10
+    },
+    {
+      "id": "do-zero-story1",
+      "rotulo": "Primeiro post do-zero story 1",
+      "arquivo_origem": "jhonatan-anime-perfis/primeiro-post-2026-12-06/do-zero/story-1-jhonatan-anime-do-zero.mp4",
+      "identificacao": "nome do arquivo",
+      "duracao_s": 10.0,
+      "tamanho_bytes": 9205469,
+      "video": {
+        "codec": "h264",
+        "largura": 1080,
+        "altura": 1920,
+        "fps": 24.0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 24000,
+        "canais": 1
+      },
+      "n_frames": 10
+    },
+    {
+      "id": "do-zero-story2",
+      "rotulo": "Primeiro post do-zero story 2",
+      "arquivo_origem": "jhonatan-anime-perfis/primeiro-post-2026-12-06/do-zero/story-2-jhonatan-anime-do-zero.mp4",
+      "identificacao": "nome do arquivo",
+      "duracao_s": 10.0,
+      "tamanho_bytes": 11917206,
+      "video": {
+        "codec": "h264",
+        "largura": 1080,
+        "altura": 1920,
+        "fps": 24.0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 24000,
+        "canais": 1
+      },
+      "n_frames": 10
+    },
+    {
+      "id": "do-zero-story3",
+      "rotulo": "Primeiro post do-zero story 3",
+      "arquivo_origem": "jhonatan-anime-perfis/primeiro-post-2026-12-06/do-zero/story-3-jhonatan-anime-do-zero.mp4",
+      "identificacao": "nome do arquivo",
+      "duracao_s": 10.0,
+      "tamanho_bytes": 9072331,
+      "video": {
+        "codec": "h264",
+        "largura": 1080,
+        "altura": 1920,
+        "fps": 24.0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 24000,
+        "canais": 1
+      },
+      "n_frames": 10
+    }
+  ],
+  "frames": [
+    {
+      "video_id": "story1-manha",
+      "tempo_s": 0.0,
+      "arquivo": "story1-manha/frame-001.jpg"
+    },
+    {
+      "video_id": "story1-manha",
+      "tempo_s": 1.0,
+      "arquivo": "story1-manha/frame-002.jpg"
+    },
+    {
+      "video_id": "story1-manha",
+      "tempo_s": 2.0,
+      "arquivo": "story1-manha/frame-003.jpg"
+    },
+    {
+      "video_id": "story1-manha",
+      "tempo_s": 3.0,
+      "arquivo": "story1-manha/frame-004.jpg"
+    },
+    {
+      "video_id": "story1-manha",
+      "tempo_s": 4.0,
+      "arquivo": "story1-manha/frame-005.jpg"
+    },
+    {
+      "video_id": "story1-manha",
+      "tempo_s": 5.0,
+      "arquivo": "story1-manha/frame-006.jpg"
+    },
+    {
+      "video_id": "story1-manha",
+      "tempo_s": 6.0,
+      "arquivo": "story1-manha/frame-007.jpg"
+    },
+    {
+      "video_id": "story1-manha",
+      "tempo_s": 7.0,
+      "arquivo": "story1-manha/frame-008.jpg"
+    },
+    {
+      "video_id": "story1-manha",
+      "tempo_s": 8.0,
+      "arquivo": "story1-manha/frame-009.jpg"
+    },
+    {
+      "video_id": "story1-manha",
+      "tempo_s": 9.0,
+      "arquivo": "story1-manha/frame-010.jpg"
+    },
+    {
+      "video_id": "story2-manha",
+      "tempo_s": 0.0,
+      "arquivo": "story2-manha/frame-001.jpg"
+    },
+    {
+      "video_id": "story2-manha",
+      "tempo_s": 1.0,
+      "arquivo": "story2-manha/frame-002.jpg"
+    },
+    {
+      "video_id": "story2-manha",
+      "tempo_s": 2.0,
+      "arquivo": "story2-manha/frame-003.jpg"
+    },
+    {
+      "video_id": "story2-manha",
+      "tempo_s": 3.0,
+      "arquivo": "story2-manha/frame-004.jpg"
+    },
+    {
+      "video_id": "story2-manha",
+      "tempo_s": 4.0,
+      "arquivo": "story2-manha/frame-005.jpg"
+    },
+    {
+      "video_id": "story2-manha",
+      "tempo_s": 5.0,
+      "arquivo": "story2-manha/frame-006.jpg"
+    },
+    {
+      "video_id": "story2-manha",
+      "tempo_s": 6.0,
+      "arquivo": "story2-manha/frame-007.jpg"
+    },
+    {
+      "video_id": "story2-manha",
+      "tempo_s": 7.0,
+      "arquivo": "story2-manha/frame-008.jpg"
+    },
+    {
+      "video_id": "story2-manha",
+      "tempo_s": 8.0,
+      "arquivo": "story2-manha/frame-009.jpg"
+    },
+    {
+      "video_id": "story2-manha",
+      "tempo_s": 9.0,
+      "arquivo": "story2-manha/frame-010.jpg"
+    },
+    {
+      "video_id": "story3-manha",
+      "tempo_s": 0.0,
+      "arquivo": "story3-manha/frame-001.jpg"
+    },
+    {
+      "video_id": "story3-manha",
+      "tempo_s": 1.0,
+      "arquivo": "story3-manha/frame-002.jpg"
+    },
+    {
+      "video_id": "story3-manha",
+      "tempo_s": 2.0,
+      "arquivo": "story3-manha/frame-003.jpg"
+    },
+    {
+      "video_id": "story3-manha",
+      "tempo_s": 3.0,
+      "arquivo": "story3-manha/frame-004.jpg"
+    },
+    {
+      "video_id": "story3-manha",
+      "tempo_s": 4.0,
+      "arquivo": "story3-manha/frame-005.jpg"
+    },
+    {
+      "video_id": "story3-manha",
+      "tempo_s": 5.0,
+      "arquivo": "story3-manha/frame-006.jpg"
+    },
+    {
+      "video_id": "story3-manha",
+      "tempo_s": 6.0,
+      "arquivo": "story3-manha/frame-007.jpg"
+    },
+    {
+      "video_id": "story3-manha",
+      "tempo_s": 7.0,
+      "arquivo": "story3-manha/frame-008.jpg"
+    },
+    {
+      "video_id": "story3-manha",
+      "tempo_s": 8.0,
+      "arquivo": "story3-manha/frame-009.jpg"
+    },
+    {
+      "video_id": "story3-manha",
+      "tempo_s": 9.0,
+      "arquivo": "story3-manha/frame-010.jpg"
+    },
+    {
+      "video_id": "story4-manha",
+      "tempo_s": 0.0,
+      "arquivo": "story4-manha/frame-001.jpg"
+    },
+    {
+      "video_id": "story4-manha",
+      "tempo_s": 1.0,
+      "arquivo": "story4-manha/frame-002.jpg"
+    },
+    {
+      "video_id": "story4-manha",
+      "tempo_s": 2.0,
+      "arquivo": "story4-manha/frame-003.jpg"
+    },
+    {
+      "video_id": "story4-manha",
+      "tempo_s": 3.0,
+      "arquivo": "story4-manha/frame-004.jpg"
+    },
+    {
+      "video_id": "story4-manha",
+      "tempo_s": 4.0,
+      "arquivo": "story4-manha/frame-005.jpg"
+    },
+    {
+      "video_id": "story4-manha",
+      "tempo_s": 5.0,
+      "arquivo": "story4-manha/frame-006.jpg"
+    },
+    {
+      "video_id": "story4-manha",
+      "tempo_s": 6.0,
+      "arquivo": "story4-manha/frame-007.jpg"
+    },
+    {
+      "video_id": "story4-manha",
+      "tempo_s": 7.0,
+      "arquivo": "story4-manha/frame-008.jpg"
+    },
+    {
+      "video_id": "story4-manha",
+      "tempo_s": 8.0,
+      "arquivo": "story4-manha/frame-009.jpg"
+    },
+    {
+      "video_id": "story4-manha",
+      "tempo_s": 9.0,
+      "arquivo": "story4-manha/frame-010.jpg"
+    },
+    {
+      "video_id": "story5-manha",
+      "tempo_s": 0.0,
+      "arquivo": "story5-manha/frame-001.jpg"
+    },
+    {
+      "video_id": "story5-manha",
+      "tempo_s": 1.0,
+      "arquivo": "story5-manha/frame-002.jpg"
+    },
+    {
+      "video_id": "story5-manha",
+      "tempo_s": 2.0,
+      "arquivo": "story5-manha/frame-003.jpg"
+    },
+    {
+      "video_id": "story5-manha",
+      "tempo_s": 3.0,
+      "arquivo": "story5-manha/frame-004.jpg"
+    },
+    {
+      "video_id": "story5-manha",
+      "tempo_s": 4.0,
+      "arquivo": "story5-manha/frame-005.jpg"
+    },
+    {
+      "video_id": "story5-manha",
+      "tempo_s": 5.0,
+      "arquivo": "story5-manha/frame-006.jpg"
+    },
+    {
+      "video_id": "story5-manha",
+      "tempo_s": 6.0,
+      "arquivo": "story5-manha/frame-007.jpg"
+    },
+    {
+      "video_id": "story5-manha",
+      "tempo_s": 7.0,
+      "arquivo": "story5-manha/frame-008.jpg"
+    },
+    {
+      "video_id": "story5-manha",
+      "tempo_s": 8.0,
+      "arquivo": "story5-manha/frame-009.jpg"
+    },
+    {
+      "video_id": "story5-manha",
+      "tempo_s": 9.0,
+      "arquivo": "story5-manha/frame-010.jpg"
+    },
+    {
+      "video_id": "story6-manha",
+      "tempo_s": 0.0,
+      "arquivo": "story6-manha/frame-001.jpg"
+    },
+    {
+      "video_id": "story6-manha",
+      "tempo_s": 1.0,
+      "arquivo": "story6-manha/frame-002.jpg"
+    },
+    {
+      "video_id": "story6-manha",
+      "tempo_s": 2.0,
+      "arquivo": "story6-manha/frame-003.jpg"
+    },
+    {
+      "video_id": "story6-manha",
+      "tempo_s": 3.0,
+      "arquivo": "story6-manha/frame-004.jpg"
+    },
+    {
+      "video_id": "story6-manha",
+      "tempo_s": 4.0,
+      "arquivo": "story6-manha/frame-005.jpg"
+    },
+    {
+      "video_id": "story6-manha",
+      "tempo_s": 5.0,
+      "arquivo": "story6-manha/frame-006.jpg"
+    },
+    {
+      "video_id": "story6-manha",
+      "tempo_s": 6.0,
+      "arquivo": "story6-manha/frame-007.jpg"
+    },
+    {
+      "video_id": "story6-manha",
+      "tempo_s": 7.0,
+      "arquivo": "story6-manha/frame-008.jpg"
+    },
+    {
+      "video_id": "story6-manha",
+      "tempo_s": 8.0,
+      "arquivo": "story6-manha/frame-009.jpg"
+    },
+    {
+      "video_id": "story6-manha",
+      "tempo_s": 9.0,
+      "arquivo": "story6-manha/frame-010.jpg"
+    },
+    {
+      "video_id": "orla-v6",
+      "tempo_s": 0.0,
+      "arquivo": "orla-v6/frame-001.jpg"
+    },
+    {
+      "video_id": "orla-v6",
+      "tempo_s": 1.0,
+      "arquivo": "orla-v6/frame-002.jpg"
+    },
+    {
+      "video_id": "orla-v6",
+      "tempo_s": 2.0,
+      "arquivo": "orla-v6/frame-003.jpg"
+    },
+    {
+      "video_id": "orla-v6",
+      "tempo_s": 3.0,
+      "arquivo": "orla-v6/frame-004.jpg"
+    },
+    {
+      "video_id": "orla-v6",
+      "tempo_s": 4.0,
+      "arquivo": "orla-v6/frame-005.jpg"
+    },
+    {
+      "video_id": "orla-v6",
+      "tempo_s": 5.0,
+      "arquivo": "orla-v6/frame-006.jpg"
+    },
+    {
+      "video_id": "orla-v6",
+      "tempo_s": 6.0,
+      "arquivo": "orla-v6/frame-007.jpg"
+    },
+    {
+      "video_id": "orla-v6",
+      "tempo_s": 7.0,
+      "arquivo": "orla-v6/frame-008.jpg"
+    },
+    {
+      "video_id": "orla-v6",
+      "tempo_s": 8.0,
+      "arquivo": "orla-v6/frame-009.jpg"
+    },
+    {
+      "video_id": "orla-v6",
+      "tempo_s": 9.0,
+      "arquivo": "orla-v6/frame-010.jpg"
+    },
+    {
+      "video_id": "treino-opcao2",
+      "tempo_s": 0.0,
+      "arquivo": "treino-opcao2/frame-001.jpg"
+    },
+    {
+      "video_id": "treino-opcao2",
+      "tempo_s": 1.0,
+      "arquivo": "treino-opcao2/frame-002.jpg"
+    },
+    {
+      "video_id": "treino-opcao2",
+      "tempo_s": 2.0,
+      "arquivo": "treino-opcao2/frame-003.jpg"
+    },
+    {
+      "video_id": "treino-opcao2",
+      "tempo_s": 3.0,
+      "arquivo": "treino-opcao2/frame-004.jpg"
+    },
+    {
+      "video_id": "treino-opcao2",
+      "tempo_s": 4.0,
+      "arquivo": "treino-opcao2/frame-005.jpg"
+    },
+    {
+      "video_id": "treino-opcao2",
+      "tempo_s": 5.0,
+      "arquivo": "treino-opcao2/frame-006.jpg"
+    },
+    {
+      "video_id": "treino-opcao2",
+      "tempo_s": 6.0,
+      "arquivo": "treino-opcao2/frame-007.jpg"
+    },
+    {
+      "video_id": "treino-opcao2",
+      "tempo_s": 7.0,
+      "arquivo": "treino-opcao2/frame-008.jpg"
+    },
+    {
+      "video_id": "treino-opcao2",
+      "tempo_s": 8.0,
+      "arquivo": "treino-opcao2/frame-009.jpg"
+    },
+    {
+      "video_id": "treino-opcao2",
+      "tempo_s": 9.0,
+      "arquivo": "treino-opcao2/frame-010.jpg"
+    },
+    {
+      "video_id": "apresentacao-praia-mais-longa",
+      "tempo_s": 0.0,
+      "arquivo": "apresentacao-praia-mais-longa/frame-001.jpg"
+    },
+    {
+      "video_id": "apresentacao-praia-mais-longa",
+      "tempo_s": 1.0,
+      "arquivo": "apresentacao-praia-mais-longa/frame-002.jpg"
+    },
+    {
+      "video_id": "apresentacao-praia-mais-longa",
+      "tempo_s": 2.0,
+      "arquivo": "apresentacao-praia-mais-longa/frame-003.jpg"
+    },
+    {
+      "video_id": "apresentacao-praia-mais-longa",
+      "tempo_s": 3.0,
+      "arquivo": "apresentacao-praia-mais-longa/frame-004.jpg"
+    },
+    {
+      "video_id": "apresentacao-praia-mais-longa",
+      "tempo_s": 4.0,
+      "arquivo": "apresentacao-praia-mais-longa/frame-005.jpg"
+    },
+    {
+      "video_id": "apresentacao-praia-mais-longa",
+      "tempo_s": 5.0,
+      "arquivo": "apresentacao-praia-mais-longa/frame-006.jpg"
+    },
+    {
+      "video_id": "apresentacao-praia-mais-longa",
+      "tempo_s": 6.0,
+      "arquivo": "apresentacao-praia-mais-longa/frame-007.jpg"
+    },
+    {
+      "video_id": "apresentacao-praia-mais-longa",
+      "tempo_s": 7.0,
+      "arquivo": "apresentacao-praia-mais-longa/frame-008.jpg"
+    },
+    {
+      "video_id": "apresentacao-praia-mais-longa",
+      "tempo_s": 8.0,
+      "arquivo": "apresentacao-praia-mais-longa/frame-009.jpg"
+    },
+    {
+      "video_id": "apresentacao-praia-mais-longa",
+      "tempo_s": 9.0,
+      "arquivo": "apresentacao-praia-mais-longa/frame-010.jpg"
+    },
+    {
+      "video_id": "do-zero-story1",
+      "tempo_s": 0.0,
+      "arquivo": "do-zero-story1/frame-001.jpg"
+    },
+    {
+      "video_id": "do-zero-story1",
+      "tempo_s": 1.0,
+      "arquivo": "do-zero-story1/frame-002.jpg"
+    },
+    {
+      "video_id": "do-zero-story1",
+      "tempo_s": 2.0,
+      "arquivo": "do-zero-story1/frame-003.jpg"
+    },
+    {
+      "video_id": "do-zero-story1",
+      "tempo_s": 3.0,
+      "arquivo": "do-zero-story1/frame-004.jpg"
+    },
+    {
+      "video_id": "do-zero-story1",
+      "tempo_s": 4.0,
+      "arquivo": "do-zero-story1/frame-005.jpg"
+    },
+    {
+      "video_id": "do-zero-story1",
+      "tempo_s": 5.0,
+      "arquivo": "do-zero-story1/frame-006.jpg"
+    },
+    {
+      "video_id": "do-zero-story1",
+      "tempo_s": 6.0,
+      "arquivo": "do-zero-story1/frame-007.jpg"
+    },
+    {
+      "video_id": "do-zero-story1",
+      "tempo_s": 7.0,
+      "arquivo": "do-zero-story1/frame-008.jpg"
+    },
+    {
+      "video_id": "do-zero-story1",
+      "tempo_s": 8.0,
+      "arquivo": "do-zero-story1/frame-009.jpg"
+    },
+    {
+      "video_id": "do-zero-story1",
+      "tempo_s": 9.0,
+      "arquivo": "do-zero-story1/frame-010.jpg"
+    },
+    {
+      "video_id": "do-zero-story2",
+      "tempo_s": 0.0,
+      "arquivo": "do-zero-story2/frame-001.jpg"
+    },
+    {
+      "video_id": "do-zero-story2",
+      "tempo_s": 1.0,
+      "arquivo": "do-zero-story2/frame-002.jpg"
+    },
+    {
+      "video_id": "do-zero-story2",
+      "tempo_s": 2.0,
+      "arquivo": "do-zero-story2/frame-003.jpg"
+    },
+    {
+      "video_id": "do-zero-story2",
+      "tempo_s": 3.0,
+      "arquivo": "do-zero-story2/frame-004.jpg"
+    },
+    {
+      "video_id": "do-zero-story2",
+      "tempo_s": 4.0,
+      "arquivo": "do-zero-story2/frame-005.jpg"
+    },
+    {
+      "video_id": "do-zero-story2",
+      "tempo_s": 5.0,
+      "arquivo": "do-zero-story2/frame-006.jpg"
+    },
+    {
+      "video_id": "do-zero-story2",
+      "tempo_s": 6.0,
+      "arquivo": "do-zero-story2/frame-007.jpg"
+    },
+    {
+      "video_id": "do-zero-story2",
+      "tempo_s": 7.0,
+      "arquivo": "do-zero-story2/frame-008.jpg"
+    },
+    {
+      "video_id": "do-zero-story2",
+      "tempo_s": 8.0,
+      "arquivo": "do-zero-story2/frame-009.jpg"
+    },
+    {
+      "video_id": "do-zero-story2",
+      "tempo_s": 9.0,
+      "arquivo": "do-zero-story2/frame-010.jpg"
+    },
+    {
+      "video_id": "do-zero-story3",
+      "tempo_s": 0.0,
+      "arquivo": "do-zero-story3/frame-001.jpg"
+    },
+    {
+      "video_id": "do-zero-story3",
+      "tempo_s": 1.0,
+      "arquivo": "do-zero-story3/frame-002.jpg"
+    },
+    {
+      "video_id": "do-zero-story3",
+      "tempo_s": 2.0,
+      "arquivo": "do-zero-story3/frame-003.jpg"
+    },
+    {
+      "video_id": "do-zero-story3",
+      "tempo_s": 3.0,
+      "arquivo": "do-zero-story3/frame-004.jpg"
+    },
+    {
+      "video_id": "do-zero-story3",
+      "tempo_s": 4.0,
+      "arquivo": "do-zero-story3/frame-005.jpg"
+    },
+    {
+      "video_id": "do-zero-story3",
+      "tempo_s": 5.0,
+      "arquivo": "do-zero-story3/frame-006.jpg"
+    },
+    {
+      "video_id": "do-zero-story3",
+      "tempo_s": 6.0,
+      "arquivo": "do-zero-story3/frame-007.jpg"
+    },
+    {
+      "video_id": "do-zero-story3",
+      "tempo_s": 7.0,
+      "arquivo": "do-zero-story3/frame-008.jpg"
+    },
+    {
+      "video_id": "do-zero-story3",
+      "tempo_s": 8.0,
+      "arquivo": "do-zero-story3/frame-009.jpg"
+    },
+    {
+      "video_id": "do-zero-story3",
+      "tempo_s": 9.0,
+      "arquivo": "do-zero-story3/frame-010.jpg"
+    }
+  ],
+  "faltando": []
+}

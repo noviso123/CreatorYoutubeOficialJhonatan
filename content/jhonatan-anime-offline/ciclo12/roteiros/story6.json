@@ -1,0 +1,51 @@
+{
+ "texto": "Café tomado, agora bora pra academia. Vem comigo que o dia só tá começando.",
+ "audio": "content/jhonatan-anime-offline/ciclo12/voz/story6-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "faixa",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "corpo_inteiro_34",
+   "cenario": "quarto_manha",
+   "altura_frac": 0.92,
+   "topo_frac": 0.04,
+   "desloc_x": -0.08,
+   "fundo_y": 0.0,
+   "fundo_zoom": 1.05
+  },
+  {
+   "t": 1.9,
+   "pose": "selfie_braco_gesto",
+   "cenario": "quarto_manha",
+   "altura_frac": 0.941,
+   "topo_frac": -0.01,
+   "fundo_y": 0.0,
+   "fundo_zoom": 1.14
+  },
+  {
+   "t": 4.6,
+   "pose": "selfie_braco_repouso",
+   "painel": "quarto_integrado",
+   "cenario": "quarto_manha",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.4,
+   "fundo_zoom": 1.0
+  },
+  {
+   "t": 7.5,
+   "pose": "selfie_braco_gesto",
+   "painel": "quarto_integrado",
+   "cenario": "quarto_manha",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.4,
+   "fundo_zoom": 1.08
+  }
+ ]
+}

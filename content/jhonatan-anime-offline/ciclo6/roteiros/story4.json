@@ -1,0 +1,45 @@
+{
+ "texto": "Agora dois ovinhos com queijo, do jeito que eu gosto. Simples, rápido e top.",
+ "audio": "content/jhonatan-anime-offline/ciclo6/voz/story4-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "faixa",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "cozinhando1",
+   "cenario": "cozinha",
+   "altura_frac": 1.02,
+   "topo_frac": 0.01,
+   "desloc_x": -0.05,
+   "fundo_y": 0.1,
+   "fundo_zoom": 1.12
+  },
+  {
+   "t": 4.0,
+   "pose": "cozinhando2",
+   "cenario": "cozinha",
+   "altura_frac": 1.1,
+   "topo_frac": -0.01,
+   "fundo_y": 0.1,
+   "fundo_zoom": 1.18
+  },
+  {
+   "t": 6.0,
+   "pose": "selfie_repouso",
+   "cenario": "cozinha",
+   "altura_frac": 1.2,
+   "topo_frac": -0.03,
+   "fundo_y": 0.1,
+   "fundo_zoom": 1.22
+  },
+  {
+   "t": 8.5,
+   "pose": "selfie_gesto",
+   "cenario": "cozinha",
+   "altura_frac": 1.26,
+   "topo_frac": -0.04,
+   "fundo_y": 0.1,
+   "fundo_zoom": 1.24
+  }
+ ]
+}

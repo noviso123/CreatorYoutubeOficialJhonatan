@@ -3,13 +3,23 @@
 """Mega Catálogo de Áudio, Ambientes, Efeitos Visuais e Trilhas Livres de Copyright.
 
 Fornece para o Creator Youtube:
-- 55 Efeitos Sonoros Pontuais (SFX) 100% sintéticos e procedurais (NumPy/SciPy/Wave)
+- 58 Efeitos Sonoros Pontuais (SFX) 100% sintéticos e procedurais (NumPy/SciPy/Wave)
+  (55 originais + 3 de balde/água: balde_caindo, agua_espalhando, balde_agua_impacto)
 - 52 Sons de Fundo / Ambientes Contínuos (Ambience/Room Tones)
 - 52 Efeitos Visuais Especiais (VFX / Shaders 2D/3D)
 - 52 Trilhas Musicais Procedurais Livres de Copyright e 100% Monetizáveis no YouTube
 
 Tudo gerado matematicamente na máquina física ou parametrizado para renderização local,
 sem dependência de downloads externos, sem risco de Content ID ou strike de direitos autorais.
+
+TRAVA DE ÁUDIO (reprodutibilidade idêntica — ordem do usuário, 06/12/2026):
+- Trilhas e SFX SEMPRE pelo ID exato do catálogo: mesmo ID + mesma duração = mesmo áudio.
+- NENHUMA substituição por trilha/SFX "parecido": ID inexistente FALHA com ValueError
+  (nunca cai silenciosamente em outro som). Quem chama deve tratar o erro e avisar.
+- Níveis de mix fixos: SFX normalizado para pico 0.95; trilha para pico 0.82
+  (alvo aproximado de -14 LUFS). Não mudar os picos sem mudar o catálogo junto.
+- Geração determinística: o RNG é semeado pelo CRC32 do ID, então o mesmo ID
+  sempre produz o mesmo arquivo WAV, byte a byte.
 """
 from __future__ import annotations
 
@@ -17,6 +27,7 @@ import math
 import os
 import tempfile
 import wave
+import zlib
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -24,8 +35,14 @@ import numpy as np
 
 SAMPLE_RATE = 44100
 
+# Trava de áudio — níveis de mix fixos (não alterar sem revisar o render):
+# SFX em pico 0.95; trilhas em pico 0.82 (alvo aproximado de -14 LUFS).
+PICO_SFX = 0.95
+PICO_TRILHA = 0.82
+
 # ==============================================================================
-# 1. CATÁLOGO DE 55 EFEITOS SONOROS PONTUAIS (SFX PROCEDURAIS)
+# 1. CATÁLOGO DE 58 EFEITOS SONOROS PONTUAIS (SFX PROCEDURAIS)
+#    (nome CATALOGO_SFX_55 mantido por compatibilidade com testar_regras.py e render.py)
 # ==============================================================================
 CATALOGO_SFX_55: Dict[str, Dict[str, Any]] = {
     # Impactos e Tensão Dramática
@@ -91,7 +108,12 @@ CATALOGO_SFX_55: Dict[str, Dict[str, Any]] = {
     "isqueiro_acendendo_charuto": {"duracao_s": 0.2, "tipo": "flint", "f_base": 1300, "decay": 20.0},
     "copo_uísque_gelo": {"duracao_s": 0.4, "tipo": "ice_clink", "f_base": 1900, "decay": 12.0},
     "suspiro_alivio_final": {"duracao_s": 0.6, "tipo": "sigh", "f_base": 240, "decay": 5.0},
-    "aplausos_ironicos_concorrente": {"duracao_s": 1.2, "tipo": "claps", "f_base": 600, "decay": 3.0}
+    "aplausos_ironicos_concorrente": {"duracao_s": 1.2, "tipo": "claps", "f_base": 600, "decay": 3.0},
+
+    # Balde e Água (piloto drama — o balde da Luna cai no chão)
+    "balde_caindo": {"duracao_s": 1.8, "tipo": "bucket_clatter", "f_base": 120, "decay": 5.0},
+    "agua_espalhando": {"duracao_s": 2.5, "tipo": "water_splash", "f_base": 500, "decay": 3.0},
+    "balde_agua_impacto": {"duracao_s": 2.2, "tipo": "bucket_splash", "f_base": 100, "decay": 4.0}
 }
 
 # ==============================================================================
@@ -293,9 +315,135 @@ CATALOGO_TRILHAS_52: List[Dict[str, Any]] = [
 # ==============================================================================
 # 5. GERADOR SINTÉTICO PROCEDURAL DE ONDAS DE ÁUDIO (ZERO COPYRIGHT)
 # ==============================================================================
+def _filtrar_passa_baixa(sinal: np.ndarray, corte_hz: float, ordem: int = 4) -> np.ndarray:
+    """Ruído filtrado passa-baixa (Butterworth via SciPy; fallback one-pole em NumPy)."""
+    try:
+        from scipy.signal import butter, sosfilt
+        sos = butter(ordem, corte_hz, btype="lowpass", fs=SAMPLE_RATE, output="sos")
+        return sosfilt(sos, sinal)
+    except Exception:
+        a = 1.0 - math.exp(-2.0 * math.pi * corte_hz / SAMPLE_RATE)
+        saida = np.empty_like(sinal)
+        acc = 0.0
+        for i, x in enumerate(sinal):
+            acc += a * (x - acc)
+            saida[i] = acc
+        return saida
+
+
+def _sintetizar_balde_caindo(dur: float, rng: np.random.Generator) -> np.ndarray:
+    """Balde de metal/plástico caindo no chão e quicando.
+
+    Cada quique soma: impacto grave com pitch caindo (130 -> 55 Hz) +
+    ruído curto de choque + ressonância metálica de parciais inarmônicos
+    (380 Hz x 1.0 / 1.47 / 2.01 / 2.63 / 3.31, decay longo). 5 quiques
+    decrescentes em 0.00 / 0.30 / 0.62 / 0.92 / 1.18 s.
+    """
+    n = int(SAMPLE_RATE * dur)
+    out = np.zeros(n)
+    parciais = [1.0, 1.47, 2.01, 2.63, 3.31]
+    f0 = 380.0
+    quiques = [(0.0, 1.0), (0.30, 0.55), (0.62, 0.30), (0.92, 0.16), (1.18, 0.08)]
+    for tb, amp in quiques:
+        idx0 = int(tb * SAMPLE_RATE)
+        if idx0 >= n:
+            break
+        m = n - idx0
+        seg = np.arange(m) / SAMPLE_RATE
+        # Impacto grave com pitch caindo
+        f_inst = 130.0 * np.exp(-seg * 25.0) + 55.0
+        fase = 2 * np.pi * np.cumsum(f_inst) / SAMPLE_RATE
+        thump = np.sin(fase) * np.exp(-seg * 18.0)
+        # Ruído curto de choque
+        ruido = rng.uniform(-1.0, 1.0, m) * np.exp(-seg * 40.0)
+        # Ressonância metálica (parciais inarmônicos, decay longo)
+        ring = np.zeros(m)
+        for j, r in enumerate(parciais):
+            ring += (0.6 ** j) * np.sin(2 * np.pi * f0 * r * seg) * np.exp(-seg * (2.5 + j * 1.2))
+        out[idx0:] += amp * (thump * 0.9 + ruido * 0.35 + ring * 0.5)
+    return out
+
+
+def _sintetizar_agua_espalhando(dur: float, rng: np.random.Generator) -> np.ndarray:
+    """Água se espalhando no chão.
+
+    Splash inicial: ruído branco passa-baixa (1200 Hz), ataque rápido e
+    decay ~3/s. Escorrimento: ruído passa-baixa grave (400 Hz) modulado
+    em ~6 Hz (gorgolejo), decay lento. Gotas: ~28 blips senoidais
+    aleatórios de 700-2400 Hz espalhados nos primeiros 80% do som.
+    """
+    n = int(SAMPLE_RATE * dur)
+    t = np.linspace(0, dur, n, False)
+    out = np.zeros(n)
+    # 1) Splash inicial
+    splash = _filtrar_passa_baixa(rng.uniform(-1.0, 1.0, n), 1200.0)
+    env_splash = np.exp(-t * 3.0) * (1.0 - np.exp(-t * 400.0))
+    out += splash * env_splash * 0.9
+    # 2) Escorrimento / gorgolejo
+    escor = _filtrar_passa_baixa(rng.uniform(-1.0, 1.0, n), 400.0)
+    mod = 0.6 + 0.4 * np.sin(2 * np.pi * 6.0 * t + 0.7)
+    out += escor * np.exp(-t * 1.2) * mod * 0.5
+    # 3) Gotas / pingos
+    for _ in range(28):
+        tg = rng.uniform(0.05, dur * 0.8)
+        fg = rng.uniform(700.0, 2400.0)
+        ag = rng.uniform(0.05, 0.25) * math.exp(-tg * 1.5)
+        idx0 = int(tg * SAMPLE_RATE)
+        m = min(int(0.09 * SAMPLE_RATE), n - idx0)
+        if m <= 0:
+            continue
+        seg = np.arange(m) / SAMPLE_RATE
+        out[idx0:idx0 + m] += ag * np.sin(2 * np.pi * fg * seg) * np.exp(-seg * 60.0)
+    return out
+
+
+def _sintetizar_balde_agua_impacto(dur: float, rng: np.random.Generator) -> np.ndarray:
+    """Balde cheio d'água caindo: impacto grave + splash grande juntos.
+
+    Thump grave (100 -> 50 Hz) + splash de ruído passa-baixa (900 Hz)
+    sobreposto ao impacto + ressonância metálica abafada (a água amortece
+    o ring: decay mais rápido e amplitude menor) + gotas no final.
+    """
+    n = int(SAMPLE_RATE * dur)
+    t = np.linspace(0, dur, n, False)
+    out = np.zeros(n)
+    # Impacto grave com pitch caindo
+    f_inst = 100.0 * np.exp(-t * 20.0) + 50.0
+    fase = 2 * np.pi * np.cumsum(f_inst) / SAMPLE_RATE
+    out += np.sin(fase) * np.exp(-t * 10.0) * 0.8
+    # Splash grande sobreposto ao impacto
+    splash = _filtrar_passa_baixa(rng.uniform(-1.0, 1.0, n), 900.0)
+    out += splash * np.exp(-t * 2.5) * (1.0 - np.exp(-t * 500.0)) * 0.9
+    # Ring metálico abafado (água amortece: decay rápido, amp menor)
+    for j, r in enumerate([1.0, 1.47, 2.01, 2.63]):
+        out += (0.6 ** j) * 0.25 * np.sin(2 * np.pi * 380.0 * r * t) * np.exp(-t * (6.0 + j * 2.0))
+    # Gotas finais
+    for _ in range(20):
+        tg = rng.uniform(0.15, dur * 0.85)
+        fg = rng.uniform(600.0, 2000.0)
+        ag = rng.uniform(0.04, 0.18) * math.exp(-tg * 1.2)
+        idx0 = int(tg * SAMPLE_RATE)
+        m = min(int(0.09 * SAMPLE_RATE), n - idx0)
+        if m <= 0:
+            continue
+        seg = np.arange(m) / SAMPLE_RATE
+        out[idx0:idx0 + m] += ag * np.sin(2 * np.pi * fg * seg) * np.exp(-seg * 60.0)
+    return out
+
+
 def gerar_onda_sfx_procedural(nome_sfx: str, out_wav_path: Optional[str] = None) -> Tuple[np.ndarray, str]:
-    """Gera um arquivo WAV de efeito sonoro de alta definição matematicamente via NumPy."""
-    cfg = CATALOGO_SFX_55.get(nome_sfx, CATALOGO_SFX_55["impacto_grave_cinema"])
+    """Gera um arquivo WAV de efeito sonoro de alta definição matematicamente via NumPy.
+
+    Trava de áudio: o ID deve existir em CATALOGO_SFX_55 — ID desconhecido levanta
+    ValueError (sem fallback silencioso para outro som). Mesmo ID = mesmo áudio:
+    o RNG é semeado pelo CRC32 do ID, então a saída é determinística.
+    """
+    if nome_sfx not in CATALOGO_SFX_55:
+        raise ValueError(
+            f"SFX desconhecido: {nome_sfx!r} — não existe em CATALOGO_SFX_55. "
+            "Trava de áudio: nenhuma substituição por SFX parecido; use um ID exato do catálogo."
+        )
+    cfg = CATALOGO_SFX_55[nome_sfx]
     dur = cfg["duracao_s"]
     f_base = cfg["f_base"]
     decay = cfg["decay"]
@@ -303,7 +451,19 @@ def gerar_onda_sfx_procedural(nome_sfx: str, out_wav_path: Optional[str] = None)
     t = np.linspace(0, dur, n_samples, False)
 
     tipo = cfg["tipo"]
-    if "impact" in tipo or "thump" in tipo or "crash" in tipo:
+    # RNG determinístico por nome: o mesmo SFX sempre gera a mesma amostra.
+    # Semeia também o RNG global, para os ramos legados (que usam np.random)
+    # produzirem o mesmo áudio a cada chamada — trava de áudio.
+    _seed = zlib.crc32(nome_sfx.encode("utf-8"))
+    np.random.seed(_seed)
+    rng = np.random.default_rng(_seed)
+    if tipo == "bucket_clatter":
+        wave_data = _sintetizar_balde_caindo(dur, rng)
+    elif tipo == "water_splash":
+        wave_data = _sintetizar_agua_espalhando(dur, rng)
+    elif tipo == "bucket_splash":
+        wave_data = _sintetizar_balde_agua_impacto(dur, rng)
+    elif "impact" in tipo or "thump" in tipo or "crash" in tipo:
         f_instant = f_base * np.exp(-t * decay * 2)
         fase = 2 * np.pi * np.cumsum(f_instant) / SAMPLE_RATE
         env = np.exp(-t * decay)
@@ -325,10 +485,10 @@ def gerar_onda_sfx_procedural(nome_sfx: str, out_wav_path: Optional[str] = None)
         env = np.exp(-t * decay)
         wave_data = (np.sin(2 * np.pi * f_base * t) + 0.5 * np.sin(4 * np.pi * f_base * t)) * env
 
-    # Normalização
+    # Normalização — trava de áudio: pico fixo PICO_SFX (0.95).
     max_val = np.max(np.abs(wave_data))
     if max_val > 0:
-        wave_data = wave_data / max_val * 0.95
+        wave_data = wave_data / max_val * PICO_SFX
 
     # Converter para 16-bit PCM estéreo
     wave_int16 = (wave_data * 32767).astype(np.int16)
@@ -346,9 +506,50 @@ def gerar_onda_sfx_procedural(nome_sfx: str, out_wav_path: Optional[str] = None)
     return wave_data, ""
 
 
-def gerar_trilha_monetizavel_procedural(trilha_id: str, duracao_s: float = 60.0, out_wav_path: Optional[str] = None) -> str:
-    """Gera uma trilha sonora orquestrada proceduralmente via NumPy, 100% livre e monetizável no YouTube."""
-    trilha_cfg = next((t for t in CATALOGO_TRILHAS_52 if t["id"] == trilha_id), CATALOGO_TRILHAS_52[0])
+def _envelope_intensidade(n_samples: int, duracao_s: float, bpm: float) -> np.ndarray:
+    """Envelope de ganho por trecho da cena (variação de intensidade).
+
+    Ganho por trecho (fração da duração): início 0.75 (entra suave),
+    desenvolvimento 1.00, clímax 1.00, desfecho 0.85 (respira no fim).
+    Transições lineares de 1 compasso nas bordas dos trechos, para não
+    haver salto audível. Pura matemática (sem RNG): mesmo ID + mesma
+    duração + mesmo flag = mesmo envelope, sempre.
+    """
+    sec_compasso = 60.0 / bpm * 4  # 4 batidas por compasso
+    rampa = sec_compasso / max(duracao_s, 1e-6)  # rampa em fração da duração
+    # Nós (fração, ganho): patamares com rampas centradas nas bordas.
+    xs = [0.0,
+          0.25 - rampa / 2, 0.25 + rampa / 2,
+          0.50 - rampa / 2, 0.50 + rampa / 2,
+          0.75 - rampa / 2, 0.75 + rampa / 2,
+          1.0]
+    ys = [0.75,
+          0.75, 1.00,
+          1.00, 1.00,
+          1.00, 0.85,
+          0.85]
+    fracao = np.linspace(0.0, 1.0, n_samples, endpoint=False)
+    return np.interp(fracao, xs, ys)
+
+
+def gerar_trilha_monetizavel_procedural(trilha_id: str, duracao_s: float = 60.0, out_wav_path: Optional[str] = None, variacao_intensidade: bool = False) -> str:
+    """Gera uma trilha sonora orquestrada proceduralmente via NumPy, 100% livre e monetizável no YouTube.
+
+    Trava de áudio: o ID deve existir em CATALOGO_TRILHAS_52 — ID desconhecido levanta
+    ValueError (sem fallback silencioso para outra trilha). Mesmo ID + mesma duração
+    = mesmo áudio (síntese puramente matemática, sem aleatoriedade).
+
+    ``variacao_intensidade`` (opcional, padrão False): aplica o envelope de
+    intensidade por trecho (início 0.75 / desenvolvimento 1.00 / clímax 1.00 /
+    desfecho 0.85, com rampas de 1 compasso). Com False, a saída é
+    byte-idêntica à de antes — compatibilidade total com o que já existe.
+    """
+    trilha_cfg = next((t for t in CATALOGO_TRILHAS_52 if t["id"] == trilha_id), None)
+    if trilha_cfg is None:
+        raise ValueError(
+            f"Trilha desconhecida: {trilha_id!r} — não existe em CATALOGO_TRILHAS_52. "
+            "Trava de áudio: nenhuma substituição por trilha parecida; use um ID exato do catálogo."
+        )
     bpm = trilha_cfg.get("bpm", 80)
     mood = trilha_cfg.get("mood", "mystery")
     
@@ -382,10 +583,18 @@ def gerar_trilha_monetizavel_procedural(trilha_id: str, duracao_s: float = 60.0,
     shimmer = np.sin(2 * np.pi * (freqs[0] * 4) * t) * np.sin(2 * np.pi * 0.2 * t) * 0.1
     wave_total += shimmer
 
+    # Variação de intensidade por trecho (opcional; padrão False = saída
+    # byte-idêntica à de antes). A normalização final para PICO_TRILHA
+    # usa um único fator global, então as diferenças relativas entre os
+    # trechos são preservadas.
+    if variacao_intensidade:
+        wave_total = wave_total * _envelope_intensidade(n_samples, duracao_s, bpm)
+
     # Normalizar para -14 LUFS (aproximado em amplitude de pico 0.85)
+    # Trava de áudio: pico fixo PICO_TRILHA (0.82).
     max_val = np.max(np.abs(wave_total))
     if max_val > 0:
-        wave_total = (wave_total / max_val) * 0.82
+        wave_total = (wave_total / max_val) * PICO_TRILHA
 
     int16_stereo = (wave_total * 32767).astype(np.int16)
     stereo = np.column_stack((int16_stereo, int16_stereo))

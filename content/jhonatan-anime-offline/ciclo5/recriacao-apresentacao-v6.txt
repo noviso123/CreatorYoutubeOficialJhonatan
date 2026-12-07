@@ -1,0 +1,2 @@
+file 'recriacao-apresentacao-v6.seg0.wav'
+file 'recriacao-apresentacao-v6.silencio0.wav'

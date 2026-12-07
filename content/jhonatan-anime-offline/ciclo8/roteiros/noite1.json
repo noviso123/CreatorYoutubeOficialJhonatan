@@ -1,0 +1,68 @@
+{
+ "texto": "Boa noite, galera! Cheguei em Vitória. Tá nublado, mas a noite tá top demais. Bora viver esse dia comigo? Lá ele!",
+ "audio": "content/jhonatan-anime-offline/ciclo8/voz/noite1-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "rodape",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "corpo_inteiro_34",
+   "cenario": "orla_noite_ponte",
+   "altura_frac": 0.78,
+   "topo_frac": 0.08,
+   "desloc_x": -0.18,
+   "fundo_zoom": 1.05,
+   "fundo_y": 0.25
+  },
+  {
+   "t": 1.9,
+   "pose": "selfie_braco_acena",
+   "cenario": "orla_noite_ponte",
+   "altura_frac": 0.882,
+   "topo_frac": 0.02,
+   "fundo_zoom": 1.12,
+   "fundo_y": 0.25
+  },
+  {
+   "t": 4.5,
+   "pose": "selfie_braco_gesto",
+   "cenario": "orla_noite_ponte",
+   "altura_frac": 0.991,
+   "topo_frac": -0.02,
+   "fundo_zoom": 1.18,
+   "fundo_y": 0.25
+  },
+  {
+   "t": 7.5,
+   "pose": "selfie_braco_aponta",
+   "cenario": "orla_noite_ponte",
+   "altura_frac": 1.058,
+   "topo_frac": -0.04,
+   "desloc_x": 0.04,
+   "fundo_zoom": 1.22,
+   "fundo_y": 0.25
+  }
+ ],
+ "legenda_frases": [
+  [
+   0,
+   1.9,
+   "Boa noite, galera!"
+  ],
+  [
+   1.9,
+   4.5,
+   "Cheguei em Vitória."
+  ],
+  [
+   4.5,
+   7.5,
+   "Tá nublado, mas a noite tá top demais."
+  ],
+  [
+   7.5,
+   10,
+   "Bora viver esse dia comigo? Lá ele!"
+  ]
+ ]
+}

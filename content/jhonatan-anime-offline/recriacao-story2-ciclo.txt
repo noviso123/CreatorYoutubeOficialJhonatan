@@ -1,0 +1,2 @@
+file 'recriacao-story2-ciclo.seg0.wav'
+file 'recriacao-story2-ciclo.silencio.wav'

@@ -1,0 +1,407 @@
+{
+ "criterio": "paridade 100% em cada frame de todos os aprovados/publicados",
+ "total_videos": 12,
+ "total_frames_rotulados": 2880,
+ "videos": [
+  {
+   "id": "noite1",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte/orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "segmentos": [
+    {
+     "frames": [
+      1,
+      45
+     ],
+     "enquadramento": "corpo inteiro",
+     "pose": "em pe na orla, olhando p/ camera",
+     "camera": "push-in continuo",
+     "legenda_texto": "Boa noite, galera!"
+    },
+    {
+     "frames": [
+      46,
+      150
+     ],
+     "enquadramento": "medio selfie",
+     "pose": "falando, acena/gesticula",
+     "camera": "push-in continuo",
+     "legenda_texto": "Cheguei em Vitoria. Ta nublado, mas a noite"
+    },
+    {
+     "frames": [
+      151,
+      240
+     ],
+     "enquadramento": "close selfie",
+     "pose": "aponta p/ o lado, sorri",
+     "camera": "push-in ate close",
+     "legenda_texto": "Bora viver esse dia comigo? La ele!"
+    }
+   ],
+   "frames_rotulados": 240
+  },
+  {
+   "id": "noite2",
+   "cenario": "orla noite, feira/luzes ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite, luzes quentes da orla",
+   "legenda_estilo": "rodape pequeno branco",
+   "segmentos": [
+    {
+     "frames": [
+      1,
+      240
+     ],
+     "enquadramento": "medio selfie",
+     "pose": "falando p/ camera, gestos com as maos",
+     "camera": "selfie estavel, leve balanco",
+     "legenda_texto": "frases da transcricao no rodape"
+    }
+   ],
+   "frames_rotulados": 240
+  },
+  {
+   "id": "noite3",
+   "cenario": "orla noite, ponte iluminada ao fundo",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "noite nublada, luzes da ponte",
+   "legenda_estilo": "rodape pequeno branco",
+   "segmentos": [
+    {
+     "frames": [
+      1,
+      150
+     ],
+     "enquadramento": "medio",
+     "pose": "aponta p/ camera, polegar p/ cima",
+     "camera": "push-in leve",
+     "legenda_texto": "Pra fechar a noite, me conta: qual lugar..."
+    },
+    {
+     "frames": [
+      151,
+      180
+     ],
+     "enquadramento": "medio",
+     "pose": "acena tchau",
+     "camera": "estatica",
+     "legenda_texto": "Boa noite, galera!"
+    },
+    {
+     "frames": [
+      181,
+      240
+     ],
+     "enquadramento": "corpo inteiro de costas",
+     "pose": "vira e caminha p/ longe na orla",
+     "camera": "estatica, ele se afasta",
+     "legenda_texto": ""
+    }
+   ],
+   "frames_rotulados": 240
+  },
+  {
+   "id": "story1",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "segmentos": [
+    {
+     "frames": [
+      1,
+      25
+     ],
+     "enquadramento": "corpo inteiro",
+     "pose": "em pe ao lado da cama",
+     "camera": "push-in",
+     "legenda_texto": "texto completo na faixa"
+    },
+    {
+     "frames": [
+      26,
+      60
+     ],
+     "enquadramento": "medio",
+     "pose": "acena p/ camera",
+     "camera": "push-in",
+     "legenda_texto": "texto completo na faixa"
+    },
+    {
+     "frames": [
+      61,
+      240
+     ],
+     "enquadramento": "close selfie",
+     "pose": "falando, sorri",
+     "camera": "push-in ate close",
+     "legenda_texto": "texto completo na faixa"
+    }
+   ],
+   "frames_rotulados": 240
+  },
+  {
+   "id": "story2",
+   "cenario": "cozinha kitnet (bancada granito, escorredor vermelho)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "segmentos": [
+    {
+     "frames": [
+      1,
+      35
+     ],
+     "enquadramento": "corpo inteiro",
+     "pose": "entra na cozinha",
+     "camera": "acompanha/push-in",
+     "legenda_texto": ""
+    },
+    {
+     "frames": [
+      36,
+      110
+     ],
+     "enquadramento": "medio perfil",
+     "pose": "mexe na panela/fogao de perfil",
+     "camera": "push-in",
+     "legenda_texto": "texto completo na faixa"
+    },
+    {
+     "frames": [
+      111,
+      240
+     ],
+     "enquadramento": "close selfie",
+     "pose": "vira p/ camera, gesto com a mao",
+     "camera": "push-in ate close",
+     "legenda_texto": "texto completo na faixa"
+    }
+   ],
+   "frames_rotulados": 240
+  },
+  {
+   "id": "story3",
+   "cenario": "cozinha kitnet, bancada em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "segmentos": [
+    {
+     "frames": [
+      1,
+      240
+     ],
+     "enquadramento": "medio perfil",
+     "pose": "despeja bule vermelho no coador/garrafa",
+     "camera": "push-in lento",
+     "legenda_texto": "texto completo na faixa"
+    }
+   ],
+   "frames_rotulados": 240
+  },
+  {
+   "id": "story4",
+   "cenario": "cozinha kitnet, fogao/frigideira em primeiro plano",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "segmentos": [
+    {
+     "frames": [
+      1,
+      95
+     ],
+     "enquadramento": "medio perfil",
+     "pose": "frita dois ovos na frigideira",
+     "camera": "push-in",
+     "legenda_texto": "texto completo na faixa"
+    },
+    {
+     "frames": [
+      96,
+      240
+     ],
+     "enquadramento": "close selfie",
+     "pose": "vira p/ camera, sorri",
+     "camera": "push-in ate close",
+     "legenda_texto": "texto completo na faixa"
+    }
+   ],
+   "frames_rotulados": 240
+  },
+  {
+   "id": "story5",
+   "cenario": "quarto kitnet, sentado na cama azul",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "segmentos": [
+    {
+     "frames": [
+      1,
+      55
+     ],
+     "enquadramento": "corpo inteiro sentado",
+     "pose": "sentado na cama com prato/caneca",
+     "camera": "push-in",
+     "legenda_texto": "texto completo na faixa"
+    },
+    {
+     "frames": [
+      56,
+      150
+     ],
+     "enquadramento": "medio sentado",
+     "pose": "segura prato de ovos + caneca vermelha",
+     "camera": "push-in",
+     "legenda_texto": "texto completo na faixa"
+    },
+    {
+     "frames": [
+      151,
+      240
+     ],
+     "enquadramento": "close selfie",
+     "pose": "falando, sorri",
+     "camera": "push-in ate close",
+     "legenda_texto": "texto completo na faixa"
+    }
+   ],
+   "frames_rotulados": 240
+  },
+  {
+   "id": "story6",
+   "cenario": "quarto kitnet (cama azul, guarda-roupa fundo)",
+   "roupa": "camiseta azul-marinho + calca azul",
+   "luz": "manha nublada clara",
+   "legenda_estilo": "faixa translucida texto completo",
+   "segmentos": [
+    {
+     "frames": [
+      1,
+      45
+     ],
+     "enquadramento": "corpo inteiro",
+     "pose": "em pe no quarto",
+     "camera": "push-in continuo",
+     "legenda_texto": "Cafe tomado, agora bora pra academia."
+    },
+    {
+     "frames": [
+      46,
+      110
+     ],
+     "enquadramento": "medio",
+     "pose": "gesticula falando",
+     "camera": "push-in continuo",
+     "legenda_texto": "texto completo na faixa"
+    },
+    {
+     "frames": [
+      111,
+      240
+     ],
+     "enquadramento": "close selfie",
+     "pose": "falando p/ camera, sorri",
+     "camera": "push-in ate close",
+     "legenda_texto": "texto completo na faixa"
+    }
+   ],
+   "frames_rotulados": 240
+  },
+  {
+   "id": "orla",
+   "cenario": "calcadao orla Camburi, praia/coqueiros/quiosques",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "manha ensolarada/nublada clara",
+   "legenda_estilo": "rodape pequeno branco",
+   "segmentos": [
+    {
+     "frames": [
+      1,
+      240
+     ],
+     "enquadramento": "medio/corpo inteiro caminhando",
+     "pose": "caminha pelo calcadao falando",
+     "camera": "camera acompanha (tracking lateral/frontal)",
+     "legenda_texto": "frases da transcricao no rodape"
+    }
+   ],
+   "frames_rotulados": 240
+  },
+  {
+   "id": "treino",
+   "cenario": "interior Wellness (equipamentos, halteres, supino)",
+   "roupa": "regata azul-marinho sem marca + bermuda preta",
+   "luz": "luz interna academia",
+   "legenda_estilo": "rodape pequeno branco",
+   "segmentos": [
+    {
+     "frames": [
+      1,
+      85
+     ],
+     "enquadramento": "medio",
+     "pose": "chega, acena, fala p/ camera",
+     "camera": "push-in leve",
+     "legenda_texto": "Cheguei, agora treino de biceps, triceps e peito."
+    },
+    {
+     "frames": [
+      86,
+      129
+     ],
+     "enquadramento": "medio perfil",
+     "pose": "rosca biceps com halteres",
+     "camera": "estatica lateral",
+     "legenda_texto": ""
+    },
+    {
+     "frames": [
+      130,
+      172
+     ],
+     "enquadramento": "medio perfil",
+     "pose": "triceps na polia",
+     "camera": "corte p/ polia",
+     "legenda_texto": ""
+    },
+    {
+     "frames": [
+      173,
+      240
+     ],
+     "enquadramento": "medio",
+     "pose": "supino com barra deitado",
+     "camera": "corte p/ supino",
+     "legenda_texto": ""
+    }
+   ],
+   "frames_rotulados": 240
+  },
+  {
+   "id": "apresentacao",
+   "cenario": "areia da praia, mar/coqueiros/pessoas ao fundo",
+   "roupa": "regata preta GYM + bermuda preta",
+   "luz": "dia claro ensolarado",
+   "legenda_estilo": "caixinha branca rodape por frase",
+   "segmentos": [
+    {
+     "frames": [
+      1,
+      240
+     ],
+     "enquadramento": "selfie sentado fechado",
+     "pose": "sentado na areia falando p/ camera",
+     "camera": "push-in continuo ate close",
+     "legenda_texto": "frase atual em caixinha branca no rodape"
+    }
+   ],
+   "frames_rotulados": 240
+  }
+ ]
+}

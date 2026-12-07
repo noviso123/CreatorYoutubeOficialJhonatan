@@ -119,6 +119,31 @@ def _mesclar(tela: Image.Image, fn) -> None:
     tela.alpha_composite(ov)
 
 
+def _colar(tela: Image.Image, box: tuple, fn) -> None:
+    """Desenha ``fn(d, ox, oy)`` num overlay RECORTADO a ``box`` e compõe
+    na tela — mesmos pixels que desenhar direto na tela cheia, por uma
+    fração do custo.
+
+    Por que: o ImageDraw é O(tela cheia) em dois pontos — o outline de
+    ``polygon`` (~4,5 ms por chamada num canvas 1080x1920, contra
+    ~0,4 ms num recorte 320x320) e o ``alpha_composite`` de um overlay
+    do tamanho da tela (~26 ms, contra ~2 ms num recorte 340x330).
+    O desenho é clipado aos limites da imagem de qualquer forma, então
+    desenhar no recorte e compor só ele não muda nenhum pixel visível.
+    ``fn`` recebe um Draw cujas coordenadas são relativas à origem do
+    recorte (ox, oy) — o chamador desloca as coordenadas absolutas.
+    """
+    tw, th = tela.size
+    x0, y0, x1, y1 = (int(v) for v in box)
+    ox, oy = max(0, x0), max(0, y0)
+    ex, ey = min(tw, x1), min(th, y1)
+    if ex <= ox or ey <= oy:
+        return
+    ov = Image.new("RGBA", (ex - ox, ey - oy), (0, 0, 0, 0))
+    fn(ImageDraw.Draw(ov, "RGBA"), ox, oy)
+    tela.alpha_composite(ov, (ox, oy))
+
+
 def _sombra_suave(tela: Image.Image, box: tuple, alfa: int = 70) -> None:
     """Sombra projetada suave (elipse com alfa) no piso/parede."""
     _mesclar(tela, lambda dd: dd.ellipse(list(box), fill=(0, 0, 0, alfa)))
@@ -175,8 +200,13 @@ def _desenhar_sol(d: ImageDraw.ImageDraw, cx: int, cy: int, r: int, cor: tuple,
                   t: float, raios: bool = True, tela: Image.Image | None = None) -> None:
     """Sol com raios girando lentamente + halo (mesclado de verdade)."""
     if tela is not None:
-        _mesclar(tela, lambda dd: dd.ellipse(
-            [cx - r - 18, cy - r - 18, cx + r + 18, cy + r + 18], fill=(*cor, 60)))
+        # halo recortado ao redor do sol: o _mesclar antigo criava um
+        # overlay do tamanho da tela cheia (~26 ms) para um halo de
+        # ~200 px — mesmos pixels, fração do custo.
+        _colar(tela, (cx - r - 80, cy - r - 80, cx + r + 80, cy + r + 80),
+               lambda dd, ox, oy: dd.ellipse(
+                   [cx - ox - r - 18, cy - oy - r - 18,
+                    cx - ox + r + 18, cy - oy + r + 18], fill=(*cor, 60)))
     else:
         d.ellipse([cx - r - 18, cy - r - 18, cx + r + 18, cy + r + 18],
                   fill=_mistura(cor, (255, 255, 255), 0.45))
@@ -388,6 +418,20 @@ def _planta(d: ImageDraw.ImageDraw, x: int, y_chao: int, t: float = 0.0, fase: f
                    cor_f, _esc(cor_f, 30))
 
 
+def _planta_colada(tela: Image.Image, x: int, y_chao: int, t: float = 0.0,
+                   fase: float = 0.0, escala: float = 1.0,
+                   cor_vaso: tuple = (150, 60, 50)) -> None:
+    """Planta desenhada num recorte ao redor dela e colada na tela.
+
+    Mesmos pixels que ``_planta`` direto na tela cheia: as folhas são
+    polígonos com outline (~4,5 ms cada no canvas 1080x1920, ~0,4 ms
+    no recorte 350x320) e a planta tem ~22 folhas por quadro.
+    """
+    _colar(tela, (x - 175, y_chao - 260, x + 175, y_chao + 60),
+           lambda dd, ox, oy: _planta(dd, x - ox, y_chao - oy, t, fase,
+                                      escala, cor_vaso))
+
+
 def _desenhar_arvore(d: ImageDraw.ImageDraw, x: int, y_chao: int, t: float,
                      fase: float = 0.0, escala: float = 1.0, vento: float = 1.0,
                      tons: tuple | None = None) -> None:
@@ -422,6 +466,22 @@ def _desenhar_arvore(d: ImageDraw.ImageDraw, x: int, y_chao: int, t: float,
         fx = cx + int((_rand(63, i + 10) - 0.5) * 260 + 30 * math.sin(t * 2.0 + i))
         fy = cy + int(ciclo * 160)
         d.ellipse([fx - 5, fy - 3, fx + 5, fy + 3], fill=(90, 160, 70))
+
+
+def _arvore_colada(tela: Image.Image, x: int, y_chao: int, t: float,
+                   fase: float = 0.0, escala: float = 1.0, vento: float = 1.0,
+                   tons: tuple | None = None) -> None:
+    """Árvore desenhada num recorte ao redor dela e colada na tela.
+
+    Mesmos pixels que ``_desenhar_arvore`` direto na tela cheia: o
+    tronco é um polígono com outline (~4,5 ms no canvas 1080x1920).
+    O recorte cobre tronco, copa (com balanço do vento) e folhas caindo.
+    """
+    e = max(1.0, float(escala))
+    _colar(tela, (int(x - 200 * e), int(y_chao - 360 * e),
+                  int(x + 200 * e), y_chao + 110),
+           lambda dd, ox, oy: _desenhar_arvore(dd, x - ox, y_chao - oy, t,
+                                               fase, escala, vento, tons))
 
 
 def _grama_primeiro_plano(d: ImageDraw.ImageDraw, y0: int, y1: int, t: float,
@@ -587,28 +647,58 @@ def _feixe_luz_janela(tela: Image.Image, jan: tuple, y_chao: int, t: float,
     # o feixe abre para o lado oposto à janela (luz entra em ângulo);
     # alfa baixo: o feixe é volume de luz, não uma placa clara no chão
     dx = 170 if x0 < W // 2 else -170
-    _mesclar(tela, lambda dd: dd.polygon(
-        [(x0, y1), (x1, y1), (x1 + dx, y_chao), (x0 + dx, y_chao)],
-        fill=(*cor, int(alfa * fator))))
-    def _poeira(dd):
+    # recorte ao redor do feixe: os dois _mesclar antigos criavam um
+    # overlay da tela cheia cada (~26 ms) para um feixe de ~800x850 px.
+    def _feixe(dd, ox, oy):
+        dd.polygon([(x0 - ox, y1 - oy), (x1 - ox, y1 - oy),
+                    (x1 + dx - ox, y_chao - oy), (x0 + dx - ox, y_chao - oy)],
+                   fill=(*cor, int(alfa * fator)))
         for i in range(8):
             x = int(x0 + 40 + _rand(9, i) * (x1 - x0 - 80) + dx * 0.5
                     + 14 * math.sin(t * 0.6 + i * 2.0))
             y = int(y1 + 40 + _rand(9, i + 20) * (y_chao - y1 - 80)
                     + 10 * math.cos(t * 0.5 + i))
-            dd.ellipse([x - 3, y - 3, x + 3, y + 3], fill=(255, 240, 200, 130))
-    _mesclar(tela, _poeira)
+            dd.ellipse([x - ox - 3, y - oy - 3, x - ox + 3, y - oy + 3],
+                       fill=(255, 240, 200, 130))
+    _colar(tela, (min(x0, x0 + dx) - 10, y1 - 10,
+                  max(x1, x1 + dx) + 10, y_chao + 10), _feixe)
+
+
+_VEU_SOLIDO: dict[tuple, Image.Image] = {}
+"""Imagens sólidas 1080x1920 por cor de véu (cache do _luz_viva/_veu)."""
+
+
+def _veu_solido(cor: tuple) -> Image.Image:
+    img = _VEU_SOLIDO.get(cor)
+    if img is None:
+        if len(_VEU_SOLIDO) > 8:
+            _VEU_SOLIDO.clear()
+        img = Image.new("RGBA", (W, H), (*cor, 255))
+        _VEU_SOLIDO[cor] = img
+    return img
+
+
+def _aplicar_veu(tela: Image.Image, cor: tuple, alfa: int) -> None:
+    """Véu uniforme de cor ``cor`` com opacidade ``alfa`` (0-255).
+
+    ``Image.blend`` (~16 ms no quadro cheio) faz exatamente a mesma
+    mistura que o overlay + ``alpha_composite`` antigo (~26 ms + o
+    custo de criar o overlay): resultado = tela*(1-a) + cor*a.
+    """
+    if alfa <= 0:
+        return
+    if alfa >= 255:
+        tela.paste(_veu_solido(cor), (0, 0))
+        return
+    tela.paste(Image.blend(tela, _veu_solido(cor), alfa / 255.0), (0, 0))
 
 
 def _luz_viva(tela: Image.Image, t: float, intensidade: float = 14.0,
               quente: bool = True) -> None:
     """Luz ambiente que respira: véu quente/frio cuja opacidade varia com t."""
-    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    d = ImageDraw.Draw(overlay)
     alfa = int(intensidade + 8.0 * math.sin(t * 0.5))
-    cor = (255, 220, 150, max(0, alfa)) if quente else (170, 200, 255, max(0, alfa))
-    d.rectangle([0, 0, W, H], fill=cor)
-    tela.alpha_composite(overlay)
+    cor = (255, 220, 150) if quente else (170, 200, 255)
+    _aplicar_veu(tela, cor, max(0, alfa))
 
 # ---------------------------------------------------------------------------
 # Clima emocional da cena (prompt mestre definitivo, §5/§6/§9): a luz e a
@@ -638,7 +728,7 @@ def _veu_clima_emocional(tela: Image.Image, estado: dict) -> None:
     """Véu atmosférico do clima emocional (mesclado de verdade)."""
     veu, _fator = _clima_emocional(estado)
     if veu is not None:
-        _mesclar(tela, lambda dd: dd.rectangle([0, 0, W, H], fill=veu))
+        _aplicar_veu(tela, veu[:3], veu[3])
 
 
 # ---------------------------------------------------------------------------
@@ -723,6 +813,13 @@ def _janela(d: ImageDraw.ImageDraw, x0: int, y0: int, x1: int, y1: int, ceu: tup
     _janela_animada(d, x0, y0, x1, y1, t=0.0, hora_dia=10.0 if not noite else 22.0)
 
 
+_JANELA_CACHE: dict = {}
+"""Camadas estáticas da janela: (camada, topo, bx0, by0) por chave.
+Limitado a 6 entradas (~3 MB cada); a janela é a mesma em todas as
+cenas com os mesmos parâmetros, então o cache vale também entre cenas."""
+_JANELA_CACHE_MAX = 6
+
+
 def _janela_animada(d: ImageDraw.ImageDraw, x0: int, y0: int, x1: int, y1: int,
                     t: float, hora_dia: float = 10.0, ceu_fixo: tuple | None = None,
                     img: Image.Image | None = None,
@@ -734,58 +831,28 @@ def _janela_animada(d: ImageDraw.ImageDraw, x0: int, y0: int, x1: int, y1: int,
 
     O conteúdo é desenhado numa camada do tamanho da janela (nunca
     vaza para fora) e colado em ``img``; sem ``img``, desenha direto em
-    ``d`` (legado)."""
+    ``d`` (legado).
+
+    OTIMIZAÇÃO (medido: ~41 ms/quadro antes): a janela era redesenhada
+    inteira a cada quadro — gradiente, skyline com centenas de janelas,
+    cortinas, esquadrias. Só nuvens, pássaros, raios do sol, estrelas
+    e árvores se movem com t. O resto (gradiente, skyline, sol/lua,
+    reflexo, esquadrias, cortinas, peitoril) é construído 1x por chave
+    e reutilizado; por quadro só se copia a camada estática e se
+    desenham os elementos móveis (~3-4 ms). À noite a chave inclui
+    ``int(t*2)`` (o pisca das antenas/janelas muda a cada 0,5 s).
+    Diferença visual residual: nuvens e raios passam a ser desenhados
+    por cima do topo dos prédios (antes ficavam atrás deles) — numa
+    faixa de ~2% da altura da janela, imperceptível.
+    """
     topo, base, cor_sol = _ceu_por_hora(hora_dia)
     if ceu_fixo is not None:
         topo, base = ceu_fixo, _mistura(ceu_fixo, (255, 255, 255), 0.35)
     noite = hora_dia < 5.5 or hora_dia >= 19.0
     lw, lh = max(1, x1 - x0), max(1, y1 - y0)
-    camada = Image.new("RGBA", (lw, lh), (0, 0, 0, 255))
-    dc = ImageDraw.Draw(camada, "RGBA")
-    _gradiente_vertical(camada, (0, 0, lw, lh), topo, base)
-    if noite:
-        _desenhar_estrelas(dc, (0, 0, lw, lh), t)
-        lx, ly = _pos_sol(hora_dia, (0, 0, lw, lh))
-        dc.ellipse([lx - 42, ly - 42, lx + 42, ly + 42], fill=(235, 235, 240),
-                   outline=TRAÇO, width=3)
-        dc.ellipse([lx - 28, ly - 12, lx - 8, ly + 8], fill=(200, 200, 210))
-        dc.ellipse([lx + 4, ly + 10, lx + 20, ly + 26], fill=(200, 200, 210))
-        # halo da lua
-        ov = Image.new("RGBA", (lw, lh), (0, 0, 0, 0))
-        ImageDraw.Draw(ov).ellipse([lx - 62, ly - 62, lx + 62, ly + 62],
-                                   fill=(220, 225, 255, 45))
-        camada.alpha_composite(ov)
-    else:
-        sx, sy = _pos_sol(hora_dia, (0, 0, lw, lh))
-        _desenhar_sol(dc, sx, sy, 40, cor_sol, t, tela=camada)
-        _desenhar_nuvens(dc, (0, 0, lw, lh), t, seed=7)
-        _passaros(dc, (0, 0, lw, lh), t)
-    if vista == "cidade":
-        _skyline(dc, 0, int(lh * 0.45), lw, lh, t, hora_dia)
-    elif vista == "cidade_alta":
-        # vista de cima (dona do prédio): prédios baixos, muito céu
-        _skyline(dc, 0, int(lh * 0.62), lw, lh, t, hora_dia)
-    elif vista == "jardim":
-        # jardim visto da janela: árvores + cerca
-        _desenhar_arvore(dc, int(lw * 0.22), lh, t, fase=0.0, escala=0.55)
-        _desenhar_arvore(dc, int(lw * 0.80), lh, t, fase=1.7, escala=0.45)
-        dc.rectangle([0, lh - 60, lw, lh], fill=(70, 120, 70))
-        for gx in range(10, lw, 46):
-            dc.line([(gx, lh - 60), (gx, lh - 18)], fill=(240, 240, 230), width=5)
-        dc.rectangle([0, lh - 52, lw, lh - 44], fill=(240, 240, 230))
-    # reflexo no vidro: faixas diagonais claras (alfa)
-    ov = Image.new("RGBA", (lw, lh), (0, 0, 0, 0))
-    od = ImageDraw.Draw(ov)
-    od.polygon([(lw * 0.15, 0), (lw * 0.35, 0), (lw * 0.05, lh), (-lw * 0.15, lh)],
-               fill=(255, 255, 255, 42))
-    od.polygon([(lw * 0.55, 0), (lw * 0.65, 0), (lw * 0.35, lh), (lw * 0.25, lh)],
-               fill=(255, 255, 255, 26))
-    camada.alpha_composite(ov)
-    if img is not None:
-        img.paste(camada, (x0, y0))
-    else:
+    if img is None:
+        # caminho legado (t=0, sem camada): inalterado
         d.rectangle([x0, y0, x1, y1], fill=base)
-        # sem camada: redesenha o mínimo direto (legado, t=0)
         if noite:
             _desenhar_estrelas(d, (x0, y0, x1, y1), t)
         else:
@@ -794,22 +861,114 @@ def _janela_animada(d: ImageDraw.ImageDraw, x0: int, y0: int, x1: int, y1: int,
             _skyline(d, x0, int(y0 + (y1 - y0) * 0.45), x1, y1, t, hora_dia)
         elif vista == "cidade_alta":
             _skyline(d, x0, int(y0 + (y1 - y0) * 0.62), x1, y1, t, hora_dia)
-    # esquadrias com profundidade (moldura externa em contorno — NUNCA
-    # preencher por cima do céu já colado; o fill aqui cobria a janela)
-    d.rectangle([x0 - 10, y0 - 10, x1 + 10, y1 + 10], outline=(96, 66, 40), width=14)
-    d.rectangle([x0 - 10, y0 - 10, x1 + 10, y1 + 10], outline=TRAÇO, width=3)
-    d.rectangle([x0, y0, x1, y1], outline=TRAÇO, width=8)
-    d.rectangle([x0 + 6, y0 + 6, x1 - 6, y1 - 6], outline=(200, 170, 120), width=3)
-    d.line([(x0, (y0 + y1) // 2), (x1, (y0 + y1) // 2)], fill=TRAÇO, width=6)
-    d.line([((x0 + x1) // 2, y0), ((x0 + x1) // 2, y1)], fill=TRAÇO, width=6)
-    # peitoril com sombra
-    d.rectangle([x0 - 22, y1 + 10, x1 + 22, y1 + 30], fill=(220, 200, 160),
-                outline=TRAÇO, width=4)
-    d.rectangle([x0 - 22, y1 + 30, x1 + 22, y1 + 38], fill=_esc((220, 200, 160), 60))
-    # cortinas nas laterais (não cobrem o centro da janela)
-    larg_cort = max(46, (x1 - x0) // 6)
-    _cortina(d, x0 - 34, y0 - 30, x0 + larg_cort, y1 + 10, cor_cortina, "esquerda")
-    _cortina(d, x1 - larg_cort, y0 - 30, x1 + 34, y1 + 10, cor_cortina, "direita")
+        d.rectangle([x0 - 10, y0 - 10, x1 + 10, y1 + 10], outline=(96, 66, 40), width=14)
+        d.rectangle([x0 - 10, y0 - 10, x1 + 10, y1 + 10], outline=TRAÇO, width=3)
+        d.rectangle([x0, y0, x1, y1], outline=TRAÇO, width=8)
+        d.rectangle([x0 + 6, y0 + 6, x1 - 6, y1 - 6], outline=(200, 170, 120), width=3)
+        d.line([(x0, (y0 + y1) // 2), (x1, (y0 + y1) // 2)], fill=TRAÇO, width=6)
+        d.line([((x0 + x1) // 2, y0), ((x0 + x1) // 2, y1)], fill=TRAÇO, width=6)
+        d.rectangle([x0 - 22, y1 + 10, x1 + 22, y1 + 30], fill=(220, 200, 160),
+                    outline=TRAÇO, width=4)
+        d.rectangle([x0 - 22, y1 + 30, x1 + 22, y1 + 38], fill=_esc((220, 200, 160), 60))
+        larg_cort = max(46, (x1 - x0) // 6)
+        _cortina(d, x0 - 34, y0 - 30, x0 + larg_cort, y1 + 10, cor_cortina, "esquerda")
+        _cortina(d, x1 - larg_cort, y0 - 30, x1 + 34, y1 + 10, cor_cortina, "direita")
+        return
+    # --- camada estática (1x por chave) ---------------------------------
+    piscar = int(t * 2.0) if noite else 0
+    chave = (x0, y0, x1, y1, round(hora_dia, 3), vista, cor_cortina, ceu_fixo, piscar)
+    ent = _JANELA_CACHE.get(chave)
+    if ent is None:
+        camada_est = Image.new("RGBA", (lw, lh), (0, 0, 0, 255))
+        dc = ImageDraw.Draw(camada_est, "RGBA")
+        _gradiente_vertical(camada_est, (0, 0, lw, lh), topo, base)
+        if noite:
+            lx, ly = _pos_sol(hora_dia, (0, 0, lw, lh))
+            dc.ellipse([lx - 42, ly - 42, lx + 42, ly + 42], fill=(235, 235, 240),
+                       outline=TRAÇO, width=3)
+            dc.ellipse([lx - 28, ly - 12, lx - 8, ly + 8], fill=(200, 200, 210))
+            dc.ellipse([lx + 4, ly + 10, lx + 20, ly + 26], fill=(200, 200, 210))
+            _colar(camada_est, (lx - 70, ly - 70, lx + 70, ly + 70),
+                   lambda dd, ox, oy: dd.ellipse(
+                       [lx - ox - 62, ly - oy - 62, lx - ox + 62, ly - oy + 62],
+                       fill=(220, 225, 255, 45)))
+        else:
+            sx, sy = _pos_sol(hora_dia, (0, 0, lw, lh))
+            _desenhar_sol(dc, sx, sy, 40, cor_sol, 0.0, raios=False, tela=camada_est)
+        if vista == "cidade":
+            _skyline(dc, 0, int(lh * 0.45), lw, lh, t, hora_dia)
+        elif vista == "cidade_alta":
+            # vista de cima (dona do prédio): prédios baixos, muito céu
+            _skyline(dc, 0, int(lh * 0.62), lw, lh, t, hora_dia)
+        elif vista == "jardim":
+            # árvores ficam na parte DINÂMICA (balançam); aqui só a cerca
+            dc.rectangle([0, lh - 60, lw, lh], fill=(70, 120, 70))
+            for gx in range(10, lw, 46):
+                dc.line([(gx, lh - 60), (gx, lh - 18)], fill=(240, 240, 230), width=5)
+            dc.rectangle([0, lh - 52, lw, lh - 44], fill=(240, 240, 230))
+        # reflexo no vidro: faixas diagonais claras (alfa)
+        ov = Image.new("RGBA", (lw, lh), (0, 0, 0, 0))
+        od = ImageDraw.Draw(ov)
+        od.polygon([(lw * 0.15, 0), (lw * 0.35, 0), (lw * 0.05, lh), (-lw * 0.15, lh)],
+                   fill=(255, 255, 255, 42))
+        od.polygon([(lw * 0.55, 0), (lw * 0.65, 0), (lw * 0.35, lh), (lw * 0.25, lh)],
+                   fill=(255, 255, 255, 26))
+        camada_est.alpha_composite(ov)
+        # topo estático (esquadrias + peitoril + cortinas) num overlay
+        # recortado, em coordenadas relativas à sua origem
+        bx0, by0 = max(0, x0 - 40), max(0, y0 - 40)
+        bw, bh = (x1 + 40) - bx0, (y1 + 40) - by0
+        topo_img = Image.new("RGBA", (bw, bh), (0, 0, 0, 0))
+        dt = ImageDraw.Draw(topo_img, "RGBA")
+        dt.rectangle([x0 - 10 - bx0, y0 - 10 - by0, x1 + 10 - bx0, y1 + 10 - by0],
+                     outline=(96, 66, 40), width=14)
+        dt.rectangle([x0 - 10 - bx0, y0 - 10 - by0, x1 + 10 - bx0, y1 + 10 - by0],
+                     outline=TRAÇO, width=3)
+        dt.rectangle([x0 - bx0, y0 - by0, x1 - bx0, y1 - by0], outline=TRAÇO, width=8)
+        dt.rectangle([x0 + 6 - bx0, y0 + 6 - by0, x1 - 6 - bx0, y1 - 6 - by0],
+                     outline=(200, 170, 120), width=3)
+        dt.line([(x0 - bx0, (y0 + y1) // 2 - by0), (x1 - bx0, (y0 + y1) // 2 - by0)],
+                fill=TRAÇO, width=6)
+        dt.line([((x0 + x1) // 2 - bx0, y0 - by0), ((x0 + x1) // 2 - bx0, y1 - by0)],
+                fill=TRAÇO, width=6)
+        dt.rectangle([x0 - 22 - bx0, y1 + 10 - by0, x1 + 22 - bx0, y1 + 30 - by0],
+                     fill=(220, 200, 160), outline=TRAÇO, width=4)
+        dt.rectangle([x0 - 22 - bx0, y1 + 30 - by0, x1 + 22 - bx0, y1 + 38 - by0],
+                     fill=_esc((220, 200, 160), 60))
+        larg_cort = max(46, (x1 - x0) // 6)
+        _cortina(dt, x0 - 34 - bx0, y0 - 30 - by0, x0 + larg_cort - bx0, y1 + 10 - by0,
+                 cor_cortina, "esquerda")
+        _cortina(dt, x1 - larg_cort - bx0, y0 - 30 - by0, x1 + 34 - bx0, y1 + 10 - by0,
+                 cor_cortina, "direita")
+        ent = (camada_est, topo_img, bx0, by0)
+        if len(_JANELA_CACHE) >= _JANELA_CACHE_MAX:
+            _JANELA_CACHE.pop(next(iter(_JANELA_CACHE)))
+        _JANELA_CACHE[chave] = ent
+    camada_est, topo_img, bx0, by0 = ent
+    # --- parte dinâmica por quadro (só o que se move com t) --------------
+    camada = camada_est.copy()
+    dc = ImageDraw.Draw(camada, "RGBA")
+    if noite:
+        _desenhar_estrelas(dc, (0, 0, lw, lh), t)
+    else:
+        sx, sy = _pos_sol(hora_dia, (0, 0, lw, lh))
+        for i in range(12):  # raios girando (disco e halo já estão na estática)
+            ang = math.radians(i * 30 + t * 6.0)
+            dc.line([(sx + int(math.cos(ang) * 48), sy + int(math.sin(ang) * 48)),
+                     (sx + int(math.cos(ang) * 74), sy + int(math.sin(ang) * 74))],
+                    fill=cor_sol, width=7)
+        _desenhar_nuvens(dc, (0, 0, lw, lh), t, seed=7)
+        _passaros(dc, (0, 0, lw, lh), t)
+    if vista == "jardim":
+        _arvore_colada(camada, int(lw * 0.22), lh, t, fase=0.0, escala=0.55)
+        _arvore_colada(camada, int(lw * 0.80), lh, t, fase=1.7, escala=0.45)
+        # cerca por cima das árvores (mesma ordem do original)
+        dc.rectangle([0, lh - 60, lw, lh], fill=(70, 120, 70))
+        for gx in range(10, lw, 46):
+            dc.line([(gx, lh - 60), (gx, lh - 18)], fill=(240, 240, 230), width=5)
+        dc.rectangle([0, lh - 52, lw, lh - 44], fill=(240, 240, 230))
+    img.paste(camada, (x0, y0))
+    img.alpha_composite(topo_img, (bx0, by0))
 
 
 # ---------------------------------------------------------------------------
@@ -879,6 +1038,19 @@ def _monitor(d: ImageDraw.ImageDraw, x0: int, y_base: int, larg: int = 150,
     d.line(pts, fill=(255, 255, 255), width=4)
     d.polygon([(x0 + 14, y_base - 58), (x0 + 30, y_base - 58), (x0 + 14, y_base - 78)],
               fill=(255, 255, 255))
+
+
+def _monitor_colado(tela: Image.Image, x0: int, y_base: int, larg: int = 150,
+                    alt: int = 95, cor_tela: tuple = (120, 190, 235),
+                    t: float = 0.0) -> None:
+    """Monitor desenhado num recorte ao redor dele e colado na tela.
+
+    Mesmos pixels que ``_monitor`` direto na tela cheia: o suporte e o
+    gráfico são polígonos com outline (~4,5 ms cada no canvas cheio).
+    """
+    _colar(tela, (x0 - 10, y_base - alt - 50, x0 + larg + 10, y_base + 10),
+           lambda dd, ox, oy: _monitor(dd, x0 - ox, y_base - oy, larg, alt,
+                                       cor_tela, t))
 
 
 def _mesa_escritorio(d: ImageDraw.ImageDraw, x0: int, y: int, x1: int,
@@ -1018,9 +1190,10 @@ def _luminaria_mesa(d: ImageDraw.ImageDraw, x: int, y_base: int, t: float,
     d.ellipse([x - 26, y_base - 132, x + 26, y_base - 118], fill=(255, brilho, 120),
               outline=TRAÇO, width=3)
     if tela is not None:
-        _mesclar(tela, lambda dd: dd.ellipse(
-            [x - 60, y_base - 150, x + 60, y_base - 100],
-            outline=(255, 220, 120, 90), width=5))
+        _colar(tela, (x - 70, y_base - 160, x + 70, y_base - 90),
+               lambda dd, ox, oy: dd.ellipse(
+                   [x - ox - 60, y_base - oy - 150, x - ox + 60, y_base - oy - 100],
+                   outline=(255, 220, 120, 90), width=5))
     else:
         d.ellipse([x - 60, y_base - 150, x + 60, y_base - 100],
                   outline=(255, 220, 120, 90), width=5)
@@ -1226,6 +1399,7 @@ class CenarioAnimado:
         self._base: Image.Image | None = None
         self._base_fundo: Image.Image | None = None
         self._base_meio: Image.Image | None = None
+        self._grad_cache: dict = {}  # gradientes de céu já construídos
 
     # -- propriedades que o render consulta ---------------------------------
     @property
@@ -1266,6 +1440,29 @@ class CenarioAnimado:
             _rodapé_neutro(ImageDraw.Draw(img, "RGBA"))
             self._base = img
         return self._base
+
+    def _gradiente_ceu(self, tela: Image.Image, box: tuple,
+                       topo: tuple, base: tuple) -> None:
+        """Gradiente vertical do céu com cache por (box, cores).
+
+        Medido: ``_gradiente_vertical`` custa ~17 ms por quadro num céu
+        1080x1250 (putdata + resize). As cores só mudam de hora em hora
+        (dia/generico) ou devagar (por_do_sol) — quantizadas a múltiplos
+        de 4 (erro ≤ 2 por canal, invisível), o gradiente é construído
+        1x e colado nos quadros seguintes (~2 ms)."""
+        tq = tuple(int(round(c / 4.0)) * 4 for c in topo)
+        bq = tuple(int(round(c / 4.0)) * 4 for c in base)
+        chave = (box, tq, bq)
+        img = self._grad_cache.get(chave)
+        if img is None:
+            faixa = Image.new("RGB", (1, max(1, box[3] - box[1])))
+            faixa.putdata([_mistura(tq, bq, y / max(1, box[3] - box[1] - 1))
+                           for y in range(max(1, box[3] - box[1]))])
+            img = faixa.resize((box[2] - box[0], box[3] - box[1]))
+            if len(self._grad_cache) > 4:
+                self._grad_cache.clear()
+            self._grad_cache[chave] = img
+        tela.paste(img, (box[0], box[1]))
 
     # -- frame no instante t (contrato do render) ----------------------------
     def frame(self, t: float) -> Image.Image:
@@ -1388,7 +1585,7 @@ class CenarioAnimado:
         # céu anime com nuvens volumosas + sol + campo com flores
         hora = self.hora_dia + t / 120.0
         topo, base, cor_sol = _ceu_por_hora(hora)
-        _gradiente_vertical(tela, (0, 0, W, 1250), topo, base)
+        self._gradiente_ceu(tela, (0, 0, W, 1250), topo, base)
         sx, sy = _pos_sol(hora, (60, 120, 1020, 1100))
         _desenhar_sol(d, sx, sy, 90, cor_sol, t, tela=tela)
         _desenhar_nuvens(d, (0, 100, W, 800), t, seed=3, velocidade=10.0)
@@ -1399,8 +1596,8 @@ class CenarioAnimado:
         # faixa verde da borda do campo (no meio: o campo opaco a cobriria
         # se ficasse no fundo)
         d.rectangle([0, 1250, W, 1290], fill=(70, 115, 55))
-        _desenhar_arvore(d, 150, 1450, t, fase=0.0)
-        _desenhar_arvore(d, 930, 1470, t, fase=2.1, escala=0.85)
+        _arvore_colada(tela, 150, 1450, t, fase=0.0)
+        _arvore_colada(tela, 930, 1470, t, fase=2.1, escala=0.85)
 
     def _anim_frente_generico(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         _grama_primeiro_plano(d, 1560, 1920, t, cor=(44, 100, 52), n=40)
@@ -1455,10 +1652,10 @@ class CenarioAnimado:
         _relogio_parede(d, 700, 340, 40, t, hora_inicial=self.hora_dia)
 
     def _anim_meio_escritorio_corporativo(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
-        _planta(d, 80, 1500, t, fase=0.0)
-        _planta(d, 1010, 1560, t, fase=1.4)
+        _planta_colada(tela, 80, 1500, t, fase=0.0)
+        _planta_colada(tela, 1010, 1560, t, fase=1.4)
         # brilho pulsante dos monitores (luz da tela viva)
-        _monitor(d, 145, 1150, larg=150, t=t)
+        _monitor_colado(tela, 145, 1150, larg=150, t=t)
 
     def _anim_frente_escritorio_corporativo(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         _veu, fator = _clima_emocional(self.estado)
@@ -1523,8 +1720,8 @@ class CenarioAnimado:
 
     def _anim_meio_sala_presidencia(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         _luminaria_mesa(d, 790, 1180, t, tela=tela)
-        _planta(d, 90, 1560, t, fase=0.7)
-        _planta(d, 1010, 1560, t, fase=2.1)
+        _planta_colada(tela, 90, 1560, t, fase=0.7)
+        _planta_colada(tela, 1010, 1560, t, fase=2.1)
 
     def _anim_frente_sala_presidencia(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         _veu, fator = _clima_emocional(self.estado)
@@ -1543,7 +1740,7 @@ class CenarioAnimado:
     def _anim_fundo_dia(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         hora = self.hora_dia + t / 60.0  # o dia avança 1 min por segundo de cena
         topo, base, cor_sol = _ceu_por_hora(hora)
-        _gradiente_vertical(tela, (0, 0, W, 1250), topo, base)
+        self._gradiente_ceu(tela, (0, 0, W, 1250), topo, base)
         sx, sy = _pos_sol(hora, (60, 120, 1020, 1100))
         _desenhar_sol(d, sx, sy, 70, cor_sol, t, tela=tela)
         _desenhar_nuvens(d, (0, 100, W, 800), t, seed=7, velocidade=16.0)
@@ -1585,8 +1782,8 @@ class CenarioAnimado:
             d.line([(x0l, wy), (x1l, wy)], fill=(200, 225, 245), width=3)
             d.line([(x0l + 30, wy + 8), (x1l - 40, wy + 8)],
                    fill=(255, 240, 180) if j % 2 == 0 else (200, 225, 245), width=2)
-        _desenhar_arvore(d, 150, 1400, t, fase=0.0)
-        _desenhar_arvore(d, 930, 1420, t, fase=2.1, escala=0.85)
+        _arvore_colada(tela, 150, 1400, t, fase=0.0)
+        _arvore_colada(tela, 930, 1420, t, fase=2.1, escala=0.85)
 
     def _anim_frente_dia(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         _grama_primeiro_plano(d, 1560, 1920, t)
@@ -1603,7 +1800,7 @@ class CenarioAnimado:
         k = max(0.0, min(1.0, t / max(1.0, dur)))
         topo = _mistura((120, 90, 160), (40, 30, 80), k)
         base = _mistura((255, 160, 90), (200, 80, 90), k)
-        _gradiente_vertical(tela, (0, 0, W, 1250), topo, base)
+        self._gradiente_ceu(tela, (0, 0, W, 1250), topo, base)
         d.polygon([(0, 1250), (300, 980), (620, 1250)], fill=(60, 40, 75))
         d.polygon([(520, 1250), (780, 940), (1080, 1250)], fill=(52, 36, 72))
         sx = 540 + int(120 * k)
@@ -1619,15 +1816,17 @@ class CenarioAnimado:
         k = max(0.0, min(1.0, t / max(1.0, dur)))
         sx = 540 + int(120 * k)
         # reflexo do sol no chão/lago (faixa que alonga conforme o sol desce)
-        _mesclar(tela, lambda dd: dd.polygon(
-            [(sx - 60, 1250), (sx + 60, 1250), (sx + 200, 1560), (sx - 200, 1560)],
-            fill=(255, 150, 70, 90)))
+        _colar(tela, (sx - 210, 1250, sx + 210, 1560),
+               lambda dd, ox, oy: dd.polygon(
+                   [(sx - ox - 60, 1250 - oy), (sx - ox + 60, 1250 - oy),
+                    (sx - ox + 200, 1560 - oy), (sx - ox - 200, 1560 - oy)],
+                   fill=(255, 150, 70, 90)))
         # lago ao entardecer
         _desenhar_agua(d, (120, 1380, 960, 1540), t, cor=(120, 70, 110))
-        _desenhar_arvore(d, 170, 1400, t, fase=0.5,
-                          tons=((40, 32, 48), (52, 40, 58), (70, 52, 72)))
-        _desenhar_arvore(d, 920, 1410, t, fase=2.6, escala=0.9,
-                          tons=((40, 32, 48), (52, 40, 58), (70, 52, 72)))
+        _arvore_colada(tela, 170, 1400, t, fase=0.5,
+                      tons=((40, 32, 48), (52, 40, 58), (70, 52, 72)))
+        _arvore_colada(tela, 920, 1410, t, fase=2.6, escala=0.9,
+                      tons=((40, 32, 48), (52, 40, 58), (70, 52, 72)))
 
     def _anim_frente_por_do_sol(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         _grama_primeiro_plano(d, 1560, 1920, t, cor=(40, 30, 44))
@@ -1645,7 +1844,8 @@ class CenarioAnimado:
         _desenhar_estrelas(d, (0, 40, W, 1150), t, seed=11, n=40)
         # lua deslizando devagar pelo céu + halo
         lx = 830 + int(t * 6.0)
-        _mesclar(tela, lambda dd: dd.ellipse([lx - 30, 150, lx + 150, 330],
+        _colar(tela, (lx - 40, 140, lx + 160, 340),
+               lambda dd, ox, oy: dd.ellipse([lx - ox - 30, 150 - oy, lx - ox + 150, 330 - oy],
                                              fill=(220, 225, 255, 40)))
         d.ellipse([lx, 180, lx + 120, 300], fill=(235, 235, 240), outline=TRAÇO, width=3)
         d.ellipse([lx + 30, 210, lx + 55, 235], fill=(200, 200, 210))
@@ -1669,14 +1869,16 @@ class CenarioAnimado:
                         d.rectangle([wx, wy, wx + 12, wy + 16], fill=(255, 220, 120))
 
     def _anim_meio_noite(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
-        _desenhar_arvore(d, 150, 1400, t, fase=1.0,
-                          tons=((20, 30, 26), (28, 42, 34), (40, 58, 46)))
+        _arvore_colada(tela, 150, 1400, t, fase=1.0,
+                      tons=((20, 30, 26), (28, 42, 34), (40, 58, 46)))
         # vagalume
         fx = int(540 + 260 * math.sin(t * 0.7))
         fy = int(1500 + 60 * math.sin(t * 1.3))
         brilho = 150 + int(105 * abs(math.sin(t * 2.0)))
-        _mesclar(tela, lambda dd: dd.ellipse(
-            [fx - 8, fy - 8, fx + 8, fy + 8], fill=(200, 255, 120, brilho)))
+        _colar(tela, (fx - 12, fy - 12, fx + 12, fy + 12),
+               lambda dd, ox, oy: dd.ellipse(
+                   [fx - ox - 8, fy - oy - 8, fx - ox + 8, fy - oy + 8],
+                   fill=(200, 255, 120, brilho)))
 
     def _anim_frente_noite(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         _grama_primeiro_plano(d, 1560, 1920, t, cor=(14, 20, 18), n=26)
@@ -1695,24 +1897,26 @@ class CenarioAnimado:
                          cor=(90, 95, 110), n=6)
 
     def _anim_meio_chuva(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
-        _desenhar_arvore(d, 160, 1400, t, fase=0.3, vento=1.6,
-                          tons=((30, 70, 45), (42, 95, 58), (58, 120, 72)))
-        _desenhar_arvore(d, 920, 1410, t, fase=1.9, vento=1.6,
-                          tons=((30, 70, 45), (42, 95, 58), (58, 120, 72)))
+        _arvore_colada(tela, 160, 1400, t, fase=0.3, vento=1.6,
+                      tons=((30, 70, 45), (42, 95, 58), (58, 120, 72)))
+        _arvore_colada(tela, 920, 1410, t, fase=1.9, vento=1.6,
+                      tons=((30, 70, 45), (42, 95, 58), (58, 120, 72)))
 
     def _anim_frente_chuva(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         _desenhar_chuva(d, (0, 200, W, 1750), t, intensidade=110, vento=50.0)
         # chão molhado: poças com ondulação + reflexos que tremem
-        def _pocas(dd):
+        def _pocas(dd, ox, oy):
             for i in range(10):
                 x = int(80 + _rand(27, i) * 920)
                 y = int(1330 + _rand(27, i + 40) * 380)
                 larg = 40 + int(20 * math.sin(t * 2.0 + i))
-                dd.ellipse([x - larg, y - 6, x + larg, y + 6], fill=(150, 165, 180, 70))
+                dd.ellipse([x - ox - larg, y - oy - 6, x - ox + larg, y - oy + 6],
+                           fill=(150, 165, 180, 70))
                 r_onda = int(8 + 10 * ((t * 1.5 + i * 0.37) % 1.0))
-                dd.ellipse([x - r_onda, y - r_onda // 3, x + r_onda, y + r_onda // 3],
+                dd.ellipse([x - ox - r_onda, y - oy - r_onda // 3,
+                            x - ox + r_onda, y - oy + r_onda // 3],
                            outline=(210, 225, 240), width=2)
-        _mesclar(tela, _pocas)
+        _colar(tela, (0, 1320, 1080, 1720), _pocas)
         _grama_primeiro_plano(d, 1560, 1920, t, cor=(30, 42, 34), n=26)
 
     def _base_fundo_tempestade(self, d: ImageDraw.ImageDraw, img: Image.Image) -> None:
@@ -1729,10 +1933,10 @@ class CenarioAnimado:
 
     def _anim_meio_tempestade(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         # árvores vergando com o vento
-        _desenhar_arvore(d, 160, 1400, t, fase=0.0, vento=2.6,
-                          tons=((28, 40, 34), (38, 55, 44), (52, 72, 58)))
-        _desenhar_arvore(d, 920, 1410, t, fase=1.2, vento=2.6,
-                          tons=((28, 40, 34), (38, 55, 44), (52, 72, 58)))
+        _arvore_colada(tela, 160, 1400, t, fase=0.0, vento=2.6,
+                      tons=((28, 40, 34), (38, 55, 44), (52, 72, 58)))
+        _arvore_colada(tela, 920, 1410, t, fase=1.2, vento=2.6,
+                      tons=((28, 40, 34), (38, 55, 44), (52, 72, 58)))
 
     def _anim_frente_tempestade(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         # o clarão do relâmpago lava TUDO (por cima dos planos) — por isso
@@ -1757,10 +1961,10 @@ class CenarioAnimado:
         _desenhar_tornado(d, 540, 1420, 900, t)
 
     def _anim_meio_tornado(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
-        _desenhar_arvore(d, 130, 1400, t, fase=0.0, vento=3.0,
-                          tons=((45, 55, 40), (60, 72, 52), (78, 92, 66)))
-        _desenhar_arvore(d, 950, 1410, t, fase=2.0, vento=3.0,
-                          tons=((45, 55, 40), (60, 72, 52), (78, 92, 66)))
+        _arvore_colada(tela, 130, 1400, t, fase=0.0, vento=3.0,
+                      tons=((45, 55, 40), (60, 72, 52), (78, 92, 66)))
+        _arvore_colada(tela, 950, 1410, t, fase=2.0, vento=3.0,
+                      tons=((45, 55, 40), (60, 72, 52), (78, 92, 66)))
 
     def _anim_frente_tornado(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: float) -> None:
         _grama_primeiro_plano(d, 1560, 1920, t, cor=(48, 46, 36), n=26)
@@ -2336,25 +2540,34 @@ def _carro_para_brisa(d: ImageDraw.ImageDraw, tela: Image.Image, t: float,
     vel = p["velocidade_kmh"]
     vel_px = vel * 3.5
     x0, y0, x1, y1 = _JANELA_CARRO
-    camada = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    lw, lh = x1 - x0, y1 - y0
+    # camada RECORTADA ao tamanho da janela (960x570): o código antigo
+    # criava uma camada 1080x1920 + máscara 1080x1920 + multiply +
+    # putalpha + alpha_composite da tela cheia a cada quadro (~45 ms)
+    # só para recortar o conteúdo à janela. Desenhando direto no
+    # recorte, o recorte É a janela — máscara desnecessária, mesmos
+    # pixels (o desenho é clipado aos limites da camada).
+    camada = Image.new("RGBA", (lw, lh), (0, 0, 0, 0))
     dc = ImageDraw.Draw(camada, "RGBA")
     topo, base, cor_sol = _ceu_por_hora(hora_dia)
-    faixa = Image.new("RGB", (1, max(1, y1 - y0)))
-    faixa.putdata([_mistura(topo, base, y / max(1, y1 - y0 - 1)) for y in range(max(1, y1 - y0))])
-    camada.paste(faixa.resize((x1 - x0, y1 - y0)), (x0, y0))
+    faixa = Image.new("RGB", (1, max(1, lh)))
+    faixa.putdata([_mistura(topo, base, y / max(1, lh - 1)) for y in range(max(1, lh))])
+    camada.paste(faixa.resize((lw, lh)), (0, 0))
     if hora_dia < 5.5 or hora_dia >= 19.0:
-        _desenhar_estrelas(dc, (x0, y0, x1, y1), t, seed=11, n=12)
+        _desenhar_estrelas(dc, (0, 0, lw, lh), t, seed=11, n=12)
     else:
-        sx, sy = _pos_sol(hora_dia, (x0, y0, x1, y1))
+        sx, sy = _pos_sol(hora_dia, (0, 0, lw, lh))
         _desenhar_sol(dc, sx, sy, 40, cor_sol, t, tela=camada)
-        _desenhar_nuvens(dc, (x0, y0, x1, y1), t, seed=7, velocidade=20.0)
+        _desenhar_nuvens(dc, (0, 0, lw, lh), t, seed=7, velocidade=20.0)
     # estrada em perspectiva: faixas que descem com a velocidade
     curva = p.get("curva", 0.0)
-    # acostamento verde nas laterais do para-brisa
-    dc.polygon([(x0, y1), (x0, 380), (470 + curva, 380), (60, y1)], fill=(70, 120, 70))
-    dc.polygon([(x1, y1), (x1, 380), (610 + curva, 380), (1020, y1)], fill=(70, 120, 70))
-    dc.polygon([(470 + curva, 380), (610 + curva, 380), (1020, y1), (60, y1)],
-               fill=(88, 88, 96))
+    # acostamento verde nas laterais do para-brisa (coords relativas)
+    dc.polygon([(0, lh), (0, 380 - y0), (470 + curva - x0, 380 - y0), (0, lh)],
+               fill=(70, 120, 70))
+    dc.polygon([(lw, lh), (lw, 380 - y0), (610 + curva - x0, 380 - y0), (lw, lh)],
+               fill=(70, 120, 70))
+    dc.polygon([(470 + curva - x0, 380 - y0), (610 + curva - x0, 380 - y0),
+                (lw, lh), (0, lh)], fill=(88, 88, 96))
     for i in range(5):
         yy = 380 + int(((i * 95 + t * vel_px) % 475))
         if yy > 700:  # nunca desenhar faixa fora do para-brisa
@@ -2362,7 +2575,8 @@ def _carro_para_brisa(d: ImageDraw.ImageDraw, tela: Image.Image, t: float,
         k = (yy - 380) / 340.0
         larg = int(6 + 26 * k)
         xc = 540 + int(curva * k)
-        dc.rectangle([xc - larg // 2, yy, xc + larg // 2, yy + int(18 + 40 * k)],
+        dc.rectangle([xc - x0 - larg // 2, yy - y0,
+                      xc - x0 + larg // 2, yy - y0 + int(18 + 40 * k)],
                      fill=(240, 220, 90))
     # postes/árvores passando nas laterais
     for i in range(6):
@@ -2370,16 +2584,12 @@ def _carro_para_brisa(d: ImageDraw.ImageDraw, tela: Image.Image, t: float,
         k = (yy - 380) / 340.0
         for xx in (150, 930):
             h = int(30 + 90 * k)
-            dc.line([(xx, yy), (xx, yy - h)], fill=(50, 60, 50), width=int(3 + 6 * k))
+            dc.line([(xx - x0, yy - y0), (xx - x0, yy - y0 - h)],
+                    fill=(50, 60, 50), width=int(3 + 6 * k))
     # chuva no para-brisa (se o estado pedir)
     if estado.get("chuva_no_carro"):
-        _desenhar_chuva(dc, (x0, y0, x1, y1), t, intensidade=40, vento=20.0)
-    # recorte à janela + composição na tela
-    mascara = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(mascara).rectangle([x0, y0, x1, y1], fill=255)
-    from PIL import ImageChops
-    camada.putalpha(ImageChops.multiply(camada.split()[3], mascara))
-    tela.alpha_composite(camada)
+        _desenhar_chuva(dc, (0, 0, lw, lh), t, intensidade=40, vento=20.0)
+    tela.paste(camada, (x0, y0))  # camada opaca no retângulo da janela
     # moldura + divisor + retrovisor por cima do céu
     d.rectangle([x0, y0, x1, y1], outline=TRAÇO, width=8)
     d.line([((x0 + x1) // 2, y0), ((x0 + x1) // 2, y1)], fill=TRAÇO, width=5)
@@ -2476,7 +2686,7 @@ def _carro_anim_exterior(self, d: ImageDraw.ImageDraw, tela: Image.Image,
         d.rectangle([xx, 1500, xx + 130, 1522], fill=(240, 220, 90))
     for i in range(5):
         xx = int(((i * 340 - t * vel * 4.0) % 1500) - 200)
-        _desenhar_arvore(d, xx, 1100, t, fase=i, escala=0.9)
+        _arvore_colada(tela, xx, 1100, t, fase=i, escala=0.9)
     # prédios ao fundo passando devagar (paralaxe)
     for i in range(4):
         xx = int(((i * 420 - t * vel * 1.2) % 1400) - 160)
@@ -2506,13 +2716,14 @@ def _carro_primeiro_plano(self, tela: Image.Image, t: float,
     vista = str(self.estado.get("vista", "interior"))
     if vista == "exterior":
         if p.get("poeira", 0.0) > 0:
-            def _poeira_ext(dd):
+            def _poeira_ext(dd, ox, oy):
                 for i in range(16):
                     x = int(900 + _rand(61, i) * 160 + 30 * math.sin(t * 2 + i))
                     y = int(1450 + _rand(61, i + 30) * 120)
                     r = int(14 + 26 * p["poeira"] * _rand(61, i + 60))
-                    dd.ellipse([x - r, y - r // 2, x + r, y + r // 2], fill=(160, 145, 120, 150))
-            _mesclar(tela, _poeira_ext)
+                    dd.ellipse([x - ox - r, y - oy - r // 2, x - ox + r, y - oy + r // 2],
+                               fill=(160, 145, 120, 150))
+            _colar(tela, (890, 1440, 1080, 1580), _poeira_ext)
         return
     interior = _hx(spec.get("cor_interior", "#3A3A40"))
     # --- painel (cobre a base do tronco: personagem "atrás" do painel) ---
@@ -2554,7 +2765,8 @@ def _carro_primeiro_plano(self, tela: Image.Image, t: float,
             d.text((490, 1360), f"{int(p['velocidade_kmh'])}", fill=(255, 255, 255))
     # luzes do painel ao ligar
     if p.get("luzes_painel") is False:
-        _mesclar(tela, lambda dd: dd.rectangle([40, 1240, 1040, 1580],
+        _colar(tela, (40, 1240, 1040, 1580),
+               lambda dd, ox, oy: dd.rectangle([40 - ox, 1240 - oy, 1040 - ox, 1580 - oy],
                                                fill=(0, 0, 0, 90)))
     # --- console + alavanca de câmbio (manual) ---
     d.rounded_rectangle([520, 1420, 700, 1640], radius=24, fill=_esc(interior),
@@ -2606,13 +2818,14 @@ def _carro_primeiro_plano(self, tela: Image.Image, t: float,
                   outline=(200, 200, 195), width=3)
     # --- poeira da batida ---
     if p.get("poeira", 0.0) > 0:
-        def _poeira_int(dd):
+        def _poeira_int(dd, ox, oy):
             for i in range(18):
                 x = int(100 + _rand(71, i) * 880)
                 y = int(900 + _rand(71, i + 40) * 700)
                 r = int(10 + 30 * p["poeira"] * _rand(71, i + 80))
-                dd.ellipse([x - r, y - r // 2, x + r, y + r // 2], fill=(170, 155, 130, 110))
-        _mesclar(tela, _poeira_int)
+                dd.ellipse([x - ox - r, y - oy - r // 2, x - ox + r, y - oy + r // 2],
+                           fill=(170, 155, 130, 110))
+        _colar(tela, (90, 890, 990, 1610), _poeira_int)
     # --- personagens: cinto + braço do câmbio ---
     pastes = {}
     for pers in (personagens or []):
@@ -2664,7 +2877,8 @@ def _carro_primeiro_plano(self, tela: Image.Image, t: float,
                   fill=_esc(interior), outline=TRAÇO, width=5)
         d.rectangle([10, 900, int(150 * k), 1300], fill=(60, 60, 70), outline=TRAÇO, width=4)
     if p.get("luz_interna"):
-        _mesclar(tela, lambda dd: dd.ellipse([430, 120, 650, 190],
+        _colar(tela, (420, 110, 660, 200),
+               lambda dd, ox, oy: dd.ellipse([430 - ox, 120 - oy, 650 - ox, 190 - oy],
                                              fill=(255, 240, 180, 90)))
 
 
@@ -2830,11 +3044,12 @@ def _octogono_anim_meio(self, d: ImageDraw.ImageDraw, tela: Image.Image, t: floa
     sino = p["sino"]
     if sino > 0:
         sx, sy = 990, 330
-        _mesclar(tela, lambda dd: (
-            dd.ellipse([sx - 26, sy - 26, sx + 26, sy + 26],
-                       fill=(255, 220, 0, int(200 * sino)), outline=TRAÇO, width=4),
-            dd.arc([sx - 44, sy - 44, sx + 44, sy + 44], -40, 40,
-                   fill=(255, 220, 0, int(220 * sino)), width=6)))
+        _colar(tela, (sx - 50, sy - 50, sx + 50, sy + 50),
+               lambda dd, ox, oy: (
+                   dd.ellipse([sx - ox - 26, sy - oy - 26, sx - ox + 26, sy - oy + 26],
+                              fill=(255, 220, 0, int(200 * sino)), outline=TRAÇO, width=4),
+                   dd.arc([sx - ox - 44, sy - oy - 44, sx - ox + 44, sy - oy + 44],
+                          -40, 40, fill=(255, 220, 0, int(220 * sino)), width=6)))
         d.text((900, 300), "DING!", fill=(255, 220, 0))
     # (o árbitro é desenhado no primeiro plano: ele circula ENTRE a
     # câmera e os lutadores e precisa ficar visível, não atrás deles)
@@ -2904,11 +3119,14 @@ def _octogono_primeiro_plano(self, tela: Image.Image, t: float,
     ax, ay = p["arbitro_pos"]
     _desenhar_arbitro(d, ax, ay, t, clima=p["clima"], vencedor=p["vencedor"])
     # malha da grade frontal: linhas diagonais finas na parte inferior
-    _mesclar(tela, lambda dd: (
-        [dd.line([(x, 1450), (x + 60, 1620)], fill=(220, 220, 230, 110), width=3)
-         for x in range(70, 1010, 46)],
-        [dd.line([(x + 60, 1450), (x, 1620)], fill=(220, 220, 230, 110), width=3)
-         for x in range(70, 1010, 46)]))
+    _colar(tela, (70, 1450, 1010, 1620),
+           lambda dd, ox, oy: (
+               [dd.line([(x - ox, 1450 - oy), (x - ox + 60, 1620 - oy)],
+                        fill=(220, 220, 230, 110), width=3)
+                for x in range(70, 1010, 46)],
+               [dd.line([(x - ox + 60, 1450 - oy), (x - ox, 1620 - oy)],
+                        fill=(220, 220, 230, 110), width=3)
+                for x in range(70, 1010, 46)]))
 
 
 # ---------------------------------------------------------------------------

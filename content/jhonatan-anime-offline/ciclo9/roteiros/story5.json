@@ -1,0 +1,45 @@
+{
+ "texto": "Aqui não tem mesa, galera, então o café da manhã é na cama mesmo. E tá bom demais!",
+ "audio": "content/jhonatan-anime-offline/ciclo9/voz/story5-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "faixa",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "sentado_cama_prato",
+   "cenario": "quarto_manha",
+   "altura_frac": 0.807,
+   "topo_frac": 0.12,
+   "desloc_x": -0.05,
+   "fundo_y": 0.0,
+   "fundo_zoom": 1.05
+  },
+  {
+   "t": 2.3,
+   "pose": "sentado_cama_prato",
+   "cenario": "quarto_manha",
+   "altura_frac": 0.95,
+   "topo_frac": 0.03,
+   "fundo_y": 0.0,
+   "fundo_zoom": 1.14
+  },
+  {
+   "t": 6.3,
+   "pose": "selfie_braco_repouso",
+   "cenario": "quarto_manha",
+   "altura_frac": 1.025,
+   "topo_frac": -0.03,
+   "fundo_y": 0.0,
+   "fundo_zoom": 1.2
+  },
+  {
+   "t": 8.5,
+   "pose": "selfie_braco_gesto",
+   "cenario": "quarto_manha",
+   "altura_frac": 1.075,
+   "topo_frac": -0.04,
+   "fundo_y": 0.0,
+   "fundo_zoom": 1.24
+  }
+ ]
+}

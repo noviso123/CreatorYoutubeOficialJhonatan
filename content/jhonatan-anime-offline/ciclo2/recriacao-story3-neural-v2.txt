@@ -1,0 +1,2 @@
+file 'recriacao-story3-neural-v2.seg0.wav'
+file 'recriacao-story3-neural-v2.silencio0.wav'

@@ -1,0 +1,675 @@
+{
+ "noite1": {
+  "bandas_hz": [
+   [
+    80,
+    200
+   ],
+   [
+    200,
+    400
+   ],
+   [
+    400,
+    800
+   ],
+   [
+    800,
+    1600
+   ],
+   [
+    1600,
+    3200
+   ],
+   [
+    3200,
+    6400
+   ],
+   [
+    6400,
+    10000
+   ]
+  ],
+  "ganhos_db": [
+   0.71,
+   -1.33,
+   1.82,
+   1.13,
+   0.7,
+   0.21,
+   1.1
+  ],
+  "distancia_espectral_db_antes": 2.014,
+  "distancia_espectral_db_depois": 1.312,
+  "centroide_original_hz": 1818,
+  "centroide_antes_hz": 1834,
+  "centroide_depois_hz": 1862,
+  "f0_original_hz": 188.5,
+  "f0_antes_hz": 187.7,
+  "f0_depois_hz": 186.9,
+  "rms_original": 0.1401,
+  "rms_depois": 0.1401,
+  "correlacao_envelope_antes": 0.776,
+  "correlacao_envelope_depois": 0.776,
+  "forca": 0.55,
+  "teto_db": 5.0,
+  "limite": "EQ espectral nao e identidade; timbre/prosodia internos seguem longe, aprovacao ouvindo"
+ },
+ "noite2": {
+  "bandas_hz": [
+   [
+    80,
+    200
+   ],
+   [
+    200,
+    400
+   ],
+   [
+    400,
+    800
+   ],
+   [
+    800,
+    1600
+   ],
+   [
+    1600,
+    3200
+   ],
+   [
+    3200,
+    6400
+   ],
+   [
+    6400,
+    10000
+   ]
+  ],
+  "ganhos_db": [
+   -0.31,
+   -0.1,
+   0.94,
+   0.12,
+   1.68,
+   -0.86,
+   -2.44
+  ],
+  "distancia_espectral_db_antes": 2.228,
+  "distancia_espectral_db_depois": 1.33,
+  "centroide_original_hz": 1866,
+  "centroide_antes_hz": 2344,
+  "centroide_depois_hz": 2127,
+  "f0_original_hz": 160.9,
+  "f0_antes_hz": 159.2,
+  "f0_depois_hz": 159.8,
+  "rms_original": 0.1484,
+  "rms_depois": 0.1484,
+  "correlacao_envelope_antes": 0.562,
+  "correlacao_envelope_depois": 0.57,
+  "forca": 0.55,
+  "teto_db": 5.0,
+  "limite": "EQ espectral nao e identidade; timbre/prosodia internos seguem longe, aprovacao ouvindo"
+ },
+ "noite3": {
+  "bandas_hz": [
+   [
+    80,
+    200
+   ],
+   [
+    200,
+    400
+   ],
+   [
+    400,
+    800
+   ],
+   [
+    800,
+    1600
+   ],
+   [
+    1600,
+    3200
+   ],
+   [
+    3200,
+    6400
+   ],
+   [
+    6400,
+    10000
+   ]
+  ],
+  "ganhos_db": [
+   0.21,
+   -1.21,
+   2.08,
+   0.24,
+   0.34,
+   -1.01,
+   -0.39
+  ],
+  "distancia_espectral_db_antes": 1.841,
+  "distancia_espectral_db_depois": 1.331,
+  "centroide_original_hz": 1853,
+  "centroide_antes_hz": 2068,
+  "centroide_depois_hz": 1992,
+  "f0_original_hz": 182.2,
+  "f0_antes_hz": 185.3,
+  "f0_depois_hz": 183.8,
+  "rms_original": 0.1293,
+  "rms_depois": 0.1292,
+  "correlacao_envelope_antes": 0.708,
+  "correlacao_envelope_depois": 0.71,
+  "forca": 0.55,
+  "teto_db": 5.0,
+  "limite": "EQ espectral nao e identidade; timbre/prosodia internos seguem longe, aprovacao ouvindo"
+ },
+ "story1": {
+  "bandas_hz": [
+   [
+    80,
+    200
+   ],
+   [
+    200,
+    400
+   ],
+   [
+    400,
+    800
+   ],
+   [
+    800,
+    1600
+   ],
+   [
+    1600,
+    3200
+   ],
+   [
+    3200,
+    6400
+   ],
+   [
+    6400,
+    10000
+   ]
+  ],
+  "ganhos_db": [
+   -0.55,
+   0.34,
+   0.11,
+   0.27,
+   1.48,
+   0.76,
+   0.72
+  ],
+  "distancia_espectral_db_antes": 1.341,
+  "distancia_espectral_db_depois": 0.595,
+  "centroide_original_hz": 1700,
+  "centroide_antes_hz": 1666,
+  "centroide_depois_hz": 1748,
+  "f0_original_hz": 128.9,
+  "f0_antes_hz": 128.2,
+  "f0_depois_hz": 128.6,
+  "rms_original": 0.1399,
+  "rms_depois": 0.1398,
+  "correlacao_envelope_antes": 0.598,
+  "correlacao_envelope_depois": 0.601,
+  "forca": 0.55,
+  "teto_db": 5.0,
+  "limite": "EQ espectral nao e identidade; timbre/prosodia internos seguem longe, aprovacao ouvindo"
+ },
+ "story2": {
+  "bandas_hz": [
+   [
+    80,
+    200
+   ],
+   [
+    200,
+    400
+   ],
+   [
+    400,
+    800
+   ],
+   [
+    800,
+    1600
+   ],
+   [
+    1600,
+    3200
+   ],
+   [
+    3200,
+    6400
+   ],
+   [
+    6400,
+    10000
+   ]
+  ],
+  "ganhos_db": [
+   -0.54,
+   0.5,
+   0.65,
+   0.57,
+   0.63,
+   0.89,
+   -0.72
+  ],
+  "distancia_espectral_db_antes": 3.266,
+  "distancia_espectral_db_depois": 2.803,
+  "centroide_original_hz": 1760,
+  "centroide_antes_hz": 1945,
+  "centroide_depois_hz": 1926,
+  "f0_original_hz": 128.9,
+  "f0_antes_hz": 142.7,
+  "f0_depois_hz": 142.3,
+  "rms_original": 0.0796,
+  "rms_depois": 0.0796,
+  "correlacao_envelope_antes": 0.348,
+  "correlacao_envelope_depois": 0.343,
+  "forca": 0.2,
+  "teto_db": 5.0,
+  "limite": "EQ espectral nao e identidade; timbre/prosodia internos seguem longe, aprovacao ouvindo"
+ },
+ "story3": {
+  "bandas_hz": [
+   [
+    80,
+    200
+   ],
+   [
+    200,
+    400
+   ],
+   [
+    400,
+    800
+   ],
+   [
+    800,
+    1600
+   ],
+   [
+    1600,
+    3200
+   ],
+   [
+    3200,
+    6400
+   ],
+   [
+    6400,
+    10000
+   ]
+  ],
+  "ganhos_db": [
+   -0.56,
+   -0.2,
+   1.17,
+   2.51,
+   2.06,
+   1.27,
+   -3.6
+  ],
+  "distancia_espectral_db_antes": 3.561,
+  "distancia_espectral_db_depois": 1.91,
+  "centroide_original_hz": 1587,
+  "centroide_antes_hz": 1837,
+  "centroide_depois_hz": 1693,
+  "f0_original_hz": 124.2,
+  "f0_antes_hz": 123.9,
+  "f0_depois_hz": 123.9,
+  "rms_original": 0.0925,
+  "rms_depois": 0.0925,
+  "correlacao_envelope_antes": 0.514,
+  "correlacao_envelope_depois": 0.508,
+  "forca": 0.55,
+  "teto_db": 5.0,
+  "limite": "EQ espectral nao e identidade; timbre/prosodia internos seguem longe, aprovacao ouvindo"
+ },
+ "story4": {
+  "bandas_hz": [
+   [
+    80,
+    200
+   ],
+   [
+    200,
+    400
+   ],
+   [
+    400,
+    800
+   ],
+   [
+    800,
+    1600
+   ],
+   [
+    1600,
+    3200
+   ],
+   [
+    3200,
+    6400
+   ],
+   [
+    6400,
+    10000
+   ]
+  ],
+  "ganhos_db": [
+   0.05,
+   -0.08,
+   0.13,
+   0.1,
+   0.5,
+   -0.0,
+   -0.38
+  ],
+  "distancia_espectral_db_antes": 0.45,
+  "distancia_espectral_db_depois": 0.32,
+  "centroide_original_hz": 2554,
+  "centroide_antes_hz": 2689,
+  "centroide_depois_hz": 2681,
+  "f0_original_hz": 134.0,
+  "f0_antes_hz": 139.6,
+  "f0_depois_hz": 139.6,
+  "rms_original": 0.1243,
+  "rms_depois": 0.1243,
+  "correlacao_envelope_antes": 0.548,
+  "correlacao_envelope_depois": 0.556,
+  "forca": 0.55,
+  "teto_db": 5.0,
+  "limite": "EQ espectral nao e identidade; timbre/prosodia internos seguem longe, aprovacao ouvindo"
+ },
+ "story5": {
+  "bandas_hz": [
+   [
+    80,
+    200
+   ],
+   [
+    200,
+    400
+   ],
+   [
+    400,
+    800
+   ],
+   [
+    800,
+    1600
+   ],
+   [
+    1600,
+    3200
+   ],
+   [
+    3200,
+    6400
+   ],
+   [
+    6400,
+    10000
+   ]
+  ],
+  "ganhos_db": [
+   0.41,
+   -0.15,
+   -1.05,
+   -1.21,
+   -1.45,
+   -0.78,
+   -0.99
+  ],
+  "distancia_espectral_db_antes": 1.748,
+  "distancia_espectral_db_depois": 0.853,
+  "centroide_original_hz": 1525,
+  "centroide_antes_hz": 1567,
+  "centroide_depois_hz": 1514,
+  "f0_original_hz": 121.5,
+  "f0_antes_hz": 127.8,
+  "f0_depois_hz": 122.8,
+  "rms_original": 0.1143,
+  "rms_depois": 0.1143,
+  "correlacao_envelope_antes": 0.572,
+  "correlacao_envelope_depois": 0.573,
+  "forca": 0.55,
+  "teto_db": 5.0,
+  "limite": "EQ espectral nao e identidade; timbre/prosodia internos seguem longe, aprovacao ouvindo"
+ },
+ "story6": {
+  "bandas_hz": [
+   [
+    80,
+    200
+   ],
+   [
+    200,
+    400
+   ],
+   [
+    400,
+    800
+   ],
+   [
+    800,
+    1600
+   ],
+   [
+    1600,
+    3200
+   ],
+   [
+    3200,
+    6400
+   ],
+   [
+    6400,
+    10000
+   ]
+  ],
+  "ganhos_db": [
+   -0.42,
+   0.29,
+   0.24,
+   0.64,
+   -0.17,
+   0.28,
+   -0.05
+  ],
+  "distancia_espectral_db_antes": 1.15,
+  "distancia_espectral_db_depois": 0.91,
+  "centroide_original_hz": 1769,
+  "centroide_antes_hz": 1744,
+  "centroide_depois_hz": 1733,
+  "f0_original_hz": 125.3,
+  "f0_antes_hz": 125.3,
+  "f0_depois_hz": 126.0,
+  "rms_original": 0.0913,
+  "rms_depois": 0.0913,
+  "correlacao_envelope_antes": 0.775,
+  "correlacao_envelope_depois": 0.771,
+  "forca": 0.3,
+  "teto_db": 5.0,
+  "limite": "EQ espectral nao e identidade; timbre/prosodia internos seguem longe, aprovacao ouvindo"
+ },
+ "orla": {
+  "bandas_hz": [
+   [
+    80,
+    200
+   ],
+   [
+    200,
+    400
+   ],
+   [
+    400,
+    800
+   ],
+   [
+    800,
+    1600
+   ],
+   [
+    1600,
+    3200
+   ],
+   [
+    3200,
+    6400
+   ],
+   [
+    6400,
+    10000
+   ]
+  ],
+  "ganhos_db": [
+   -0.32,
+   0.14,
+   0.14,
+   1.78,
+   1.82,
+   0.55,
+   -1.75
+  ],
+  "distancia_espectral_db_antes": 2.174,
+  "distancia_espectral_db_depois": 1.122,
+  "centroide_original_hz": 1869,
+  "centroide_antes_hz": 1985,
+  "centroide_depois_hz": 1904,
+  "f0_original_hz": 132.0,
+  "f0_antes_hz": 132.8,
+  "f0_depois_hz": 132.8,
+  "rms_original": 0.1388,
+  "rms_depois": 0.1388,
+  "correlacao_envelope_antes": 0.417,
+  "correlacao_envelope_depois": 0.417,
+  "forca": 0.55,
+  "teto_db": 5.0,
+  "limite": "EQ espectral nao e identidade; timbre/prosodia internos seguem longe, aprovacao ouvindo"
+ },
+ "treino": {
+  "bandas_hz": [
+   [
+    80,
+    200
+   ],
+   [
+    200,
+    400
+   ],
+   [
+    400,
+    800
+   ],
+   [
+    800,
+    1600
+   ],
+   [
+    1600,
+    3200
+   ],
+   [
+    3200,
+    6400
+   ],
+   [
+    6400,
+    10000
+   ]
+  ],
+  "ganhos_db": [
+   -0.54,
+   0.46,
+   0.66,
+   0.59,
+   -0.04,
+   -0.35,
+   -0.26
+  ],
+  "distancia_espectral_db_antes": 2.296,
+  "distancia_espectral_db_depois": 2.028,
+  "centroide_original_hz": 2332,
+  "centroide_antes_hz": 2548,
+  "centroide_depois_hz": 2523,
+  "f0_original_hz": 138.7,
+  "f0_antes_hz": 138.7,
+  "f0_depois_hz": 139.6,
+  "rms_original": 0.1141,
+  "rms_depois": 0.1141,
+  "correlacao_envelope_antes": 0.458,
+  "correlacao_envelope_depois": 0.463,
+  "forca": 0.2,
+  "teto_db": 5.0,
+  "limite": "EQ espectral nao e identidade; timbre/prosodia internos seguem longe, aprovacao ouvindo"
+ },
+ "apresentacao": {
+  "bandas_hz": [
+   [
+    80,
+    200
+   ],
+   [
+    200,
+    400
+   ],
+   [
+    400,
+    800
+   ],
+   [
+    800,
+    1600
+   ],
+   [
+    1600,
+    3200
+   ],
+   [
+    3200,
+    6400
+   ],
+   [
+    6400,
+    10000
+   ]
+  ],
+  "ganhos_db": [
+   -1.85,
+   1.51,
+   2.6,
+   2.37,
+   1.12,
+   0.39,
+   -1.73
+  ],
+  "distancia_espectral_db_antes": 3.258,
+  "distancia_espectral_db_depois": 3.258,
+  "centroide_original_hz": 2001,
+  "centroide_antes_hz": 2205,
+  "centroide_depois_hz": 2205,
+  "f0_original_hz": 123.2,
+  "f0_antes_hz": 123.9,
+  "f0_depois_hz": 123.9,
+  "rms_original": 0.193,
+  "rms_depois": 0.1903,
+  "correlacao_envelope_antes": 0.367,
+  "correlacao_envelope_depois": 0.367,
+  "forca": 0,
+  "teto_db": 5.0,
+  "limite": "EQ espectral nao e identidade; timbre/prosodia internos seguem longe, aprovacao ouvindo",
+  "nota": "EQ descartado: piorava F0 medido/envelope; mantido ciclo8"
+ }
+}

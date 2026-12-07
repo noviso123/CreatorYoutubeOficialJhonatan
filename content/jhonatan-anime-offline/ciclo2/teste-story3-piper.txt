@@ -1,0 +1,2 @@
+file 'teste-story3-piper.seg0.wav'
+file 'teste-story3-piper.silencio0.wav'

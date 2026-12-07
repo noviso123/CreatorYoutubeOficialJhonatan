@@ -1,0 +1,178 @@
+{
+ "selfie_braco_repouso": {
+  "boca": [
+   0.64,
+   0.315
+  ],
+  "olho": [
+   0.64,
+   0.215
+  ],
+  "boca_escala": 1.0
+ },
+ "selfie_braco_gesto": {
+  "boca": [
+   0.44,
+   0.305
+  ],
+  "olho": [
+   0.43,
+   0.205
+  ],
+  "boca_escala": 1.0
+ },
+ "selfie_braco_acena": {
+  "boca": [
+   0.53,
+   0.305
+  ],
+  "olho": [
+   0.52,
+   0.205
+  ],
+  "boca_escala": 1.0
+ },
+ "selfie_braco_aponta": {
+  "boca": [
+   0.56,
+   0.305
+  ],
+  "olho": [
+   0.55,
+   0.205
+  ],
+  "boca_escala": 1.0
+ },
+ "corpo_inteiro_34": {
+  "boca": [
+   0.65,
+   0.125
+  ],
+  "olho": [
+   0.63,
+   0.085
+  ],
+  "boca_escala": 0.55
+ },
+ "costas_caminhando": {
+  "boca": [
+   0.5,
+   0.08
+  ],
+  "olho": [
+   0.5,
+   0.08
+  ],
+  "boca_escala": 0.0
+ },
+ "perfil_cozinhando": {
+  "boca": [
+   0.17,
+   0.165
+  ],
+  "olho": [
+   0.2,
+   0.125
+  ],
+  "boca_escala": 0.35
+ },
+ "perfil_despejando": {
+  "boca": [
+   0.415,
+   0.16
+  ],
+  "olho": [
+   0.43,
+   0.125
+  ],
+  "boca_escala": 0.35
+ },
+ "sentado_cama_prato": {
+  "boca": [
+   0.55,
+   0.255
+  ],
+  "olho": [
+   0.54,
+   0.185
+  ],
+  "boca_escala": 0.8
+ },
+ "sentado_areia_joelhos": {
+  "boca": [
+   0.33,
+   0.265
+  ],
+  "olho": [
+   0.32,
+   0.185
+  ],
+  "boca_escala": 0.85
+ },
+ "caminhando_34_regata": {
+  "boca": [
+   0.48,
+   0.135
+  ],
+  "olho": [
+   0.48,
+   0.095
+  ],
+  "boca_escala": 0.5
+ },
+ "perfil_caminhando_regata": {
+  "boca": [
+   0.575,
+   0.13
+  ],
+  "olho": [
+   0.56,
+   0.095
+  ],
+  "boca_escala": 0.35
+ },
+ "selfie_regata_acena": {
+  "boca": [
+   0.62,
+   0.345
+  ],
+  "olho": [
+   0.62,
+   0.245
+  ],
+  "boca_escala": 1.0
+ },
+ "treino_rosca_perfil": {
+  "boca": [
+   0.455,
+   0.135
+  ],
+  "olho": [
+   0.43,
+   0.1
+  ],
+  "boca_escala": 0.35
+ },
+ "treino_polia_perfil": {
+  "boca": [
+   0.815,
+   0.24
+  ],
+  "olho": [
+   0.8,
+   0.205
+  ],
+  "boca_escala": 0.35
+ },
+ "treino_supino": {
+  "boca": [
+   0.685,
+   0.36
+  ],
+  "olho": [
+   0.71,
+   0.335
+  ],
+  "boca_escala": 0.3
+ }
+}

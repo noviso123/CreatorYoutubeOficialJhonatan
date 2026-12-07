@@ -1,0 +1,57 @@
+{
+ "texto": "Hoje foi corrido, galera. Organizei minhas redes, preparei meu primeiro post e finalmente cheguei por aqui. Top demais!",
+ "audio": "content/jhonatan-anime-offline/ciclo9/voz/noite2-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "rodape",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "selfie_braco_gesto",
+   "cenario": "orla_noite_feira",
+   "altura_frac": 0.907,
+   "topo_frac": 0.0,
+   "fundo_zoom": 1.1,
+   "fundo_y": 0.3
+  },
+  {
+   "t": 3.5,
+   "pose": "selfie_braco_repouso",
+   "cenario": "orla_noite_feira",
+   "altura_frac": 0.958,
+   "topo_frac": -0.02,
+   "fundo_zoom": 1.14,
+   "fundo_y": 0.3
+  },
+  {
+   "t": 7.0,
+   "pose": "selfie_braco_gesto",
+   "cenario": "orla_noite_feira",
+   "altura_frac": 1.008,
+   "topo_frac": -0.03,
+   "fundo_zoom": 1.18,
+   "fundo_y": 0.3
+  }
+ ],
+ "legenda_frases": [
+  [
+   0,
+   2.5,
+   "Hoje foi corrido, galera."
+  ],
+  [
+   2.5,
+   5.5,
+   "Organizei minhas redes,"
+  ],
+  [
+   5.5,
+   8.5,
+   "preparei meu primeiro post e finalmente cheguei por aqui."
+  ],
+  [
+   8.5,
+   10,
+   "Top demais!"
+  ]
+ ]
+}

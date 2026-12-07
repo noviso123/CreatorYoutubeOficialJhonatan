@@ -1,0 +1,22 @@
+# CreatorYoutube — dependências OPCIONAIS da voz Kokoro (TTS offline alternativo).
+# NÃO faz parte do requirements.txt principal: o Kokoro precisa do PyTorch
+# (~2,1 GB de venv instalado) e só é usado por robots/kokoro_tts.py.
+# O motor padrão de vozes do projeto é o Piper (requirements.txt).
+#
+# Instalar DEPOIS do requirements.txt, com o PyTorch SOMENTE-CPU
+# (sem isso o pip baixa a versão CUDA, de vários GB):
+#   Windows:  .venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+#             .venv\Scripts\python.exe -m pip install -r requirements-kokoro.txt
+#   Linux:    .venv/bin/python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+#             .venv/bin/python -m pip install -r requirements-kokoro.txt
+#
+# Na primeira execução, o Kokoro baixa o modelo hexgrad/Kokoro-82M (~310 MB,
+# cache em %USERPROFILE%\.cache\huggingface ou ~/.cache/huggingface) — uma
+# única vez com internet; depois a narração é 100% offline.
+# Versões validadas nesta VM em 06/12/2026 (Python 3.12.3).
+
+kokoro==0.9.4
+spacy==3.8.18
+phonemizer-fork==3.3.2
+espeakng-loader==0.2.4
+transformers==5.26.0

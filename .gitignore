@@ -30,3 +30,14 @@ content/*.json
 content/.agendador_grade.lock
 content/current-topic-dir.txt
 robots/current-topic-dir.txt
+
+# Midia gerada, frames de dataset e caches do gerador offline (nao versionar)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+content/voz-miles-cache/
+content/voz-miles-dataset/*.wav
+content/jhonatan-anime-offline/**/frames/
+content/jhonatan-anime-offline/**/frames-*/

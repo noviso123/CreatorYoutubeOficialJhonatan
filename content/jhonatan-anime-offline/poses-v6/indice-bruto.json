@@ -1,0 +1,306 @@
+{
+ "selfie_repouso": {
+  "arquivo": "sprites/selfie_repouso.png",
+  "folha": "media-generation-poses-v6-selfie-falando-0-4e140905-2ef6-4311-8514-bfbc75931d3f.webp",
+  "painel": 0,
+  "cortes": [
+   754,
+   818
+  ],
+  "caixa_painel": [
+   0,
+   46,
+   693,
+   791
+  ],
+  "tamanho": [
+   693,
+   745
+  ]
+ },
+ "selfie_gesto": {
+  "arquivo": "sprites/selfie_gesto.png",
+  "folha": "media-generation-poses-v6-selfie-falando-0-4e140905-2ef6-4311-8514-bfbc75931d3f.webp",
+  "painel": 1,
+  "cortes": [
+   754,
+   818
+  ],
+  "caixa_painel": [
+   65,
+   48,
+   802,
+   790
+  ],
+  "tamanho": [
+   737,
+   742
+  ]
+ },
+ "selfie_aponta": {
+  "arquivo": "sprites/selfie_aponta.png",
+  "folha": "media-generation-poses-v6-selfie-falando-0-4e140905-2ef6-4311-8514-bfbc75931d3f.webp",
+  "painel": 2,
+  "cortes": [
+   754,
+   818
+  ],
+  "caixa_painel": [
+   92,
+   29,
+   690,
+   782
+  ],
+  "tamanho": [
+   598,
+   753
+  ]
+ },
+ "selfie_duas_maos": {
+  "arquivo": "sprites/selfie_duas_maos.png",
+  "folha": "media-generation-poses-v6-selfie-falando-0-4e140905-2ef6-4311-8514-bfbc75931d3f.webp",
+  "painel": 3,
+  "cortes": [
+   754,
+   818
+  ],
+  "caixa_painel": [
+   62,
+   29,
+   782,
+   782
+  ],
+  "tamanho": [
+   720,
+   753
+  ]
+ },
+ "caminhando1": {
+  "arquivo": "sprites/caminhando1.png",
+  "folha": "media-generation-poses-v6-caminhando-0-24633afc-e592-4dd8-bbf5-f35d006125cc.webp",
+  "painel": 0,
+  "cortes": [
+   785,
+   806
+  ],
+  "caixa_painel": [
+   206,
+   40,
+   596,
+   772
+  ],
+  "tamanho": [
+   390,
+   732
+  ]
+ },
+ "caminhando2": {
+  "arquivo": "sprites/caminhando2.png",
+  "folha": "media-generation-poses-v6-caminhando-0-24633afc-e592-4dd8-bbf5-f35d006125cc.webp",
+  "painel": 1,
+  "cortes": [
+   785,
+   806
+  ],
+  "caixa_painel": [
+   184,
+   40,
+   579,
+   776
+  ],
+  "tamanho": [
+   395,
+   736
+  ]
+ },
+ "caminhando3": {
+  "arquivo": "sprites/caminhando3.png",
+  "folha": "media-generation-poses-v6-caminhando-0-24633afc-e592-4dd8-bbf5-f35d006125cc.webp",
+  "painel": 2,
+  "cortes": [
+   785,
+   806
+  ],
+  "caixa_painel": [
+   205,
+   31,
+   602,
+   754
+  ],
+  "tamanho": [
+   397,
+   723
+  ]
+ },
+ "caminhando4": {
+  "arquivo": "sprites/caminhando4.png",
+  "folha": "media-generation-poses-v6-caminhando-0-24633afc-e592-4dd8-bbf5-f35d006125cc.webp",
+  "painel": 3,
+  "cortes": [
+   785,
+   806
+  ],
+  "caixa_painel": [
+   195,
+   32,
+   593,
+   755
+  ],
+  "tamanho": [
+   398,
+   723
+  ]
+ },
+ "cozinhando1": {
+  "arquivo": "sprites/cozinhando1.png",
+  "folha": "media-generation-poses-v6-cozinhando-comendo-0-b09afda1-14b5-4c06-ac1b-7a8db4bf9f0f.webp",
+  "painel": 0,
+  "cortes": [
+   775,
+   800
+  ],
+  "caixa_painel": [
+   250,
+   29,
+   593,
+   800
+  ],
+  "tamanho": [
+   343,
+   771
+  ]
+ },
+ "cozinhando2": {
+  "arquivo": "sprites/cozinhando2.png",
+  "folha": "media-generation-poses-v6-cozinhando-comendo-0-b09afda1-14b5-4c06-ac1b-7a8db4bf9f0f.webp",
+  "painel": 1,
+  "cortes": [
+   775,
+   800
+  ],
+  "caixa_painel": [
+   226,
+   33,
+   571,
+   800
+  ],
+  "tamanho": [
+   345,
+   767
+  ]
+ },
+ "segurando_prato": {
+  "arquivo": "sprites/segurando_prato.png",
+  "folha": "media-generation-poses-v6-cozinhando-comendo-0-b09afda1-14b5-4c06-ac1b-7a8db4bf9f0f.webp",
+  "painel": 2,
+  "cortes": [
+   775,
+   800
+  ],
+  "caixa_painel": [
+   277,
+   42,
+   512,
+   773
+  ],
+  "tamanho": [
+   235,
+   731
+  ]
+ },
+ "comendo_sentado": {
+  "arquivo": "sprites/comendo_sentado.png",
+  "folha": "media-generation-poses-v6-cozinhando-comendo-0-b09afda1-14b5-4c06-ac1b-7a8db4bf9f0f.webp",
+  "painel": 3,
+  "cortes": [
+   775,
+   800
+  ],
+  "caixa_painel": [
+   185,
+   127,
+   625,
+   769
+  ],
+  "tamanho": [
+   440,
+   642
+  ]
+ },
+ "sentado_gesto": {
+  "arquivo": "sprites/sentado_gesto.png",
+  "folha": "media-generation-poses-v6-sentado-treino-0-8bb785cc-3606-4b48-8479-7e88f19fe39d.webp",
+  "painel": 0,
+  "cortes": [
+   811,
+   658
+  ],
+  "caixa_painel": [
+   0,
+   40,
+   742,
+   644
+  ],
+  "tamanho": [
+   742,
+   604
+  ]
+ },
+ "sentado_repouso": {
+  "arquivo": "sprites/sentado_repouso.png",
+  "folha": "media-generation-poses-v6-sentado-treino-0-8bb785cc-3606-4b48-8479-7e88f19fe39d.webp",
+  "painel": 1,
+  "cortes": [
+   811,
+   658
+  ],
+  "caixa_painel": [
+   89,
+   37,
+   546,
+   646
+  ],
+  "tamanho": [
+   457,
+   609
+  ]
+ },
+ "treino_baixo": {
+  "arquivo": "sprites/treino_baixo.png",
+  "folha": "media-generation-poses-v6-sentado-treino-0-8bb785cc-3606-4b48-8479-7e88f19fe39d.webp",
+  "painel": 2,
+  "cortes": [
+   811,
+   658
+  ],
+  "caixa_painel": [
+   300,
+   11,
+   657,
+   909
+  ],
+  "tamanho": [
+   357,
+   898
+  ]
+ },
+ "treino_alto": {
+  "arquivo": "sprites/treino_alto.png",
+  "folha": "media-generation-poses-v6-sentado-treino-0-8bb785cc-3606-4b48-8479-7e88f19fe39d.webp",
+  "painel": 3,
+  "cortes": [
+   811,
+   658
+  ],
+  "caixa_painel": [
+   70,
+   18,
+   546,
+   942
+  ],
+  "tamanho": [
+   476,
+   924
+  ]
+ }
+}

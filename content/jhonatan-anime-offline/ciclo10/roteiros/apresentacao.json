@@ -1,0 +1,88 @@
+{
+ "texto": "Eu sou o Jhonatan. Sou CLT, vivo na correria de Transcol, trabalho e trânsito. Tirei 30 dias de férias e vou ficar 100% focado nas redes sociais pra mudar minha vida. Meu sonho é pedir conta e não voltar pra CLT. Me segue, se inscreve e bora comigo?",
+ "audio": "content/jhonatan-anime-offline/ciclo10/voz/apresentacao-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "caixinha",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "sentado_chao_gym",
+   "painel": "apresentacao_integrado",
+   "cenario": "areia_proximas",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.0
+  },
+  {
+   "t": 2.5,
+   "pose": "selfie_sentado_gym",
+   "painel": "apresentacao_integrado",
+   "cenario": "areia_proximas",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.033
+  },
+  {
+   "t": 6.0,
+   "pose": "selfie_sentado_gym",
+   "painel": "apresentacao_integrado",
+   "cenario": "areia_proximas",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.067
+  },
+  {
+   "t": 9.0,
+   "pose": "selfie_sentado_gym",
+   "painel": "apresentacao_integrado",
+   "cenario": "areia_proximas",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.1
+  }
+ ],
+ "legenda_frases": [
+  [
+   0,
+   1.4,
+   "Eu sou o Jhonatan."
+  ],
+  [
+   1.4,
+   3.2,
+   "CLT, na correria de Transcol,"
+  ],
+  [
+   3.2,
+   4.6,
+   "trabalho e transito."
+  ],
+  [
+   4.6,
+   6.2,
+   "Tirei 30 dias de ferias"
+  ],
+  [
+   6.2,
+   8.2,
+   "pra mudar minha vida."
+  ],
+  [
+   8.2,
+   10.0,
+   "Bora comigo?"
+  ]
+ ]
+}

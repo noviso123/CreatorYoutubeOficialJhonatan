@@ -1,0 +1,48 @@
+{
+ "texto": "Café tomado, agora caminhando aqui pelo calçadão, indo treinar. Hoje é bíceps, tríceps e peito, bora comigo.",
+ "audio": "content/jhonatan-anime-offline/ciclo7/voz/orla-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "rodape",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "caminhando_34_regata",
+   "cenario": "orla",
+   "altura_frac": 0.9,
+   "topo_frac": 0.02,
+   "desloc_x": -0.05,
+   "fundo_zoom": 1.08
+  },
+  {
+   "t": 5.0,
+   "pose": "perfil_caminhando_regata",
+   "cenario": "orla",
+   "altura_frac": 0.95,
+   "topo_frac": 0.02,
+   "desloc_x": 0.05,
+   "fundo_zoom": 1.1
+  }
+ ],
+ "legenda_frases": [
+  [
+   0,
+   2.5,
+   "Café tomado, agora caminhando aqui pelo calçadão,"
+  ],
+  [
+   2.5,
+   5.0,
+   "indo treinar."
+  ],
+  [
+   5.0,
+   8.5,
+   "Hoje é bíceps, tríceps e peito,"
+  ],
+  [
+   8.5,
+   10,
+   "bora comigo."
+  ]
+ ]
+}

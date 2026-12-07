@@ -1,0 +1,2 @@
+file 'recriacao-story6-v6b.seg0.wav'
+file 'recriacao-story6-v6b.silencio0.wav'

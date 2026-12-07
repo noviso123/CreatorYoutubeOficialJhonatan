@@ -21,9 +21,13 @@ Alvos de duração (medidos com tema de 2 palavras; ver
 - gancho: 1 frase curta (<=6 palavras com tema de até 3 palavras),
   sempre com gatilho de 2ª pessoa ("você"/"descubra", regra R2 do
   playbook §1) e dentro de 2,6 s de fala;
-- Short total: ~244-300 palavras (~85-120 s a 2,5 pal/s; ~75-92 s de
-  TTS real a 3,25 pal/s), dentro da faixa do playbook §2 (75-120 s) e
-  de ``robots/roteiro.py`` (199-318 palavras);
+- Short total (investigação/narração): ~244-300 palavras (~85-120 s a
+  2,5 pal/s; ~75-92 s de TTS real a 3,25 pal/s), dentro da faixa do
+  playbook §2 (75-120 s) e de ``robots/roteiro.py`` (199-318 palavras);
+- Short total (novela/drama, nicho "drama"): ~160-195 palavras
+  faladas (~52-60 s de TTS a 3,25 pal/s), em diálogo com falas por
+  personagem (ver ``TEMPLATES_NOVELA_SHORT``) — o alvo do piloto de
+  60 s do drama-shorts-play;
 - CTA final SEM o tema literal: o bloco final precisa ter baixa
   sobreposição de palavras com o gancho, senão ``robots/roteiro.py``
   (loop de truncamento, ``while len(blocos) > 5``) o remove por
@@ -32,8 +36,266 @@ Alvos de duração (medidos com tema de 2 palavras; ver
 Longo: 6 atos (abertura / contexto / evidência / virada / desfecho /
 cta), cada cena com 40-90 palavras (faixa de
 ``validar_roteiro_longo``), texto, busca visual em inglês e capítulo.
+
+Novela/drama (Short ~60 s, nicho "drama"): 8 fases com os MESMOS
+nomes (compatibilidade com orquestrador/validador), mas o conteúdo é
+diálogo de novela — falas marcadas por personagem, zero narração em
+3ª pessoa — no arquétipo do canal drama-shorts-play (humilhação →
+escalada → revelação → demissão), com o elenco aprovado do piloto:
+Luna (faxineira / presidente), Rafael (gerente antagonista) e Dona
+Célia (defensora / dona do prédio). Cada bloco tem:
+
+- ``texto``: só falas, no formato ``NOME: "fala"`` (uma por linha);
+  é o texto legível do roteiro, NÃO o texto falado pelo TTS — o
+  rótulo do falante não é fala e deve ser removido antes de
+  sintetizar (usar ``falas[].fala``);
+- ``falas``: lista ``[{"personagem", "personagem_slug", "fala"}]`` —
+  é o contrato com os próximos agentes: o agente de vozes sintetiza
+  uma fala por vez com a voz do personagem, e o agente de
+  personagens/imagem usa ``personagem_slug`` + ``cena`` para
+  enquadrar quem fala;
+- ``cena``: direção de cena (lugar, ação, reação) — nunca falada,
+  só orienta imagem/animação.
+
+Calibragem (contada nas falas, sem os rótulos): cada fase tem 3
+variantes com contagens próximas, de modo que QUALQUER combinação
+(índice por hash de tema/canal) totaliza 168–182 palavras faladas
+(~52–56 s de TTS a 3,25 pal/s; ~67–73 s a 2,5 pal/s), dentro do alvo
+do piloto de ~60 s / 160–195 palavras. Gancho: usa o tema COMPLETO
+(verbo + sujeito + revelação), nunca truncado às 3 primeiras
+palavras — quando o tema tem mais de 16 palavras, usa uma frase
+completa de reposição em vez de cortar o tema no meio. CTA: sempre
+pede a próxima parte da saga ("Comenta PARTE {n}").
 """
 from __future__ import annotations
+
+import re
+
+from .ganchos import nicho_do_canal
+
+# Elenco aprovado do drama (fichas v4): nome de exibição -> slug.
+ELENCO_NOVELA: dict[str, str] = {
+    "Luna": "luna",
+    "Rafael": "rafael",
+    "Dona Célia": "dona-celia",
+}
+
+# Linguagem de investigação/documentário — proibida nos blocos de
+# novela (S3: aparecia em 7 de 8 blocos). O validador do agente e
+# ``validar_roteiro_short`` sinalizam qualquer ocorrência.
+PALAVRAS_PROIBIDAS_NOVELA = (
+    "arquivo", "arquivos", "documento", "documentos", "registro",
+    "registros", "versão oficial", "versao oficial", "evidência",
+    "evidencia", "investigação", "investigacao", "dossiê", "dossie",
+    "caso", "relato", "testemunha", "prova",
+)
+
+# Gancho de novela: tema completo vira frase de abertura (até 16
+# palavras). Acima disso, frase completa de reposição — nunca um
+# corte no meio da frase.
+NOVELA_GANCHO_MAX_PALAVRAS_TEMA = 16
+NOVELA_GANCHO_REPOSICAO = (
+    'LUNA: "Tudo o que ele fez comigo hoje vai ter volta!"'
+)
+
+# Direção de cena por fase (nunca falada; orienta imagem/animação).
+CENAS_NOVELA: dict[str, str] = {
+    "gancho": "Close na Luna, de frente para a câmera, no escritório do prédio.",
+    "contexto": "Escritório do prédio, manhã — Rafael grita com Luna diante dos funcionários.",
+    "evidencia_1": "Rafael aponta o dedo para Luna; os funcionários olham sem reagir.",
+    "evidencia_2": "Rafael ameaça demitir Luna; ela segura o balde e não baixa a cabeça.",
+    "contraponto": "Luna respira fundo; Rafael ri, certo de que manda em tudo.",
+    "virada": "Sala da presidência — Rafael entra sorrindo achando que vai ser promovido; Luna está sentada na cadeira da presidência; Dona Célia segura a escritura do prédio.",
+    "consequencia": "Na sala da presidência — Rafael pálido diante de Dona Célia; Luna sorri aliviada.",
+    "cta": "Luna e Dona Célia juntas, olhando para a câmera.",
+}
+
+# Templates de novela: 3 variantes por fase. Contagem de palavras
+# faladas (sem os rótulos "NOME:") por fase — gancho 14–19, contexto
+# 25–26, evidencia_1 23–25, evidencia_2 22, contraponto 18–20,
+# virada 22–23, consequencia 21–23, cta 23–24. Total de qualquer
+# combinação: 168–182 palavras.
+TEMPLATES_NOVELA_SHORT: dict[str, list[str]] = {
+    "gancho": [
+        'LUNA: "{tema}!"',
+        'LUNA: "Você vai ver: {tema}!"',
+        'DONA CÉLIA: "{tema} E hoje ele vai descobrir!"',
+    ],
+    "contexto": [
+        'RAFAEL: "Olha só quem chegou atrasada de novo! Pega o balde e some da minha frente!"\n'
+        'LUNA: "Desculpa, Rafael. Eu só vim limpar o escritório antes da reunião."',
+        'RAFAEL: "Luna! O chão está imundo e a reunião começa em dez minutos!"\n'
+        'LUNA: "Eu já estou limpando tudo, Rafael. Ninguém me avisou da reunião de hoje."',
+        'RAFAEL: "Faxineira! Tem café derramado no corredor e a visita importante já chega agora!"\n'
+        'LUNA: "Pode deixar, Rafael. Eu limpo o corredor inteiro antes da visita chegar."',
+    ],
+    "evidencia_1": [
+        'RAFAEL: "Limpar? Você não passa de uma faxineira! Aqui quem manda sou eu!"\n'
+        'LUNA: "Eu sei o meu lugar, Rafael. Mas ninguém merece ser tratado assim."',
+        'RAFAEL: "Você é só a faxineira! Não ouse me responder na frente de todo mundo!"\n'
+        'LUNA: "Eu só pedi respeito, Rafael. Eu trabalho aqui como todo mundo."',
+        'RAFAEL: "Some da minha frente! Faxineira não fala com gerente, faxineira obedece!"\n'
+        'LUNA: "Eu obedeço, Rafael. Mas humilhar ninguém nunca foi parte do meu trabalho."',
+    ],
+    "evidencia_2": [
+        'RAFAEL: "Então some! E se reclamar, está na rua antes do almoço!"\n'
+        'LUNA: "Todo mundo viu, Rafael. Um dia você vai se arrepender disso."',
+        'RAFAEL: "Está demitida! Pega suas coisas e some deste prédio agora mesmo!"\n'
+        'LUNA: "Demitida por quê? Eu não fiz nada além do meu trabalho!"',
+        'RAFAEL: "Ria, pode rir! Amanhã tem outra faxineira no seu lugar!"\n'
+        'LUNA: "Eu não estou rindo, Rafael. Só estou esperando a sua vez chegar."',
+    ],
+    "contraponto": [
+        'LUNA: "Será que vale a pena aguentar tudo isso calada?"\n'
+        'RAFAEL: "Claro que vale! Sem mim, esse prédio não funciona!"',
+        'LUNA: "E se eu contar quem eu sou de verdade?"\n'
+        'RAFAEL: "Você? Uma faxineira? Para de sonhar e volta ao trabalho!"',
+        'LUNA: "Respira, Luna. Deixa ele falar... a verdade chega na hora certa."\n'
+        'RAFAEL: "A verdade é que sem mim nada aqui funciona!"',
+    ],
+    "virada": [
+        'LUNA: "Rafael, a presidência queria ver você agora. Sente-se: a presidente desta empresa sou eu!"\n'
+        'RAFAEL: "O quê? Você sentada na cadeira da presidência?"',
+        'DONA CÉLIA: "Rafael, esta é a sala da presidência. E esta é a escritura do prédio!"\n'
+        'LUNA: "E a presidente que você humilhou sou eu, Rafael!"',
+        'RAFAEL: "Bom dia! Vim à sala da presidência assinar a minha promoção!"\n'
+        'LUNA: "A reunião de hoje é sobre a sua demissão, Rafael. Sente-se!"',
+    ],
+    "consequencia": [
+        'DONA CÉLIA: "Rafael, a partir de hoje você está demitido."\n'
+        'RAFAEL: "Me desculpa! Eu não sabia quem ela era!"\n'
+        'LUNA: "Ninguém mais será humilhado aqui. Eu garanto."',
+        'DONA CÉLIA: "Você está demitido, Rafael. E vai pedir desculpas a cada funcionário!"\n'
+        'RAFAEL: "Por favor, Dona Célia! Eu preciso deste emprego, me desculpa!"',
+        'DONA CÉLIA: "Segurança! Acompanhem o Rafael até a porta. Ele não trabalha mais aqui."\n'
+        'LUNA: "Obrigada, Dona Célia. Ninguém mais vai passar por isso aqui."',
+    ],
+    "cta": [
+        'LUNA: "Comenta PARTE {proxima_parte} que eu mostro o que o Rafael fez depois da demissão!"\n'
+        'DONA CÉLIA: "E segue o canal para não perder a continuação!"',
+        'LUNA: "Comenta PARTE {proxima_parte}: você acha que o Rafael merece uma segunda chance?"\n'
+        'DONA CÉLIA: "Segue o canal! A continuação vem com uma surpresa maior ainda!"',
+        'LUNA: "Quer ver o que aconteceu com o Rafael? Comenta PARTE {proxima_parte} agora!"\n'
+        'DONA CÉLIA: "E ativa o sininho, porque a parte {proxima_parte} vai chocar todo mundo!"',
+    ],
+}
+
+
+def eh_novela(canal: str = "", nicho: str | None = None) -> bool:
+    """True quando o Short é de novela/drama (nicho "drama").
+
+    O nicho vem do mapa fixo dos 5 canais (``ganchos.CANAIS_NICHO``);
+    ``nicho`` explícito vence o canal. Outros nichos continuam no
+    caminho de investigação/narração de antes.
+    """
+    if nicho:
+        return str(nicho).strip().lower() == "drama"
+    return nicho_do_canal(canal) == "drama" if canal else False
+
+
+_RE_FALA = re.compile(
+    r"^\s*(Luna|Rafael|Dona Célia)\s*:\s*\"?(.+?)\"?\s*$",
+    flags=re.I | re.M,
+)
+
+
+def extrair_falas_bloco(texto: str) -> list[dict[str, str]]:
+    """Extrai as falas de um bloco ``NOME: "fala"``.
+
+    Devolve ``[{"personagem", "personagem_slug", "fala"}]`` — o mesmo
+    formato de ``falas`` da fábrica de novelas
+    (``robots/fabrica_novela_2d.py``: ``{"char", "text"}``), com o
+    nome de exibição no lugar do slug. Linhas sem falante (narração)
+    são ignoradas; texto sem falas devolve lista vazia.
+    """
+    falas: list[dict[str, str]] = []
+    for m in _RE_FALA.finditer(str(texto or "")):
+        nome = m.group(1).strip()
+        # Normaliza a capitalização ("dona célia" -> "Dona Célia").
+        nome = next(
+            (n for n in ELENCO_NOVELA if n.lower() == nome.lower()),
+            nome,
+        )
+        fala = re.sub(r"\s+", " ", m.group(2).strip()).strip("\"' ")
+        if not fala:
+            continue
+        falas.append(
+            {
+                "personagem": nome,
+                "personagem_slug": ELENCO_NOVELA.get(nome, nome.lower()),
+                "fala": fala,
+            }
+        )
+    return falas
+
+
+def palavras_faladas(blocos: list) -> int:
+    """Palavras faladas de um roteiro (falas, sem rótulos; sem falas,
+    conta o texto). É a contagem que calibra a duração de TTS."""
+    total = 0
+    for b in blocos:
+        if not isinstance(b, dict):
+            continue
+        falas = b.get("falas") or []
+        if falas:
+            total += sum(len(str(f.get("fala") or "").split()) for f in falas if isinstance(f, dict))
+        else:
+            total += len(str(b.get("texto") or b.get("text") or "").split())
+    return total
+
+
+def _gancho_novela(tema: str, indice: int = 0, semente: int = 0) -> str:
+    """Gancho de novela com o tema COMPLETO (nunca truncado).
+
+    O tema vira frase de abertura dentro de um template de fala; a
+    rotação é só por (índice + semente), sem memória de uso — a mesma
+    entrada sempre gera o mesmo gancho. Tema com mais de 16 palavras
+    não cabe num gancho: usa a frase completa de reposição.
+    """
+    tema = (tema or "este assunto").strip()
+    modelos = TEMPLATES_NOVELA_SHORT["gancho"]
+    if len(tema.split()) > NOVELA_GANCHO_MAX_PALAVRAS_TEMA:
+        return NOVELA_GANCHO_REPOSICAO
+    idx = (int(indice) + int(semente or 0)) % len(modelos)
+    return modelos[idx].format(tema=tema)
+
+
+def bloco_short_estruturado(
+    fase: str,
+    tema: str,
+    indice: int = 0,
+    semente: int = 0,
+    canal: str = "",
+    fatos: dict | None = None,
+    nicho: str | None = None,
+    proxima_parte: int = 3,
+) -> dict:
+    """Bloco do Short com falas e cena: ``{fase, texto, falas, cena}``.
+
+    Novela/drama: templates de diálogo (``TEMPLATES_NOVELA_SHORT``)
+    + direção de cena; demais nichos: o texto de antes, com
+    ``falas``/``cena`` vazios. ``proxima_parte`` é o número da
+    próxima parte da saga pedida no CTA (padrão 3: o piloto validado
+    em S3 é a parte 2).
+    """
+    fase = str(fase or "contexto").strip().lower()
+    tema = (tema or "este assunto").strip()
+    if eh_novela(canal, nicho):
+        if fase == "gancho":
+            texto = _gancho_novela(tema, indice, semente)
+        else:
+            modelos = TEMPLATES_NOVELA_SHORT.get(fase) or TEMPLATES_NOVELA_SHORT["contexto"]
+            idx = (int(indice) + int(semente or 0)) % len(modelos)
+            texto = modelos[idx].format(tema=tema, proxima_parte=int(proxima_parte or 3))
+        return {
+            "fase": fase,
+            "texto": texto,
+            "falas": extrair_falas_bloco(texto),
+            "cena": CENAS_NOVELA.get(fase, ""),
+        }
+    texto = bloco_short(fase, tema, indice, semente, canal, fatos)
+    return {"fase": fase, "texto": texto, "falas": [], "cena": ""}
+
 
 # Ordem das fases do Short (8 blocos progressivos).
 FASES_SHORT = [
@@ -163,19 +425,56 @@ FASES_LONGO = ["abertura", "contexto", "evidencia", "evidencia", "virada", "desf
 
 
 def _tema_gancho(tema: str) -> str:
-    """Tema curto para o gancho: no máximo as 3 primeiras palavras.
+    """Tema para o gancho, SEM truncar no meio da frase.
 
-    O gancho precisa caber em 2,6 s de fala (<=6 palavras); com temas
-    longos ("o arquivo secreto da CIA") o tema inteiro estouraria o
-    limite, então o gancho usa só o começo do tema.
+    O gancho curto aceita no máximo 6 palavras. Regra (S3): o tema
+    nunca é cortado no meio da frase — o corte antigo ("A faxineira
+    é") produzia ganchos gramaticalmente quebrados ("Todo mundo errou
+    sobre faxineira é?"). Por isso:
+
+    - tema com até 6 palavras: usa o tema inteiro;
+    - tema longo: usa só a primeira oração completa (corte apenas em
+      fronteira de oração — vírgula, ponto-e-vírgula ou conjunção/
+      preposição que abre oração subordinada), com 3–6 palavras e sem
+      terminar em artigo, preposição ou conjunção;
+    - sem oração completa aproveitável: devolve a frase completa
+      genérica "esta história" — nunca um fragmento do tema.
     """
-    palavras = str(tema or "este assunto").strip().split()
-    palavras = [p.strip(".,;:!?()[]{}\"'") for p in palavras]
+    _FECHAMENTOS_INVALIDOS = {
+        "a", "o", "as", "os", "um", "uma", "de", "do", "da", "dos", "das",
+        "em", "no", "na", "nos", "nas", "para", "por", "com", "que", "e",
+        "é", "sem", "se", "ou", "mas", "quando", "ao", "à",
+    }
+    tema_limpo = str(tema or "este assunto").strip()
+    palavras = [p.strip(".,;:!?()[]{}\"'") for p in tema_limpo.split()]
     palavras = [p for p in palavras if p]
-    return " ".join(palavras[:3]) if palavras else "este assunto"
+    if not palavras:
+        return "este assunto"
+    if len(palavras) <= 6:
+        return " ".join(palavras)
+    # Candidatos de corte em fronteira de oração, do mais longo ao
+    # mais curto: primeira oração antes de vírgula/ponto-e-vírgula ou
+    # antes de uma conjunção/preposição que abre oração subordinada.
+    _LIMITES_ORACAO = (
+        ",", ";", " sem ", " e ", " que ", " quando ", " para ", " com ",
+        " mas ", " onde ", " porque ",
+    )
+    texto = " ".join(palavras)
+    texto_baixo = texto.lower()
+    cortes: list[int] = []
+    for limite in _LIMITES_ORACAO:
+        idx = texto_baixo.find(limite)
+        if idx > 0:
+            cortes.append(idx)
+    for idx in sorted(set(cortes), reverse=True):
+        pedaco = texto[:idx].strip(" ,;")
+        pedaco_palavras = pedaco.split()
+        if 3 <= len(pedaco_palavras) <= 6 and pedaco_palavras[-1].lower() not in _FECHAMENTOS_INVALIDOS:
+            return pedaco
+    return "esta história"
 
 
-def bloco_short(fase: str, tema: str, indice: int = 0, semente: int = 0, canal: str = "", fatos: dict | None = None) -> str:
+def bloco_short(fase: str, tema: str, indice: int = 0, semente: int = 0, canal: str = "", fatos: dict | None = None, nicho: str | None = None, proxima_parte: int = 3) -> str:
     """Texto de um bloco do Short para ``fase`` e ``tema``.
 
     Rotação por índice: ``(indice + semente) % len(modelos)`` — a
@@ -183,13 +482,22 @@ def bloco_short(fase: str, tema: str, indice: int = 0, semente: int = 0, canal: 
     usarem templates diferentes para o mesmo tema. Sem semente, o
     comportamento é idêntico ao anterior (só ``indice``).
 
-    A fase ``gancho`` é montada por composição
+    Nicho drama: usa os templates de novela (diálogo com falas por
+    personagem, gancho com o tema completo, CTA de saga) em vez dos
+    templates de investigação — ver ``bloco_short_estruturado`` para
+    a versão com ``falas`` e ``cena``. A fase ``gancho`` fora da
+    novela é montada por composição
     (``bancos.ganchos.compor_gancho``: abertura × núcleo × fecho,
     dentro de 2,6 s); os 6 templates de ``TEMPLATES_SHORT["gancho"]``
     ficam como fallback caso a composição não esteja disponível.
     """
     fase = str(fase or "contexto").strip().lower()
     tema = (tema or "este assunto").strip()
+    if eh_novela(canal, nicho):
+        return bloco_short_estruturado(
+            fase, tema, indice, semente, canal, fatos,
+            nicho=nicho, proxima_parte=proxima_parte,
+        )["texto"]
     if fase == "gancho":
         try:
             from .ganchos import compor_gancho as _compor

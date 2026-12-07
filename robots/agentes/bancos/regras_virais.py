@@ -21,6 +21,23 @@ SHORT_DURACAO_MAX_SEGUNDOS = 120
 LONGO_PALAVRAS_MIN_POR_CENA = 40
 LONGO_PALAVRAS_MAX_POR_CENA = 90
 
+# Short de novela/drama (~60 s, diálogo com falas por personagem):
+# 160–195 palavras faladas. A duração é medida nas falas (sem os
+# rótulos "NOME:"), e o gancho pode ter até 20 palavras porque carrega
+# o tema completo como frase — nunca truncado no meio (S3).
+NOVELA_DURACAO_MIN_SEGUNDOS = 50
+NOVELA_DURACAO_MAX_SEGUNDOS = 75
+NOVELA_PALAVRAS_MIN = 160
+NOVELA_PALAVRAS_MAX = 195
+NOVELA_GANCHO_MAX_PALAVRAS = 20
+
+# Linguagem de investigação/documentário, proibida na novela (S3).
+PALAVRAS_PROIBIDAS_NOVELA_VALIDACAO = (
+    "arquivo", "arquivos", "documento", "documentos", "registro",
+    "registros", "versão oficial", "versao oficial", "evidência",
+    "evidencia", "investigação", "investigacao", "dossiê", "dossie",
+)
+
 REGRAS_RETENCAO = [
     "Abrir com o gancho em até 2,6 s, sem introdução nem saudação.",
     "Reabrir um loop de curiosidade antes de fechar o anterior (loop aberto).",
@@ -63,8 +80,26 @@ def encurtar_gancho(texto: str) -> str:
     return " ".join(palavras[:GANCHO_MAX_PALAVRAS]) + "?"
 
 
+def _palavras_faladas_bloco(bloco: dict) -> int:
+    """Palavras faladas de um bloco: falas (sem rótulos) quando há
+    diálogo, senão o texto. É a contagem que calibra o TTS."""
+    falas = bloco.get("falas") or []
+    if falas:
+        return sum(
+            len(str(f.get("fala") or "").split())
+            for f in falas if isinstance(f, dict)
+        )
+    return len(str(bloco.get("texto") or bloco.get("text") or "").split())
+
+
 def validar_roteiro_short(blocos: list) -> list[str]:
-    """Valida blocos de Short contra o playbook; devolve lista de avisos."""
+    """Valida blocos de Short contra o playbook; devolve lista de avisos.
+
+    Novela/drama (blocos com ``falas``): alvo ~60 s / 160–195 palavras
+    faladas, gancho com o tema completo (até 20 palavras), CTA de saga
+    com "PARTE N" e zero linguagem de investigação. Os demais Shorts
+    seguem a faixa 85–120 s e o gancho de até 2,6 s de antes.
+    """
     avisos: list[str] = []
     if not blocos:
         return ["roteiro short sem blocos"]
@@ -77,17 +112,64 @@ def validar_roteiro_short(blocos: list) -> list[str]:
         avisos.append("primeiro bloco não é o gancho")
     if fases and fases[-1] != "cta":
         avisos.append("último bloco não é o CTA")
+    novela = any(
+        isinstance(b, dict) and bool(b.get("falas")) for b in blocos
+    )
     for b in blocos:
         if not isinstance(b, dict):
             continue
         texto = str(b.get("texto") or b.get("text") or "")
-        if str(b.get("fase") or "").lower() == "gancho" and not gancho_dentro_do_limite(texto):
-            avisos.append(
-                f"gancho com {estimar_duracao_segundos(texto)}s "
-                f"(limite {GANCHO_MAX_SEGUNDOS}s)"
-            )
+        fase_b = str(b.get("fase") or "").lower()
+        if fase_b == "gancho":
+            if novela:
+                n_gancho = _palavras_faladas_bloco(b)
+                if n_gancho > NOVELA_GANCHO_MAX_PALAVRAS:
+                    avisos.append(
+                        f"gancho de novela com {n_gancho} palavras "
+                        f"(limite {NOVELA_GANCHO_MAX_PALAVRAS})"
+                    )
+            elif not gancho_dentro_do_limite(texto):
+                avisos.append(
+                    f"gancho com {estimar_duracao_segundos(texto)}s "
+                    f"(limite {GANCHO_MAX_SEGUNDOS}s)"
+                )
         if not texto.strip():
             avisos.append(f"bloco '{b.get('fase')}' com texto vazio")
+        if novela:
+            baixo = texto.lower()
+            for proibida in PALAVRAS_PROIBIDAS_NOVELA_VALIDACAO:
+                if re.search(r"\b" + re.escape(proibida) + r"\b", baixo):
+                    avisos.append(
+                        f"bloco '{b.get('fase')}': linguagem de investigação "
+                        f"na novela ({proibida!r})"
+                    )
+                    break
+    if novela:
+        n_palavras = sum(
+            _palavras_faladas_bloco(b) for b in blocos if isinstance(b, dict)
+        )
+        duracao = n_palavras / PALAVRAS_POR_SEGUNDO
+        if n_palavras < NOVELA_PALAVRAS_MIN or n_palavras > NOVELA_PALAVRAS_MAX:
+            avisos.append(
+                f"novela com {n_palavras} palavras faladas "
+                f"(alvo {NOVELA_PALAVRAS_MIN}–{NOVELA_PALAVRAS_MAX})"
+            )
+        if duracao < NOVELA_DURACAO_MIN_SEGUNDOS:
+            avisos.append(f"novela curta demais: ~{duracao:.0f}s (mínimo {NOVELA_DURACAO_MIN_SEGUNDOS}s)")
+        if duracao > NOVELA_DURACAO_MAX_SEGUNDOS:
+            avisos.append(f"novela longa demais: ~{duracao:.0f}s (máximo {NOVELA_DURACAO_MAX_SEGUNDOS}s)")
+        cta = next(
+            (str(b.get("texto") or "") for b in blocos
+             if isinstance(b, dict) and str(b.get("fase") or "").lower() == "cta"),
+            "",
+        )
+        if not re.search(r"PARTE\s*\d+", cta, flags=re.I):
+            avisos.append("cta de novela sem 'PARTE N' (saga)")
+        if not any(
+            isinstance(b, dict) and bool(b.get("falas")) for b in blocos
+        ):
+            avisos.append("novela sem falas de diálogo")
+        return avisos
     duracao = sum(estimar_duracao_segundos(b.get("texto") or b.get("text") or "") for b in blocos if isinstance(b, dict))
     if duracao < SHORT_DURACAO_MIN_SEGUNDOS:
         avisos.append(f"short curto demais: ~{duracao:.0f}s (mínimo {SHORT_DURACAO_MIN_SEGUNDOS}s)")

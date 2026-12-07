@@ -1,0 +1,2 @@
+file 'recriacao-apresentacao-ciclo.seg0.wav'
+file 'recriacao-apresentacao-ciclo.silencio.wav'

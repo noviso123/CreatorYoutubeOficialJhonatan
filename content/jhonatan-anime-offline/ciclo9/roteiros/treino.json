@@ -1,0 +1,54 @@
+{
+ "texto": "Cheguei, agora treino de bíceps, tríceps e peito.",
+ "audio": "content/jhonatan-anime-offline/ciclo9/voz/treino-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "rodape",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "selfie_regata_azul_acena",
+   "cenario": "wellness",
+   "altura_frac": 0.85,
+   "topo_frac": 0.03,
+   "fundo_zoom": 1.08,
+   "fundo_y": 0.3
+  },
+  {
+   "t": 3.58,
+   "pose": "treino_rosca_perfil",
+   "cenario": "wellness",
+   "altura_frac": 0.95,
+   "topo_frac": 0.02,
+   "fundo_zoom": 1.1,
+   "corte": true,
+   "fundo_y": 0.3
+  },
+  {
+   "t": 5.42,
+   "pose": "treino_polia_perfil",
+   "cenario": "wellness",
+   "altura_frac": 0.95,
+   "topo_frac": 0.02,
+   "fundo_zoom": 1.1,
+   "corte": true,
+   "fundo_y": 0.3
+  },
+  {
+   "t": 7.21,
+   "pose": "treino_supino",
+   "cenario": "wellness",
+   "altura_frac": 0.452,
+   "topo_frac": 0.05,
+   "fundo_zoom": 1.1,
+   "corte": true,
+   "fundo_y": 0.3
+  }
+ ],
+ "legenda_frases": [
+  [
+   0,
+   3.58,
+   "Cheguei, agora treino de bíceps, tríceps e peito."
+  ]
+ ]
+}

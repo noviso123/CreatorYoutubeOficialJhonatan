@@ -107,6 +107,66 @@ ELENCO_VISUAL: dict[str, dict] = {
         "roupa": "#9B7EDE", "roupa_tipo": "vestido", "calca": "#9B7EDE",
         "acessorio": "colar", "cor_assinatura": "#9B7EDE",
     },
+    # --- drama-shorts-play (elenco ampliado) — rig v1 FALLBACK, NÃO é o
+    # padrão aprovado. Estes 4 têm ficha APROVADA em imagem (a referência
+    # canônica é a ficha, não este desenho): o rig v1 aqui é só um
+    # placeholder para o motor offline conseguir compor a cena sem
+    # KeyError. O desenho v1 é chibi (cabeça grande, corpo simplificado)
+    # e está ABAIXO do padrão de docs/estilo-aprovado.md — NÃO usar como
+    # visual aprovado. Pendência: construir o rig v3 de cada um deles
+    # (layout, rosto, cabelo, torso próprios) comparando lado a lado com
+    # a ficha, antes de qualquer uso em vídeo. Cores extraídas das fichas.
+    "carlos": {
+        "canal": "drama-shorts-play", "nome": "Carlos", "fallback_v1": True,
+        "ficha": "workspace/validacao-personagens-v4/segmentos/"
+                 "media-generation-s1-funcionario-carlos-prova-0-"
+                 "599fa982-f1ab-4d71-a136-86f19c40ab47.webp",
+        "pele": "#E8B88A", "cabelo": "#1F1A16", "cabelo_estilo": "curto",
+        "roupa": "#A8C4DE", "roupa_tipo": "terno", "calca": "#3A3A3A",
+        "acessorio": "cracha", "cor_assinatura": "#A8C4DE",
+    },
+    "sofia": {
+        "canal": "drama-shorts-play", "nome": "Sofia", "fallback_v1": True,
+        "ficha": "workspace/validacao-personagens-v4/"
+                 "media-generation-sofia-personagem-prova-0-"
+                 "9cb7944b-a5c7-407e-9437-e2194b72d171.webp",
+        "pele": "#F2C9A0", "cabelo": "#4A2F1A", "cabelo_estilo": "preso",
+        "roupa": "#2E2E33", "roupa_tipo": "terno", "calca": "#2E2E33",
+        "acessorio": "colar", "cor_assinatura": "#2E2E33",
+    },
+    "seu_antonio": {
+        "canal": "drama-shorts-play", "nome": "Seu Antônio", "fallback_v1": True,
+        "ficha": "workspace/validacao-personagens-v4/"
+                 "media-generation-seu-antonio-personagem-prova-0-"
+                 "64145076-fbc4-4300-b8f4-55e8b44b5e9c.webp",
+        "pele": "#D8A67C", "cabelo": "#9A9A9A", "cabelo_estilo": "curto",
+        "roupa": "#7A7A7A", "roupa_tipo": "terno", "calca": "#6E6E6E",
+        "acessorio": "chaves", "cor_assinatura": "#7A7A7A",
+    },
+    "camila": {
+        "canal": "drama-shorts-play", "nome": "Camila", "fallback_v1": True,
+        "ficha": "workspace/validacao-personagens-v4/"
+                 "media-generation-camila-personagem-prova-0-"
+                 "c62fde6f-8619-40b3-a215-1661d536aa15.webp",
+        "pele": "#F2C9A0", "cabelo": "#D8B56B", "cabelo_estilo": "longo",
+        "roupa": "#1F2A44", "roupa_tipo": "terno", "calca": "#1F2A44",
+        "acessorio": "", "cor_assinatura": "#1F2A44",
+    },
+    # --- drama-shorts-play — PROVA DE DISTINÇÃO do agente de imagem ---
+    # Dona Eulália, ~72 anos, moradora do prédio: gerada pelo agente
+    # (robots/agentes/imagem.py) como prova de que o gerador cria
+    # personagens NOVOS e TOTALMENTE DIFERENTES dos 7 existentes —
+    # outra idade, outro cabelo, óculos, vestido floral. NÃO aprovada:
+    # a ficha em nuvem e a aprovação do usuário estão pendentes.
+    # Fallback v1 (chibi) até ganhar ficha + rig v3 próprio.
+    "dona_eulalia": {
+        "canal": "drama-shorts-play", "nome": "Dona Eulália", "fallback_v1": True,
+        "gerado_pelo_agente": True, "idade": 72, "genero": "feminino",
+        "pele": "#F2C9A0", "cabelo": "#F2F2F2", "cabelo_estilo": "curto",
+        "roupa": "#C96A8B", "roupa_tipo": "vestido", "calca": "#C96A8B",
+        "acessorio": "oculos", "cor_assinatura": "#C96A8B",
+        "oculos": True, "estampa": "floral",
+    },
 }
 
 # Papel do plano -> personagem visual (drama usa protagonista/antagonista;
@@ -255,7 +315,7 @@ def _linha_redonda(d: ImageDraw.ImageDraw, p0, p1, fill, width: int) -> None:
         d.ellipse([p[0] - r, p[1] - r, p[0] + r, p[1] + r], fill=fill)
 
 
-def _sombra(img: Image.Image, poligono, cor=(20, 10, 10), alfa: int = 70) -> None:
+def _sombra(img: Image.Image, poligono, cor=(20, 10, 10), alfa: int = 110) -> None:
     """Sombreamento cel: polígono translúcido sobre a imagem."""
     ov = Image.new("RGBA", img.size, (0, 0, 0, 0))
     od = ImageDraw.Draw(ov)
@@ -263,12 +323,61 @@ def _sombra(img: Image.Image, poligono, cor=(20, 10, 10), alfa: int = 70) -> Non
     img.paste(Image.alpha_composite(img, ov), (0, 0))
 
 
-def _luz(img: Image.Image, poligono, alfa: int = 60) -> None:
+def _luz(img: Image.Image, poligono, alfa: int = 90) -> None:
     """Luz cel: polígono branco translúcido sobre a imagem."""
     ov = Image.new("RGBA", img.size, (0, 0, 0, 0))
     od = ImageDraw.Draw(ov)
     od.polygon(poligono, fill=(255, 255, 255, alfa))
     img.paste(Image.alpha_composite(img, ov), (0, 0))
+
+
+def _cel(d: ImageDraw.ImageDraw, poligono, cor_base, f: float = 0.66) -> None:
+    """Sombra cel SÓLIDA (tom mais escuro da própria cor, borda dura):
+    é o que faz o desenho ler como anime em vez de forma vetorial
+    chapada. A luz vem da ESQUERDA: a sombra fica à direita/embaixo."""
+    d.polygon(poligono, fill=_escurecer(cor_base, f))
+
+
+def _cel_luz(d: ImageDraw.ImageDraw, poligono, cor_base, f: float = 1.16) -> None:
+    """Luz cel SÓLIDA (tom mais claro da própria cor, borda dura)."""
+    d.polygon(poligono, fill=_clarear(cor_base, f))
+
+
+def _faixa_larga(pts_linha, largura: float) -> list:
+    """Converte uma polilinha numa faixa (polígono) de `largura` total,
+    para desenhar DOBRAS como formas de sombra — não só linhas finas.
+    A largura afunila nas pontas (começa e termina em ponta)."""
+    n = len(pts_linha)
+    if n < 2:
+        return list(pts_linha)
+    esq, dir_ = [], []
+    for i, p in enumerate(pts_linha):
+        p0 = pts_linha[max(0, i - 1)]
+        p1 = pts_linha[min(n - 1, i + 1)]
+        dx, dy = p1[0] - p0[0], p1[1] - p0[1]
+        comp = math.hypot(dx, dy) or 1.0
+        nx, ny = -dy / comp, dx / comp
+        # afunila nas pontas: 40% da largura nas extremidades
+        k = 0.4 + 0.6 * math.sin(math.pi * i / max(1, n - 1)) if n > 2 else 1.0
+        w = largura * k / 2.0
+        esq.append((p[0] + nx * w, p[1] + ny * w))
+        dir_.append((p[0] - nx * w, p[1] - ny * w))
+    return esq + list(reversed(dir_))
+
+
+def _bola_articulacao(d: ImageDraw.ImageDraw, centro, r: float, cor,
+                      sombra_f: float = 0.68) -> None:
+    """Bola de articulação (joelho/cotovelo) com volume: círculo com
+    contorno + sombra cel no quadrante inferior-direito + luz em cima.
+    (Na v3 era um círculo chapado da cor do membro.)"""
+    cx, cy = centro
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=cor, outline=TRAÇO, width=3)
+    d.pieslice([cx - r, cy - r, cx + r, cy + r], 0, 90,
+               fill=_escurecer(cor, sombra_f))
+    d.pieslice([cx - r * 0.85, cy - r * 0.85, cx + r * 0.85, cy + r * 0.85],
+               200, 330, fill=_clarear(cor, 1.14))
+    d.arc([cx - r, cy - r, cx + r, cy + r], 0, 90,
+          fill=_escurecer(cor, 0.55), width=2)
 
 
 def _pts_segmento(p0, p1, w0: float, w1: float) -> list:
@@ -283,22 +392,61 @@ def _pts_segmento(p0, p1, w0: float, w1: float) -> list:
 
 
 def _membro(d: ImageDraw.ImageDraw, p0, p1, w0: float, w1: float, fill,
-            sombra: bool = True) -> None:
-    """Membro afunilado com contorno + sombra cel dura no lado direito do
-    sentido p0 -> p1 (a luz vem da esquerda, como nas referências)."""
-    pts = _pts_segmento(p0, p1, w0, w1)
-    d.polygon(pts, fill=fill, outline=TRAÇO, width=4)
+            sombra: bool = True, bulge: float = 0.16) -> None:
+    """Membro com VOLUME (não tubo reto): a largura segue um perfil com
+    bojo — coxa/panturrilha/antebraço incham no meio e afunilam nas
+    pontas — e o sombreamento cel é SÓLIDO e largo: sombra dura cobrindo
+    ~45% do lado OPOSTO à luz + faixa de luz fina no lado da luz.
+    A luz vem do alto-esquerda (padrão anime): a sombra fica sempre no
+    lado que aponta para baixo-direita, qualquer que seja a direção do
+    membro. (Na v3 o membro era um tubo reto com uma sombra translúcida
+    estreita: lia como palito chapado.)"""
+    n = 12
+    dx, dy = p1[0] - p0[0], p1[1] - p0[1]
+    comp = math.hypot(dx, dy) or 1.0
+    nx, ny = -dy / comp, dx / comp
+    # lado da sombra: a normal que aponta para baixo-direita (longe da luz)
+    lado_sombra = 1.0 if (nx * 0.7 + ny * 0.7) >= 0 else -1.0
+    wmax = max(w0, w1)
+    lado_a, lado_b, centro, larguras = [], [], [], []
+    for i in range(n + 1):
+        t = i / n
+        x = p0[0] + dx * t
+        y = p0[1] + dy * t
+        w = (w0 + (w1 - w0) * t) / 2.0
+        w += bulge * wmax * 0.5 * math.sin(math.pi * t)
+        centro.append((x, y))
+        larguras.append(w)
+        lado_a.append((x + nx * w, y + ny * w))
+        lado_b.append((x - nx * w, y - ny * w))
+    d.polygon(lado_a + list(reversed(lado_b)), fill=fill, outline=TRAÇO, width=4)
     if sombra:
-        dx, dy = p1[0] - p0[0], p1[1] - p0[1]
-        comp = math.hypot(dx, dy) or 1.0
-        nx, ny = -dy / comp, dx / comp
-        meio0 = (p0[0] + nx * w0 * 0.08, p0[1] + ny * w0 * 0.08)
-        meio1 = (p1[0] + nx * w1 * 0.08, p1[1] + ny * w1 * 0.08)
-        # metade da direita (lado +n) mais escura, com borda dura
-        d.polygon([meio0, meio1,
-                   (p1[0] + nx * w1 / 2, p1[1] + ny * w1 / 2),
-                   (p0[0] + nx * w0 / 2, p0[1] + ny * w0 / 2)],
-                  fill=_escurecer(fill, 0.72))
+        borda_sombra = lado_a if lado_sombra > 0 else lado_b
+        borda_luz = lado_b if lado_sombra > 0 else lado_a
+        # sombra cel sólida: borda interna curva (mais larga no bojo)
+        sombra_pts = []
+        for i in range(n + 1):
+            t = i / n
+            x, y = centro[i]
+            w = larguras[i]
+            k = -0.05 + 0.35 * t
+            sombra_pts.append((x + lado_sombra * nx * w * k,
+                               y + lado_sombra * ny * w * k))
+        d.polygon(sombra_pts + list(reversed(borda_sombra)),
+                  fill=_escurecer(fill, 0.66))
+        # faixa de luz sólida no lado da luz, fina
+        luz_pts = []
+        for i in range(n + 1):
+            t = i / n
+            x, y = centro[i]
+            w = larguras[i]
+            luz_pts.append((x - lado_sombra * nx * w * 0.72,
+                            y - lado_sombra * ny * w * 0.72))
+        d.polygon(luz_pts + list(reversed(borda_luz)),
+                  fill=_clarear(fill, 1.14))
+    # contorno externo por cima (a sombra/luz cobrem parte dele)
+    d.line(lado_a + list(reversed(lado_b)) + [lado_a[0]], fill=TRAÇO, width=4,
+           joint="curve")
 
 
 def _dir(ang_graus: float) -> tuple[float, float]:
@@ -315,16 +463,19 @@ def _avancar(p, u, dist: float):
 # cabeça (tamanho final), nas coordenadas de LAYOUT_V3["rosto"].
 # ---------------------------------------------------------------------------
 # Olho por estilo: (rx, ry, raio da íris, cor da íris, cílios?, rugas?)
+# Diretrizes gerais 2D (§2): anime ADULTO — olhos com tamanho e
+# proporção de adulto, NÃO exageradamente grandes: olhos amendoados
+# (ry bem menor que no v3), íris proporcional, traço fino.
 OLHOS_ESTILO_V3: dict[str, dict] = {
-    # Luna: olhos redondos e grandes, cílios longos, íris castanha.
-    "luna": {"rx": 19, "ry": 24, "iris": 10, "cor_iris": (74, 47, 26, 255),
-             "cilios": True, "rugas": False, "linha": 5},
+    # Luna: olhos amendoados (adulto), cílios longos, íris castanha.
+    "luna": {"rx": 16, "ry": 17, "iris": 8, "cor_iris": (74, 47, 26, 255),
+             "cilios": True, "rugas": False, "linha": 4},
     # Rafael: olhos estreitos e duros, pálpebra grossa, íris quase preta.
-    "rafael": {"rx": 20, "ry": 17, "iris": 10, "cor_iris": (28, 20, 16, 255),
-               "cilios": False, "rugas": False, "linha": 6},
+    "rafael": {"rx": 17, "ry": 13, "iris": 8, "cor_iris": (28, 20, 16, 255),
+               "cilios": False, "rugas": False, "linha": 5},
     # Dona Célia: olhos menores e redondos, pés-de-galinha, íris avelã.
-    "dona_celia": {"rx": 17, "ry": 20, "iris": 9, "cor_iris": (96, 70, 46, 255),
-                   "cilios": False, "rugas": True, "linha": 4},
+    "dona_celia": {"rx": 14, "ry": 15, "iris": 7, "cor_iris": (96, 70, 46, 255),
+                   "cilios": False, "rugas": True, "linha": 3},
 }
 
 # Boca por estilo: escala do desenho (Luna tem boca mais cheia).
@@ -336,7 +487,14 @@ def _olhos3(estilo: str, variante: str, tam: tuple[int, int],
     """Olhos v3 no canvas da cabeça. Centros em LAYOUT_V3[estilo]
     ["rosto"]["olho_e"/"olho_d"]. Variantes: aberto, fechado, arco,
     caido, arregalado, bravo. olhar_dx (-1..1) desloca a íris: o
-    personagem olha para o lado sem mexer a cabeça (microexpressão)."""
+    personagem olha para o lado sem mexer a cabeça (microexpressão).
+
+    Desenho v4: íris com anel escuro, metade inferior mais clara,
+    pupila, brilho principal grande + reflexo secundário, sombra cel
+    forte no topo da íris (pálpebra), linha superior GROSSA com flick
+    no canto externo e cílios separados, linha inferior fina e dobra
+    da pálpebra — o olho tem que ler como anime à primeira vista, não
+    como oval com bolinha."""
     p = OLHOS_ESTILO_V3[estilo]
     rosto = LAYOUT_V3[estilo]["rosto"]
     img = Image.new("RGBA", tam, (0, 0, 0, 0))
@@ -345,12 +503,13 @@ def _olhos3(estilo: str, variante: str, tam: tuple[int, int],
     rx, ry = p["rx"] * esc * olho_escala, p["ry"] * esc * olho_escala
     ri_base = p["iris"] * olho_escala
     for cx, cy in (rosto["olho_e"], rosto["olho_d"]):
+        lado = 1 if cx > tam[0] // 2 else -1
         if variante == "fechado":
             d.arc([cx - p["rx"], cy - 6, cx + p["rx"], cy + 22], 10, 170,
-                  fill=TRAÇO, width=p["linha"])
+                  fill=TRAÇO, width=p["linha"] + 1)
             if p["cilios"]:
                 for dx in (-14, 0, 14):
-                    d.line([(cx + dx, cy + 14), (cx + dx * 1.3, cy + 24)],
+                    d.line([(cx + dx, cy + 14), (cx + dx * 1.3, cy + 26)],
                            fill=TRAÇO, width=3)
             continue
         if variante == "arco":  # feliz: ^ ^
@@ -358,8 +517,10 @@ def _olhos3(estilo: str, variante: str, tam: tuple[int, int],
                   fill=TRAÇO, width=p["linha"] + 1)
             if p["cilios"]:
                 for dx in (-16, 0, 16):
-                    d.line([(cx + dx, cy - 8), (cx + dx * 1.2, cy - 18)],
+                    d.line([(cx + dx, cy - 8), (cx + dx * 1.2, cy - 20)],
                            fill=TRAÇO, width=3)
+            # brilho de olho feliz: pontinho branco sob o arco
+            d.ellipse([cx - 4, cy - 2, cx + 4, cy + 6], fill=BRANCO)
             continue
         # branco do olho (amêndoa anime: mais alto que largo)
         d.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=BRANCO,
@@ -368,21 +529,29 @@ def _olhos3(estilo: str, variante: str, tam: tuple[int, int],
         # ix: centro da íris (desloca com o olhar; o branco fica parado)
         ix = cx + olhar_dx * rx * 0.4
         ri = ri_base * (0.85 if variante == "arregalado" else 1.0)
+        # íris: anel externo escuro + corpo + metade inferior clara
         d.ellipse([ix - ri, cy - ri * 1.1, ix + ri, cy + ri * 1.1],
                   fill=p["cor_iris"])
+        d.ellipse([ix - ri, cy - ri * 1.1, ix + ri, cy + ri * 1.1],
+                  outline=_escurecer(p["cor_iris"], 0.45), width=2)
+        d.pieslice([ix - ri + 1, cy - ri * 1.1 + 1, ix + ri - 1, cy + ri * 1.1 - 1],
+                   0, 180, fill=_clarear(p["cor_iris"], 1.35))
         # sombra cel no topo da íris (a pálpebra cobre a luz)
         d.pieslice([ix - ri, cy - ri * 1.1, ix + ri, cy + ri * 1.1], 180, 360,
-                   fill=_escurecer(p["cor_iris"], 0.55))
+                   fill=_escurecer(p["cor_iris"], 0.5))
+        # pupila + brilho principal grande + reflexo secundário
         d.ellipse([ix - ri * 0.55, cy - ri * 0.6, ix + ri * 0.55, cy + ri * 0.6],
                   fill=(15, 10, 8, 255))
-        d.ellipse([ix - ri * 0.55, cy - ri - 1, ix - ri * 0.05, cy - ri * 0.45],
+        d.ellipse([ix - ri * 0.55, cy - ri * 0.9, ix - ri * 0.1, cy - ri * 0.4],
                   fill=BRANCO)
-        d.ellipse([ix + ri * 0.35, cy + ri * 0.35, ix + ri * 0.6, cy + ri * 0.6],
+        d.ellipse([ix + ri * 0.3, cy + ri * 0.3, ix + ri * 0.58, cy + ri * 0.58],
                   fill=BRANCO)
-        # dobra da pálpebra superior (detalhe de close: o olho tem
-        # profundidade mesmo em superclose)
+        # dobra da pálpebra superior (o olho tem profundidade)
         d.arc([cx - rx * 0.85, cy - ry - 6, cx + rx * 0.85, cy - ry + 16],
-              200, 340, fill=_escurecer(p["cor_iris"], 0.6), width=2)
+              200, 340, fill=_escurecer(p["cor_iris"], 0.6), width=3)
+        # linha inferior fina (pálpebra de baixo)
+        d.arc([cx - rx * 0.8, cy - ry * 0.4, cx + rx * 0.8, cy + ry + 4],
+              15, 165, fill=(90, 60, 45, 255), width=2)
         if variante == "caido":  # pálpebra cobre metade de cima
             pele = _hx("#F2C9A0") if estilo == "luna" else (
                 _hx("#E8B88A") if estilo == "rafael" else _hx("#EFC39A"))
@@ -390,6 +559,9 @@ def _olhos3(estilo: str, variante: str, tam: tuple[int, int],
             d.arc([cx - rx, cy - ry, cx + rx, cy + ry], 180, 360,
                   fill=TRAÇO, width=p["linha"])
             d.line([(cx - rx, cy), (cx + rx, cy)], fill=TRAÇO, width=3)
+            # sombra da pálpebra sobre o olho (borda dura)
+            d.arc([cx - rx, cy - ry + 4, cx + rx, cy + ry + 4], 180, 360,
+                  fill=_escurecer(pele, 0.75), width=3)
         elif variante == "bravo":  # pálpebra inclinada cobre o topo
             pele = _hx("#F2C9A0") if estilo == "luna" else (
                 _hx("#E8B88A") if estilo == "rafael" else _hx("#EFC39A"))
@@ -398,18 +570,19 @@ def _olhos3(estilo: str, variante: str, tam: tuple[int, int],
                       fill=pele)
             d.line([(cx - rx, cy - ry + 18), (cx + rx, cy - ry + 8)],
                    fill=TRAÇO, width=p["linha"])
-        # cílio superior grosso (o traço do olhar anime)
+        # cílio superior GROSSO (o traço do olhar anime) + flick externo
         d.arc([cx - rx, cy - ry, cx + rx, cy + ry], 200, 340,
               fill=TRAÇO, width=p["linha"] + 1)
-        # canto externo pontudo (flick)
-        lado = 1 if cx > tam[0] // 2 else -1
         d.line([(cx + lado * rx, cy - ry * 0.55),
-                (cx + lado * (rx + 9), cy - ry * 0.85)], fill=TRAÇO,
+                (cx + lado * (rx + 11), cy - ry * 0.9)], fill=TRAÇO,
                width=p["linha"])
+        d.line([(cx + lado * rx * 0.85, cy - ry * 0.75),
+                (cx + lado * (rx + 6), cy - ry * 1.05)], fill=TRAÇO,
+               width=max(2, p["linha"] - 2))
         if p["cilios"] and variante not in ("caido", "bravo"):
             for dx in (-rx + 5, -rx + 14):
                 d.line([(cx + dx * lado, cy - ry + 6),
-                        (cx + dx * 1.25 * lado, cy - ry - 6)], fill=TRAÇO, width=3)
+                        (cx + dx * 1.25 * lado, cy - ry - 8)], fill=TRAÇO, width=3)
         if p["rugas"]:
             d.arc([cx - rx - 10, cy - 14, cx - rx + 10, cy + 14], 300, 60,
                   fill=TRAÇO, width=2)
@@ -422,34 +595,66 @@ def _sobr3(estilo: str, variante: str, tam: tuple[int, int],
          tilt: float = 0.0) -> Image.Image:
     """Sobrancelhas v3 no canvas da cabeça. Luna: fina e arqueada.
     Rafael: grossa e reta, quase junta. Célia: fina, curta e grisalha.
-    Variantes: normal, levantada, franzida."""
+    Variantes: normal, levantada, franzida.
+
+    Desenho v4: a sobrancelha é uma FORMA afunilada preenchida (larga
+    na base interna, ponta fina no lado externo), com curva própria —
+    não um traço fino. A forma segue o arco da testa e tem ponta
+    afiada, como no anime. No neutro o arco é SUAVE (a ponta interna
+    NUNCA desce para o nariz — isso é cara de bravo)."""
     rosto = LAYOUT_V3[estilo]["rosto"]
     img = Image.new("RGBA", tam, (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     if estilo == "luna":
         larg, comp, cor = 4, 26, TRAÇO
     elif estilo == "rafael":
-        larg, comp, cor = 8, 28, (35, 25, 20, 255)
+        larg, comp, cor = 7, 28, (35, 25, 20, 255)
     else:
-        larg, comp, cor = 4, 22, (110, 110, 110, 255)
+        larg, comp, cor = 3, 22, (110, 110, 110, 255)
     for cx, cy in (rosto["sobr_e"], rosto["sobr_d"]):
         cy = cy + tilt  # microexpressão: sobe (-) ou desce (+) a sobrancelha
         lado = 1 if cx > tam[0] // 2 else -1
+        # espinha da sobrancelha: do lado interno (perto do nariz) ao
+        # externo; a curva depende da variante
         if variante == "franzida":
             # V para dentro: ponta interna desce
-            d.line([(cx - comp * lado, cy - 8), (cx + comp * lado, cy + 8)],
-                   fill=cor, width=larg)
+            pts = [(cx - comp * lado, cy - 8), (cx, cy - 2),
+                   (cx + comp * lado, cy + 8)]
         elif variante == "levantada":
-            d.arc([cx - comp, cy - 12, cx + comp, cy + 16], 200, 340,
-                  fill=cor, width=larg)
+            pts = [(cx - comp * lado, cy + 2), (cx, cy - 10),
+                   (cx + comp * lado, cy - 8)]
         else:
             if estilo == "luna":
-                d.arc([cx - comp, cy - 8, cx + comp, cy + 18], 195, 345,
-                      fill=cor, width=larg)
+                # arco suave: interna alta, meio mais alto, externa média
+                pts = [(cx - comp * lado, cy - 6), (cx, cy - 9),
+                       (cx + comp * lado, cy - 5)]
             elif estilo == "rafael":
-                d.line([(cx - comp, cy + 4), (cx + comp, cy)], fill=cor, width=larg)
+                # quase reta, levemente dura (ele é o antagonista)
+                pts = [(cx - comp * lado, cy + 1), (cx, cy - 1),
+                       (cx + comp * lado, cy)]
             else:
-                d.line([(cx - comp, cy + 2), (cx + comp, cy - 2)], fill=cor, width=larg)
+                # arco suave e curto (senhora gentil)
+                pts = [(cx - comp * lado, cy - 2), (cx, cy - 4),
+                       (cx + comp * lado, cy - 2)]
+        # forma afunilada: largura cheia na base interna -> ponta fina
+        n = 8
+        sup, inf = [], []
+        for i in range(n + 1):
+            t = i / n
+            # interpola a espinha por 2 segmentos
+            if t < 0.5:
+                k = t / 0.5
+                x = pts[0][0] + (pts[1][0] - pts[0][0]) * k
+                y = pts[0][1] + (pts[1][1] - pts[0][1]) * k
+            else:
+                k = (t - 0.5) / 0.5
+                x = pts[1][0] + (pts[2][0] - pts[1][0]) * k
+                y = pts[1][1] + (pts[2][1] - pts[1][1]) * k
+            # largura: cheia no início, afina até a ponta
+            w = larg * (1.0 - 0.85 * t)
+            sup.append((x, y - w))
+            inf.append((x, y + w * 0.7))
+        d.polygon(sup + list(reversed(inf)), fill=cor)
     return img
 
 
@@ -460,46 +665,92 @@ def _boca3(estilo: str, variante: str, tam: tuple[int, int],
     o_peq, o_grande, reta, choro, dentes + formas de fonema (§8):
     a_grande, dentes_abertos, dentes_inf, bico, sorriso_estreito,
     sussurro, suspiro, hesitacao. `escala` multiplica o tamanho
-    (microexpressão: a mesma emoção com a boca maior ou menor)."""
+    (microexpressão: a mesma emoção com a boca maior ou menor).
+
+    Desenho v4: a boca tem LÁBIOS — linha do lábio superior (faixa
+    rosada por trás do traço), sombra do lábio inferior e cantos
+    marcados; a boca aberta tem interior escuro + língua + sombra
+    interna no topo (profundidade), não só uma elipse chapada."""
     s = BOCA_ESCALA_V3[estilo] * escala
     cx, cy = LAYOUT_V3[estilo]["rosto"]["boca"]
     img = Image.new("RGBA", tam, (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
-    larg = int(34 * s)
+    # boca de adulto: ~40% da largura do rosto (no v3 era ~67% — boca
+    # de boneca). larg 27 * escala (Luna 1.15) ≈ 31 px de meia-largura.
+    larg = int(27 * s)
+    # cor do lábio por personagem (Luna mais rosada; Rafael e Célia,
+    # discretos — lábio de homem/idosa não é batom)
+    cor_labio = {"luna": (205, 105, 98, 255), "rafael": (175, 95, 82, 255),
+                 "dona_celia": (198, 112, 102, 255)}[estilo]
+    cor_labio_claro = _clarear(cor_labio, 1.25)
+    escuro_boca = (110, 22, 22, 255)
+    lingua = (230, 110, 110, 255)
+
+    def _labios_fechados(bbox, sombra_baixo=True):
+        """Lábios de boca fechada: faixa rosada por trás do traço da
+        boca + sombra clara do lábio inferior."""
+        d.arc(bbox, 0, 180, fill=cor_labio, width=6)
+        if sombra_baixo:
+            d.arc([bbox[0] + 8, bbox[1] + 6, bbox[2] - 8, bbox[3] + 16],
+                  0, 180, fill=cor_labio_claro, width=3)
+
+    def _contorno_labio_aberto(rx, ry, dy=0):
+        """Contorno de lábio ao redor de uma boca aberta: elipse rosada
+        um pouco maior por trás da abertura."""
+        d.ellipse([cx - rx - 3, cy - ry - 3 + dy, cx + rx + 3, cy + ry + 3 + dy],
+                  fill=cor_labio, outline=TRAÇO, width=3)
+
+    def _interior(rx, ry, dy=0):
+        """Interior da boca aberta: fundo escuro + sombra no topo +
+        língua embaixo."""
+        d.ellipse([cx - rx, cy - ry + dy, cx + rx, cy + ry + dy],
+                  fill=escuro_boca, outline=TRAÇO, width=4)
+        d.pieslice([cx - rx, cy - ry + dy, cx + rx, cy + ry + dy], 180, 360,
+                   fill=_escurecer(escuro_boca, 0.6))
+        d.ellipse([cx - rx * 0.65, cy + ry * 0.1 + dy, cx + rx * 0.65,
+                   cy + ry * 0.9 + dy], fill=lingua)
+
     if variante == "sorriso":
+        _labios_fechados([cx - larg, cy - 16, cx + larg, cy + 22])
         d.arc([cx - larg, cy - 16, cx + larg, cy + 22], 0, 180, fill=TRAÇO, width=5)
         d.line([(cx - larg, cy + 3), (cx + larg, cy + 3)], fill=TRAÇO, width=3)
-        if estilo == "luna":  # lábio inferior
-            d.arc([cx - larg + 8, cy + 6, cx + larg - 8, cy + 22], 0, 180,
-                  fill=(200, 110, 110, 255), width=3)
+        # cantos da boca marcados
+        for sx in (-1, 1):
+            d.ellipse([cx + sx * larg - 4, cy - 1, cx + sx * larg + 4, cy + 7],
+                      fill=TRAÇO)
     elif variante == "sorriso_aberto":  # sorriso com dentes e língua
+        _contorno_labio_aberto(larg, 19)
         d.pieslice([cx - larg, cy - 16, cx + larg, cy + 22], 0, 180,
-                   fill=(120, 25, 25, 255), outline=TRAÇO, width=4)
+                   fill=escuro_boca, outline=TRAÇO, width=4)
         d.pieslice([cx - larg + 3, cy - 14, cx + larg - 3, cy + 2], 0, 180,
                    fill=BRANCO, outline=TRAÇO, width=3)
         d.ellipse([cx - larg // 2, cy + 5, cx + larg // 2, cy + 19],
-                  fill=(230, 110, 110, 255))
+                  fill=lingua)
+        d.pieslice([cx - larg, cy - 16, cx + larg, cy + 22], 180, 360,
+                   fill=_escurecer(escuro_boca, 0.6))
     elif variante == "o_peq":
-        d.ellipse([cx - 9 * s, cy - 11 * s, cx + 9 * s, cy + 11 * s],
-                  fill=(110, 22, 22, 255), outline=TRAÇO, width=4)
-        d.ellipse([cx - 6 * s, cy + 2, cx + 6 * s, cy + 10 * s],
-                  fill=(230, 110, 110, 255))
+        _contorno_labio_aberto(9 * s, 11 * s)
+        _interior(9 * s, 11 * s)
     elif variante == "o_grande":
-        d.ellipse([cx - 14 * s, cy - 15 * s, cx + 14 * s, cy + 15 * s],
-                  fill=(110, 22, 22, 255), outline=TRAÇO, width=4)
-        d.ellipse([cx - 9 * s, cy + 3, cx + 9 * s, cy + 13 * s],
-                  fill=(230, 110, 110, 255))
+        _contorno_labio_aberto(14 * s, 15 * s)
+        _interior(14 * s, 15 * s)
     elif variante == "reta":
+        d.line([(cx - larg + 5, cy), (cx + larg - 5, cy)], fill=cor_labio, width=10)
         d.line([(cx - larg + 5, cy), (cx + larg - 5, cy)], fill=TRAÇO, width=5)
+        d.arc([cx - larg + 10, cy + 2, cx + larg - 10, cy + 14], 0, 180,
+              fill=cor_labio_claro, width=3)
     elif variante == "choro":
+        _labios_fechados([cx - larg, cy - 4, cx + larg, cy + 32], sombra_baixo=False)
         d.arc([cx - larg, cy - 4, cx + larg, cy + 32], 180, 360, fill=TRAÇO, width=5)
+        d.arc([cx - larg + 10, cy + 2, cx + larg - 10, cy + 20], 0, 180,
+              fill=cor_labio_claro, width=3)
     elif variante == "a_grande":  # vogal "a": boca bem aberta
-        d.ellipse([cx - 18 * s, cy - 16 * s, cx + 18 * s, cy + 16 * s],
-                  fill=(110, 22, 22, 255), outline=TRAÇO, width=4)
-        d.ellipse([cx - 11 * s, cy + 3, cx + 11 * s, cy + 14 * s],
-                  fill=(230, 110, 110, 255))
+        _contorno_labio_aberto(18 * s, 16 * s)
+        _interior(18 * s, 16 * s)
     elif variante == "dentes_abertos":  # s/t/d/n/l: dentes com abertura
         ld = int(larg * 0.7)  # boca de dentes é mais estreita que o sorriso
+        d.rounded_rectangle([cx - ld - 4, cy - 15, cx + ld + 4, cy + 15], radius=8,
+                            fill=cor_labio, outline=TRAÇO, width=3)
         d.rounded_rectangle([cx - ld, cy - 12, cx + ld, cy + 12], radius=6,
                             fill=BRANCO, outline=TRAÇO, width=4)
         d.line([(cx - ld, cy), (cx + ld, cy)], fill=TRAÇO, width=3)
@@ -511,48 +762,73 @@ def _boca3(estilo: str, variante: str, tam: tuple[int, int],
         d.rounded_rectangle([cx - ld, cy - 12, cx + ld, cy + 2], radius=5,
                             fill=BRANCO, outline=TRAÇO, width=4)
         d.arc([cx - ld + 4, cy - 2, cx + ld - 4, cy + 16], 0, 180,
-              fill=(200, 110, 110, 255), width=4)
+              fill=cor_labio, width=5)
+        d.arc([cx - ld + 4, cy - 2, cx + ld - 4, cy + 16], 0, 180,
+              fill=TRAÇO, width=3)
     elif variante == "bico":  # u: lábios franzidos
+        d.ellipse([cx - 10 * s, cy - 10 * s, cx + 10 * s, cy + 10 * s],
+                  fill=cor_labio, outline=TRAÇO, width=4)
         d.ellipse([cx - 7 * s, cy - 7 * s, cx + 7 * s, cy + 7 * s],
-                  fill=(150, 60, 60, 255), outline=TRAÇO, width=4)
+                  fill=(150, 60, 60, 255), outline=TRAÇO, width=3)
+        d.ellipse([cx - 5 * s, cy - 6 * s, cx + 1 * s, cy - 1 * s],
+                  fill=cor_labio_claro)
     elif variante == "sorriso_estreito":  # i: sorriso fino lateral
+        _labios_fechados([cx - larg * 0.7, cy - 10, cx + larg * 0.7, cy + 14])
         d.arc([cx - larg * 0.7, cy - 10, cx + larg * 0.7, cy + 14], 0, 180,
               fill=TRAÇO, width=4)
     elif variante == "sussurro":  # sussurro: abertura pequena
-        d.ellipse([cx - 8 * s, cy - 6 * s, cx + 8 * s, cy + 6 * s],
-                  fill=(110, 22, 22, 255), outline=TRAÇO, width=3)
+        _contorno_labio_aberto(8 * s, 6 * s)
+        _interior(8 * s, 6 * s)
     elif variante == "suspiro":  # suspiro: boca aberta + ar saindo
-        d.ellipse([cx - 14 * s, cy - 15 * s, cx + 14 * s, cy + 15 * s],
-                  fill=(110, 22, 22, 255), outline=TRAÇO, width=4)
+        _contorno_labio_aberto(14 * s, 15 * s)
+        _interior(14 * s, 15 * s)
         d.line([(cx + 20 * s, cy - 6), (cx + 34 * s, cy - 10)], fill=TRAÇO, width=3)
         d.line([(cx + 20 * s, cy + 2), (cx + 34 * s, cy + 4)], fill=TRAÇO, width=3)
     elif variante == "hesitacao":  # hesitação: meio-aberta, trêmula
+        _labios_fechados([cx - larg // 2, cy - 8, cx + larg // 2, cy + 12])
         d.arc([cx - larg // 2, cy - 8, cx + larg // 2, cy + 12], 0, 180,
               fill=TRAÇO, width=4)
         d.line([(cx - larg // 2, cy + 2), (cx + larg // 2, cy + 2)],
                fill=TRAÇO, width=3)
     elif variante == "dentes":  # careta de raiva: dentes cerrados
         ld = int(larg * 0.7)
+        d.rounded_rectangle([cx - ld - 4, cy - 15, cx + ld + 4, cy + 15], radius=8,
+                            fill=cor_labio, outline=TRAÇO, width=3)
         d.rounded_rectangle([cx - ld, cy - 12, cx + ld, cy + 12], radius=6,
                             fill=BRANCO, outline=TRAÇO, width=4)
         for x in (cx - ld // 2, cx, cx + ld // 2):
             d.line([(x, cy - 12), (x, cy + 12)], fill=TRAÇO, width=3)
     else:  # neutra: sorrisinho pequeno
+        _labios_fechados([cx - larg + 9, cy - 12, cx + larg - 9, cy + 20])
         d.arc([cx - larg + 9, cy - 12, cx + larg - 9, cy + 20], 0, 180,
               fill=TRAÇO, width=4)
     return img
 
 
 def _nariz3(d: ImageDraw.ImageDraw, estilo: str) -> None:
-    """Nariz desenhado direto na cabeça — diferente por personagem."""
+    """Nariz desenhado direto na cabeça — diferente por personagem.
+    Desenho v4: além do traço, sombra cel sob a ponta do nariz +
+    narinas marcadas (dois pontinhos escuros) — o nariz deixa de ser
+    um risquinho solto e ganha volume."""
     cx, cy = LAYOUT_V3[estilo]["rosto"]["nariz"]
     if estilo == "luna":  # narizinho em curva
         d.arc([cx - 5, cy - 4, cx + 6, cy + 8], 300, 60, fill=TRAÇO, width=3)
+        d.polygon([(cx - 4, cy + 6), (cx + 5, cy + 6), (cx + 2, cy + 11),
+                   (cx - 2, cy + 11)], fill=(190, 130, 95, 255))
+        d.ellipse([cx - 4, cy + 7, cx - 1, cy + 10], fill=(120, 70, 50, 255))
+        d.ellipse([cx + 1, cy + 7, cx + 4, cy + 10], fill=(120, 70, 50, 255))
     elif estilo == "rafael":  # nariz grande e reto
         d.line([(cx + 3, cy - 10), (cx + 1, cy + 7)], fill=TRAÇO, width=4)
         d.arc([cx - 7, cy + 1, cx + 9, cy + 12], 0, 180, fill=TRAÇO, width=4)
+        d.polygon([(cx - 6, cy + 8), (cx + 8, cy + 8), (cx + 4, cy + 14),
+                   (cx - 3, cy + 14)], fill=(180, 120, 85, 255))
+        d.ellipse([cx - 5, cy + 9, cx - 1, cy + 13], fill=(110, 60, 40, 255))
+        d.ellipse([cx + 2, cy + 9, cx + 6, cy + 13], fill=(110, 60, 40, 255))
     else:  # dona_celia: nariz redondo
         d.ellipse([cx - 6, cy - 3, cx + 6, cy + 7], outline=TRAÇO, width=3)
+        d.ellipse([cx - 6, cy + 2, cx + 6, cy + 7], fill=(185, 125, 90, 255))
+        d.ellipse([cx - 4, cy + 4, cx - 1, cy + 7], fill=(120, 70, 50, 255))
+        d.ellipse([cx + 1, cy + 4, cx + 4, cy + 7], fill=(120, 70, 50, 255))
 
 
 # Expressão v3 -> (olhos, boca, sobrancelha). Os nomes são os mesmos do
@@ -677,20 +953,51 @@ def _cabeca_base_v3(estilo: str, pele, cabelo, variante_roupa: str = "",
     for (ex, ey) in (rosto["orelha_e"], rosto["orelha_d"]):
         d.ellipse([ex - 8, ey - 12, ex + 8, ey + 12], fill=pele,
                   outline=TRAÇO, width=3)
+        # interior da orelha: arco + sombra cel (volume, não oval chapada)
         d.arc([ex - 4, ey - 6, ex + 4, ey + 6], 300, 120, fill=TRAÇO, width=2)
+        d.pieslice([ex - 6, ey - 8, ex + 6, ey + 8], 300, 120,
+                   fill=_escurecer(pele, 0.72))
     # --- rosto ---
-    d.polygon(_rosto_poligono(rosto, estilo), fill=pele, outline=TRAÇO, width=4)
-    # sombra cel sob o queixo / mandíbula
+    d.polygon(_rosto_poligono(rosto, estilo), fill=pele, outline=TRAÇO, width=3)
+    # sombra cel FORTE no lado direito do rosto (a luz vem da esquerda):
+    # faixa estreita junto à borda direita, mais larga só na mandíbula
+    # (no v4.1 era uma banda larga cobrindo metade da bochecha)
+    _cel(d, [(rosto["cx"] + rosto["rx"] * 0.70, rosto["cy"] - rosto["ry"] * 0.5),
+             (rosto["cx"] + rosto["rx"] * 0.97, rosto["cy"] - rosto["ry"] * 0.05),
+             (rosto["cx"] + rosto["rx"] * 0.93, rosto["cy"] + rosto["ry"] * 0.45),
+             (rosto["cx"] + rosto["rx"] * 0.75, rosto["cy"] + rosto["ry"] * 0.7),
+             (rosto["cx"] + rosto["rx"] * 0.48, rosto["cy"] + rosto["ry"] * 0.9),
+             (rosto["cx"] + rosto["rx"] * 0.38, rosto["cy"] + rosto["ry"] * 0.72),
+             (rosto["cx"] + rosto["rx"] * 0.50, rosto["cy"] + rosto["ry"] * 0.4),
+             (rosto["cx"] + rosto["rx"] * 0.55, rosto["cy"] - rosto["ry"] * 0.05)],
+         pele, f=0.82)
+    # luz cel na bochecha esquerda (lado da luz)
+    _cel_luz(d, [(rosto["cx"] - rosto["rx"] * 0.98, rosto["cy"] - rosto["ry"] * 0.2),
+                 (rosto["cx"] - rosto["rx"] * 0.55, rosto["cy"] - rosto["ry"] * 0.35),
+                 (rosto["cx"] - rosto["rx"] * 0.62, rosto["cy"] + rosto["ry"] * 0.35),
+                 (rosto["cx"] - rosto["rx"] * 0.9, rosto["cy"] + rosto["ry"] * 0.4)],
+             pele, f=1.07)
+    # variação sutil de tonalidade da pele (§7 das diretrizes): meio-tom
+    # quente na bochecha inferior esquerda — a pele não é uma cor só
+    _cel(d, [(rosto["cx"] - rosto["rx"] * 0.92, rosto["cy"] + rosto["ry"] * 0.28),
+             (rosto["cx"] - rosto["rx"] * 0.42, rosto["cy"] + rosto["ry"] * 0.18),
+             (rosto["cx"] - rosto["rx"] * 0.38, rosto["cy"] + rosto["ry"] * 0.55),
+             (rosto["cx"] - rosto["rx"] * 0.78, rosto["cy"] + rosto["ry"] * 0.62)],
+         pele, f=0.88)
+    # sombra cel sob o queixo / mandíbula (forte, não sutil)
     if estilo == "rafael":
         _sombra(img, [(rosto["cx"] - 52, rosto["cy"] + 30),
                       (rosto["cx"] + 52, rosto["cy"] + 30),
                       (rosto["cx"] + 40, rosto["cy"] + rosto["ry"]),
-                      (rosto["cx"] - 40, rosto["cy"] + rosto["ry"])], alfa=35)
+                      (rosto["cx"] - 40, rosto["cy"] + rosto["ry"])], alfa=70)
     else:
         _sombra(img, [(rosto["cx"] - 30, rosto["cy"] + rosto["ry"] - 14),
                       (rosto["cx"] + 30, rosto["cy"] + rosto["ry"] - 14),
                       (rosto["cx"] + 18, rosto["cy"] + rosto["ry"]),
-                      (rosto["cx"] - 18, rosto["cy"] + rosto["ry"])], alfa=25)
+                      (rosto["cx"] - 18, rosto["cy"] + rosto["ry"])], alfa=60)
+    # contorno do rosto por cima (a sombra cobre parte dele)
+    d.line(_rosto_poligono(rosto, estilo) + [_rosto_poligono(rosto, estilo)[0]],
+           fill=TRAÇO, width=3, joint="curve")
     # --- franja + mechas laterais (por personagem) ---
     if estilo == "luna":
         _franja_luna_v3(d, cabelo, rosto, variante_roupa)
@@ -700,21 +1007,23 @@ def _cabeca_base_v3(estilo: str, pele, cabelo, variante_roupa: str = "",
         _franja_celia_v3(d, cabelo, rosto)
     # --- nariz, blush, marcas do rosto ---
     _nariz3(d, estilo)
+    # blush SUTIL (§7: variação sutil de tonalidade — no v4.0 eram
+    # dois círculos rosa fortes demais, cara de boneca)
     if estilo == "luna":
-        d.ellipse([rosto["cx"] - 52, rosto["cy"] + 34, rosto["cx"] - 28, rosto["cy"] + 48],
-                  fill=(255, 110, 110, 60))
-        d.ellipse([rosto["cx"] + 28, rosto["cy"] + 34, rosto["cx"] + 52, rosto["cy"] + 48],
-                  fill=(255, 110, 110, 60))
+        d.ellipse([rosto["cx"] - 50, rosto["cy"] + 34, rosto["cx"] - 30, rosto["cy"] + 46],
+                  fill=(255, 110, 110, 70))
+        d.ellipse([rosto["cx"] + 30, rosto["cy"] + 34, rosto["cx"] + 50, rosto["cy"] + 46],
+                  fill=(255, 110, 110, 70))
     elif estilo == "rafael":
-        d.ellipse([rosto["cx"] - 54, rosto["cy"] + 36, rosto["cx"] - 34, rosto["cy"] + 48],
-                  fill=(255, 120, 120, 45))
-        d.ellipse([rosto["cx"] + 34, rosto["cy"] + 36, rosto["cx"] + 54, rosto["cy"] + 48],
-                  fill=(255, 120, 120, 60))
+        d.ellipse([rosto["cx"] - 52, rosto["cy"] + 36, rosto["cx"] - 36, rosto["cy"] + 46],
+                  fill=(255, 120, 120, 50))
+        d.ellipse([rosto["cx"] + 36, rosto["cy"] + 36, rosto["cx"] + 52, rosto["cy"] + 46],
+                  fill=(255, 120, 120, 65))
     else:
-        d.ellipse([rosto["cx"] - 52, rosto["cy"] + 32, rosto["cx"] - 28, rosto["cy"] + 46],
-                  fill=(255, 120, 120, 70))
-        d.ellipse([rosto["cx"] + 28, rosto["cy"] + 32, rosto["cx"] + 52, rosto["cy"] + 46],
-                  fill=(255, 120, 120, 70))
+        d.ellipse([rosto["cx"] - 50, rosto["cy"] + 32, rosto["cx"] - 30, rosto["cy"] + 44],
+                  fill=(255, 120, 120, 80))
+        d.ellipse([rosto["cx"] + 30, rosto["cy"] + 32, rosto["cx"] + 50, rosto["cy"] + 44],
+                  fill=(255, 120, 120, 80))
         # linhas de expressão: testa e cantos da boca
         d.arc([rosto["cx"] - 26, rosto["cy"] - 52, rosto["cx"] + 26, rosto["cy"] - 34],
               180, 360, fill=_escurecer(pele, 0.8), width=2)
@@ -727,15 +1036,29 @@ def _cabeca_base_v3(estilo: str, pele, cabelo, variante_roupa: str = "",
     # --- pescoço + sombra do queixo ---
     # O pescoço termina logo abaixo do topo do torso (a gola o envolve):
     # pescoço comprido demais vira "girafa" — defeito visto na v3.0.
+    # Largura ±24 (era ±20): o pescoço de ±20 lia como palito fino
+    # entre a cabeça e o torso — no render de corpo inteiro ele era o
+    # elemento mais frágil da silhueta. ±24 ainda é esguio (anime), mas
+    # sustenta a cabeça; a largura é a mesma nas 3 vistas.
     cx = rosto["cx"]
     pescoco_y0 = rosto["cy"] + rosto["ry"] - 18
     pescoco_fim = (LAYOUT_V3[estilo]["torso_xy"][1]
                    - LAYOUT_V3[estilo]["cabeca_xy"][1] + 12)
-    d.rectangle([cx - 20, pescoco_y0, cx + 20, pescoco_fim], fill=pele)
-    d.line([(cx - 20, pescoco_y0), (cx - 20, pescoco_fim)], fill=TRAÇO, width=4)
-    d.line([(cx + 20, pescoco_y0), (cx + 20, pescoco_fim)], fill=TRAÇO, width=4)
-    _sombra(img, [(cx - 20, pescoco_y0), (cx + 20, pescoco_y0),
-                  (cx + 20, pescoco_y0 + 14), (cx - 20, pescoco_y0 + 14)], alfa=55)
+    d.rectangle([cx - 24, pescoco_y0, cx + 24, pescoco_fim], fill=pele)
+    d.line([(cx - 24, pescoco_y0), (cx - 24, pescoco_fim)], fill=TRAÇO, width=3)
+    d.line([(cx + 24, pescoco_y0), (cx + 24, pescoco_fim)], fill=TRAÇO, width=3)
+    # sombra do queixo sobre o pescoço (suave — no v4.0 era uma faixa
+    # escura que virava "colar") + sombra lateral direita do pescoço
+    # + luz na esquerda — o pescoço tem volume, não é barra
+    _sombra(img, [(cx - 24, pescoco_y0), (cx + 24, pescoco_y0),
+                  (cx + 24, pescoco_y0 + 12), (cx - 24, pescoco_y0 + 12)], alfa=70)
+    _cel(d, [(cx + 6, pescoco_y0 + 10), (cx + 24, pescoco_y0 + 10),
+             (cx + 24, pescoco_fim), (cx + 8, pescoco_fim)], pele, f=0.78)
+    _cel_luz(d, [(cx - 24, pescoco_y0 + 14), (cx - 8, pescoco_y0 + 14),
+                 (cx - 8, pescoco_fim), (cx - 24, pescoco_fim)], pele, f=1.08)
+    # contorno do pescoço por cima (a sombra cobre parte dele)
+    d.line([(cx - 24, pescoco_y0), (cx - 24, pescoco_fim)], fill=TRAÇO, width=3)
+    d.line([(cx + 24, pescoco_y0), (cx + 24, pescoco_fim)], fill=TRAÇO, width=3)
     return img
 
 
@@ -743,42 +1066,91 @@ def _franja_ziguezague(d, cabelo, cx, cy, rx, ry, pontas_y=24, n_dentes=3):
     """Franja anime: arco no topo + borda inferior em zigue-zague (mechas
     LARGAS). As pontas ficam em cy-ry+pontas_y, sempre ACIMA dos olhos.
     (Na v3.2 as mechas eram longas e estreitas e viravam "presas" sobre
-    os olhos e uma cortina no meio da testa — defeito visto no close.)"""
+    os olhos e uma cortina no meio da testa — defeito visto no close.)
+
+    Desenho v4: as mechas são polígonos SEPARADOS e sobrepostos (cada
+    uma com contorno próprio), com faixa de brilho no topo e sombra
+    entre as mechas — nada de massa chapada de uma cor só. Os dentes
+    são CURTOS (pontas_y pequeno): dente comprido vira "presa" sobre
+    os olhos e testa espetada."""
+    claro = _clarear(cabelo, 1.28)
+    escuro = _escurecer(cabelo, 0.62)
+    # massa de fundo (topo da cabeça, sem contorno no topo: ela some
+    # atrás do cabelo de trás) — arco com coroa ARREDONDADA
     pts = []
     for i in range(13):
         t = math.pi + math.pi * i / 12.0
-        pts.append((cx + (rx + 6) * math.cos(t), cy - ry + 2 + 20 * math.sin(t)))
+        pts.append((cx + (rx + 6) * math.cos(t), cy - ry + 2 + 24 * math.sin(t)))
     borda = []
     for j in range(2 * n_dentes + 1):
         x = cx + rx - j * (2 * rx) / (2 * n_dentes)
         y = cy - ry + pontas_y if j % 2 == 1 else cy - ry + 2
         borda.append((x, y))
     d.polygon(pts + borda, fill=cabelo)
-    d.line(borda, fill=TRAÇO, width=3, joint="curve")
+    # mechas sobrepostas: uma por dente, com ponta e contorno próprios
+    larg_mecha = (2 * rx) / n_dentes
+    for k in range(n_dentes):
+        x0 = cx - rx + k * larg_mecha
+        x1 = x0 + larg_mecha
+        xm = (x0 + x1) / 2
+        # ponta da mecha: desce só um pouco além da borda, afunilada
+        ponta_y = cy - ry + pontas_y + (3 if k % 2 == 0 else 1)
+        mecha = [(x0 + 2, cy - ry + 4), (x1 - 2, cy - ry + 4),
+                 (xm + larg_mecha * 0.18, ponta_y),
+                 (xm, ponta_y + 3),
+                 (xm - larg_mecha * 0.18, ponta_y)]
+        # contorno SÓ nas laterais e na ponta (o topo da mecha NÃO tem
+        # contorno: no v4.1 ele desenhava uma linha horizontal escura
+        # no meio da testa, virando "W" na testa)
+        d.polygon(mecha, fill=cabelo)
+        d.line([mecha[0], mecha[4], mecha[3]], fill=TRAÇO, width=3,
+               joint="curve")
+        d.line([mecha[1], mecha[2], mecha[3]], fill=TRAÇO, width=3,
+               joint="curve")
+        # sombra entre as mechas (linha escura na junção)
+        d.line([(x0 + 3, cy - ry + 6), (xm - larg_mecha * 0.1, ponta_y - 4)],
+               fill=escuro, width=2)
+        # brilho no topo da mecha
+        d.line([(x0 + larg_mecha * 0.3, cy - ry + 2),
+                (x0 + larg_mecha * 0.55, cy - ry + 8)], fill=claro, width=4)
 
 
 def _franja_luna_v3(d, cabelo, rosto, variante_roupa: str = "") -> None:
     """Franja anime com 4 mechas pontudas + mechas laterais longas que
-    emolduram o rosto e caem até o peito. Na presidência, grampo dourado."""
+    emolduram o rosto e caem até o peito. Na presidência, grampo dourado.
+
+    Desenho v4: cada mecha lateral é DUAS mechas sobrepostas (a de trás
+    mais escura e deslocada, a da frente com brilho e contorno) com
+    ponta afunilada e fio solto — volume em camadas, não placa única."""
     cx, cy, rx, ry = rosto["cx"], rosto["cy"], rosto["rx"], rosto["ry"]
     claro = _clarear(cabelo, 1.25)
     escuro = _escurecer(cabelo, 0.7)
     # massa da franja (topo da cabeça, cobrindo a testa) — zigue-zague
     # com mechas largas; as pontas ficam acima dos olhos (v3.3)
-    _franja_ziguezague(d, cabelo, cx, cy, rx, ry, pontas_y=24, n_dentes=3)
+    _franja_ziguezague(d, cabelo, cx, cy, rx, ry, pontas_y=18, n_dentes=3)
     d.line([(cx - rx + 8, cy - ry + 6), (cx - rx + 20, cy - ry - 4)],
            fill=claro, width=4)
     d.line([(cx, cy - ry - 8), (cx + 2, cy - ry + 14)], fill=claro, width=4)
-    # mechas laterais longas (na frente das orelhas, até o peito)
-    d.polygon([(cx - rx - 4, cy - 10), (cx - rx + 14, cy - 10),
-               (cx - rx + 20, cy + ry + 78), (cx - rx - 2, cy + ry + 92),
-               (cx - rx - 10, cy + ry + 60)], fill=cabelo)
-    d.polygon([(cx + rx + 4, cy - 10), (cx + rx - 14, cy - 10),
-               (cx + rx - 20, cy + ry + 78), (cx + rx + 2, cy + ry + 92),
-               (cx + rx + 10, cy + ry + 60)], fill=cabelo)
-    d.line([(cx - rx + 4, cy + 10), (cx - rx + 8, cy + ry + 70)], fill=claro, width=4)
-    d.line([(cx + rx - 4, cy + 10), (cx + rx - 8, cy + ry + 70)], fill=claro, width=4)
-    d.line([(cx - rx + 2, cy + 40), (cx - rx + 4, cy + ry + 40)], fill=escuro, width=3)
+    # mechas laterais longas (na frente das orelhas, até o peito):
+    # camada de trás (escura) + camada da frente (com brilho)
+    for s in (-1, 1):
+        # camada de trás: deslocada para fora, mais escura
+        d.polygon([(cx + s * (rx + 8), cy - 10), (cx + s * (rx - 10), cy - 10),
+                   (cx + s * (rx - 24), cy + ry + 82), (cx + s * (rx - 4), cy + ry + 96),
+                   (cx + s * (rx + 12), cy + ry + 62)], fill=escuro)
+        # camada da frente: mecha principal com contorno e ponta
+        d.polygon([(cx + s * (rx + 4), cy - 10), (cx + s * (rx - 14), cy - 10),
+                   (cx + s * (rx - 20), cy + ry + 78), (cx + s * (rx + 2), cy + ry + 92),
+                   (cx + s * (rx + 10), cy + ry + 60)],
+                  fill=cabelo, outline=TRAÇO, width=3)
+        # brilho ao longo da mecha + sombra na borda interna
+        d.line([(cx + s * (rx - 4), cy + 10), (cx + s * (rx - 8), cy + ry + 70)],
+               fill=claro, width=4)
+        d.line([(cx + s * (rx - 2), cy + 40), (cx + s * (rx - 4), cy + ry + 40)],
+               fill=escuro, width=3)
+        # fio solto fino na ponta
+        d.line([(cx + s * (rx + 2), cy + ry + 60), (cx + s * (rx + 6), cy + ry + 96)],
+               fill=TRAÇO, width=2)
     if variante_roupa == "presidencia":
         d.ellipse([cx + rx - 14, cy - ry + 18, cx + rx + 2, cy - ry + 34],
                   fill=_hx("#D8A93B"), outline=TRAÇO, width=2)
@@ -786,63 +1158,113 @@ def _franja_luna_v3(d, cabelo, rosto, variante_roupa: str = "") -> None:
 
 def _franja_rafael_v3(d, cabelo, rosto) -> None:
     """Cabelo curto preto, penteado para o lado com gel, repartido —
-    volume só no topo, nuca curta, risca lateral marcada."""
+    volume só no topo, nuca curta, risca lateral marcada.
+
+    Desenho v4: massa lisa varrida para o lado com risca marcada e
+    brilho SUTIL de gel (tom cinza-escuro, não cinza-claro — no v4.0
+    o brilho claro em cabelo preto virou "coroa de espinhos"). Sem
+    espetos: o topo é uma massa única com mechas varridas."""
     cx, cy, rx, ry = rosto["cx"], rosto["cy"], rosto["rx"], rosto["ry"]
-    claro = _clarear(cabelo, 1.6)
+    # brilho de gel em cabelo preto: cinza bem escuro, nunca claro
+    claro = (88, 82, 76, 255)
+    escuro = _escurecer(cabelo, 0.6)
     # franja em zigue-zague raso (cabelo curto penteado para o lado)
-    _franja_ziguezague(d, cabelo, cx, cy, rx, ry, pontas_y=18, n_dentes=3)
-    # costeletas curtas
-    d.rectangle([cx - rx - 2, cy - 6, cx - rx + 10, cy + 34], fill=cabelo)
-    d.rectangle([cx + rx - 10, cy - 6, cx + rx + 2, cy + 34], fill=cabelo)
-    # fios claros DENTRO do cabelo (nunca abaixo da linha do cabelo)
+    _franja_ziguezague(d, cabelo, cx, cy, rx, ry, pontas_y=14, n_dentes=3)
+    # mechas varridas no topo: 3 faixas curvas para a direita, com
+    # brilho sutil no topo de cada uma
+    for bx, by, comp in ((cx - rx + 10, cy - ry + 2, 46),
+                         (cx - 8, cy - ry - 4, 52),
+                         (cx + 18, cy - ry, 44)):
+        d.line([(bx, by), (bx + comp, by - 6)], fill=claro, width=3)
+        d.line([(bx + 4, by + 6), (bx + comp - 4, by)], fill=escuro, width=2)
+    # risca lateral: faixa escura varrendo para a direita
+    d.line([(cx - rx + 14, cy - ry - 2), (cx + rx - 10, cy - ry + 6)],
+           fill=escuro, width=4)
+    d.line([(cx - rx + 16, cy - ry + 4), (cx + rx - 8, cy - ry + 10)],
+           fill=claro, width=2)
+    # costeletas curtas com ponta
+    d.polygon([(cx - rx - 2, cy - 6), (cx - rx + 10, cy - 6),
+               (cx - rx + 8, cy + 34), (cx - rx - 2, cy + 30)], fill=cabelo,
+              outline=TRAÇO, width=3)
+    d.polygon([(cx + rx - 10, cy - 6), (cx + rx + 2, cy - 6),
+               (cx + rx + 2, cy + 30), (cx + rx - 8, cy + 34)], fill=cabelo,
+              outline=TRAÇO, width=3)
+    # fios escuros DENTRO do cabelo (nunca abaixo da linha do cabelo)
     for x0, y0, x1, y1 in ((cx - 32, 34, cx - 22, 48), (cx - 6, 28, cx + 2, 46),
                            (cx + 20, 34, cx + 28, 48)):
-        d.line([(x0, y0), (x1, y1)], fill=claro, width=4)
-    d.line([(cx - rx + 14, cy - ry - 2), (cx + rx - 10, cy - ry + 6)],
-           fill=claro, width=3)
+        d.line([(x0, y0), (x1, y1)], fill=claro, width=2)
 
 
 def _franja_celia_v3(d, cabelo, rosto) -> None:
     """Cabelo grisalho puxado para trás, coque alto com redemoinho,
-    grampo de pérola e fios soltos nas têmporas."""
+    grampo de pérola e fios soltos nas têmporas.
+
+    Desenho v4: o coque tem camadas de mechas enroladas (arcos
+    sobrepostos com sombra entre elas) + faixa de brilho no topo +
+    sombra de oclusão onde ele encontra a cabeça; o cabelo puxado tem
+    risca central e fios radiando; as têmporas têm mechas afuniladas
+    com contorno."""
     cx, cy, rx, ry = rosto["cx"], rosto["cy"], rosto["rx"], rosto["ry"]
     claro = _clarear(cabelo, 1.3)
     escuro = _escurecer(cabelo, 0.75)
-    # coque no topo: bola cheia com faixa e redemoinho
-    d.ellipse([cx - 26, cy - ry - 34, cx + 26, cy - ry + 18], fill=cabelo,
-              outline=TRAÇO, width=4)
-    d.arc([cx - 16, cy - ry - 22, cx + 16, cy - ry + 10], 200, 80,
+    # coque no topo: bola REDONDA e menor (no v4.0 era uma elipse larga
+    # achatada que lia como "prato" cinza sobre a cabeça)
+    d.ellipse([cx - 22, cy - ry - 32, cx + 22, cy - ry + 12], fill=cabelo,
+              outline=TRAÇO, width=3)
+    # mechas enroladas do coque: arcos sobrepostos (camadas)
+    d.arc([cx - 18, cy - ry - 26, cx + 18, cy - ry + 8], 200, 80,
           fill=escuro, width=4)
-    d.arc([cx - 8, cy - ry - 14, cx + 8, cy - ry + 2], 200, 80, fill=escuro, width=3)
-    d.arc([cx - 26, cy - ry + 2, cx + 26, cy - ry + 20], 0, 180, fill=escuro, width=4)
+    d.arc([cx - 13, cy - ry - 20, cx + 13, cy - ry + 4], 200, 80,
+          fill=escuro, width=4)
+    d.arc([cx - 7, cy - ry - 13, cx + 7, cy - ry - 1], 200, 80, fill=escuro, width=3)
+    d.arc([cx - 22, cy - ry, cx + 22, cy - ry + 14], 0, 180, fill=escuro, width=4)
+    # brilho no topo do coque + sombra de oclusão na base dele
+    d.arc([cx - 15, cy - ry - 28, cx + 15, cy - ry - 4], 200, 340,
+          fill=claro, width=4)
+    d.arc([cx - 20, cy - ry + 4, cx + 20, cy - ry + 14], 0, 180,
+          fill=escuro, width=4)
     d.ellipse([cx - 6, cy - ry - 16, cx + 6, cy - ry - 4],
               fill=_hx("#F2E8D5"), outline=TRAÇO, width=2)
-    # massa puxada (fina, rente à cabeça) — linha do cabelo CURVA
-    # (na v3.3 era um pieslice de borda reta: parecia um "prato" cinza)
+    # massa puxada (fina, rente à cabeça, MAIS ESTREITA que o rosto —
+    # no v4.0 ela ultrapassava as laterais e virava "capacete") —
+    # linha do cabelo em ARCO PROFUNDO (centro alto, têmporas baixas:
+    # no v4.1 o arco era raso e lia como uma faixa reta na testa)
     pts = []
     for i in range(13):
         t = math.pi + math.pi * i / 12.0
-        pts.append((cx + (rx + 2) * math.cos(t), cy - ry + 10 + 26 * math.sin(t)))
-    pts += [(cx + rx + 2, cy - ry + 18), (cx + rx * 0.5, cy - ry + 12),
-            (cx, cy - ry + 6), (cx - rx * 0.5, cy - ry + 12),
-            (cx - rx - 2, cy - ry + 18)]
+        pts.append((cx + (rx - 2) * math.cos(t), cy - ry + 10 + 26 * math.sin(t)))
+    pts += [(cx + rx - 2, cy - ry + 26), (cx + rx * 0.5, cy - ry + 14),
+            (cx, cy - ry + 2), (cx - rx * 0.5, cy - ry + 14),
+            (cx - rx + 2, cy - ry + 26)]
     d.polygon(pts, fill=cabelo, outline=TRAÇO, width=3)
+    # risca central + fios radiando do topo
+    d.line([(cx, cy - ry + 4), (cx, cy - ry - 14)], fill=escuro, width=3)
     d.line([(cx - rx + 10, cy - ry + 2), (cx - rx + 34, cy - ry - 6)],
            fill=claro, width=3)
     d.line([(cx + rx - 10, cy - ry + 2), (cx + rx - 34, cy - ry - 6)],
            fill=claro, width=3)
-    # fios soltos nas têmporas (afiados, curtos)
+    d.line([(cx - rx * 0.5, cy - ry + 6), (cx - rx * 0.6, cy - ry - 10)],
+           fill=escuro, width=2)
+    d.line([(cx + rx * 0.5, cy - ry + 6), (cx + rx * 0.6, cy - ry - 10)],
+           fill=escuro, width=2)
+    # fios soltos nas têmporas (afiados, curtos, com contorno)
     d.polygon([(cx - rx + 4, cy - 6), (cx - rx - 2, cy - 6),
-               (cx - rx - 4, cy + 22), (cx - rx + 1, cy + 22)], fill=cabelo)
+               (cx - rx - 4, cy + 22), (cx - rx + 1, cy + 22)], fill=cabelo,
+              outline=TRAÇO, width=2)
     d.polygon([(cx + rx - 4, cy - 6), (cx + rx + 2, cy - 6),
-               (cx + rx + 4, cy + 22), (cx + rx - 1, cy + 22)], fill=cabelo)
+               (cx + rx + 4, cy + 22), (cx + rx - 1, cy + 22)], fill=cabelo,
+              outline=TRAÇO, width=2)
 
 
 def _cabelo_tras_v3(estilo: str, cabelo, tam: tuple[int, int],
                     vista: str = "frente") -> Image.Image | None:
     """Massa de cabelo de TRÁS (camada atrás do torso). Luna: longa, até
     os ombros, borda ondulada com mechas pontudas. Rafael: curta, nuca.
-    Célia: puxada + coque (o coque já está na cabeça da frente)."""
+    Célia: puxada + coque (o coque já está na cabeça da frente).
+
+    Desenho v4: camada de trás mais escura e mais larga (volume) +
+    camada da frente com borda inferior em mechas pontudas separadas
+    (cada uma com contorno) + faixas de brilho e sombra entre mechas."""
     img = Image.new("RGBA", tam, (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     rosto = LAYOUT_V3[estilo]["rosto"]
@@ -852,13 +1274,37 @@ def _cabelo_tras_v3(estilo: str, cabelo, tam: tuple[int, int],
     if vista == "costas":
         return None  # costas: a cabeça já é cabelo; o painel longo é separado
     if estilo == "luna":
-        # massa larga atrás da cabeça, até os ombros, borda ondulada
-        d.rounded_rectangle([cx - rx - 22, cy - ry - 18, cx + rx + 22,
-                             cy + ry + 92], radius=60, fill=cabelo)
-        for px, py, r in ((cx - rx - 6, cy + ry + 78, 22), (cx - rx // 2, cy + ry + 88, 24),
-                          (cx, cy + ry + 90, 24), (cx + rx // 2, cy + ry + 88, 24),
-                          (cx + rx + 6, cy + ry + 78, 22)):
-            d.ellipse([px - r, py - r, px + r, py + r], fill=cabelo)
+        # camada de trás (escura, mais larga e mais comprida): o volume.
+        # TRAPÉZIO (estreita em cima, larga embaixo) — era um retângulo
+        # de cantos quadrados que lia como uma placa chapada atrás da
+        # cabeça; o afunilamento em cima some atrás da franja e o
+        # volume fica nas laterais e embaixo, como cabelo de verdade.
+        d.polygon([(cx - rx - 8, cy - ry - 18), (cx + rx + 8, cy - ry - 18),
+                   (cx + rx + 30, cy + ry + 100),
+                   (cx - rx - 30, cy + ry + 100)], fill=escuro)
+        # massa principal com borda inferior em mechas pontudas
+        topo = []
+        for i in range(13):
+            t = math.pi + math.pi * i / 12.0
+            topo.append((cx + (rx + 22) * math.cos(t), cy - ry - 18 + 12 * math.sin(t)))
+        # borda inferior: 5 mechas pontudas
+        pontas = []
+        for k in range(5):
+            fx = cx - rx - 6 + k * (2 * rx + 12) / 4
+            pontas.append((fx, cy + ry + 92 - (10 if k % 2 == 0 else 0)))
+        borda_inf = []
+        for k, (px, py) in enumerate(pontas):
+            borda_inf.append((px - 14, cy + ry + 66))
+            borda_inf.append((px, py))
+            borda_inf.append((px + 14, cy + ry + 66))
+        d.polygon(topo + list(reversed(borda_inf)), fill=cabelo)
+        # contorno só na borda inferior (o topo some atrás da cabeça)
+        d.line(borda_inf, fill=TRAÇO, width=3, joint="curve")
+        # separação entre mechas + brilhos longos + sombras
+        for k in range(4):
+            fx = cx - rx + 6 + k * (2 * rx - 12) / 3
+            d.line([(fx, cy + ry + 30), (fx - 4, cy + ry + 78)],
+                   fill=escuro, width=3)
         for x0, y0, x1, y1 in ((cx - rx - 8, cy - 30, cx - rx - 14, cy + ry + 60),
                                (cx - rx + 22, cy - 40, cx - rx + 14, cy + ry + 70),
                                (cx + rx + 8, cy - 30, cx + rx + 14, cy + ry + 60),
@@ -872,14 +1318,22 @@ def _cabelo_tras_v3(estilo: str, cabelo, tam: tuple[int, int],
                        (cx - rx + 2, cy + ry + 110), (cx - rx - 26, cy + ry + 110)],
                       fill=cabelo)
     elif estilo == "rafael":
+        # cabelo curto: a massa de trás termina NO MEIO DA ORELHA
+        # (no v4.1 ela descia até o queixo e virava um "bob" preto)
         d.rounded_rectangle([cx - rx - 10, cy - ry - 18, cx + rx + 10,
-                             cy + ry + 30], radius=50, fill=cabelo)
-        d.line([(cx - rx + 6, cy - ry - 4), (cx - rx + 2, cy + ry + 10)],
-               fill=_clarear(cabelo, 1.6), width=3)
+                             cy + ry * 0.25], radius=50, fill=cabelo)
+        d.line([(cx - rx + 6, cy - ry - 4), (cx - rx + 2, cy + ry * 0.15)],
+               fill=(88, 82, 76, 255), width=3)
+        d.line([(cx + rx - 6, cy - ry - 4), (cx + rx - 2, cy + ry * 0.15)],
+               fill=(88, 82, 76, 255), width=3)
+        d.line([(cx - rx + 2, cy + ry - 4), (cx - rx, cy + ry * 0.2)],
+               fill=_escurecer(cabelo, 0.6), width=3)
     else:
         d.rounded_rectangle([cx - rx - 8, cy - ry - 12, cx + rx + 8,
                              cy + ry + 26], radius=50, fill=cabelo)
         d.line([(cx - rx + 8, cy - ry - 2), (cx - rx + 4, cy + ry + 8)],
+               fill=_clarear(cabelo, 1.3), width=3)
+        d.line([(cx + rx - 8, cy - ry - 2), (cx + rx - 4, cy + ry + 8)],
                fill=_clarear(cabelo, 1.3), width=3)
     return img
 
@@ -888,7 +1342,10 @@ def _cabelo_costas_longo(estilo: str, cabelo) -> Image.Image | None:
     """Painel de cabelo comprido descendo pelas costas (vista 'costas').
     Só Luna tem cabelo longo; Rafael/Célia voltam None. Afunilado e com
     a borda inferior em mechas (na v3.0 era um retângulo largo). Sem
-    contorno no topo: ele é colado DEPOIS da cabeça e a emenda some."""
+    contorno no topo: ele é colado DEPOIS da cabeça e a emenda some.
+
+    Desenho v4: camada de trás escura e mais larga + camada da frente
+    com mechas pontudas separadas por sombras + faixas de brilho."""
     if estilo != "luna":
         return None
     tam = (280, 380)
@@ -897,6 +1354,11 @@ def _cabelo_costas_longo(estilo: str, cabelo) -> Image.Image | None:
     cx = 140
     claro = _clarear(cabelo, 1.25)
     escuro = _escurecer(cabelo, 0.7)
+    # camada de trás (escura, mais larga): o volume
+    d.polygon([(cx - 78, 0), (cx + 78, 0), (cx + 104, 330), (cx + 58, 380),
+               (cx + 18, 344), (cx - 18, 380), (cx - 58, 344), (cx - 104, 330)],
+              fill=escuro)
+    # camada da frente: mechas pontudas com contorno na borda
     d.polygon([(cx - 70, 0), (cx + 70, 0), (cx + 96, 330), (cx + 52, 378),
                (cx + 18, 340), (cx - 18, 378), (cx - 52, 340), (cx - 96, 330)],
               fill=cabelo)
@@ -907,11 +1369,14 @@ def _cabelo_costas_longo(estilo: str, cabelo) -> Image.Image | None:
            fill=TRAÇO, width=4, joint="curve")
     d.line([(cx - 18, 378), (cx + 18, 340)], fill=TRAÇO, width=4)
     d.line([(cx + 18, 340), (cx + 52, 378)], fill=TRAÇO, width=4)
+    # separação entre mechas (sombra) + brilhos longos
     for x0, y0, x1, y1 in ((cx - 60, 20, cx - 70, 320), (cx - 20, 10, cx - 26, 330),
                            (cx + 20, 10, cx + 26, 330), (cx + 60, 20, cx + 70, 320)):
         d.line([(x0, y0), (x1, y1)], fill=claro, width=5)
     d.line([(cx - 40, 30), (cx - 48, 300)], fill=escuro, width=4)
     d.line([(cx + 40, 30), (cx + 48, 300)], fill=escuro, width=4)
+    d.line([(cx - 52, 40), (cx - 60, 310)], fill=escuro, width=3)
+    d.line([(cx + 52, 40), (cx + 60, 310)], fill=escuro, width=3)
     return img
 
 
@@ -935,13 +1400,27 @@ def _cabeca_lado_v3(estilo: str, pele, cabelo, tam, d) -> Image.Image:
               (cx - rx * 0.5, cy + ry * 0.9),
               (cx - rx * 0.85, cy + ry * 0.4),
               (cx - rx * 0.95, cy - ry * 0.3)]
-    dd.polygon(perfil, fill=pele, outline=TRAÇO, width=4)
+    dd.polygon(perfil, fill=pele, outline=TRAÇO, width=3)
+    # sombra cel no perfil: faixa sob a maçã do rosto e na mandíbula
+    # (a luz vem da esquerda; o perfil olha para a direita, então a
+    # sombra fica na parte de trás da bochecha e sob o queixo)
+    _cel(dd, [(cx - rx * 0.7, cy - ry * 0.1), (cx - rx * 0.2, cy - ry * 0.15),
+              (cx - rx * 0.1, cy + ry * 0.3), (cx - rx * 0.45, cy + ry * 0.75),
+              (cx - rx * 0.85, cy + ry * 0.4)], pele, f=0.76)
     # orelha
     dd.ellipse([cx - rx * 0.45, cy - 8, cx - rx * 0.45 + 18, cy + 16],
                fill=pele, outline=TRAÇO, width=3)
+    dd.arc([cx - rx * 0.45 + 4, cy - 2, cx - rx * 0.45 + 14, cy + 10],
+           300, 120, fill=TRAÇO, width=2)
     # cabelo de perfil: massa atrás + franja varrida
     claro = _clarear(cabelo, 1.25)
+    escuro = _escurecer(cabelo, 0.7)
     if estilo == "luna":
+        # camada de trás escura (volume) + camada da frente
+        dd.polygon([(cx - rx - 20, cy - ry - 16), (cx + rx * 0.3, cy - ry - 14),
+                    (cx + rx * 0.5, cy - ry * 0.5), (cx - rx * 0.2, cy - ry * 0.1),
+                    (cx - rx - 6, cy + ry * 0.4), (cx - rx - 24, cy - ry * 0.4)],
+                   fill=escuro)
         dd.polygon([(cx - rx - 14, cy - ry - 16), (cx + rx * 0.3, cy - ry - 14),
                     (cx + rx * 0.5, cy - ry * 0.5), (cx - rx * 0.2, cy - ry * 0.1),
                     (cx - rx - 6, cy + ry * 0.4), (cx - rx - 18, cy - ry * 0.4)],
@@ -952,26 +1431,38 @@ def _cabeca_lado_v3(estilo: str, pele, cabelo, tam, d) -> Image.Image:
                    fill=cabelo)
         dd.line([(cx - rx - 4, cy - ry + 10), (cx - rx - 8, cy + ry + 80)],
                 fill=claro, width=4)
+        dd.line([(cx - rx + 6, cy - ry + 20), (cx - rx + 2, cy + ry + 90)],
+                fill=escuro, width=3)
     elif estilo == "rafael":
         dd.polygon([(cx - rx - 12, cy - ry - 14), (cx + rx * 0.35, cy - ry - 12),
                     (cx + rx * 0.55, cy - ry * 0.5), (cx - rx * 0.1, cy - ry * 0.1),
                     (cx - rx - 4, cy + ry * 0.3), (cx - rx - 14, cy - ry * 0.4)],
                    fill=cabelo)
         dd.line([(cx - rx + 2, cy - ry - 4), (cx + rx * 0.2, cy - ry + 8)],
-                fill=_clarear(cabelo, 1.6), width=3)
+                fill=(88, 82, 76, 255), width=3)
+        dd.line([(cx - rx - 2, cy - ry + 2), (cx - rx - 6, cy + ry * 0.2)],
+                fill=_escurecer(cabelo, 0.6), width=3)
     else:
         dd.ellipse([cx - 24, cy - ry - 34, cx + 24, cy - ry + 14], fill=cabelo,
                    outline=TRAÇO, width=4)
+        dd.arc([cx - 16, cy - ry - 26, cx + 16, cy - ry + 4], 200, 80,
+               fill=escuro, width=3)
         dd.polygon([(cx - rx - 10, cy - ry - 12), (cx + rx * 0.3, cy - ry - 10),
                     (cx + rx * 0.45, cy - ry * 0.5), (cx - rx * 0.1, cy - ry * 0.1),
                     (cx - rx - 2, cy + ry * 0.3), (cx - rx - 12, cy - ry * 0.4)],
                    fill=cabelo)
-    # pescoço (curto: termina logo abaixo do topo do torso)
-    dd.rectangle([cx - 20, cy + ry - 12, cx + 16, cy + ry + 24], fill=pele)
-    dd.line([(cx - 20, cy + ry - 12), (cx - 20, cy + ry + 24)], fill=TRAÇO, width=4)
-    dd.line([(cx + 16, cy + ry - 12), (cx + 16, cy + ry + 24)], fill=TRAÇO, width=4)
-    _sombra(img, [(cx - 20, cy + ry - 12), (cx + 16, cy + ry - 12),
-                  (cx + 16, cy + ry + 4), (cx - 20, cy + ry + 4)], alfa=55)
+    # pescoço (curto: termina logo abaixo do topo do torso) — largura
+    # igual à da frente (±22/±18 no perfil ≈ ±24 de frente, descontado
+    # o afunilamento do perfil)
+    dd.rectangle([cx - 22, cy + ry - 12, cx + 18, cy + ry + 24], fill=pele)
+    dd.line([(cx - 22, cy + ry - 12), (cx - 22, cy + ry + 24)], fill=TRAÇO, width=3)
+    dd.line([(cx + 18, cy + ry - 12), (cx + 18, cy + ry + 24)], fill=TRAÇO, width=3)
+    _sombra(img, [(cx - 22, cy + ry - 12), (cx + 18, cy + ry - 12),
+                  (cx + 18, cy + ry + 4), (cx - 22, cy + ry + 4)], alfa=100)
+    # sombra lateral do pescoço (volume) + contorno por cima
+    _cel(dd, [(cx + 4, cy + ry - 8), (cx + 18, cy + ry - 8),
+              (cx + 18, cy + ry + 24), (cx + 6, cy + ry + 24)], pele, f=0.72)
+    dd.line([(cx + 18, cy + ry - 12), (cx + 18, cy + ry + 24)], fill=TRAÇO, width=3)
     return img
 
 
@@ -986,7 +1477,7 @@ def _cabeca_costas_v3(estilo: str, cabelo, tam, d) -> Image.Image:
     if estilo == "luna":
         dd.rounded_rectangle([cx - rx - 16, cy - ry - 16, cx + rx + 16,
                               cy + ry + 96], radius=58, fill=cabelo,
-                             outline=TRAÇO, width=4)
+                             outline=TRAÇO, width=3)
         for px, py, r in ((cx - rx - 2, cy + ry + 82, 20), (cx - rx // 2, cy + ry + 90, 22),
                           (cx, cy + ry + 92, 22), (cx + rx // 2, cy + ry + 90, 22),
                           (cx + rx + 2, cy + ry + 82, 20)):
@@ -1001,74 +1492,121 @@ def _cabeca_costas_v3(estilo: str, cabelo, tam, d) -> Image.Image:
     elif estilo == "rafael":
         dd.rounded_rectangle([cx - rx - 10, cy - ry - 14, cx + rx + 10,
                               cy + ry + 20], radius=52, fill=cabelo,
-                             outline=TRAÇO, width=4)
+                             outline=TRAÇO, width=3)
         dd.line([(cx - rx + 8, cy - ry - 2), (cx - rx + 4, cy + ry + 6)],
-                fill=_clarear(cabelo, 1.6), width=3)
+                fill=(88, 82, 76, 255), width=3)
         dd.line([(cx + rx - 8, cy - ry - 2), (cx + rx - 4, cy + ry + 6)],
-                fill=_clarear(cabelo, 1.6), width=3)
+                fill=(88, 82, 76, 255), width=3)
     else:
-        dd.ellipse([cx - 26, cy - ry - 34, cx + 26, cy - ry + 18], fill=cabelo,
-                   outline=TRAÇO, width=4)
-        dd.arc([cx - 16, cy - ry - 22, cx + 16, cy - ry + 10], 200, 80,
+        dd.ellipse([cx - 22, cy - ry - 32, cx + 22, cy - ry + 12], fill=cabelo,
+                   outline=TRAÇO, width=3)
+        dd.arc([cx - 14, cy - ry - 24, cx + 14, cy - ry + 4], 200, 80,
                fill=escuro, width=4)
         dd.rounded_rectangle([cx - rx - 8, cy - ry - 12, cx + rx + 8,
                               cy + ry + 22], radius=48, fill=cabelo,
-                             outline=TRAÇO, width=4)
+                             outline=TRAÇO, width=3)
         dd.line([(cx - rx + 8, cy - ry - 2), (cx - rx + 4, cy + ry + 8)],
                 fill=claro, width=3)
     # pescoço / nuca (curto: o painel de cabelo comprido cobre o resto;
     # na v3.0 o pescoço aparecia como uma barra bege no meio do cabelo)
+    # — mesma largura da frente (±24)
     pele = _hx("#F2C9A0") if estilo == "luna" else (
         _hx("#E8B88A") if estilo == "rafael" else _hx("#EFC39A"))
-    dd.rectangle([cx - 20, cy + ry - 6, cx + 20, cy + ry + 26], fill=pele)
-    dd.line([(cx - 20, cy + ry - 6), (cx - 20, cy + ry + 26)], fill=TRAÇO, width=4)
-    dd.line([(cx + 20, cy + ry - 6), (cx + 20, cy + ry + 26)], fill=TRAÇO, width=4)
+    dd.rectangle([cx - 24, cy + ry - 6, cx + 24, cy + ry + 26], fill=pele)
+    dd.line([(cx - 24, cy + ry - 6), (cx - 24, cy + ry + 26)], fill=TRAÇO, width=4)
+    dd.line([(cx + 24, cy + ry - 6), (cx + 24, cy + ry + 26)], fill=TRAÇO, width=4)
     return img
 
 # ---------------------------------------------------------------------------
 # Torso v3 — a roupa VESTE o corpo: cintura marcada, lapela, gola, botões,
 # bolso, dobra e sombra cel. Cada personagem tem o seu modelo.
 # ---------------------------------------------------------------------------
-def _tronco_curvo(w: int, h: int, cintura: float = 0.86) -> list:
+def _tronco_curvo(w: int, h: int, cintura: float = 0.86,
+                  busto: float = 0.0) -> list:
     """Polígono do tronco com cintura: ombros largos, afina na cintura,
-    abre no quadril. (0,0) é o topo do tronco."""
+    abre no quadril. (0,0) é o topo do tronco. `busto` (0..0.06) alarga
+    o peito em y≈0.35 — o tronco feminino tem peito, não é tábua reta
+    até a cintura; sem ele a blusa lia como retângulo."""
     cx = w // 2
     # topo com trapézio: o centro (pescoço) fica mais alto que os ombros,
     # como no anime — o pescoço não emerge de uma linha reta (v3.1).
     hw = (w / 2) * 0.96
     topo = [(cx - hw, 14), (cx - hw * 0.5, 6), (cx, 0),
             (cx + hw * 0.5, 6), (cx + hw, 14)]
-    perfil = [(0.18, 0.97), (0.36, 0.93), (0.55, cintura),
+    perfil = [(0.18, 0.97), (0.35, 0.99 + busto), (0.55, cintura),
               (0.78, 0.93), (1.00, 0.97)]
     esq = [(cx - (w / 2) * f, y * h) for y, f in perfil]
     dir_baixo = [(cx + (w / 2) * f, y * h) for y, f in perfil]
     return topo + dir_baixo + list(reversed(esq))
 
 
-def _base_blusa_v3(d, img, roupa, w, h, cintura: float = 0.86) -> None:
-    """Corpo da blusa/jaqueta com cintura marcada (lados curvados)."""
+def _base_blusa_v3(d, img, roupa, w, h, cintura: float = 0.86,
+                   busto: float = 0.0) -> None:
+    """Corpo da blusa/jaqueta com cintura marcada (lados curvados).
+
+    Desenho v4: o sombreamento cel é SÓLIDO e largo — sombra dura
+    cobrindo ~40% do lado direito seguindo a curva do tronco (mais
+    larga no quadril, estreita na cintura), faixa de luz sólida no
+    lado esquerdo, sombra de oclusão sob o busto e na barra. A roupa
+    tem que ler volume à primeira vista, não placa de cor."""
     cx = w // 2
-    pts = _tronco_curvo(w, h, cintura)
-    d.polygon(pts, fill=roupa, outline=TRAÇO, width=5)
-    # sombra cel no lado direito + luz no esquerdo, SEGUINDO a curva do
-    # tronco (na v3.0 era um painel reto que lia como uma "placa" separada)
-    # lado direito = pontos depois do topo (ordem: topo, direita descendo,
-    # esquerda subindo). A sombra é mais larga embaixo (diagonal orgânica).
+    pts = _tronco_curvo(w, h, cintura, busto)
+    d.polygon(pts, fill=roupa, outline=TRAÇO, width=4)
+    # sombra cel sólida no lado direito, SEGUINDO a curva do tronco
+    # (a borda interna acompanha a cintura: a sombra afunila ali)
     dir_pts = [pt for pt in pts[5:] if pt[0] >= cx]
     esq_pts = [pt for pt in pts[5:] if pt[0] < cx]
-    sombra_pts = dir_pts + [(cx + (x - cx) * (0.55 - 0.25 * (y / h)), y)
+    sombra_pts = dir_pts + [(cx + (x - cx) * (0.42 + 0.18 * (y / h)), y)
                             for x, y in reversed(dir_pts)]
-    d.polygon(sombra_pts, fill=_escurecer(roupa, 0.72))
-    luz_pts = esq_pts + [(cx + (x - cx) * (0.80 - 0.15 * (y / h)), y)
+    d.polygon(sombra_pts, fill=_escurecer(roupa, 0.62))
+    # faixa de luz sólida no lado esquerdo
+    luz_pts = esq_pts + [(cx + (x - cx) * (0.72 - 0.12 * (y / h)), y)
                          for x, y in reversed(esq_pts)]
-    d.polygon(luz_pts, fill=_clarear(roupa, 1.10))
+    d.polygon(luz_pts, fill=_clarear(roupa, 1.13))
+    # sombra de oclusão sob o busto (crescente horizontal)
+    if busto > 0:
+        d.polygon([(cx - w * 0.30, h * 0.44), (cx + w * 0.30, h * 0.44),
+                   (cx + w * 0.26, h * 0.50), (cx - w * 0.26, h * 0.50)],
+                  fill=_escurecer(roupa, 0.66))
+    # sombra de oclusão na barra inferior
+    d.polygon([(cx - w * 0.48, h - 26), (cx + w * 0.48, h - 26),
+               (cx + w * 0.485, h - 6), (cx - w * 0.485, h - 6)],
+              fill=_escurecer(roupa, 0.7))
     # o contorno externo por cima (a sombra/luz cobrem parte dele)
-    d.line(pts + [pts[0]], fill=TRAÇO, width=5, joint="curve")
+    d.line(pts + [pts[0]], fill=TRAÇO, width=4, joint="curve")
 
 
-def _dobras(d, cor, linhas) -> None:
+def _costura(d, pts, cor, largura: int = 2) -> None:
+    """Costura da roupa (§7 das diretrizes): linha tracejada (pesponto)
+    ao longo de `pts`, em tom um pouco mais escuro que o tecido. A
+    costura é o que separa 'roupa' de 'forma colorida'."""
+    n = len(pts)
+    for i in range(n - 1):
+        x0, y0 = pts[i]
+        x1, y1 = pts[i + 1]
+        comp = math.hypot(x1 - x0, y1 - y0)
+        if comp < 1:
+            continue
+        passos = max(1, int(comp // 9))
+        for k in range(passos):
+            t0 = k / passos
+            t1 = (k + 0.55) / passos
+            d.line([(x0 + (x1 - x0) * t0, y0 + (y1 - y0) * t0),
+                    (x0 + (x1 - x0) * t1, y0 + (y1 - y0) * t1)],
+                   fill=cor, width=largura)
+
+
+def _dobras(d, cor, linhas, luz=None, largura: float = 12) -> None:
+    """Dobras como FORMAS de sombra (faixas afuniladas preenchidas) +
+    vinco fino no centro + faixa de luz ao lado, quando `luz` é dada.
+    (Na v3 as dobras eram só linhas finas: não davam volume nenhum.)"""
     for pts in linhas:
-        d.line(pts, fill=cor, width=4, joint="curve")
+        d.polygon(_faixa_larga(pts, largura), fill=cor)
+        d.line(pts, fill=_escurecer(cor, 0.7), width=3, joint="curve")
+        if luz is not None:
+            # faixa de luz paralela, deslocada 8 px para o lado da luz
+            desloc = [(x - 8, y) for x, y in pts]
+            d.line(desloc, fill=luz, width=3, joint="curve")
 
 
 def _torso_v3(estilo: str, roupa, roupa_tipo: str, acessorio: str,
@@ -1096,160 +1634,282 @@ def _torso_v3(estilo: str, roupa, roupa_tipo: str, acessorio: str,
         saia = Image.new("RGBA", (w, 150), (0, 0, 0, 0))
         sd = ImageDraw.Draw(saia)
         verde = roupa
-        esc = _escurecer(verde, 0.72)
+        esc = _escurecer(verde, 0.62)
         sd.polygon([(w // 2 - 88, 0), (w // 2 + 88, 0), (w // 2 + 132, 148),
                     (w // 2 - 132, 148)], fill=verde)
-        sd.line([(w // 2 - 88, 0), (w // 2 - 132, 148), (w // 2 + 132, 148),
-                 (w // 2 + 88, 0)], fill=TRAÇO, width=5)
+        # pregas como FORMAS de sombra (não só linhas) + faixa de luz
         for x0, x1 in ((w // 2 - 55, w // 2 - 70), (w // 2 - 5, w // 2 - 8),
                        (w // 2 + 45, w // 2 + 62)):
-            sd.line([(x0, 8), (x1, 142)], fill=esc, width=4)
-        sd.line([(w // 2 - 132, 148), (w // 2 + 132, 148)], fill=TRAÇO, width=5)
-        _sombra(saia, [(w // 2 + 60, 0), (w // 2 + 132, 0), (w // 2 + 132, 148),
-                       (w // 2 + 40, 148)], alfa=60)
+            sd.polygon(_faixa_larga([(x0, 8), (x1, 142)], 13), fill=esc)
+            sd.line([(x0 - 8, 8), (x1 - 8, 142)], fill=_clarear(verde, 1.18), width=3)
+        # sombra cel sólida no lado direito + sombra de oclusão na barra
+        _cel(sd, [(w // 2 + 40, 0), (w // 2 + 88, 0), (w // 2 + 132, 148),
+                  (w // 2 + 60, 148)], verde, f=0.62)
+        sd.polygon([(w // 2 - 132, 132), (w // 2 + 132, 132),
+                    (w // 2 + 132, 148), (w // 2 - 132, 148)],
+                   fill=_escurecer(verde, 0.7))
+        sd.line([(w // 2 - 88, 0), (w // 2 - 132, 148), (w // 2 + 132, 148),
+                 (w // 2 + 88, 0)], fill=TRAÇO, width=4)
+        sd.line([(w // 2 - 132, 148), (w // 2 + 132, 148)], fill=TRAÇO, width=4)
+        # costura da barra da saia
+        _costura(sd, [(w // 2 - 120, 138), (w // 2 + 120, 138)],
+                 _escurecer(verde, 0.6))
     return img, saia
 
 
 def _torso_luna_uniforme_v3(d, img, roupa, w, h) -> None:
-    """Blusa azul de faxineira + avental branco (alças, babador, bolso, laço)."""
+    """Blusa azul de faxineira + avental branco (alças, babador, bolso, laço).
+
+    Desenho v4: o avental tem sombra de oclusão nas bordas (ele está
+    POR CIMA da blusa) + dobras como formas + bolso com sombra interna;
+    a gola tem sombra sob as abas; os botões têm brilho e sombra."""
     cx = w // 2
-    _base_blusa_v3(d, img, roupa, w, h, cintura=0.80)
+    _base_blusa_v3(d, img, roupa, w, h, cintura=0.80, busto=0.05)
     esc = _escurecer(roupa, 0.68)
     _dobras(d, esc, [[(cx - 62, h * 0.42), (cx - 54, h * 0.68), (cx - 60, h * 0.92)],
-                     [(cx + 62, h * 0.42), (cx + 54, h * 0.68), (cx + 60, h * 0.92)]])
-    # gola branca (duas abas largas e planas)
+                     [(cx + 62, h * 0.42), (cx + 54, h * 0.68), (cx + 60, h * 0.92)]],
+            luz=_clarear(roupa, 1.2))
+    # gola branca (duas abas largas e planas) + sombra sob as abas
     d.polygon([(cx - 4, 10), (cx - 38, 34), (cx - 28, 68), (cx - 6, 46)],
               fill=BRANCO, outline=TRAÇO, width=3)
     d.polygon([(cx + 4, 10), (cx + 38, 34), (cx + 28, 68), (cx + 6, 46)],
               fill=BRANCO, outline=TRAÇO, width=3)
+    d.polygon([(cx - 38, 34), (cx - 28, 68), (cx - 20, 62), (cx - 30, 34)],
+              fill=_escurecer(BRANCO, 0.8))
+    d.polygon([(cx + 38, 34), (cx + 28, 68), (cx + 20, 62), (cx + 30, 34)],
+              fill=_escurecer(BRANCO, 0.8))
     # avental branco: alças + babador + saia do avental + bolso + laço
     d.line([(cx - 48, 16), (cx - 34, 96)], fill=_hx("#F2F2F2"), width=12)
     d.line([(cx + 48, 16), (cx + 34, 96)], fill=_hx("#F2F2F2"), width=12)
+    # sombra de oclusão do babador sobre a blusa (o avental está por
+    # cima): polígono escuro um pouco maior, por baixo do babador
+    d.polygon([(cx - 40, 96), (cx + 40, 96), (cx + 54, 172), (cx - 54, 172)],
+              fill=_escurecer(roupa, 0.55))
     d.polygon([(cx - 40, 92), (cx + 40, 92), (cx + 52, 168), (cx - 52, 168)],
-              fill=_hx("#F2F2F2"), outline=TRAÇO, width=4)
+              fill=_hx("#F2F2F2"), outline=TRAÇO, width=3)
+    # dobras do babador como formas de sombra
+    _dobras(d, _escurecer(_hx("#F2F2F2"), 0.82),
+            [[(cx - 20, 100), (cx - 16, 130), (cx - 20, 162)],
+             [(cx + 24, 100), (cx + 20, 130), (cx + 24, 162)]],
+            luz=_clarear(_hx("#F2F2F2"), 1.05), largura=9)
     d.polygon([(cx - 52, 168), (cx + 52, 168), (cx + 62, h - 8), (cx - 62, h - 8)],
-              fill=_hx("#F2F2F2"), outline=TRAÇO, width=4)
+              fill=_hx("#F2F2F2"), outline=TRAÇO, width=3)
+    # sombra lateral direita da saia do avental (volume — no v4.0 o
+    # avental era um retângulo branco chapado)
+    d.polygon([(cx + 34, 176), (cx + 62, 176), (cx + 62, h - 8), (cx + 40, h - 8)],
+              fill=_escurecer(_hx("#F2F2F2"), 0.82))
+    # sombra de oclusão na emenda do babador com a saia do avental
+    d.polygon([(cx - 52, 168), (cx + 52, 168), (cx + 54, 182), (cx - 54, 182)],
+              fill=_escurecer(_hx("#F2F2F2"), 0.78))
+    d.line([(cx - 52, 168), (cx + 52, 168)], fill=TRAÇO, width=3)
+    # dobras verticais da saia do avental
+    _dobras(d, _escurecer(_hx("#F2F2F2"), 0.82),
+            [[(cx - 30, 190), (cx - 26, h * 0.8), (cx - 30, h - 16)],
+             [(cx + 30, 190), (cx + 26, h * 0.8), (cx + 30, h - 16)]],
+            luz=_clarear(_hx("#F2F2F2"), 1.05), largura=9)
+    # bolso com sombra interna + borda
     d.rectangle([cx - 4, h * 0.68, cx + 40, h * 0.82], fill=_hx("#E8E8E8"),
                 outline=TRAÇO, width=3)
-    d.line([(cx - 52, 168), (cx + 52, 168)], fill=TRAÇO, width=3)
-    # laço da cintura (lateral direita)
+    d.rectangle([cx - 4, h * 0.68, cx + 40, h * 0.68 + 10], fill=_escurecer(_hx("#E8E8E8"), 0.8))
+    # laço da cintura (lateral direita) + sombra
     d.polygon([(cx + 52, 168), (cx + 76, 152), (cx + 76, 180)], fill=_hx("#F2F2F2"),
               outline=TRAÇO, width=3)
     d.polygon([(cx + 52, 168), (cx + 76, 176), (cx + 76, 202)], fill=_hx("#F2F2F2"),
               outline=TRAÇO, width=3)
-    # botões da blusa (visíveis nas laterais do avental)
+    d.polygon([(cx + 52, 168), (cx + 66, 162), (cx + 66, 188)], fill=_escurecer(_hx("#F2F2F2"), 0.8))
+    # botões da blusa (visíveis nas laterais do avental) com brilho
     for y in (0.38, 0.62, 0.86):
         d.ellipse([cx - 88, h * y, cx - 76, h * y + 12],
                   fill=_hx("#F2E8D5"), outline=TRAÇO, width=2)
+        d.ellipse([cx - 86, h * y + 2, cx - 81, h * y + 7], fill=BRANCO)
+    # costuras: ombros + barra do avental
+    _costura(d, [(cx - w * 0.42, 26), (cx - w * 0.30, 18)], _escurecer(roupa, 0.6))
+    _costura(d, [(cx + w * 0.30, 18), (cx + w * 0.42, 26)], _escurecer(roupa, 0.6))
+    _costura(d, [(cx - 56, h - 16), (cx + 56, h - 16)], _escurecer(_hx("#F2F2F2"), 0.75))
 
 
 def _torso_luna_presidencia_v3(d, img, roupa, w, h) -> None:
     """Blazer azul-marinho de presidente: lapelas, blusa branca, botão
-    dourado, bolso e colar de pérolas."""
+    dourado, bolso e colar de pérolas.
+
+    Desenho v4: lapelas com sombra de oclusão por baixo, blusa branca
+    em V com dobras, botão dourado com brilho, bolso com sombra."""
     cx = w // 2
-    _base_blusa_v3(d, img, roupa, w, h, cintura=0.80)
+    _base_blusa_v3(d, img, roupa, w, h, cintura=0.80, busto=0.05)
     esc = _escurecer(roupa, 0.6)
     _dobras(d, esc, [[(cx - 48, h * 0.44), (cx - 40, h * 0.72)],
-                     [(cx + 48, h * 0.44), (cx + 40, h * 0.72)]])
+                     [(cx + 48, h * 0.44), (cx + 40, h * 0.72)]],
+            luz=_clarear(roupa, 1.2))
     # blusa branca em V
     d.polygon([(cx, 14), (cx - 30, 62), (cx, 128), (cx + 30, 62)], fill=BRANCO,
               outline=TRAÇO, width=3)
-    # lapelas do blazer
+    # sombra de oclusão da blusa sob o blazer (V mais escuro nas bordas)
+    d.polygon([(cx - 30, 62), (cx, 128), (cx - 12, 96), (cx - 22, 62)],
+              fill=_escurecer(BRANCO, 0.82))
+    d.polygon([(cx + 30, 62), (cx, 128), (cx + 12, 96), (cx + 22, 62)],
+              fill=_escurecer(BRANCO, 0.82))
+    # lapelas do blazer + sombra por baixo delas
     d.polygon([(cx, 14), (cx - 36, 62), (cx - 6, 128), (cx, 92)], fill=esc,
               outline=TRAÇO, width=3)
     d.polygon([(cx, 14), (cx + 36, 62), (cx + 6, 128), (cx, 92)], fill=esc,
               outline=TRAÇO, width=3)
-    # botão dourado + bolso
+    d.line([(cx - 36, 62), (cx - 6, 128)], fill=_clarear(esc, 1.3), width=3)
+    d.line([(cx + 36, 62), (cx + 6, 128)], fill=_clarear(esc, 1.3), width=3)
+    # botão dourado com brilho + bolso com sombra interna
     d.ellipse([cx - 8, h * 0.6, cx + 8, h * 0.6 + 16], fill=_hx("#D8A93B"),
               outline=TRAÇO, width=2)
+    d.ellipse([cx - 5, h * 0.6 + 3, cx, h * 0.6 + 8], fill=(255, 235, 170, 255))
     d.rectangle([cx + 30, h * 0.78, cx + 84, h * 0.78 + 18], fill=esc,
                 outline=TRAÇO, width=3)
-    # colar de pérolas
+    d.rectangle([cx + 30, h * 0.78, cx + 84, h * 0.78 + 6],
+                fill=_escurecer(esc, 0.7))
+    # colar de pérolas com sombra sob cada pérola
     for i, x in enumerate((cx - 36, cx - 18, cx, cx + 18, cx + 36)):
-        d.ellipse([x - 7, 26 + abs(i - 2) * 8, x + 7, 42 + abs(i - 2) * 8],
+        y = 26 + abs(i - 2) * 8
+        d.ellipse([x - 7, y + 3, x + 7, y + 17], fill=_escurecer(roupa, 0.6))
+        d.ellipse([x - 7, y, x + 7, y + 14],
                   fill=_hx("#F2E8D5"), outline=TRAÇO, width=2)
+        d.ellipse([x - 4, y + 2, x, y + 6], fill=BRANCO)
+    # costuras: ombros do blazer
+    _costura(d, [(cx - w * 0.42, 26), (cx - w * 0.30, 18)], _escurecer(roupa, 0.6))
+    _costura(d, [(cx + w * 0.30, 18), (cx + w * 0.42, 26)], _escurecer(roupa, 0.6))
 
 
 def _torso_rafael_v3(d, img, roupa, w, h) -> None:
     """Terno vinho largo, ombros retos: lapelas, camisa branca, gravata
-    escura, lenço no bolso, 2 botões e cinto."""
+    escura, lenço no bolso, 2 botões e cinto.
+
+    Desenho v4: gravata com brilho central e sombra lateral, lapelas
+    com sombra de oclusão, cinto com sombra e fivela com brilho, lenço
+    com dobra, botões com brilho."""
     cx = w // 2
-    _base_blusa_v3(d, img, roupa, w, h, cintura=0.84)
+    _base_blusa_v3(d, img, roupa, w, h, cintura=0.80)
     esc = _escurecer(roupa, 0.62)
     _dobras(d, esc, [[(cx - 62, h * 0.44), (cx - 54, h * 0.74)],
-                     [(cx + 62, h * 0.44), (cx + 54, h * 0.74)]])
-    # camisa branca em V largo + gravata
+                     [(cx + 62, h * 0.44), (cx + 54, h * 0.74)]],
+            luz=_clarear(roupa, 1.2))
+    # camisa branca em V largo + sombra de oclusão nas bordas do V
     d.polygon([(cx, 16), (cx - 38, 70), (cx, 140), (cx + 38, 70)], fill=BRANCO,
               outline=TRAÇO, width=3)
+    d.polygon([(cx - 38, 70), (cx, 140), (cx - 12, 104), (cx - 26, 70)],
+              fill=_escurecer(BRANCO, 0.82))
+    d.polygon([(cx + 38, 70), (cx, 140), (cx + 12, 104), (cx + 26, 70)],
+              fill=_escurecer(BRANCO, 0.82))
+    # gravata escura: nó + lâmina com brilho central e sombra lateral
     d.polygon([(cx - 14, 68), (cx + 14, 68), (cx + 10, 96), (cx - 10, 96)],
               fill=_hx("#1F1A16"), outline=TRAÇO, width=2)
     d.polygon([(cx - 10, 96), (cx + 10, 96), (cx + 14, 238), (cx, 256),
                (cx - 14, 238)], fill=_hx("#1F1A16"), outline=TRAÇO, width=2)
-    # lapelas do terno
+    d.line([(cx - 2, 100), (cx - 1, 232)], fill=(90, 80, 75, 255), width=4)
+    d.line([(cx + 8, 100), (cx + 11, 230)], fill=(10, 8, 6, 255), width=3)
+    # lapelas do terno + sombra por baixo
     d.polygon([(cx, 16), (cx - 38, 70), (cx - 8, 140), (cx, 104)], fill=esc,
               outline=TRAÇO, width=3)
     d.polygon([(cx, 16), (cx + 38, 70), (cx + 8, 140), (cx, 104)], fill=esc,
               outline=TRAÇO, width=3)
+    d.line([(cx - 38, 70), (cx - 8, 140)], fill=_clarear(esc, 1.3), width=3)
+    d.line([(cx + 38, 70), (cx + 8, 140)], fill=_clarear(esc, 1.3), width=3)
     # lenço no bolso + botões + cinto
     d.polygon([(cx + 58, 100), (cx + 82, 100), (cx + 72, 122), (cx + 60, 122)],
               fill=BRANCO, outline=TRAÇO, width=2)
+    d.polygon([(cx + 58, 100), (cx + 82, 100), (cx + 78, 112), (cx + 62, 112)],
+              fill=_escurecer(BRANCO, 0.8))
     for y in (0.74, 0.84):
         d.ellipse([cx - 8, h * y, cx + 8, h * y + 16], fill=_hx("#2A2A2A"),
                   outline=TRAÇO, width=2)
+        d.ellipse([cx - 5, h * y + 3, cx, h * y + 8], fill=(120, 110, 100, 255))
+    # cinto com sombra de oclusão em cima + fivela dourada com brilho
     d.rectangle([w * 0.12, h - 36, w * 0.88, h - 12], fill=_hx("#2A2A2A"),
                 outline=TRAÇO, width=3)
+    d.rectangle([w * 0.12, h - 36, w * 0.88, h - 28], fill=_escurecer(_hx("#2A2A2A"), 0.6))
     d.rectangle([cx - 11, h - 36, cx + 11, h - 12], fill=_hx("#D8A93B"),
                 outline=TRAÇO, width=2)
+    d.rectangle([cx - 7, h - 32, cx - 1, h - 26], fill=(255, 235, 170, 255))
+    # costuras: ombros + borda da lapela
+    _costura(d, [(cx - w * 0.42, 26), (cx - w * 0.30, 18)], _escurecer(roupa, 0.6))
+    _costura(d, [(cx + w * 0.30, 18), (cx + w * 0.42, 26)], _escurecer(roupa, 0.6))
+    _costura(d, [(cx - 36, 64), (cx - 8, 136)], _escurecer(esc, 0.7))
+    _costura(d, [(cx + 36, 64), (cx + 8, 136)], _escurecer(esc, 0.7))
 
 
 def _torso_celia_v3(d, img, roupa, w, h) -> None:
     """Tailleur verde: jaqueta de gola redonda, blusa branca, botões de
-    pérola, broche de flor e colar."""
+    pérola, broche de flor e colar.
+
+    Desenho v4: gola com sombra sob as abas, botões de pérola com
+    brilho e sombra, broche com pétalas sombreadas, colar com sombra
+    sob cada pérola."""
     cx = w // 2
-    _base_blusa_v3(d, img, roupa, w, h, cintura=0.82)
+    _base_blusa_v3(d, img, roupa, w, h, cintura=0.82, busto=0.05)
     esc = _escurecer(roupa, 0.68)
     _dobras(d, esc, [[(cx - 58, h * 0.42), (cx - 52, h * 0.74)],
-                     [(cx + 58, h * 0.42), (cx + 52, h * 0.74)]])
-    # gola redonda branca (duas abas)
+                     [(cx + 58, h * 0.42), (cx + 52, h * 0.74)]],
+            luz=_clarear(roupa, 1.2))
+    # gola redonda branca (duas abas) + sombra sob as abas
     d.polygon([(cx - 4, 10), (cx - 36, 34), (cx - 26, 64), (cx - 6, 44)],
               fill=BRANCO, outline=TRAÇO, width=3)
     d.polygon([(cx + 4, 10), (cx + 36, 34), (cx + 26, 64), (cx + 6, 44)],
               fill=BRANCO, outline=TRAÇO, width=3)
-    # botões de pérola
+    d.polygon([(cx - 36, 34), (cx - 26, 64), (cx - 18, 58), (cx - 28, 34)],
+              fill=_escurecer(BRANCO, 0.8))
+    d.polygon([(cx + 36, 34), (cx + 26, 64), (cx + 18, 58), (cx + 28, 34)],
+              fill=_escurecer(BRANCO, 0.8))
+    # botões de pérola com brilho e sombra
     for y in (0.34, 0.5, 0.66):
+        d.ellipse([cx - 8, h * y + 3, cx + 8, h * y + 19],
+                  fill=_escurecer(roupa, 0.6))
         d.ellipse([cx - 8, h * y, cx + 8, h * y + 16], fill=_hx("#F2E8D5"),
                   outline=TRAÇO, width=2)
-    # broche de flor
+        d.ellipse([cx - 5, h * y + 3, cx, h * y + 8], fill=BRANCO)
+    # broche de flor com pétalas sombreadas
     for ang in range(0, 360, 72):
         a = math.radians(ang)
         px, py = cx + 58 + 9 * math.cos(a), h * 0.3 + 9 * math.sin(a)
         d.ellipse([px - 6, py - 6, px + 6, py + 6], fill=_hx("#F2E8D5"),
                   outline=TRAÇO, width=2)
+        d.ellipse([px - 3, py - 4, px + 1, py], fill=BRANCO)
     d.ellipse([cx + 52, h * 0.3 - 6, cx + 64, h * 0.3 + 6], fill=_hx("#D8A93B"),
               outline=TRAÇO, width=2)
-    # colar de pérolas
+    d.ellipse([cx + 54, h * 0.3 - 4, cx + 58, h * 0.3], fill=(255, 235, 170, 255))
+    # colar de pérolas com sombra sob cada pérola
     for i, x in enumerate((cx - 36, cx - 18, cx, cx + 18, cx + 36)):
-        d.ellipse([x - 7, 24 + abs(i - 2) * 8, x + 7, 40 + abs(i - 2) * 8],
+        y = 24 + abs(i - 2) * 8
+        d.ellipse([x - 7, y + 3, x + 7, y + 17], fill=_escurecer(roupa, 0.6))
+        d.ellipse([x - 7, y, x + 7, y + 14],
                   fill=_hx("#F2E8D5"), outline=TRAÇO, width=2)
+        d.ellipse([x - 4, y + 2, x, y + 6], fill=BRANCO)
+    # costuras: ombros do tailleur
+    _costura(d, [(cx - w * 0.42, 26), (cx - w * 0.30, 18)], _escurecer(roupa, 0.6))
+    _costura(d, [(cx + w * 0.30, 18), (cx + w * 0.42, 26)], _escurecer(roupa, 0.6))
 
 
 def _torso_lado_v3(d, img, estilo, roupa, w, h) -> None:
     """Tronco em perfil (olhando para a direita): profundidade estreita,
-    peito/busto na frente, costas retas, cinto na base."""
+    peito/busto na frente, costas retas, cinto na base.
+
+    Desenho v4: sombra cel sólida e larga nas costas (lado oposto à
+    luz) + luz na frente + sombra de oclusão sob o cinto."""
     cx = w // 2
     larg = int(w * 0.30)  # meia-profundidade
     peito = 1.0 if estilo == "rafael" else 1.12
     pts = [(cx - larg, 6), (cx + larg * 0.7, 0), (cx + larg * peito, h * 0.34),
            (cx + larg * 0.82, h * 0.55), (cx + larg * 0.95, h - 8),
            (cx - larg * 0.95, h - 8), (cx - larg, h * 0.55), (cx - larg, 6)]
-    d.polygon(pts, fill=roupa, outline=TRAÇO, width=5)
-    _sombra(img, [(cx + larg * 0.2, 10), (cx + larg * peito, h * 0.34),
-                  (cx + larg * 0.95, h - 8), (cx + larg * 0.2, h - 8)], alfa=55)
+    d.polygon(pts, fill=roupa, outline=TRAÇO, width=4)
+    # sombra cel sólida nas costas (lado esquerdo do perfil) + luz na frente
+    _cel(d, [(cx - larg, 6), (cx - larg * 0.35, 6), (cx - larg * 0.3, h * 0.55),
+             (cx - larg * 0.35, h - 8), (cx - larg * 0.95, h - 8),
+             (cx - larg, h * 0.55)], roupa, f=0.62)
+    _cel_luz(d, [(cx + larg * 0.55, 8), (cx + larg * peito, h * 0.34),
+                 (cx + larg * 0.82, h * 0.55), (cx + larg * 0.6, h * 0.55),
+                 (cx + larg * 0.7, h * 0.2)], roupa, f=1.13)
     # gola/costura lateral + cinto
     d.line([(cx - larg + 6, 10), (cx - larg + 6, h - 12)], fill=_escurecer(roupa, 0.7),
            width=3)
     d.rectangle([cx - larg, h - 34, cx + larg, h - 12], fill=_hx("#2A2A2A"),
                 outline=TRAÇO, width=3)
+    d.rectangle([cx - larg, h - 34, cx + larg, h - 26],
+                fill=_escurecer(_hx("#2A2A2A"), 0.6))
     if estilo == "rafael":
         # ponta da gravata na frente
         d.polygon([(cx + larg * peito - 4, h * 0.2), (cx + larg * peito + 8, h * 0.34),
@@ -1263,15 +1923,22 @@ def _torso_lado_v3(d, img, estilo, roupa, w, h) -> None:
 
 
 def _torso_costas_v3(d, img, estilo, roupa, w, h) -> None:
-    """Tronco por trás: painel liso, costura central, gola de trás."""
+    """Tronco por trás: painel liso, costura central, gola de trás.
+
+    Desenho v4: sombra cel sólida no lado direito + luz no esquerdo,
+    como na frente — as costas também têm volume."""
     cx = w // 2
     pts = _tronco_curvo(w, h, 0.88)
-    d.polygon(pts, fill=roupa, outline=TRAÇO, width=5)
+    d.polygon(pts, fill=roupa, outline=TRAÇO, width=4)
     dir_pts = [pt for pt in pts[5:] if pt[0] >= cx]
-    sombra_pts = dir_pts + [(cx + (x - cx) * (0.55 - 0.25 * (y / h)), y)
+    sombra_pts = dir_pts + [(cx + (x - cx) * (0.42 + 0.18 * (y / h)), y)
                             for x, y in reversed(dir_pts)]
-    d.polygon(sombra_pts, fill=_escurecer(roupa, 0.72))
-    d.line(pts + [pts[0]], fill=TRAÇO, width=5, joint="curve")
+    d.polygon(sombra_pts, fill=_escurecer(roupa, 0.62))
+    esq_pts = [pt for pt in pts[5:] if pt[0] < cx]
+    luz_pts = esq_pts + [(cx + (x - cx) * (0.72 - 0.12 * (y / h)), y)
+                         for x, y in reversed(esq_pts)]
+    d.polygon(luz_pts, fill=_clarear(roupa, 1.13))
+    d.line(pts + [pts[0]], fill=TRAÇO, width=4, joint="curve")
     # costura central + gola de trás
     d.line([(cx, 26), (cx, h - 10)], fill=_escurecer(roupa, 0.65), width=3)
     d.rounded_rectangle([cx - 34, 4, cx + 34, 26], radius=10,
@@ -1297,44 +1964,79 @@ def _torso_costas_v3(d, img, estilo, roupa, w, h) -> None:
 # Ângulo em graus a partir da vertical para baixo; + = para frente.
 # ---------------------------------------------------------------------------
 def _desenhar_mao_v3(d: ImageDraw.ImageDraw, punho, u, estado: str, pele,
-                     lado: int = 1, traco_larg: int = 4) -> tuple[float, float]:
+                     lado: int = 1, traco_larg: int = 3) -> tuple[float, float]:
     """Desenha a mão anime na ponta do antebraço.
 
     punho: ponto do punho; u: direção do antebraço (unitária); lado: +1
     polegar para a esquerda da direção, -1 para a direita.
     Estados: "aberta" (palma + 4 dedos + polegar), "fechada" (punho com
     juntas) e "segurando" (dedos envolvendo a alça/cabo + fenda do cabo).
-    Devolve o centro da palma (âncora do objeto segurado)."""
+    Devolve o centro da palma (âncora do objeto segurado).
+
+    Desenho v4: a palma tem sombra cel (lado oposto à luz) + luz; cada
+    dedo tem vinco central e junta marcada; as pontas têm unha clara.
+    A mão deixa de ser uma elipse com palitos e ganha volume."""
     v = (u[1], -u[0])  # perpendicular à direção do antebraço
     cx, cy = _avancar(punho, u, 16)
     ang = math.degrees(math.atan2(u[0], u[1]))
-    if estado == "aberta":
+    esc_pele = _escurecer(pele, 0.7)
+    luz_pele = _clarear(pele, 1.12)
+
+    def _palma():
         _elipse_rot(d, cx, cy, 15, 18, ang, fill=pele, outline=TRAÇO,
                     width=traco_larg)
-        # 4 dedos (cápsulas com contorno, leque aberto)
-        for off, comp, fan in ((-13, 20, -10), (-4.5, 24, -3), (4.5, 22, 3),
-                               (13, 17, 10)):
-            a = math.radians(ang + fan)
-            uu = (math.sin(a), math.cos(a))
-            base = (cx + uu[0] * 14 + v[0] * off, cy + uu[1] * 14 + v[1] * off)
-            ponta = (base[0] + uu[0] * comp, base[1] + uu[1] * comp)
-            _linha_redonda(d, base, ponta, TRAÇO, 10)
-            _linha_redonda(d, base, ponta, pele, 7)
-        # polegar (lado interno)
+        # sombra cel na metade inferior-direita da palma + luz em cima
+        _elipse_rot(d, cx + v[0] * 4 + u[0] * 5, cy + v[1] * 4 + u[1] * 5,
+                    10, 12, ang, fill=esc_pele)
+        _elipse_rot(d, cx - v[0] * 6 - u[0] * 6, cy - v[1] * 6 - u[1] * 6,
+                    6, 7, ang, fill=luz_pele)
+        # contorno da palma por cima (a sombra cobre parte dele)
+        _elipse_rot(d, cx, cy, 15, 18, ang, outline=TRAÇO, width=traco_larg)
+
+    def _dedo(base, ponta, larg=8):
+        """Dedo: cápsula com contorno + vinco central + junta + unha.
+        Largura 8 (era 7): os dedos de 7 px com vãos largos liam como
+        um ancinho; 8 px com os dedos mais juntos lê como mão."""
+        _linha_redonda(d, base, ponta, TRAÇO, larg + 3)
+        _linha_redonda(d, base, ponta, pele, larg)
+        # vinco central (dobra do dedo) + junta na base
+        mx, my = (base[0] + ponta[0]) / 2, (base[1] + ponta[1]) / 2
+        d.line([base, (mx, my)], fill=esc_pele, width=2)
+        d.ellipse([base[0] - 3, base[1] - 3, base[0] + 3, base[1] + 3],
+                  fill=esc_pele)
+        # unha clara na ponta
+        d.ellipse([ponta[0] - 3, ponta[1] - 3, ponta[0] + 3, ponta[1] + 3],
+                  fill=_clarear(pele, 1.25))
+
+    def _polegar():
         a = math.radians(ang - 55 * lado)
         uu = (math.sin(a), math.cos(a))
         base_p = (cx - v[0] * 13 * lado, cy - v[1] * 13 * lado)
         ponta_p = (base_p[0] + uu[0] * 18, base_p[1] + uu[1] * 18)
-        _linha_redonda(d, base_p, ponta_p, TRAÇO, 10)
-        _linha_redonda(d, base_p, ponta_p, pele, 7)
+        _dedo(base_p, ponta_p, larg=7)
+
+    if estado == "aberta":
+        _palma()
+        # 4 dedos (cápsulas com contorno, leque aberto) — offsets mais
+        # juntos e comprimentos mais curtos que antes: o leque largo
+        # com dedos longos e finos era o "ancinho" do render.
+        for off, comp, fan in ((-11, 18, -10), (-4, 21, -3), (4, 20, 3),
+                               (11, 16, 10)):
+            a = math.radians(ang + fan)
+            uu = (math.sin(a), math.cos(a))
+            base = (cx + uu[0] * 14 + v[0] * off, cy + uu[1] * 14 + v[1] * off)
+            ponta = (base[0] + uu[0] * comp, base[1] + uu[1] * comp)
+            _dedo(base, ponta)
+        _polegar()
     elif estado == "segurando":
-        _elipse_rot(d, cx, cy, 16, 18, ang, fill=pele, outline=TRAÇO,
-                    width=traco_larg)
+        _palma()
         # dedos enrolados: 3 linhas curvas na frente do punho
         for k, off_u in enumerate((4, 11, 18)):
             p0 = (cx + u[0] * off_u - v[0] * 13, cy + u[1] * off_u - v[1] * 13)
             p1 = (cx + u[0] * (off_u + 3) + v[0] * 13, cy + u[1] * (off_u + 3) + v[1] * 13)
             d.line([p0, p1], fill=TRAÇO, width=3)
+            # junta de cada dedo enrolado (bolinha escura na ponta)
+            d.ellipse([p1[0] - 3, p1[1] - 3, p1[0] + 3, p1[1] + 3], fill=esc_pele)
         # fenda por onde passa a alça/cabo
         _elipse_rot(d, cx + u[0] * 8, cy + u[1] * 8, 6, 9, ang,
                     fill=(45, 28, 20, 255))
@@ -1344,22 +2046,26 @@ def _desenhar_mao_v3(d: ImageDraw.ImageDraw, punho, u, estado: str, pele,
         base_p = (cx - v[0] * 13 * lado, cy - v[1] * 13 * lado)
         ponta_p = (base_p[0] + uu[0] * 16 + v[0] * 10 * lado,
                    base_p[1] + uu[1] * 16 + v[1] * 10 * lado)
-        _linha_redonda(d, base_p, ponta_p, TRAÇO, 9)
-        _linha_redonda(d, base_p, ponta_p, pele, 6)
+        _dedo(base_p, ponta_p, larg=6)
     else:  # fechada: punho com juntas marcadas
-        _elipse_rot(d, cx, cy, 16, 18, ang, fill=pele, outline=TRAÇO,
-                    width=traco_larg)
+        _palma()
+        # juntas dos 4 dedos: bolinhas ao longo da borda superior
+        for k, off_u in enumerate((2, 8, 14, 20)):
+            jx = cx + u[0] * off_u - v[0] * (8 - k * 2)
+            jy = cy + u[1] * off_u - v[1] * (8 - k * 2)
+            d.ellipse([jx - 5, jy - 5, jx + 5, jy + 5], fill=pele,
+                      outline=TRAÇO, width=2)
+            d.ellipse([jx - 2, jy - 3, jx + 2, jy + 1], fill=luz_pele)
         for off_u in (6, 12, 18):
             p0 = (cx + u[0] * off_u - v[0] * 10, cy + u[1] * off_u - v[1] * 10)
             p1 = (cx + u[0] * off_u + v[0] * 10, cy + u[1] * off_u + v[1] * 10)
-            d.line([p0, p1], fill=_escurecer(pele, 0.75), width=3)
+            d.line([p0, p1], fill=esc_pele, width=3)
         a = math.radians(ang - 60 * lado)
         uu = (math.sin(a), math.cos(a))
         base_p = (cx - v[0] * 13 * lado, cy - v[1] * 13 * lado)
         ponta_p = (base_p[0] + uu[0] * 14 + v[0] * 9 * lado,
                    base_p[1] + uu[1] * 14 + v[1] * 9 * lado)
-        _linha_redonda(d, base_p, ponta_p, TRAÇO, 9)
-        _linha_redonda(d, base_p, ponta_p, pele, 6)
+        _dedo(base_p, ponta_p, larg=6)
     return (cx, cy)
 
 
@@ -1380,7 +2086,11 @@ def _ferimento_braco(d: ImageDraw.ImageDraw, punho, u, dano: int) -> None:
 def _sapato_v3(d: ImageDraw.ImageDraw, pe, facing: int, sapato: str,
                vista: str = "frente") -> None:
     """Sapato próprio no tornozelo (pe). A ponta aponta para o lado do
-    facing (frente/lado) ou é vista por trás (costas: calcanhar)."""
+    facing (frente/lado) ou é vista por trás (costas: calcanhar).
+
+    Desenho v4: sola contrastante + faixa de brilho no peito do pé +
+    sombra de oclusão sob o tornozelo + detalhes próprios (cadarço no
+    social, salto com sombra, laço da sapatilha com sombra)."""
     px, py = pe
     dx = 22 * facing
     if vista == "costas":
@@ -1388,28 +2098,51 @@ def _sapato_v3(d: ImageDraw.ImageDraw, pe, facing: int, sapato: str,
         cor_tras = {"bico": "#1F1A16", "salto": "#2E7D4F",
                     "sapatilha": "#F2F2F2"}[sapato]
         d.rounded_rectangle([px - 18, py - 8, px + 18, py + 16], radius=10,
-                            fill=_hx(cor_tras), outline=TRAÇO, width=4)
+                            fill=_hx(cor_tras), outline=TRAÇO, width=3)
+        d.rounded_rectangle([px - 18, py + 8, px + 18, py + 16], radius=6,
+                            fill=_escurecer(_hx(cor_tras), 0.65))
         d.line([(px - 18, py + 10), (px + 18, py + 10)], fill=TRAÇO, width=3)
         return
     if sapato == "bico":  # Rafael: sapato social de bico fino
         d.polygon([(px - 20, py - 8), (px + 16, py - 10), (px + 16 + dx, py - 2),
                    (px + 34 + dx, py + 8), (px + 8 + dx, py + 16),
-                   (px - 20, py + 16)], fill=_hx("#1F1A16"), outline=TRAÇO, width=4)
+                   (px - 20, py + 16)], fill=_hx("#1F1A16"), outline=TRAÇO, width=3)
+        # sola + brilho no peito do pé + cadarço (3 linhas)
+        d.polygon([(px - 20, py + 10), (px + 8 + dx, py + 10),
+                   (px + 8 + dx, py + 16), (px - 20, py + 16)],
+                  fill=_escurecer(_hx("#1F1A16"), 0.55))
         d.line([(px - 20, py + 10), (px + 8 + dx, py + 10)], fill=TRAÇO, width=3)
-        d.line([(px + 2, py - 8), (px + 10, py + 8)], fill=(90, 80, 75, 255), width=3)
+        d.line([(px - 2, py - 6), (px + 12, py - 2)], fill=(110, 100, 92, 255), width=4)
+        for lx in (0, 6, 12):
+            d.line([(px - 2 + lx, py - 8), (px + 4 + lx, py + 2)],
+                   fill=(90, 80, 75, 255), width=2)
     elif sapato == "salto":  # Dona Célia: salto baixo
         d.rounded_rectangle([px - 20, py - 10, px + 20 + dx, py + 14], radius=10,
-                            fill=_hx("#2E7D4F"), outline=TRAÇO, width=4)
+                            fill=_hx("#2E7D4F"), outline=TRAÇO, width=3)
+        # sola + brilho + tira do peito do pé
+        d.rounded_rectangle([px - 20, py + 8, px + 20 + dx, py + 14], radius=5,
+                            fill=_escurecer(_hx("#2E7D4F"), 0.6))
+        d.line([(px - 20, py + 8), (px + 20 + dx, py + 8)], fill=TRAÇO, width=3)
+        d.line([(px - 8, py - 6), (px + 8 + dx, py - 4)], fill=_clarear(_hx("#2E7D4F"), 1.25), width=4)
         d.polygon([(px - 4 * facing, py + 12), (px + 10 * facing, py + 12),
                    (px + 8 * facing, py + 34), (px - 6 * facing, py + 34)],
                   fill=_hx("#2E7D4F"), outline=TRAÇO, width=3)
-        d.line([(px - 20, py + 8), (px + 20 + dx, py + 8)], fill=TRAÇO, width=3)
+        d.polygon([(px - 4 * facing, py + 12), (px + 10 * facing, py + 12),
+                   (px + 9 * facing, py + 20), (px - 5 * facing, py + 20)],
+                  fill=_escurecer(_hx("#2E7D4F"), 0.65))
     else:  # Luna: sapatilha branca com lacinho
         d.rounded_rectangle([px - 22, py - 10, px + 26 + dx, py + 16], radius=12,
-                            fill=_hx("#F2F2F2"), outline=TRAÇO, width=4)
+                            fill=_hx("#F2F2F2"), outline=TRAÇO, width=3)
+        # sola + brilho + lacinho com sombra
+        d.rounded_rectangle([px - 22, py + 8, px + 26 + dx, py + 16], radius=6,
+                            fill=_escurecer(_hx("#F2F2F2"), 0.78))
+        d.line([(px - 20, py + 8), (px + 22 + dx, py + 8)], fill=TRAÇO, width=3)
         d.ellipse([px + 6 * facing - 6, py - 6, px + 6 * facing + 6, py + 4],
                   fill=_hx("#3A6EA5"), outline=TRAÇO, width=2)
-        d.line([(px - 20, py + 8), (px + 22 + dx, py + 8)], fill=TRAÇO, width=3)
+        d.ellipse([px + 6 * facing - 6, py - 6, px + 6 * facing + 6, py - 1],
+                  fill=_clarear(_hx("#3A6EA5"), 1.25))
+        d.line([(px - 10, py - 6), (px + 10 + dx, py - 4)],
+               fill=_clarear(_hx("#F2F2F2"), 1.05), width=3)
 
 
 # Poses de segurar: kwargs de compor() por objeto. A âncora da mão
@@ -1554,6 +2287,24 @@ def pose_para(objeto: str) -> dict:
 # Classe Chibi — v1 intacta para os outros 4 canais; v3 para o trio.
 # (O nome da classe é API pública: render.py e o piloto instanciam Chibi.)
 # ---------------------------------------------------------------------------
+_COMPOSICAO_CACHE: dict = {}
+"""Cache de quadros já compostos por ``Chibi.compor()`` (memoização).
+
+Medido: ``compor()`` custa ~23-29 ms por quadro e personagem. Poses
+estáticas (olhar) e trechos de fala repetem os mesmos parâmetros
+quantizados, então o quadro composto é reutilizado em vez de redesenhar
+braços, pernas e cabeça. A chave quantiza os ângulos a 2° e o bob a 1 px
+(desvio visual ≤ 1° / 0,5 px, invisível) e inclui TODOS os parâmetros
+que afetam o desenho + a identidade do personagem (id + spec). Limitado
+a 24 entradas (~38 MB) e compartilhado entre cenas — o mesmo personagem
+em cenas diferentes reaproveita o cache. A imagem devolvida NUNCA é
+mutada pelos chamadores (só paste/crop/resize/save), então devolver a
+imagem em cache é seguro; as âncoras (``ultimas_ancoras``/``_ultima_mao``/
+``_ultimo_tamanho``) são restauradas junto com ela.
+"""
+_COMPOSICAO_CACHE_MAX = 24
+
+
 class Chibi:
     """Personagem anime/chibi por partes, com cache de partes pré-renderizadas."""
 
@@ -1565,6 +2316,10 @@ class Chibi:
             spec.update(spec["variantes"][variante])
         self.id = personagem_id
         self.spec = spec
+        # impressão digital do spec (id + variante): a chave do cache de
+        # composição — dois Chibi do mesmo personagem/variante desenham
+        # igual e compartilham o cache mesmo sendo instâncias diferentes.
+        self._spec_key = tuple(sorted((k, repr(v)) for k, v in spec.items()))
         self.v3 = bool(spec.get("rig_v3"))
         self.v2 = self.v3  # alias de compatibilidade (o rig v2 virou v3)
         self.seed = _seed_personagem(personagem_id)
@@ -1690,6 +2445,19 @@ class Chibi:
         elif tipo == "vestido":
             d.polygon([(20, 120), (280, 120), (255, 360), (45, 360)], fill=self.roupa, outline=TRAÇO, width=5)
             d.ellipse([120, 300, 180, 330], fill=_hx("#F2E8D5"))
+            if self.spec.get("estampa") == "floral":
+                # Vestido floral (só quem tem estampa "floral" — Dona
+                # Eulália): flores pequenas claras com miolo escuro
+                # sobre o vestido. Nenhum outro personagem tem a flag.
+                for fx, fy in ((90, 180), (200, 200), (140, 250),
+                               (210, 290), (95, 300)):
+                    for ang in range(0, 360, 72):
+                        a = math.radians(ang)
+                        px, py = fx + 7 * math.cos(a), fy + 7 * math.sin(a)
+                        d.ellipse([px - 4, py - 4, px + 4, py + 4],
+                                  fill=_hx("#F2E8D5"))
+                    d.ellipse([fx - 3, fy - 3, fx + 3, fy + 3],
+                              fill=_hx("#7A1F2B"))
         if self.spec.get("acessorio") == "colar":
             for i, x in enumerate((110, 135, 160, 185, 210)):
                 d.ellipse([x - 8, 62 + abs(i - 2) * 10, x + 8, 78 + abs(i - 2) * 10],
@@ -1768,6 +2536,20 @@ class Chibi:
             img.paste(self._cache[f"sobr_{sobr_v}"], (70, 108), self._cache[f"sobr_{sobr_v}"])
             img.paste(self._cache[f"olhos_{olhos_v}"], (70, 142), self._cache[f"olhos_{olhos_v}"])
             img.paste(self._cache[f"boca_{boca_v}"], (120, 232), self._cache[f"boca_{boca_v}"])
+            if self.spec.get("oculos"):
+                # Óculos de armação fina (só quem tem "oculos": True no
+                # spec — Dona Eulália): dois arcos sobre os olhos +
+                # ponte + hastes até as orelhas. Os centros dos olhos
+                # são (125, 177) e (235, 177) — a armação é desenhada
+                # DEPOIS dos olhos, por cima deles, como óculos de
+                # verdade. Nenhum outro personagem tem a flag: zero
+                # efeito nos 11 existentes.
+                d = ImageDraw.Draw(img)
+                for gx in (125, 235):
+                    d.ellipse([gx - 30, 147, gx + 30, 207], outline=TRAÇO, width=4)
+                d.line([(155, 177), (205, 177)], fill=TRAÇO, width=4)
+                d.line([(95, 177), (52, 168)], fill=TRAÇO, width=3)
+                d.line([(265, 177), (308, 168)], fill=TRAÇO, width=3)
             if expressao in ("choro", "triste"):
                 d = ImageDraw.Draw(img)
                 for x in (92, 268):
@@ -1797,14 +2579,25 @@ class Chibi:
                 d.arc([ex - 15, ey - 14, ex + 15, ey + 14], 180, 360, fill=TRAÇO, width=4)
             else:
                 esc = 1.15 if olhos_v == "arregalado" else 1.0
-                rx, ry = int(14 * esc), int(18 * esc)
+                rx, ry = int(12 * esc), int(16 * esc)
                 d.ellipse([ex - rx, ey - ry, ex + rx, ey + ry], fill=BRANCO,
-                          outline=TRAÇO, width=4)
+                          outline=TRAÇO, width=3)
                 ri = 8
+                # íris com anel escuro + metade inferior clara + sombra no topo
                 d.ellipse([ex - ri, ey - ri, ex + ri, ey + ri], fill=p["cor_iris"])
+                d.ellipse([ex - ri, ey - ri, ex + ri, ey + ri],
+                          outline=_escurecer(p["cor_iris"], 0.45), width=2)
+                d.pieslice([ex - ri + 1, ey - ri + 1, ex + ri - 1, ey + ri - 1],
+                           0, 180, fill=_clarear(p["cor_iris"], 1.35))
+                d.pieslice([ex - ri, ey - ri, ex + ri, ey + ri], 180, 360,
+                           fill=_escurecer(p["cor_iris"], 0.5))
                 d.ellipse([ex - 4, ey - 4, ex + 4, ey + 4], fill=(15, 10, 8, 255))
                 d.ellipse([ex - 5, ey - 7, ex + 1, ey - 1], fill=BRANCO)
+                d.ellipse([ex + 3, ey + 3, ex + 6, ey + 6], fill=BRANCO)
+                # cílio superior grosso + flick para frente
                 d.arc([ex - rx, ey - ry, ex + rx, ey + ry], 200, 340, fill=TRAÇO, width=5)
+                d.line([(ex + rx, ey - ry * 0.5), (ex + rx + 9, ey - ry * 0.85)],
+                       fill=TRAÇO, width=3)
                 if olhos_v == "caido":
                     d.pieslice([ex - rx, ey - ry, ex + rx, ey + ry], 180, 360, fill=self.pele)
                     d.arc([ex - rx, ey - ry, ex + rx, ey + ry], 180, 360, fill=TRAÇO, width=4)
@@ -1814,13 +2607,15 @@ class Chibi:
                               fill=self.pele)
                     d.line([(ex - rx, ey - ry + 12), (ex + rx, ey - ry + 4)],
                            fill=TRAÇO, width=4)
-            # sobrancelha de perfil
+            # sobrancelha de perfil (forma afunilada, não traço fino)
             if sobr_v == "franzida":
-                d.line([(ex - 16, ey - 26), (ex + 16, ey - 16)], fill=TRAÇO, width=4)
+                d.polygon([(ex - 16, ey - 28), (ex + 16, ey - 18), (ex + 14, ey - 12),
+                           (ex - 14, ey - 20)], fill=TRAÇO)
             elif sobr_v == "levantada":
-                d.arc([ex - 16, ey - 34, ex + 16, ey - 12], 200, 340, fill=TRAÇO, width=4)
+                d.arc([ex - 16, ey - 34, ex + 16, ey - 12], 200, 340, fill=TRAÇO, width=6)
             else:
-                d.line([(ex - 16, ey - 22), (ex + 16, ey - 22)], fill=TRAÇO, width=4)
+                d.polygon([(ex - 16, ey - 24), (ex + 16, ey - 24), (ex + 14, ey - 18),
+                           (ex - 14, ey - 18)], fill=TRAÇO)
             # boca de perfil (na ponta dos lábios) — formas de fonema
             # caem no desenho mais próximo do perfil
             if boca_v in ("a_grande", "suspiro"):
@@ -1899,16 +2694,29 @@ class Chibi:
     def _braco_v3(self, d, ombro, angulo: float, cotovelo: float, estado_mao: str,
                   escuro: bool, lado: int) -> tuple[tuple, tuple]:
         """Braço v3: manga afunilada até o cotovelo, antebraço, mão com
-        dedos. Devolve (punho, direção_do_antebraço, palma)."""
+        dedos. Devolve (punho, direção_do_antebraço, palma).
+
+        Desenho v4: cotovelo com volume (bola sombreada), dobras de
+        tecido na manga, punho da camisa/relógio/pulseira com sombra."""
         lay = self.layout
         u = _dir(angulo)
         cot = _avancar(ombro, u, lay["braco_sup"])
         u2 = _dir(angulo + cotovelo)
         punho = _avancar(cot, u2, lay["braco_ant"])
         cor_manga = _escurecer(self.roupa, 0.72) if escuro else self.roupa
+        # ombro arredondado (deltóide): o braço nasce redondo do tronco,
+        # não como um tubo cortado reto (no v4.0 o ombro era quadrado).
+        # Raio 16 (era 19): a bola de 19 px lia como uma dragonas
+        # separada do tronco no render de corpo inteiro.
+        _bola_articulacao(d, ombro, 16, cor_manga)
         _membro(d, ombro, cot, 38, 30, cor_manga)
-        d.ellipse([cot[0] - 15, cot[1] - 15, cot[0] + 15, cot[1] + 15],
-                  fill=cor_manga)
+        # dobras de tecido na manga (formas de sombra diagonais)
+        meio_manga = _avancar(ombro, u, lay["braco_sup"] * 0.55)
+        _dobras(d, _escurecer(cor_manga, 0.66),
+                [[(meio_manga[0] - u[1] * 12, meio_manga[1] + u[0] * 12),
+                  (meio_manga[0] - u[1] * 4, meio_manga[1] + u[0] * 4)]],
+                largura=8)
+        _bola_articulacao(d, cot, 13, cor_manga)
         cor_ant = self.pele if lay["antebraco"] == "pele" else cor_manga
         _membro(d, cot, punho, 28, 22, cor_ant)
         # punho da camisa / relógio / pulseira
@@ -1917,22 +2725,36 @@ class Chibi:
             _elipse_rot(d, c[0], c[1], 15, 7,
                         math.degrees(math.atan2(u2[0], u2[1])),
                         fill=_hx("#F2F2F2"), outline=TRAÇO, width=3)
+            _elipse_rot(d, c[0] + u2[0] * 3, c[1] + u2[1] * 3, 12, 4,
+                        math.degrees(math.atan2(u2[0], u2[1])),
+                        fill=_escurecer(_hx("#F2F2F2"), 0.8))
         elif self.id == "rafael" and lay.get("relogio") and lado == 1:
             c = _avancar(cot, u2, lay["braco_ant"] - 12)
             _elipse_rot(d, c[0], c[1], 16, 7,
                         math.degrees(math.atan2(u2[0], u2[1])),
                         fill=_hx("#D8A93B"), outline=TRAÇO, width=3)
+            _elipse_rot(d, c[0], c[1], 7, 4,
+                        math.degrees(math.atan2(u2[0], u2[1])),
+                        fill=(255, 255, 255, 255), outline=TRAÇO, width=2)
         elif self.id == "dona_celia" and lay.get("pulseira") and lado == 1:
             c = _avancar(cot, u2, lay["braco_ant"] - 12)
             _elipse_rot(d, c[0], c[1], 16, 7,
                         math.degrees(math.atan2(u2[0], u2[1])),
                         fill=_hx("#F2E8D5"), outline=TRAÇO, width=3)
+            _elipse_rot(d, c[0], c[1], 12, 4,
+                        math.degrees(math.atan2(u2[0], u2[1])),
+                        fill=_escurecer(_hx("#F2E8D5"), 0.8))
         palma = _desenhar_mao_v3(d, punho, u2, estado_mao, self.pele, lado=lado)
         return punho, u2, palma
 
     def _perna_v3(self, d, quadril, angulo: float, joelho: float,
                   escuro: bool, facing: int, vista: str = "frente") -> tuple:
-        """Perna v3: coxa + canela afuniladas (joelho) + sapato próprio."""
+        """Perna v3: coxa + canela afuniladas (joelho) + sapato próprio.
+
+        Desenho v4: coxa com bojo, joelho com volume (bola sombreada),
+        canela com bojo de panturrilha, sombra de oclusão no tornozelo.
+        Larguras 48/36 (coxa) e 34/24 (canela): eram 44/34 e 32/22 e a
+        perna lia como palito ao lado do torso largo."""
         lay = self.layout
         u = _dir(angulo)
         joe = _avancar(quadril, u, lay["perna_coxa"])
@@ -1942,10 +2764,12 @@ class Chibi:
             cor = _escurecer(self.pele, 0.92) if escuro else self.pele
         else:
             cor = _escurecer(self.calca, 0.72) if escuro else self.calca
-        _membro(d, quadril, joe, 44, 34, cor)
-        d.ellipse([joe[0] - 17, joe[1] - 17, joe[0] + 17, joe[1] + 17],
-                  fill=cor)
-        _membro(d, joe, pe, 32, 22, cor)
+        _membro(d, quadril, joe, 48, 36, cor, bulge=0.2)
+        _bola_articulacao(d, joe, 14, cor)
+        _membro(d, joe, pe, 34, 24, cor, bulge=0.18)
+        # sombra de oclusão no tornozelo (a perna some dentro do sapato)
+        d.ellipse([pe[0] - 12, pe[1] - 10, pe[0] + 12, pe[1] + 4],
+                  fill=_escurecer(cor, 0.7))
         _sapato_v3(d, pe, facing, lay["sapato"], vista)
         return pe
 
@@ -2006,6 +2830,64 @@ class Chibi:
 
     # -- pose -------------------------------------------------------------------
     def compor(self, *, expressao: str = "neutro", boca_estado: int = 0,
+               falando: bool = False, piscar: bool = False,
+               braco_f: float = 0.0, braco_t: float = 0.0,
+               cabeca_tilt: float = 0.0, bob_y: float = 0.0,
+               perna_f: float = 0.0, perna_t: float = 0.0,
+               escala: float = 1.0, facing: int = 1,
+               cotovelo_f: float = 0.0, cotovelo_t: float = 0.0,
+               joelho_f: float = 0.0, joelho_t: float = 0.0,
+               mao_f: str = "aberta", mao_t: str = "aberta",
+               squash_x: float = 1.0, squash_y: float = 1.0,
+               inclinacao: float = 0.0, dano: int = 0,
+               vista: str = "frente", olhar_dx: float = 0.0,
+               cabelo_dx: float = 0.0, cabelo_dy: float = 0.0,
+               variacao: int = 0, boca_fonema: str | None = None,
+               rotacao: float = 0.0) -> Image.Image:
+        """Compõe o personagem inteiro no canvas (pés em y=ALT).
+
+        Memoizada em ``_COMPOSICAO_CACHE`` (ver o comentário do cache):
+        parâmetros quantizados repetidos devolvem o quadro já composto
+        com as âncoras restauradas. O desenho de verdade está em
+        ``_compor_desenhar``.
+        """
+        q2 = lambda v: round(float(v) / 2.0)  # ângulos: balde de 2°
+        chave = (
+            self.id, self._spec_key,
+            expressao, int(boca_estado), bool(falando), bool(piscar),
+            q2(braco_f), q2(braco_t), q2(cabeca_tilt), round(float(bob_y)),
+            q2(perna_f), q2(perna_t), round(float(escala), 2), int(facing),
+            q2(cotovelo_f), q2(cotovelo_t), q2(joelho_f), q2(joelho_t),
+            mao_f, mao_t, round(float(squash_x), 2), round(float(squash_y), 2),
+            q2(inclinacao), int(dano), vista, round(float(olhar_dx), 2),
+            round(float(cabelo_dx)), round(float(cabelo_dy)),
+            int(variacao), boca_fonema, q2(rotacao),
+        )
+        hit = _COMPOSICAO_CACHE.get(chave)
+        if hit is not None:
+            img, ancoras, maos, tamanho = hit
+            self.ultimas_ancoras = ancoras
+            self._ultima_mao = maos
+            self._ultimo_tamanho = tamanho
+            return img
+        img = self._compor_desenhar(
+            expressao=expressao, boca_estado=boca_estado, falando=falando,
+            piscar=piscar, braco_f=braco_f, braco_t=braco_t,
+            cabeca_tilt=cabeca_tilt, bob_y=bob_y, perna_f=perna_f,
+            perna_t=perna_t, escala=escala, facing=facing,
+            cotovelo_f=cotovelo_f, cotovelo_t=cotovelo_t,
+            joelho_f=joelho_f, joelho_t=joelho_t, mao_f=mao_f, mao_t=mao_t,
+            squash_x=squash_x, squash_y=squash_y, inclinacao=inclinacao,
+            dano=dano, vista=vista, olhar_dx=olhar_dx, cabelo_dx=cabelo_dx,
+            cabelo_dy=cabelo_dy, variacao=variacao, boca_fonema=boca_fonema,
+            rotacao=rotacao)
+        if len(_COMPOSICAO_CACHE) >= _COMPOSICAO_CACHE_MAX:
+            _COMPOSICAO_CACHE.pop(next(iter(_COMPOSICAO_CACHE)))
+        _COMPOSICAO_CACHE[chave] = (img, self.ultimas_ancoras,
+                                    self._ultima_mao, self._ultimo_tamanho)
+        return img
+
+    def _compor_desenhar(self, *, expressao: str = "neutro", boca_estado: int = 0,
                falando: bool = False, piscar: bool = False,
                braco_f: float = 0.0, braco_t: float = 0.0,
                cabeca_tilt: float = 0.0, bob_y: float = 0.0,

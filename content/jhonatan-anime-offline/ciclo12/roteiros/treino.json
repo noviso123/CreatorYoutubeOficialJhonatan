@@ -1,0 +1,66 @@
+{
+ "texto": "Cheguei, agora treino de bíceps, tríceps e peito.",
+ "audio": "content/jhonatan-anime-offline/ciclo12/voz/treino-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "rodape",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "selfie_regata_azul_acena",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.0,
+   "painel": "treino_seq_selfie",
+   "cenario": "wellness"
+  },
+  {
+   "t": 3.58,
+   "pose": "treino_rosca_perfil",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.02,
+   "painel": "treino_seq_rosca",
+   "cenario": "wellness",
+   "corte": true
+  },
+  {
+   "t": 5.42,
+   "pose": "treino_polia_perfil",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.02,
+   "painel": "treino_seq_polia",
+   "cenario": "wellness",
+   "corte": true
+  },
+  {
+   "t": 7.21,
+   "pose": "treino_supino",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.02,
+   "painel": "treino_seq_supino",
+   "cenario": "wellness",
+   "corte": true
+  }
+ ],
+ "legenda_frases": [
+  [
+   0,
+   3.58,
+   "Cheguei, agora treino de bíceps, tríceps e peito."
+  ]
+ ]
+}

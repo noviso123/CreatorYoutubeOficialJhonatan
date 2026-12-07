@@ -57,21 +57,33 @@ try:
     from ..bancos.fases_roteiro import ATOS_LONGO as _ATOS_LONGO_BANCO  # type: ignore
     from ..bancos.fases_roteiro import FASES_LONGO as _FASES_LONGO_BANCO  # type: ignore
     from ..bancos.fases_roteiro import FASES_SHORT as _FASES_SHORT_BANCO  # type: ignore
+    from ..bancos.fases_roteiro import PALAVRAS_PROIBIDAS_NOVELA as _PROIBIDAS_NOVELA  # type: ignore
     from ..bancos.fases_roteiro import bloco_short as _bloco_short_banco  # type: ignore
+    from ..bancos.fases_roteiro import bloco_short_estruturado as _bloco_short_est_banco  # type: ignore
     from ..bancos.fases_roteiro import cena_longa as _cena_longa_banco  # type: ignore
+    from ..bancos.fases_roteiro import eh_novela as _eh_novela  # type: ignore
+    from ..bancos.fases_roteiro import palavras_faladas as _palavras_faladas  # type: ignore
 except Exception:
     try:
         from robots.agentes.bancos.fases_roteiro import ATOS_LONGO as _ATOS_LONGO_BANCO  # type: ignore
         from robots.agentes.bancos.fases_roteiro import FASES_LONGO as _FASES_LONGO_BANCO  # type: ignore
         from robots.agentes.bancos.fases_roteiro import FASES_SHORT as _FASES_SHORT_BANCO  # type: ignore
+        from robots.agentes.bancos.fases_roteiro import PALAVRAS_PROIBIDAS_NOVELA as _PROIBIDAS_NOVELA  # type: ignore
         from robots.agentes.bancos.fases_roteiro import bloco_short as _bloco_short_banco  # type: ignore
+        from robots.agentes.bancos.fases_roteiro import bloco_short_estruturado as _bloco_short_est_banco  # type: ignore
         from robots.agentes.bancos.fases_roteiro import cena_longa as _cena_longa_banco  # type: ignore
+        from robots.agentes.bancos.fases_roteiro import eh_novela as _eh_novela  # type: ignore
+        from robots.agentes.bancos.fases_roteiro import palavras_faladas as _palavras_faladas  # type: ignore
     except Exception:
         _ATOS_LONGO_BANCO = None  # type: ignore
         _FASES_LONGO_BANCO = None  # type: ignore
         _FASES_SHORT_BANCO = None  # type: ignore
+        _PROIBIDAS_NOVELA = ()  # type: ignore
         _bloco_short_banco = None  # type: ignore
+        _bloco_short_est_banco = None  # type: ignore
         _cena_longa_banco = None  # type: ignore
+        _eh_novela = None  # type: ignore
+        _palavras_faladas = None  # type: ignore
 
 # (fase, modelo de texto — {tema} é substituído pelo tema do vídeo)
 # Estrutura de 8 fases (mesma do banco real): gancho curto com gatilho
@@ -112,6 +124,10 @@ def _aplicar_gancho_aprendido(resultado: dict, entrada: dict) -> bool:
     4–12 palavras (regra do playbook para o gancho) e só quando o
     roteiro tem bloco de fase "gancho". Escolha determinística por hash
     do tema. Sem aprendizado, não muda nada. Devolve True quando aplicou.
+
+    Novela: NUNCA substitui o gancho — o gancho de novela carrega o
+    tema completo como frase (a substituição quebraria o tema intacto
+    e a reprodutibilidade do gancho).
     """
     if _ganchos_preferidos is None or resultado.get("tipo") != "short":
         return False
@@ -121,6 +137,8 @@ def _aplicar_gancho_aprendido(resultado: dict, entrada: dict) -> bool:
     blocos = roteiro.get("blocos") or []
     if not modelos or not blocos:
         return False
+    if any(isinstance(b, dict) and b.get("falas") for b in blocos):
+        return False  # novela: gancho com tema completo, sem troca
     tema = str(resultado.get("tema") or entrada.get("tema") or "").strip()
     if not tema:
         return False
@@ -134,11 +152,30 @@ def _aplicar_gancho_aprendido(resultado: dict, entrada: dict) -> bool:
     return False
 
 
-def _fases_short(tema: str, canal: str = "") -> list[tuple[str, str]]:
+def _extrair_parte(entrada: dict) -> int:
+    """Número da parte atual da saga (entrada "parte", padrão 2).
+
+    O piloto validado em S3 é a parte 2, por isso o CTA padrão pede a
+    PARTE 3. O chamador passa ``parte=N`` para outro episódio.
+    """
+    try:
+        parte = int(entrada.get("parte") or 2)
+    except (TypeError, ValueError):
+        parte = 2
+    return max(1, parte)
+
+
+def _fases_short(tema: str, canal: str = "", proxima_parte: int = 3) -> list[dict]:
+    """Blocos estruturados do Short: ``[{fase, texto, falas, cena}]``.
+
+    Novela/drama: diálogo com falas por personagem + direção de cena;
+    demais nichos: narração, com ``falas``/``cena`` vazios. Banco real:
+    lista de nomes de fase + bloco_short_estruturado(fase, tema, i).
+    """
     # Banco real: lista de nomes de fase + bloco_short(fase, tema, i).
     if (
         isinstance(_FASES_SHORT_BANCO, (list, tuple)) and _FASES_SHORT_BANCO
-        and callable(_bloco_short_banco)
+        and callable(_bloco_short_est_banco)
     ):
         base = _indice_base(tema, 3)
         # Semente do canal: canais diferentes rotacionam os templates
@@ -146,16 +183,36 @@ def _fases_short(tema: str, canal: str = "") -> list[tuple[str, str]]:
         semente_canal = _indice_base(canal, 3) if canal else 0
         fatos = _extrair_fatos(tema) if callable(_extrair_fatos) else {}
         return [
-            (
-                str(fase),
-                str(_bloco_short_banco(
+            dict(_bloco_short_est_banco(
+                str(fase), tema, base + i,
+                semente=semente_canal, canal=canal, fatos=fatos,
+                proxima_parte=proxima_parte,
+            ))
+            for i, fase in enumerate(_FASES_SHORT_BANCO)
+        ]
+    if (
+        isinstance(_FASES_SHORT_BANCO, (list, tuple)) and _FASES_SHORT_BANCO
+        and callable(_bloco_short_banco)
+    ):
+        base = _indice_base(tema, 3)
+        semente_canal = _indice_base(canal, 3) if canal else 0
+        fatos = _extrair_fatos(tema) if callable(_extrair_fatos) else {}
+        return [
+            {
+                "fase": str(fase),
+                "texto": str(_bloco_short_banco(
                     str(fase), tema, base + i,
                     semente=semente_canal, canal=canal, fatos=fatos,
                 )),
-            )
+                "falas": [],
+                "cena": "",
+            }
             for i, fase in enumerate(_FASES_SHORT_BANCO)
         ]
-    return [(fase, modelo.format(tema=tema)) for fase, modelo in _FASES_SHORT_FALLBACK]
+    return [
+        {"fase": fase, "texto": modelo.format(tema=tema), "falas": [], "cena": ""}
+        for fase, modelo in _FASES_SHORT_FALLBACK
+    ]
 
 
 def _fases_longo(tema: str, canal: str = "") -> list[tuple[str, str, str]]:
@@ -223,6 +280,7 @@ class AgenteRoteiro(AgenteBase):
             tema = TEMA_PADRAO
         longo = tipo in {"longo", "long", "novela"}
         perfil = "roteiro_longo" if longo else "roteiro_short"
+        parte = _extrair_parte(entrada)
 
         # 1) Template determinístico via compat, se disponível.
         if chamar_agente_json is not None:
@@ -235,8 +293,14 @@ class AgenteRoteiro(AgenteBase):
                         "\"visual_query\": \"...\", \"chapter\": \"\"}]}"
                     )
                 else:
+                    duracao = (
+                        "~60s, novela com diálogo por personagem"
+                        if callable(_eh_novela) and _eh_novela(canal)
+                        else "85-120s"
+                    )
                     instrucao = (
-                        f"Escreva um roteiro de Short (85-120s) sobre \"{tema}\" em {idioma}, "
+                        f"Escreva um roteiro de Short ({duracao}) sobre \"{tema}\" em {idioma}, "
+                        f"episódio parte {parte}, "
                         "com blocos numerados (cada bloco: fase, texto). "
                         "Retorne APENAS JSON: {\"blocos\": [{\"fase\": \"...\", \"texto\": \"...\"}]}"
                     )
@@ -246,7 +310,7 @@ class AgenteRoteiro(AgenteBase):
                     return {
                         "agente": self.nome, "status": "ok",
                         "tipo": "longo" if longo else "short", "roteiro": resp,
-                        "tema": tema, "canal": canal,
+                        "tema": tema, "canal": canal, "parte": parte,
                         "fonte_geracao": "compat_" + perfil, "recuperado": recuperado,
                     }
             except Exception as exc:
@@ -254,11 +318,11 @@ class AgenteRoteiro(AgenteBase):
 
         # 2) Gerador local determinístico, a partir das fases.
         self._log("geração via gerador local determinístico.")
-        resultado = self._roteiro_local(tema, longo, canal)
+        resultado = self._roteiro_local(tema, longo, canal, parte=parte)
         resultado["recuperado"] = recuperado
         return resultado
 
-    def _roteiro_local(self, tema: str, longo: bool, canal: str = "") -> dict:
+    def _roteiro_local(self, tema: str, longo: bool, canal: str = "", parte: int = 2) -> dict:
         if longo:
             sentences = [
                 {
@@ -270,15 +334,11 @@ class AgenteRoteiro(AgenteBase):
             ]
             roteiro = {"sentences": sentences}
         else:
-            blocos = [
-                {"fase": fase, "texto": texto}
-                for fase, texto in _fases_short(tema, canal)
-            ]
-            roteiro = {"blocos": blocos}
+            roteiro = {"blocos": _fases_short(tema, canal, proxima_parte=parte + 1)}
         return {
             "agente": self.nome, "status": "ok",
             "tipo": "longo" if longo else "short", "roteiro": roteiro,
-            "tema": tema, "canal": canal,
+            "tema": tema, "canal": canal, "parte": parte,
             "fonte_geracao": "deterministico_local", "recuperado": False,
         }
 
@@ -298,6 +358,7 @@ class AgenteRoteiro(AgenteBase):
             itens.append(self._item("textos_nao_vazios", all(
                 str(b.get("texto") or "").strip() for b in blocos if isinstance(b, dict)
             )))
+            itens.extend(self._validar_novela(resultado, blocos))
         elif sentences:
             itens.append(self._item("gancho_presente", bool(str(sentences[0].get("text") or "").strip()), "primeira cena"))
             itens.append(self._item("fases_completas", len(sentences) >= 4, f"{len(sentences)} cena(s)"))
@@ -310,13 +371,109 @@ class AgenteRoteiro(AgenteBase):
             itens.append(self._item("textos_nao_vazios", False, "roteiro vazio"))
         return self._validacao(itens)
 
+    def _validar_novela(self, resultado: dict, blocos: list) -> list[dict]:
+        """Critérios de novela/drama (só valem quando há falas).
+
+        Sem falas, o roteiro é narração/investigação e nenhum item de
+        novela é verificado. Com falas: os 3 personagens falam, o total
+        de palavras faladas está em 160–195, o gancho traz o tema
+        completo (ou é frase completa sem corte no meio), o CTA pede a
+        próxima parte da saga e não há linguagem de investigação.
+        """
+        import re as _re
+
+        falas_por_bloco = [
+            [f for f in (b.get("falas") or []) if isinstance(f, dict)]
+            for b in blocos if isinstance(b, dict)
+        ]
+        if not any(falas_por_bloco):
+            return []
+        todas_falas = [f for grupo in falas_por_bloco for f in grupo]
+        falantes = {str(f.get("personagem") or "") for f in todas_falas}
+        itens = []
+        itens.append(self._item(
+            "dialogo_tres_personagens",
+            {"Luna", "Rafael", "Dona Célia"} <= falantes,
+            f"falantes={sorted(falantes)}",
+        ))
+        contagem = {
+            nome: sum(1 for f in todas_falas if f.get("personagem") == nome)
+            for nome in ("Luna", "Rafael", "Dona Célia")
+        }
+        itens.append(self._item(
+            "falas_suficientes",
+            len(todas_falas) >= 10 and all(v >= 2 for v in contagem.values()),
+            f"total={len(todas_falas)}, por_personagem={contagem}",
+        ))
+        n_palavras = (
+            _palavras_faladas(blocos)
+            if callable(_palavras_faladas)
+            else sum(len(str(f.get("fala") or "").split()) for f in todas_falas)
+        )
+        itens.append(self._item(
+            "duracao_60s_160_195_palavras",
+            160 <= n_palavras <= 195,
+            f"{n_palavras} palavras faladas "
+            f"(~{n_palavras / 3.25:.0f}s de TTS a 3,25 pal/s)",
+        ))
+        gancho = next(
+            (b for b in blocos if isinstance(b, dict) and str(b.get("fase") or "") == "gancho"),
+            {},
+        )
+        texto_gancho = str(gancho.get("texto") or "")
+        tema = str(resultado.get("tema") or "").strip()
+        norm = lambda s: _re.sub(r"\s+", " ", _re.sub(r"[^\wÀ-ÿ ]", "", str(s).lower())).strip()
+        tema_no_gancho = bool(tema) and norm(tema) in norm(texto_gancho)
+        palavras_gancho = norm(texto_gancho).split()
+        gancho_completo = (
+            len(palavras_gancho) >= 10
+            and palavras_gancho
+            and palavras_gancho[-1] not in {
+                "a", "o", "as", "os", "de", "do", "da", "dos", "das", "em",
+                "no", "na", "nos", "nas", "para", "por", "com", "que", "e",
+                "é", "sem",
+            }
+        )
+        itens.append(self._item(
+            "gancho_tema_intacto",
+            bool(tema_no_gancho or gancho_completo),
+            f"tema_no_gancho={tema_no_gancho}, gancho={texto_gancho!r}",
+        ))
+        cta = next(
+            (b for b in blocos if isinstance(b, dict) and str(b.get("fase") or "") == "cta"),
+            {},
+        )
+        texto_cta = str(cta.get("texto") or "")
+        itens.append(self._item(
+            "cta_saga_parte",
+            bool(_re.search(r"PARTE\s*\d+", texto_cta, flags=_re.I)),
+            f"cta={texto_cta!r}",
+        ))
+        proibidas = [
+            p for p in (_PROIBIDAS_NOVELA or ())
+            if any(
+                _re.search(r"\b" + _re.escape(p) + r"\b", str(b.get("texto") or "").lower())
+                for b in blocos if isinstance(b, dict)
+            )
+        ]
+        itens.append(self._item(
+            "sem_linguagem_investigacao",
+            not proibidas,
+            f"proibidas_encontradas={proibidas}",
+        ))
+        return itens
+
     def _reparar(self, resultado: dict) -> dict:
         # Reparo determinístico: regenera o roteiro local completo,
         # preservando o tema original quando ele existe na saída.
         tema = str(resultado.get("tema") or TEMA_PADRAO).strip() or TEMA_PADRAO
         canal = str(resultado.get("canal") or "").strip()
         longo = resultado.get("tipo") == "longo"
-        novo = self._roteiro_local(tema, longo, canal)
+        try:
+            parte = int(resultado.get("parte") or 2)
+        except (TypeError, ValueError):
+            parte = 2
+        novo = self._roteiro_local(tema, longo, canal, parte=parte)
         resultado["roteiro"] = novo["roteiro"]
         resultado["tipo"] = novo["tipo"]
         resultado["tema"] = tema

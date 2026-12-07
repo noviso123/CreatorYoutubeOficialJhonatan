@@ -1,0 +1,220 @@
+{
+  "fonte_ficha": "/home/hatch/workspace/validacao-personagens-v4/media-generation-influenciador-jhonatan-persona-0-a1a7be43-27f8-41ac-8cdd-1638ada9e04a.webp",
+  "metodo": "recortar() jhonatan_anime_offline + montar_rig() v3",
+  "tamanho_sprite": [
+    578,
+    1894
+  ],
+  "pele_rgb": [
+    193,
+    133,
+    96
+  ],
+  "arquivos": {
+    "sprite-inteiro": {
+      "arquivo": "sprite-inteiro.png",
+      "tamanho": [
+        578,
+        1894
+      ],
+      "modo": "RGBA",
+      "bbox_alfa": [
+        0,
+        0,
+        578,
+        1894
+      ],
+      "alfa_min": 0,
+      "alfa_max": 255,
+      "pct_transparente": 39.67,
+      "pct_opaco": 59.79,
+      "pct_semi": 0.53,
+      "cantos_alfa": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivo_frac": null,
+      "bytes": 878935,
+      "sha256": "0ef9b27f83b6164e"
+    },
+    "base": {
+      "arquivo": "base.png",
+      "tamanho": [
+        578,
+        1894
+      ],
+      "modo": "RGBA",
+      "bbox_alfa": [
+        15,
+        0,
+        578,
+        1893
+      ],
+      "alfa_min": 0,
+      "alfa_max": 255,
+      "pct_transparente": 50.47,
+      "pct_opaco": 48.51,
+      "pct_semi": 1.02,
+      "cantos_alfa": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivo_frac": null,
+      "bytes": 874277,
+      "sha256": "831449c16af93e76"
+    },
+    "cabeca": {
+      "arquivo": "cabeca.png",
+      "tamanho": [
+        578,
+        1894
+      ],
+      "modo": "RGBA",
+      "bbox_alfa": [
+        191,
+        0,
+        384,
+        321
+      ],
+      "alfa_min": 0,
+      "alfa_max": 255,
+      "pct_transparente": 95.62,
+      "pct_opaco": 4.1,
+      "pct_semi": 0.28,
+      "cantos_alfa": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivo_frac": [
+        0.5,
+        0.145
+      ],
+      "bytes": 874349,
+      "sha256": "7402cf75fa46aa3f"
+    },
+    "braco-esq": {
+      "arquivo": "braco-esq.png",
+      "tamanho": [
+        578,
+        1894
+      ],
+      "modo": "RGBA",
+      "bbox_alfa": [
+        2,
+        568,
+        104,
+        1086
+      ],
+      "alfa_min": 0,
+      "alfa_max": 255,
+      "pct_transparente": 96.71,
+      "pct_opaco": 3.11,
+      "pct_semi": 0.18,
+      "cantos_alfa": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivo_frac": [
+        0.125,
+        0.3
+      ],
+      "bytes": 872000,
+      "sha256": "0dc36cdda2a474a0"
+    },
+    "braco-dir": {
+      "arquivo": "braco-dir.png",
+      "tamanho": [
+        578,
+        1894
+      ],
+      "modo": "RGBA",
+      "bbox_alfa": [
+        454,
+        561,
+        575,
+        1087
+      ],
+      "alfa_min": 0,
+      "alfa_max": 255,
+      "pct_transparente": 96.39,
+      "pct_opaco": 3.39,
+      "pct_semi": 0.22,
+      "cantos_alfa": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivo_frac": [
+        0.875,
+        0.3
+      ],
+      "bytes": 871977,
+      "sha256": "5df9ef97699c9e69"
+    },
+    "manga-esq": {
+      "arquivo": "manga-esq.png",
+      "tamanho": [
+        578,
+        1894
+      ],
+      "modo": "RGBA",
+      "bbox_alfa": [
+        15,
+        331,
+        124,
+        628
+      ],
+      "alfa_min": 0,
+      "alfa_max": 255,
+      "pct_transparente": 98.12,
+      "pct_opaco": 1.56,
+      "pct_semi": 0.32,
+      "cantos_alfa": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivo_frac": null,
+      "bytes": 872020,
+      "sha256": "5568c896ca476ed7"
+    },
+    "manga-dir": {
+      "arquivo": "manga-dir.png",
+      "tamanho": [
+        578,
+        1894
+      ],
+      "modo": "RGBA",
+      "bbox_alfa": [
+        454,
+        321,
+        578,
+        628
+      ],
+      "alfa_min": 0,
+      "alfa_max": 255,
+      "pct_transparente": 97.86,
+      "pct_opaco": 1.83,
+      "pct_semi": 0.32,
+      "cantos_alfa": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pivo_frac": null,
+      "bytes": 871989,
+      "sha256": "c6cc6d208462c20a"
+    }
+  }
+}

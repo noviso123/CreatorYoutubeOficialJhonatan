@@ -8,7 +8,9 @@ faststart, faixa mov_text.
 
 Regras de fidelidade implementadas (docs/animacao-2d-referencias.md):
 - personagem chibi central que nunca anda, gesticula por keyframes (§2.1–2.2);
-- boca em 2 estados guiada pelo envelope RMS da narração (§6.6) — nunca warp;
+- boca por fonema (lip-sync: visema do agente ``robots/agentes/lipsync.py``
+  sobre o texto + marcas de palavra; sem visema, cai no envelope RMS da
+  narração, 2 estados, §6.6) — nunca warp;
 - piscar a cada 2,5–4 s com seed por personagem (§6.4);
 - transição assinatura: wipe de barra vermelha ~0,4 s a cada cena (§2.5);
 - push-in lento 1,0→1,05 dentro do plano + pop de entrada (§3.4);
@@ -156,6 +158,33 @@ def _palavras_cena(cena: dict) -> list[dict]:
     dur = max(0.5, fim - inicio) / len(palavras)
     return [{"texto": w, "t0": inicio + i * dur, "t1": inicio + (i + 1) * dur}
             for i, w in enumerate(palavras)]
+
+
+def _visemas_cena(cena: dict, palavras: list[dict]) -> list[dict]:
+    """Linha do tempo de visemas da cena (lip-sync por fonema).
+
+    Usa o agente de lip-sync (``robots/agentes/lipsync.py``) sobre o
+    texto da cena + as marcas de palavra (Kokoro/plano). Import
+    preguiçoso e com guarda: se o agente falhar por qualquer motivo,
+    devolve [] e o render cai no envelope RMS de sempre — o lip-sync
+    nunca quebra o render. O rosto já é desenhado de frente
+    (``vista="frente"`` é o padrão do ``compor``); o visema só troca
+    a boca, nunca a vista.
+    """
+    texto = str(cena.get("texto") or "").strip()
+    if not texto:
+        return []
+    try:
+        from robots.agentes.lipsync import linha_tempo_visemas
+    except Exception:
+        return []
+    try:
+        inicio = float(cena.get("inicio_s", 0.0))
+        fim = float(cena.get("fim_s", inicio + 1.0))
+        return linha_tempo_visemas(texto, palavras=palavras or None,
+                                   inicio=inicio, fim=max(fim, inicio + 0.1))
+    except Exception:
+        return []
 
 
 def _chunks(palavras: list[dict], max_palavras: int = 7, max_dur: float = 3.4) -> list[dict]:
@@ -313,6 +342,30 @@ def _desenhar_legenda(tela: Image.Image, palavras: list[str], t: float, t0: floa
         x += int(d.textlength(w + " ", font=fonte))
 
 
+def _render_legenda_strip(palavras: list[str], cor_destaque: str = "#FFDD00") -> tuple:
+    """Pré-render 1x da faixa de legenda de um chunk (mesmo desenho de
+    ``_desenhar_legenda``, sem o slide): mede as palavras 1x e desenha
+    cada palavra 9x (8 de contorno + 1 de preenchimento) numa imagem
+    RGBA pequena. Medido: desenhar a legenda a cada quadro custava
+    ~14 ms/quadro; a faixa só desliza em Y, então o quadro cola a
+    imagem pronta. Devolve (img, x0) — x0 já inclui a margem de 8 px
+    do contorno; no quadro, colar em (x0, y - 8) com y = 1530 + slide."""
+    sonda = Image.new("RGBA", (8, 8), (0, 0, 0, 0))
+    d0 = ImageDraw.Draw(sonda, "RGBA")
+    fonte = _fonte(92)
+    larg_total = sum(int(d0.textlength(w + " ", font=fonte)) for w in palavras)
+    img = Image.new("RGBA", (larg_total + 16, 130), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img, "RGBA")
+    x = 8
+    for w in palavras:
+        cor = _WG._hx(cor_destaque) if (w.strip(".,!?").upper() in _IMPACTO or w.isdigit()) else (255, 255, 255, 255)
+        for dx, dy in ((-8, 0), (8, 0), (0, -8), (0, 8), (-8, -8), (8, -8), (-8, 8), (8, 8)):
+            d.text((x + dx, 8 + dy), w, font=fonte, fill=(20, 12, 8, 255))
+        d.text((x, 8), w, font=fonte, fill=cor)
+        x += int(d0.textlength(w + " ", font=fonte))
+    return img, (W - larg_total) // 2 - 8
+
+
 # ---------------------------------------------------------------------------
 # Cena: pré-render estático + composição por frame
 # ---------------------------------------------------------------------------
@@ -346,8 +399,16 @@ class _CenaRender:
         self._params_t: dict = {}
         self._ancoras_tela: dict = {}
         self.palavras = _palavras_cena(cena)
+        # Lip-sync por fonema: visemas do texto + marcas de palavra.
+        # Lista vazia = sem texto/marcas -> envelope RMS de sempre.
+        self.visemas = _visemas_cena(cena, self.palavras)
         # balão (drama): até 6 palavras por vez; legenda queimada: 2–3.
         self.chunks = _chunks(self.palavras, max_palavras=6 if self.legenda_modo == "nenhuma" else 3)
+        # legenda queimada pré-renderizada 1x por chunk (só quando há
+        # legenda; o balão do drama já é barato, ~2 ms/quadro).
+        if self.legenda_modo != "nenhuma":
+            for c in self.chunks:
+                c["_strip"] = _render_legenda_strip(c["palavras"])
         self.widget = _WG.escolher_widget(str(cena.get("texto") or ""), self.indice,
                                            n_cenas, cena.get("interacao"))
         self.personagens: list[dict] = []
@@ -420,8 +481,16 @@ class _CenaRender:
                 return c
         return None
 
-    def frame(self, t_abs: float, env_estado: int, t_global: float) -> Image.Image:
-        """Compõe 1 frame da cena no instante absoluto t_abs."""
+    def frame(self, t_abs: float, env_estado: int, t_global: float,
+              aplicar_zoom: bool = True) -> Image.Image:
+        """Compõe 1 frame da cena no instante absoluto t_abs.
+
+        ``aplicar_zoom=False`` devolve o quadro sem o push-in: o
+        ``renderizar_short_animado`` / ``renderizar_cena_animada``
+        aplicam o mesmo zoom no FFmpeg (``_filtro_zoom``) — o resize
+        BILINEAR 1080x1920 em PIL custava ~66-81 ms por quadro. Os
+        demais chamadores (capa, validação) usam o padrão True.
+        """
         t = t_abs - self.inicio
         # fundo VIVO: o cenário é função de t (céu, chuva, estrada...)
         self._params_t = self.cenario_anim.params(t)
@@ -458,18 +527,45 @@ class _CenaRender:
             pes_y = self.cenario_anim.assento_y if self.cenario_anim.sentados else p["pes_y"]
             pes_y = pes_y + self._params_t.get("personagem_dy", 0.0)
             d.ellipse([sx - 130, pes_y - 8, sx + 130, pes_y + 26], fill=(0, 0, 0, 70))
+            # lip-sync por fonema: o visema do instante manda sobre o
+            # envelope RMS (o rig v3 troca a boca; sem visema, o envelope
+            # continua valendo). Só o falante tem visema.
+            boca_fonema = None
+            if falando and self.visemas:
+                for _v in self.visemas:
+                    if _v["t0"] <= t_abs < _v["t1"]:
+                        boca_fonema = _v["visema"]
+                        break
             img = chibi.compor(expressao=expr, boca_estado=boca, falando=falando,
                                piscar=piscar, braco_f=pose["braco_f"], braco_t=pose["braco_t"],
                                cabeca_tilt=pose["tilt"], bob_y=bob,
                                perna_f=pose["perna_f"], perna_t=pose["perna_t"],
-                               escala=1.0, facing=p["facing"])
-            # sentado (carro): só cabeça + tronco — as pernas ficam atrás do painel
-            if self.cenario_anim.sentados:
-                img = img.crop((0, 0, img.width, int(img.height * 0.72)))
+                               escala=1.0, facing=p["facing"],
+                               boca_fonema=boca_fonema)
             s = p["escala"] * 0.98
-            nw, nh = int(img.width * s), int(img.height * s)
-            if (nw, nh) != img.size:
-                img = img.resize((nw, nh), Image.BILINEAR)
+            # cache do resize 0,98x: o resize BILINEAR 1200x940 custa
+            # ~14 ms e o compor() memoizado devolve o MESMO objeto nas
+            # poses repetidas (hit ~28% medido) — nesses quadros o resize
+            # sai de graça. A chave guarda a referência da imagem de
+            # origem (sem ela o id() poderia ser reutilizado após o GC e
+            # o cache devolveria uma pose errada). Memória: ~9 MB por
+            # personagem (origem + redimensionada).
+            _img_orig = img  # saída do compor(), antes de crop/resize
+            _rk = (id(_img_orig), p["escala"], self.cenario_anim.sentados)
+            if p.get("_resize_key") == _rk and p.get("_resize_img") is not None:
+                img = p["_resize_img"]
+            else:
+                # sentado (carro): só cabeça + tronco — as pernas ficam
+                # atrás do painel
+                if self.cenario_anim.sentados:
+                    img = img.crop((0, 0, img.width, int(img.height * 0.72)))
+                nw, nh = int(img.width * s), int(img.height * s)
+                if (nw, nh) != img.size:
+                    img = img.resize((nw, nh), Image.BILINEAR)
+                p["_resize_key"] = _rk
+                p["_resize_src"] = _img_orig
+                p["_resize_img"] = img
+            nw, nh = img.size
             px0, py0 = int(sx - nw // 2 + tremor_x), int(pes_y - nh)
             tela.paste(img, (px0, py0), img)
             p["paste"] = (px0, py0, nw, nh)
@@ -505,22 +601,56 @@ class _CenaRender:
                                     int(falante["pes_y"] - int(1000 * falante["escala"] * 0.98) - 20),
                                     t, chunk["t0"] - self.inicio)
             else:
-                _desenhar_legenda(tela, chunk["palavras"], t, chunk["t0"] - self.inicio)
+                strip = chunk.get("_strip")
+                if strip is not None:
+                    img_leg, x_leg = strip
+                    y_leg = 1530 + int(40 * max(0.0, 1.0 - (t - (chunk["t0"] - self.inicio)) / 0.15))
+                    tela.paste(img_leg, (x_leg, y_leg - 8), img_leg)
+                else:
+                    _desenhar_legenda(tela, chunk["palavras"], t, chunk["t0"] - self.inicio)
         # --- CTA final (última cena, 2ª metade) ---
         inter = self.cena.get("interacao") or {}
         if inter and t > self.dur * 0.55 and self.widget != "cta":
             _WG.cta_pill(tela, t, str(inter.get("texto") or "QUER A PARTE 2? COMENTA PARTE 2").upper())
         # --- push-in + pop de entrada (câmera) ---
-        climax = self.indice >= 4
-        z_alvo = 1.08 if climax else 1.05
-        z = 1.0 + (z_alvo - 1.0) * (t / self.dur)
-        if t < 0.25:
-            z *= 0.97 + 0.03 * _WG._ease_out_back(t / 0.25)
-        if z > 1.001:
-            cw, ch = int(W / z), int(H / z)
-            x0, y0 = (W - cw) // 2, (H - ch) // 2
-            tela = tela.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.BILINEAR)
+        if aplicar_zoom:
+            climax = self.indice >= 4
+            z_alvo = 1.08 if climax else 1.05
+            z = 1.0 + (z_alvo - 1.0) * (t / self.dur)
+            if t < 0.25:
+                z *= 0.97 + 0.03 * _WG._ease_out_back(t / 0.25)
+            if z > 1.001:
+                cw, ch = int(W / z), int(H / z)
+                x0, y0 = (W - cw) // 2, (H - ch) // 2
+                tela = tela.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.BILINEAR)
         return tela.convert("RGB")
+
+
+def _filtro_zoom(renders: list, fps: int) -> str:
+    """Filtro FFmpeg do push-in (zoom 1,0→1,05 por cena; 1,08 no clímax).
+
+    O zoom era feito em PIL a cada quadro (crop + resize BILINEAR
+    1080x1920, ~66-81 ms/quadro). Ele sai agora no ``zoompan`` — em C,
+    junto com o encode — e o ``frame()`` devolve o quadro sem zoom
+    (``aplicar_zoom=False``). ``zoompan`` avalia ``z`` a cada quadro
+    (variável ``on`` = nº do quadro); o ``crop`` NÃO serve aqui — suas
+    expressões de w/h são avaliadas 1x na inicialização (medido: o
+    zoom não acontecia), só x/y são por quadro.
+    O pop de entrada (z *= 0,97+0,03*ease nos primeiros 0,25 s) NÃO
+    entra no filtro: no código PIL ele quase nunca chegava a ampliar
+    (z ficava ≤ 1,001 e o resize era pulado) — o efeito visível era
+    só o push-in, que o filtro reproduz exatamente.
+    """
+    expr = "1"
+    for r in reversed(renders):
+        n0 = int(round(r.inicio * fps))
+        n1 = int(round(r.fim * fps))
+        za = 1.08 if r.indice >= 4 else 1.05
+        dur = max(0.5, r.dur)
+        expr = (f"if(between(on\\,{n0}\\,{n1 - 1}),"
+                f"1+({za}-1)*((on-{n0})/{fps})/{dur},{expr})")
+    return (f"zoompan=z='{expr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
+            f"d=1:s={W}x{H}:fps={fps}")
 
 
 # ---------------------------------------------------------------------------
@@ -608,9 +738,13 @@ def renderizar_short_animado(plano: dict, audio_mp3: str | Path, srt: str | Path
     renders = [_CenaRender(c, canal_id, dur_total, len(cenas)) for c in cenas]
     video_only = saida.with_name(saida.stem + ".anim2d-video-only.mp4")
     # --- passo 1: vídeo cru (raw -> H.264) ---
+    # O push-in sai no filtro FFmpeg (_filtro_zoom) em vez do resize
+    # BILINEAR em PIL a cada quadro (~66-81 ms/quadro); os quadros vão
+    # sem zoom e o filtro aplica o mesmo zoom por quadro.
     cmd_video = [_FF, "-y", "-loglevel", "error",
                  "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps),
                  "-i", "-",
+                 "-vf", _filtro_zoom(renders, fps),
                  "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                  "-profile:v", "high", "-level", "4.2", "-pix_fmt", "yuv420p",
                  # VUI BT.709 via x264-params: os flags -color_primaries /
@@ -626,7 +760,8 @@ def renderizar_short_animado(plano: dict, audio_mp3: str | Path, srt: str | Path
         for fi in range(n_frames):
             t_abs = fi / fps
             cena = next((r for r in renders if r.inicio <= t_abs < r.fim), renders[-1])
-            fr = cena.frame(t_abs, env[fi] if fi < len(env) else 0, t_abs)
+            fr = cena.frame(t_abs, env[fi] if fi < len(env) else 0, t_abs,
+                            aplicar_zoom=False)
             # wipe de barra vermelha (0,4 s) na entrada da cena (exceto a 1ª)
             t_local = t_abs - cena.inicio
             if cena.indice > 0 and t_local < 0.4 and prev_frame is not None:
@@ -746,6 +881,7 @@ def renderizar_cena_animada(plano_cena: dict, pasta_saida: str | Path,
     cmd = [_FF, "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{resolucao[0]}x{resolucao[1]}",
            "-r", str(fps), "-i", "-",
+           "-vf", _filtro_zoom([r], fps),
            "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
            "-profile:v", "high", "-level", "4.2", "-pix_fmt", "yuv420p",
            "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
@@ -753,7 +889,7 @@ def renderizar_cena_animada(plano_cena: dict, pasta_saida: str | Path,
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     try:
         for fi in range(n_frames):
-            fr = r.frame(fi / fps, env[fi], fi / fps)
+            fr = r.frame(fi / fps, env[fi], fi / fps, aplicar_zoom=False)
             if fr.size != resolucao:
                 fr = fr.resize(resolucao, Image.BILINEAR)
             proc.stdin.write(fr.tobytes())

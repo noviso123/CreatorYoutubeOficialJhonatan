@@ -1,0 +1,90 @@
+{
+ "selfie_sentado_gym": {
+  "boca": [
+   0.42,
+   0.34
+  ],
+  "olho": [
+   0.42,
+   0.26
+  ],
+  "boca_escala": 1.0
+ },
+ "sentado_chao_gym": {
+  "boca": [
+   0.5,
+   0.27
+  ],
+  "olho": [
+   0.5,
+   0.21
+  ],
+  "boca_escala": 0.85
+ },
+ "aponta_indicador": {
+  "boca": [
+   0.5,
+   0.33
+  ],
+  "olho": [
+   0.5,
+   0.25
+  ],
+  "boca_escala": 1.0
+ },
+ "sentado_cama_prato_v9": {
+  "boca": [
+   0.55,
+   0.25
+  ],
+  "olho": [
+   0.55,
+   0.19
+  ],
+  "boca_escala": 0.8
+ },
+ "perfil_cozinhando_v9": {
+  "boca": [
+   0.72,
+   0.22
+  ],
+  "olho": [
+   0.7,
+   0.18
+  ],
+  "boca_escala": 0.35
+ },
+ "perfil_despejando_v9": {
+  "boca": [
+   0.68,
+   0.22
+  ],
+  "olho": [
+   0.66,
+   0.18
+  ],
+  "boca_escala": 0.35
+ },
+ "caminhando_perfil_v9": {
+  "boca": [
+   0.6,
+   0.145
+  ],
+  "olho": [
+   0.59,
+   0.115
+  ],
+  "boca_escala": 0.35
+ },
+ "selfie_regata_azul_acena": {
+  "boca": [
+   0.55,
+   0.27
+  ],
+  "olho": [
+   0.55,
+   0.21
+  ],
+  "boca_escala": 1.0
+ }
+}
