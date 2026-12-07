@@ -1,0 +1,9 @@
+{
+ "frames": 240,
+ "corr_boca_visual_rms_audio": 0.504,
+ "corr_abertura_efetiva_rms_audio": 0.776,
+ "corr_boca_visual_abertura_efetiva": 0.775,
+ "melhor_lag_frames": 0,
+ "diff_media_entre_frames": 0.568,
+ "diff_max": 1.26
+}

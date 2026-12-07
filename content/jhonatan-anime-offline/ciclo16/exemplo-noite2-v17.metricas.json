@@ -1,0 +1,28 @@
+{
+ "saida": "/home/hatch/workspace/projects/CreatorYoutube/content/jhonatan-anime-offline/ciclo16/exemplo-noite2-v17.mp4",
+ "duracao_s": 10.0,
+ "frames": 240,
+ "motor": "v17-rig-facial-deformacao-suave-ciclo16",
+ "audio": "/home/hatch/workspace/projects/CreatorYoutube/content/jhonatan-anime-offline/ciclo13/voz/noite2-envelope.wav",
+ "fala_ativa_s": [
+  0.54,
+  9.67
+ ],
+ "sincronia": {
+  "corr_abertura_rms": 0.675,
+  "melhor_lag_frames": 0
+ },
+ "movimento": {
+  "diff_media_entre_frames": 1.355,
+  "diff_max": 3.895,
+  "angulo_cabeca_graus": [
+   -2.57,
+   2.69
+  ],
+  "sobrancelha_0_1": [
+   0.25,
+   1.0
+  ],
+  "piscadas": 4
+ }
+}

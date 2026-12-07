@@ -170,3 +170,27 @@ nenhum adotado (contorno caiu ou desvio F0 piorou; apresentacao
 decisao do Jhonatan pendente, sem degradar timbre. Labial: ver
 docs/jhonatan-anime-offline.md ciclo12 (conjunto 42,2-76,5).
 Licenca XTTS CPML nao-comercial continua valendo.
+
+## Ciclo13: DTW fonema a fonema + timbre por frame (07/12/2026)
+`robots/voz_miles_alinhamento.py`: DTW MFCC clone ciclo12 x original
+(banda +-0,4s, regularizado; deslocamento medio 12-66ms), warp WSOLA
+do proprio clone (nenhuma amostra do original), EQ espectral variante
+no tempo por frame (8 bandas da regua, ganho limitado, fase do clone,
+RMS final = original), trava de adocao (conjunto sobe sem piorar
+desvio F0 mediano >1pp). Visemas do texto mapeados pelo DTW p/
+`ciclo13/voz/alinhamento-<id>.json` (240 frames). Audios
+`ciclo13/voz/<id>-envelope.wav`, resumo
+`ciclo13/voz/resumo-alinhamento-timbre.json`, regua
+`ciclo13/voz/paridade-voz-frame-a-frame.json`.
+Resultado conjunto/timbre medios dos 12: 37,20->40,28 e
+11,51->18,19; frames100 total 313->317/2880 (quase so silencio).
+Adotado 10/12 (EQ 1,0/8dB venceu); DESCARTADO story5 (conjunto
+subiria a 42,25 mas desvio F0 0,81%->4,79-6,33%) e apresentacao
+(24,02 mas desvio F0 piora 1,05pp), mantido ciclo12. Melhores:
+story6 70,44->77,41, story3 42,82->49,81, story1 38,63->43,33.
+Piores: apresentacao 23,04, orla 29,40, treino 29,53. Timbre segue
+dimensao mais longe fora do story6; EQ/WSOLA forte pode ter artefato
+que so a escuta revela. Noite1/noite3 F0 188/182 Hz decisao do
+Jhonatan pendente, sem degradar timbre. Labial ver
+docs/jhonatan-anime-offline.md ciclo13. Licenca XTTS CPML
+nao-comercial continua valendo. Pelo criterio 100%/frame: NAO evoluiu.

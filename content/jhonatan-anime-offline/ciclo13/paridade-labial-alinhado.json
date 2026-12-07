@@ -1,0 +1,91 @@
+{
+ "criterio": "labial alinhado DTW; visema/largura 100 por construcao (mesma linha), abertura mede envelope clone vs original",
+ "videos": {
+  "noite1": {
+   "abertura_media": 59.8,
+   "abertura_minima": 0.0,
+   "abertura_frames_100": 79,
+   "conjunto_media": 86.6,
+   "frames_100_todas": 79
+  },
+  "noite2": {
+   "abertura_media": 55.3,
+   "abertura_minima": 0.0,
+   "abertura_frames_100": 59,
+   "conjunto_media": 85.1,
+   "frames_100_todas": 59
+  },
+  "noite3": {
+   "abertura_media": 74.94,
+   "abertura_minima": 0.0,
+   "abertura_frames_100": 118,
+   "conjunto_media": 91.65,
+   "frames_100_todas": 118
+  },
+  "story1": {
+   "abertura_media": 70.27,
+   "abertura_minima": 0.0,
+   "abertura_frames_100": 103,
+   "conjunto_media": 90.09,
+   "frames_100_todas": 103
+  },
+  "story2": {
+   "abertura_media": 71.35,
+   "abertura_minima": 0.0,
+   "abertura_frames_100": 141,
+   "conjunto_media": 90.45,
+   "frames_100_todas": 141
+  },
+  "story3": {
+   "abertura_media": 71.47,
+   "abertura_minima": 0.0,
+   "abertura_frames_100": 118,
+   "conjunto_media": 90.49,
+   "frames_100_todas": 118
+  },
+  "story4": {
+   "abertura_media": 69.66,
+   "abertura_minima": 0.0,
+   "abertura_frames_100": 129,
+   "conjunto_media": 89.89,
+   "frames_100_todas": 129
+  },
+  "story5": {
+   "abertura_media": 69.27,
+   "abertura_minima": 0.0,
+   "abertura_frames_100": 120,
+   "conjunto_media": 89.76,
+   "frames_100_todas": 120
+  },
+  "story6": {
+   "abertura_media": 74.99,
+   "abertura_minima": 0.0,
+   "abertura_frames_100": 130,
+   "conjunto_media": 91.66,
+   "frames_100_todas": 130
+  },
+  "orla": {
+   "abertura_media": 69.45,
+   "abertura_minima": 0.0,
+   "abertura_frames_100": 114,
+   "conjunto_media": 89.82,
+   "frames_100_todas": 114
+  },
+  "treino": {
+   "abertura_media": 73.64,
+   "abertura_minima": 0.0,
+   "abertura_frames_100": 140,
+   "conjunto_media": 91.21,
+   "frames_100_todas": 140
+  },
+  "apresentacao": {
+   "abertura_media": 70.06,
+   "abertura_minima": 0.0,
+   "abertura_frames_100": 101,
+   "conjunto_media": 90.02,
+   "frames_100_todas": 101
+  }
+ },
+ "conjunto_medio_12": 89.73,
+ "abertura_media_12": 69.18
+}

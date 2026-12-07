@@ -487,3 +487,121 @@ Fora disso, nao evoluiu; nota agregada que esconda distancia e inadequada.
 - Proximo salto real: alinhamento fonema a fonema do clone ao audio
   original (visema no frame certo), fim da orla, ou modelo local
   imagem/video no notebook dele condicionado no dataset rotulado.
+
+## Ciclo13: alinhamento fonema/visema + variantes visuais + v14 (07/12/2026)
+- Visual: 241 variantes com assets existentes medidas por frame
+  (`ciclo13/variantes-visuais.json`); adotadas so media E minima nao
+  piores vs v13: orla 41,28->50,33/33,43 (zoom painel +0,42, fundo_x
+  0,385, fundo_y 0, passo1 no fim; fim 200-240 media 34,49->38,09),
+  apresentacao 50,50->52,24/41,79, story3 53,78->54,62/49,94,
+  story5 52,36->54,68/49,02, story6 54,89->56,10/39,99, noite1
+  46,46->47,52/42,65. Paineis ciclo12 em retry seguiram perdendo
+  (orla_fim, apres_gesto/aponta, noite1_gesto/aponta, story5_gesto),
+  descartados com numeros no JSON. Motor v14
+  (`robots/jhonatan_anime_offline_v14.py`) = v13 + alinhamento_visema
+  por frame do DTW; render+paridade `robots/ciclo13_render_paridade.py`,
+  evidencias `ciclo13/` (recriacao-<id>-v14.mp4,
+  resumo-paridade-v14.json, lado-a-lado-v14.jpg). Paridade v14
+  media/minima frames100: noite1 47,52/42,65 0/240; noite2
+  46,55/41,57 0/240; noite3 52,01/43,46 0/240; story1 56,07/46,58
+  0/240; story2 51,98/37,86 0/240; story3 54,62/49,94 0/240; story4
+  51,70/45,23 0/240; story5 54,68/49,02 0/240; story6 56,10/39,99
+  0/240; orla 50,33/33,43 0/240; treino 46,83/36,42 0/240;
+  apresentacao 52,24/41,79 0/240. Media dos 12: 50,37->51,72.
+  Pelo criterio 100%/frame em todos: NAO evoluiu.
+- Labial: regua uniforme ciclo13 conjunto medio 55,65->55,99,
+  sincronia recriado 0,773 (`ciclo13/paridade-labial-frame-a-frame.json`).
+  Regua alinhada (`robots/paridade_labial_alinhado.py`,
+  `ciclo13/paridade-labial-alinhado.json`): visema/largura 100 por
+  construcao (mesma linha DTW alvo/motor, registrado, nao inflar),
+  abertura media 69,18, conjunto 89,73 -- abertura segue longe e
+  frames100 sao em grande parte pausa/fechado coincidente.
+- Regras anti-erro novas: zoom/pan fino de painel existente pode
+  ganhar mais que painel novo (orla +9,05 sem imagem nova); variante
+  so adota com media E minima nao piores; visema alinhado nao e
+  landmark da boca original.
+- Proximo salto real: keyframes onde media ainda baixa (treino,
+  noite2, orla fim), abertura labial pelo envelope original, timbre
+  por frame mais forte sem artefato, ou modelo local imagem/video no
+  notebook dele condicionado no dataset rotulado.
+
+## Ciclo14 correcao urgente: travado/boca na camisa (07/12/2026 ~17h30)
+- ERRO reprovado pelo Jhonatan assistindo orla/story6 v14: "tudo
+  travado, nao acontece nada, boca falando na camisa, horrivel".
+  Causas: paineis estaticos por segundos (so zoom lento, bob 4px;
+  story6 v14 diff medio entre frames 1,29, mediana 0,025, 150/239
+  frames quase estaticos) e ancoras de boca erradas em sprites/paineis
+  (ex. selfie_sentado_gym na orelha/pescoco, orla_seq baixa, story6_corpo/
+  orla_fim/story1_corpo2 nos olhos, perfil fora do rosto).
+- REGRA ANTI-ERRO: nota de paridade NAO e qualidade percebida; ganho de
+  nota com visual travado nao e evolucao. Boca exatamente no rosto em
+  todo sprite/painel (conferir contato com marcadores antes de render;
+  costas escala 0), movimento natural continuo (corpo/cabeca/bracos,
+  nada estatico por segundos), conferir frames antes de entregar.
+- Motor v15 (`robots/jhonatan_anime_offline_v15.py`): ancoras corrigidas
+  (contatos `ciclo14/contato-ancoras-boca-{paineis,sprites}.jpg`) +
+  bob/sway/pan/zoom continuos corpo/painel inteiro sem deformar.
+  Exemplo story6 `ciclo14/exemplo-story6-corrigido-v15.mp4` (720x1280,
+  24fps, 10s): diff medio entre frames 1,29->3,94, mediana
+  0,025->3,69, frames quase estaticos 150->15/239; boca no rosto nos
+  frames conferidos. Aguardando aprovacao do Jhonatan antes de retomar
+  ciclo amplo de paridade. Pelo criterio 100%/frame: NAO evoluiu.
+
+## Ciclo15 correcao: buracos/travado/bugado + sincronia boca (07/12/2026 ~18h27-18h30)
+- ERRO reprovado pelo Jhonatan no exemplo v15: "cheio de buraco,
+  todo travado, bugado"; sincronizacao audio x boca nao funciona e e
+  pre-requisito para evoluir. Causas achadas nos frames: troca
+  corpo->selfie->painel com crossfade fantasma e salto de escala;
+  painel com rosto gigante e faixa preta de legenda cortando o corpo
+  no meio; tremida de alta frequencia (senos 5-9 Hz, diff maximo
+  20,42 entre frames); ancora da boca do selfie_braco_gesto fora do
+  centro (0,44/0,305; centro real medido em zoom 0,484/0,329); alfa
+  duro serrilhado; sprite ja vem com sorriso aberto, entao sem
+  redesenhar o estado fechado a boca fica aberta na pausa/fonema
+  fechado -- sincronia visual nao existe; envelope suavizado atrasa.
+- REGRA ANTI-ERRO: um plano limpo por exemplo, sem crossfade
+  fantasma/salto de escala; legenda nunca cortando o corpo; movimento
+  suave de baixa frequencia (tremida nao e movimento natural); boca
+  redesenhada em todos os estados durante a fala (fechada na pausa),
+  abertura direto da abertura_efetiva do alinhamento por frame, sem
+  suavizacao extra; conferir contato de frames e medir sincronia
+  (lag/corr) antes de entregar.
+- Motor v16 (`robots/jhonatan_anime_offline_v16.py`): plano unico,
+  uma pose, cabeca e mao do gesto inteiras no quadro, push-in lento
+  + balanco suave subpixel, alfa com buracos internos preenchidos e
+  borda suavizada, boca no centro medido abrindo/fechando por frame,
+  legenda so da fala embaixo. Exemplo
+  `ciclo15/exemplo-story6-corrigido-v16.mp4` (720x1280, 24fps, 10s,
+  voz Miles do ciclo13): contato `ciclo15/contato-frames-v16.jpg`
+  conferido, sem buracos/cortes; sincronia medida
+  (`ciclo15/sincronia-boca.json`): lag 0 frame, abertura_efetiva x
+  RMS do audio corr 0,776, boca visual x abertura corr 0,775, boca
+  visual x RMS corr 0,504; diff medio entre frames 0,568 (max 1,26,
+  sem tremida). Honesto: ainda e uma pose so com gesto estatico --
+  longe de animacao natural e de 100%/frame. NAO evoluiu pelo
+  criterio; aguardando aprovacao do Jhonatan.
+
+## Ciclo16 correcao: expressao facial/movimento (07/12/2026 ~18h34)
+- ERRO reprovado pelo Jhonatan no exemplo v16: "tudo bugado, fala/
+  movimento labial/movimento do rosto ruins, sem expressao facial".
+  Diagnostico: v16 era uma pose estatica com boca desenhada; audio
+  story6 acabava aos 7,5s (2,5s de silencio estatico). Sprite/painel
+  rigido nao alcanca expressao.
+- REGRA ANTI-ERRO: exemplo precisa de expressao viva (olhos/piscar/
+  sobrancelhas), movimento de cabeca e gesto; conferir contato de
+  frames e zoom do rosto antes de entregar; nao declarar corrigido
+  sem prova visual.
+- Motor v17 (`robots/jhonatan_anime_offline_v17.py`): rig por campo
+  de deslocamento suave sobre o sprite aprovado -- cabeca inclina/
+  acena/gira em torno do pescoco (mascara suave, sem corte),
+  sobrancelhas sobem com a enfase, piscar com palpebra, bochechas
+  com o sorriso, mandibula com a abertura, braco do gesto em camada
+  girando no cotovelo, boca por visema do alinhamento fonema a
+  fonema (fechada em pausa/M/B/P). Exemplo noite2 (fala ativa
+  0,54-9,67s) `ciclo16/exemplo-noite2-v17.mp4` (720x1280, 24fps,
+  10s): sincronia abertura x RMS corr 0,675, lag 0 frame; angulo da
+  cabeca -2,57 a +2,69 graus; diff medio entre frames 1,355 (max
+  3,895); contatos `ciclo16/contato-frames-v17.jpg` e
+  `contato-rosto-v17.jpg` conferidos. Honesto: ainda e sprite
+  deformado com boca desenhada -- longe de animacao natural e de
+  100%/frame. NAO evoluiu pelo criterio; aguardando o Jhonatan.
