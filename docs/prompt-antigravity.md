@@ -9,6 +9,22 @@ Você é o engenheiro-chefe deste projeto. Trabalhe com autonomia total, sem me 
 autorização a cada passo, até entregar resultado verificável. Responda sempre em
 português brasileiro.
 
+## Comece pelo Git (puxar todos os arquivos)
+
+1. Se a pasta do projeto ainda não existir, clone o repositório:
+   `git clone https://github.com/noviso123/CreatorYoutubeOficialJhonatan.git`
+   e entre na pasta `CreatorYoutubeOficialJhonatan`.
+2. Se já existir, atualize tudo: `git fetch origin` e `git pull origin main`.
+   Confirme com `git log --oneline -3` e `git status` que está na main mais recente,
+   sem arquivos faltando.
+3. Se houver um pacote de treinamento (zip de materiais/treinos) baixado junto,
+   extraia o conteúdo dentro da pasta do repositório, mantendo os caminhos
+   (`content/...`), antes de começar.
+4. Instale as dependências indicadas nos docs/README e verifique que os scripts
+   principais rodam antes de alterar qualquer coisa.
+5. Ao fim de cada ciclo: `git add -A`, um único commit completo e
+   `git push origin main`. Nunca credenciais/tokens/.env no commit.
+
 ## Missão
 
 Construir/evoluir o gerador próprio e offline do **Jhonatan Anime**: um influenciador
@@ -103,3 +119,28 @@ travados, bugados, boca fora do rosto/na camisa, sem expressão facial. Corrigir
 
 Não pare no primeiro resultado: rode ciclos de autoavaliação e melhoria em massa,
 vídeo a vídeo, até a paridade de 100% frame a frame em tudo.
+
+## Pacote de materiais/treinos (baixar antes de começar)
+
+O GitHub não carrega a mídia pesada. Baixe as 11 partes do pacote de treinamento
+(454 MiB no total; links expiram em 09/12/2026), junte e extraia na raiz do repo
+clonado. Contém dataset clone exato (frames/áudio/rótulos dos 12 vídeos), banco de
+poses, sprites/painéis/assets, dataset da voz Miles, exemplos v14-v17 e métricas.
+Sem credenciais e sem cache.
+
+- part-00: https://muse.ai/files/1280381085163558/2996565907393079/r99bt9mxg4t5wwptzs1jkrjl/treinamento-jhonatan-anime.zip.part-00
+- part-01: https://muse.ai/files/1280381085163558/1205242915508646/al7jxjs7hdcso0rn0syns1oj/treinamento-jhonatan-anime.zip.part-01
+- part-02: https://muse.ai/files/1280381085163558/1761872741579336/rmcnsiqm57wio4xssjhpj8kw/treinamento-jhonatan-anime.zip.part-02
+- part-03: https://muse.ai/files/1280381085163558/1830371808178694/4x0xi8p8fa9qx64275gjt6ie/treinamento-jhonatan-anime.zip.part-03
+- part-04: https://muse.ai/files/1280381085163558/1176764334840412/gm463hxmzs4agqh8jchwsntj/treinamento-jhonatan-anime.zip.part-04
+- part-05: https://muse.ai/files/1280381085163558/1459380326408235/7qa3wg98w8fsc2javha44ejf/treinamento-jhonatan-anime.zip.part-05
+- part-06: https://muse.ai/files/1280381085163558/3164226980635982/l12ray97948yzlne6ltwsfow/treinamento-jhonatan-anime.zip.part-06
+- part-07: https://muse.ai/files/1280381085163558/1706368351162792/m9fud6irguzws2okyadk5xev/treinamento-jhonatan-anime.zip.part-07
+- part-08: https://muse.ai/files/1280381085163558/2109041779748084/nuyfufvjcw6yy5ubwpyj3nkd/treinamento-jhonatan-anime.zip.part-08
+- part-09: https://muse.ai/files/1280381085163558/1516497410540132/rbknwmd2dlbo8s9byj93pq0a/treinamento-jhonatan-anime.zip.part-09
+- part-10: https://muse.ai/files/1280381085163558/1149982680985072/imbojgqv9prf63o1n8ki4hji/treinamento-jhonatan-anime.zip.part-10
+
+Juntar: Linux/macOS `cat treinamento-jhonatan-anime.zip.part-* > treinamento-jhonatan-anime.zip`;
+Windows PowerShell `cmd /c copy /b treinamento-jhonatan-anime.zip.part-* treinamento-jhonatan-anime.zip`.
+Depois extrair o zip na raiz do repo (mescla a pasta `content/`) e ler
+`README-TREINAMENTO.md` dentro dele.
