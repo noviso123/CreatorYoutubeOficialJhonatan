@@ -86,6 +86,30 @@ MODELOS_CONHECIDOS: list[dict] = [
         "caminho_binario": "",
         "caminho_dados": "robots/mega_catalogo_audiovisual.py",
     },
+    {
+        "id": "lcm-dreamshaper-v7-int8-ov",
+        "nome": "LCM Dreamshaper v7 (OpenVINO INT8)",
+        "uso": "imagem",
+        "origem": "baixado — OpenVINO/LCM_Dreamshaper_v7-int8-ov (Hugging Face); executado localmente, NÃO treinado localmente",
+        "licenca": "CreativeML Open RAIL-M",
+        "versao": "v7-int8-ov",
+        "checksum": "ver models/manifesto-modelos.json",
+        "requisitos": {"ram_gb": 8, "vram_gb": 0, "disco_gb": 2.5, "cpu": True},
+        "caminho_binario": "",
+        "caminho_dados": "models/lcm-dreamshaper-v7-int8-ov",
+    },
+    {
+        "id": "liveportrait-onnx",
+        "nome": "FasterLivePortrait (ONNX Runtime)",
+        "uso": "video",
+        "origem": "baixado — warmshao/FasterLivePortrait (liveportrait_onnx); executado localmente, NÃO treinado localmente",
+        "licenca": "MIT",
+        "versao": "onnx-v1",
+        "checksum": "ver models/manifesto-modelos.json",
+        "requisitos": {"ram_gb": 4, "vram_gb": 0, "disco_gb": 0.6, "cpu": True},
+        "caminho_binario": "",
+        "caminho_dados": "models/liveportrait-onnx",
+    },
 ]
 
 
@@ -131,6 +155,18 @@ class GerenciadorModelos:
         if modelo_id == "kokoro-82m":
             return {"modelo_id": modelo_id, "disponivel": False,
                     "motivo": "não verificado nesta máquina — robots/kokoro_tts.py existe, mas o peso local não foi confirmado"}
+        if modelo_id == "lcm-dreamshaper-v7-int8-ov":
+            raiz = Path(__file__).resolve().parents[2]
+            pasta = raiz / modelo["caminho_dados"]
+            ok = (pasta / "unet" / "openvino_model.xml").is_file() and (pasta / "vae_decoder" / "openvino_model.xml").is_file()
+            return {"modelo_id": modelo_id, "disponivel": ok,
+                    "motivo": "modelo OpenVINO pronto em models/" if ok else "execute: python robots/instalar_motor_neural_local.py"}
+        if modelo_id == "liveportrait-onnx":
+            raiz = Path(__file__).resolve().parents[2]
+            pasta = raiz / modelo["caminho_dados"]
+            ok = (pasta / "warping_spade.onnx").is_file() and (pasta / "motion_extractor.onnx").is_file()
+            return {"modelo_id": modelo_id, "disponivel": ok,
+                    "motivo": "modelos LivePortrait ONNX prontos em models/" if ok else "execute: python robots/instalar_motor_neural_local.py"}
         return {"modelo_id": modelo_id, "disponivel": False,
                 "motivo": "modelo de imagem: baixar/instalar no notebook conforme docs/modelo-local-imagem.md"}
 

@@ -1,0 +1,28 @@
+{
+ "saida": "C:\\Users\\Jhonatan\\.gemini\\antigravity\\scratch\\CreatorYoutubeOficialJhonatan\\content\\jhonatan-anime-offline\\ciclo18\\exemplo-noite2-v19.mp4",
+ "duracao_s": 10.0,
+ "frames": 240,
+ "motor": "v19-boca-recortada-enquadramento-ancorado-ciclo18",
+ "audio": "C:\\Users\\Jhonatan\\.gemini\\antigravity\\scratch\\CreatorYoutubeOficialJhonatan\\content\\jhonatan-anime-offline\\ciclo18\\voz\\noite2-envelope.wav",
+ "fala_ativa_s": [
+  0.54,
+  9.67
+ ],
+ "sincronia": {
+  "corr_abertura_rms": 0.695,
+  "melhor_lag_frames": 0
+ },
+ "movimento": {
+  "diff_media_entre_frames": 1.257,
+  "diff_max": 4.45,
+  "angulo_cabeca_graus": [
+   -2.57,
+   2.71
+  ],
+  "sobrancelha_0_1": [
+   0.25,
+   1.0
+  ],
+  "piscadas": 4
+ }
+}

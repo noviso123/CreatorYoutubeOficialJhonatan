@@ -1,0 +1,20 @@
+{
+ "saida": "C:\\Users\\Jhonatan\\.gemini\\antigravity\\scratch\\CreatorYoutubeOficialJhonatan\\content\\jhonatan-anime-offline\\ciclo19\\exemplo-noite2-v20-neural.mp4",
+ "duracao_s": 10.0,
+ "frames": 240,
+ "keyframes_neurais": 64,
+ "passo_neural": 4,
+ "motor": "v20-neural-liveportrait-onnx-sem-recorte-ciclo19",
+ "audio": "C:\\Users\\Jhonatan\\.gemini\\antigravity\\scratch\\CreatorYoutubeOficialJhonatan\\content\\jhonatan-anime-offline\\ciclo18\\voz\\noite2-envelope.wav",
+ "cena_base": "C:\\Users\\Jhonatan\\.gemini\\antigravity\\scratch\\CreatorYoutubeOficialJhonatan\\content\\jhonatan-anime-offline\\assets-ciclo12\\paineis-intermediarios\\noite2_gesto2.jpg",
+ "tempo_render_s": 1303.58,
+ "sincronia_audio_boca": {
+  "corr_abertura_rms": 0.695,
+  "melhor_lag_frames": 0
+ },
+ "movimento": {
+  "diff_media_entre_frames": 1.047,
+  "diff_max": 4.655,
+  "piscadas": 4
+ }
+}

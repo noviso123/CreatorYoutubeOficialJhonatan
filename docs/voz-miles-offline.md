@@ -194,3 +194,31 @@ que so a escuta revela. Noite1/noite3 F0 188/182 Hz decisao do
 Jhonatan pendente, sem degradar timbre. Labial ver
 docs/jhonatan-anime-offline.md ciclo13. Licenca XTTS CPML
 nao-comercial continua valendo. Pelo criterio 100%/frame: NAO evoluiu.
+
+## Ciclo14: EQ espectral protegido nos graves (07/12/2026)
+`robots/voz_miles_ciclo14_timbre.py`: EQ STFT iterativo com bandas graves
+(80-320 Hz) protegidas (teto 0-3 dB) e demais bandas 10-12 dB + envelope
+por frame limitado.
+- Resultado `paridade_voz_frame_a_frame.py --ciclo ciclo14`:
+  conjunto medio **`40.28 -> 43.93`** (+3.65), timbre medio **`18.19 -> 30.55`**
+  (+12.36), frames em 100% **`317 -> 324 / 2880`**, **12/12 adotados**.
+
+## Ciclo18: DTW voicing-aware + prosodia + timbre STFT + envelope fino (07/12/2026)
+`robots/voz_miles_ciclo18_360.py`: testa bases `ciclo14`, `dtw14` e `dtw12`
+com features voicing-aware (MFCC + log-RMS + voicing), ajuste de contorno
+F0 (`rubberband formant=preserved` com recentragem, exceto `noite1`/`noite3`),
+EQ STFT F0-protegido (3-5 iteracoes) e envelope fino (`+-9/12 dB`) sem
+amplificar silencio. Trava: exige ganho > +0.05 sem piorar desvio F0 > 1.0 pp.
+- Resultado `paridade_voz_frame_a_frame.py --ciclo ciclo18`:
+  - Conjunto medio: **`43.93 -> 46.14`** (+2.21 vs ciclo14; +5.86 vs ciclo13)
+  - Timbre medio: **`30.55 -> 35.30`** (+4.75 vs ciclo14; +17.11 vs ciclo13)
+  - Frames em 100% (todas dimensoes): **`324 -> 340 / 2880`**
+  - Adotados **10/12** (`story2` e `apresentacao` mantidos do ciclo14 por trava).
+  - Melhores: `story6` `81.05` (timbre `79.42`, `134/240` em 100%), `story3` `56.33`,
+    `story1` `50.44`, `noite3` `47.64`, `noite2` `45.88`.
+  - Piores: `apresentacao` `28.59`, `treino` `35.38`, `orla` `38.72` (originais tem
+    musica/ambiente continuo onde o clone fica em silencio limpo: `99-135` frames
+    `only_orig` sem copiar audio/ruido do original).
+  - Audios e alinhamentos em `content/jhonatan-anime-offline/ciclo18/voz/`, resumo
+    completo em `resumo-voz-ciclo18.json`. Licenca XTTS CPML nao-comercial continua
+    valendo; pelo criterio 100%/frame: NAO atingido ainda.

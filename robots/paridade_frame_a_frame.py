@@ -7,34 +7,100 @@ e registra a diferenca de duracao como defeito). Paridade por frame =
 0,5*SSIM + 0,3*histograma + 0,2*(1-MAE/255), em 180x320. 100 so com
 frame identico. Reporta media, minima, % frames >=99,9 / >=95 / >=90,
 piores frames e audio (duracao, F0, RMS, correlacao de envelope por frame).
+
+Portável Windows/Linux: usa tempfile.TemporaryDirectory e aceita tanto
+arquivos .mp4 quanto pastas do dataset-clone-exato (<id>/frames + audio.wav).
+Se um caminho .mp4 não existir localmente (ex.: caminho antigo do Linux
+em inventario.json), resolve automaticamente para a pasta correspondente em
+content/jhonatan-anime-offline/dataset-clone-exato/<id>/.
 """
-import argparse, json, subprocess, wave
+import argparse
+import json
+import subprocess
+import tempfile
+import wave
 from pathlib import Path
 import numpy as np
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
+DATASET_DIR = ROOT / "content/jhonatan-anime-offline/dataset-clone-exato"
+_INV_CACHE = None
+
+
+def _resolver_origem(p):
+    """Retorna Path existente (arquivo de vídeo ou pasta do dataset)."""
+    path = Path(p)
+    if path.exists():
+        return path
+    # Tenta resolver por ID direto em dataset-clone-exato/<id>
+    cand_dir = DATASET_DIR / path.stem
+    if (cand_dir / "frames").is_dir():
+        return cand_dir
+    # Tenta casar pelo video_original registrado no inventario.json
+    global _INV_CACHE
+    inv_path = DATASET_DIR / "inventario.json"
+    if _INV_CACHE is None and inv_path.exists():
+        _INV_CACHE = json.loads(inv_path.read_text(encoding="utf-8")).get("videos", [])
+    if _INV_CACHE:
+        p_str = str(p).replace("\\", "/")
+        for item in _INV_CACHE:
+            vo = str(item.get("video_original", "")).replace("\\", "/")
+            if vo == p_str or Path(vo).name == path.name or item.get("id") == str(p):
+                ds = DATASET_DIR / item["id"]
+                if (ds / "frames").is_dir():
+                    return ds
+    return path
 
 
 def frames_video(p, n_alvo=None):
-    """Decodifica via ffmpeg rawvideo 180x320 rgb24."""
-    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0",
-                        "-show_entries", "stream=nb_frames,duration,r_frame_rate",
-                        "-of", "json", str(p)], capture_output=True, text=True, check=True)
+    """Decodifica via ffmpeg rawvideo 180x320 rgb24 (arquivo ou pasta dataset)."""
+    src = _resolver_origem(p)
+    if src.is_dir():
+        frames_dir = src / "frames"
+        padrao = str(frames_dir / "frame_%04d.jpg")
+        arqs = sorted(frames_dir.glob("frame_*.jpg"))
+        n = len(arqs)
+        if not n:
+            raise FileNotFoundError(f"Sem frames em {frames_dir}")
+        proc = subprocess.run(
+            ["ffmpeg", "-v", "error", "-framerate", "24", "-i", padrao,
+             "-vf", "scale=180:320", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+            capture_output=True, check=True,
+        )
+        tam = 180 * 320 * 3
+        dados = proc.stdout[:len(proc.stdout) // tam * tam]
+        arr = np.frombuffer(dados, dtype=np.uint8).reshape(-1, 320, 180, 3)
+        dur = round(n / 24.0, 3)
+        if n_alvo and len(arr) != n_alvo:
+            idx = np.linspace(0, len(arr) - 1, n_alvo).round().astype(int)
+            arr = arr[idx]
+        return arr, {"frames": int(len(arr)), "frames_originais": n, "duracao_s": dur}
+
+    r = subprocess.run(
+        ["ffprobe", "-v", "error", "-select_streams", "v:0",
+         "-show_entries", "stream=nb_frames,duration,r_frame_rate",
+         "-of", "json", str(src)],
+        capture_output=True, text=True, check=True,
+    )
     s = json.loads(r.stdout)["streams"][0]
     n = int(s.get("nb_frames") or 0)
     proc = subprocess.run(
-        ["ffmpeg", "-v", "error", "-i", str(p), "-vf", "scale=180:320",
+        ["ffmpeg", "-v", "error", "-i", str(src), "-vf", "scale=180:320",
          "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
-        capture_output=True, check=True)
+        capture_output=True, check=True,
+    )
     tam = 180 * 320 * 3
     dados = proc.stdout[:len(proc.stdout) // tam * tam]
     arr = np.frombuffer(dados, dtype=np.uint8).reshape(-1, 320, 180, 3)
     if n_alvo and len(arr) != n_alvo:
         idx = np.linspace(0, len(arr) - 1, n_alvo).round().astype(int)
         arr = arr[idx]
-    return arr, {"frames": int(len(arr)), "frames_originais": n,
-                 "duracao_s": round(float(s["duration"]), 3)}
+    return arr, {
+        "frames": int(len(arr)),
+        "frames_originais": n,
+        "duracao_s": round(float(s["duration"]), 3),
+    }
 
 
 def ssim(a, b):
@@ -54,14 +120,23 @@ def hist(a):
 
 
 def audio_info(p, n_frames):
-    tmp = Path("/tmp") / f"paridade-{Path(p).stem}.wav"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(p), "-vn",
-                    "-ac", "1", "-ar", "22050", "-c:a", "pcm_s16le", str(tmp)],
-                   check=True)
-    with wave.open(str(tmp)) as w:
-        sr, n = w.getframerate(), w.getnframes()
-        y = np.frombuffer(w.readframes(n), dtype=np.int16).astype(float) / 32768
-    # envelope RMS por frame do original (10s/240 frames aprox)
+    src = _resolver_origem(p)
+    wav_direto = (src / "audio.wav") if src.is_dir() else (src if src.suffix.lower() == ".wav" else None)
+    if wav_direto and wav_direto.exists():
+        with wave.open(str(wav_direto)) as w:
+            sr, n = w.getframerate(), w.getnframes()
+            y = np.frombuffer(w.readframes(n), dtype=np.int16).astype(float) / 32768
+    else:
+        with tempfile.TemporaryDirectory(prefix="paridade-aud-") as td:
+            tmp = Path(td) / f"paridade-{src.stem}.wav"
+            subprocess.run(
+                ["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vn",
+                 "-ac", "1", "-ar", "22050", "-c:a", "pcm_s16le", str(tmp)],
+                check=True,
+            )
+            with wave.open(str(tmp)) as w:
+                sr, n = w.getframerate(), w.getnframes()
+                y = np.frombuffer(w.readframes(n), dtype=np.int16).astype(float) / 32768
     env = []
     for i in range(n_frames):
         seg = y[int(i * len(y) / n_frames):int((i + 1) * len(y) / n_frames)]
@@ -88,17 +163,25 @@ def f0_mediano(y, sr):
     return round(float(np.median(f0s)), 1) if f0s else None
 
 
-def comparar(original, recriado):
-    orig, info_o = frames_video(original)
-    recr, info_r = frames_video(recriado, n_alvo=len(orig))
+def comparar_arrays(orig, recr):
+    """Calcula a paridade visual por frame diretamente de arrays (N, 320, 180, 3)."""
     paridades = []
     for a, b in zip(orig, recr):
         mae = float(np.mean(np.abs(a.astype(float) - b.astype(float))))
-        p = 100 * (0.5 * max(0.0, ssim(a.mean(2), b.mean(2)))
-                   + 0.3 * float(np.minimum(hist(a), hist(b)).sum())
-                   + 0.2 * (1 - mae / 255))
+        p = 100 * (
+            0.5 * max(0.0, ssim(a.mean(2), b.mean(2)))
+            + 0.3 * float(np.minimum(hist(a), hist(b)).sum())
+            + 0.2 * (1 - mae / 255)
+        )
         paridades.append(round(p, 2))
-    par = np.array(paridades)
+    return np.array(paridades)
+
+
+def comparar(original, recriado):
+    orig, info_o = frames_video(original)
+    recr, info_r = frames_video(recriado, n_alvo=len(orig))
+    par = comparar_arrays(orig, recr)
+    paridades = [float(x) for x in par]
     yo, sro, envo = audio_info(original, len(orig))
     yr, srr, envr = audio_info(recriado, len(orig))
     corr_env = (float(np.corrcoef(envo, envr)[0, 1])
@@ -133,12 +216,11 @@ def comparar(original, recriado):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("original"); ap.add_argument("recriado")
+    ap.add_argument("original")
+    ap.add_argument("recriado")
     ap.add_argument("--saida")
     a = ap.parse_args()
     res = comparar(a.original, a.recriado)
     if a.saida:
-        Path(a.saida).write_text(json.dumps(res, ensure_ascii=False, indent=1),
-                                 encoding="utf-8")
-    print(json.dumps({k: v for k, v in res.items()
-                      if k != "paridade_por_frame"}, ensure_ascii=False, indent=1))
+        Path(a.saida).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps({k: v for k, v in res.items() if k != "paridade_por_frame"}, ensure_ascii=False, indent=1))

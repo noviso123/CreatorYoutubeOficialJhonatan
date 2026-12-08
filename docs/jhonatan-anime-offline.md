@@ -605,3 +605,71 @@ Fora disso, nao evoluiu; nota agregada que esconda distancia e inadequada.
   `contato-rosto-v17.jpg` conferidos. Honesto: ainda e sprite
   deformado com boca desenhada -- longe de animacao natural e de
   100%/frame. NAO evoluiu pelo criterio; aguardando o Jhonatan.
+
+## Ciclo17/18: v18-v19 + portabilidade Windows + labial (07/12/2026)
+- Portabilidade: `robots/paridade_frame_a_frame.py` atualizado p/ Windows/Linux
+  (`tempfile.TemporaryDirectory`, leitura direta de `dataset-clone-exato/<id>/frames/`
+  e `audio.wav` quando caminhos Linux do `inventario.json` nao existem localmente).
+  Sanidade `story1` vs ele mesmo = `100.0` (`240/240`); replica `v14` `56.26` vs `56.07`
+  (`0.19` de diferenca). `robots/nucleo/hardware.py` detecta RAM no Windows (`15.75 GB`)
+  e `robots/nucleo/teste_fase1.py` fecha o SQLite antes de limpar o temp dir.
+- Rhubarb Lip Sync v1.14.0 instalado/verificado em `tools/rhubarb/rhubarb.exe`.
+- `v18`/`v19` (`robots/jhonatan_anime_offline_v18.py`, `robots/jhonatan_anime_offline_v19.py`):
+  correcao da remocao da boca por amostragem das bochechas, cavidade recortada em
+  supersampling 4x sem dentes flutuando, palpebra com mascara alfa separada e
+  enquadramento ancorado.
+- Paridade labial Ciclo 18 (`robots/paridade_labial_frame_a_frame.py --ciclo ciclo18`):
+  media do conjunto nos 12 videos subiu `55.99 -> 57.08`, sincronia media `0.773 -> 0.781`
+  (noite1 `75.58`, noite2 `61.80`, noite3 `63.40`, story1 `56.97`, story2 `43.59`,
+  story3 `58.05`, story4 `54.01`, story5 `64.59`, story6 `65.97`, orla `45.65`,
+  treino `50.41`, apresentacao `44.90`).
+- **Decisao do Jhonatan (07/12/2026 ~20:21)**: encerrar abordagem de recorte/composicao
+  de sprite pronto + boca desenhada por `PIL.ImageDraw` ("Hoje ele recorta e compoe
+  sprite pronto; o certo e gerar quadro a quadro").
+
+## Ciclo19: Motor Neural Local Quadro a Quadro v20 (07/12/2026)
+- **REGRA ANTI-ERRO PERMANENTE**: proibido recortar/colar sprite pronto ou desenhar
+  boca/palpebra geometrica com `PIL.ImageDraw`. Imagens e videos devem ser gerados
+  integralmente quadro a quadro via modelos neurais locais.
+- **Setup reproduzivel (`robots/instalar_motor_neural_local.py`)**:
+  - `OpenVINO GenAI` 2026.5.0 (`CPU` + `GPU` Intel Iris Xe detectados) +
+    `OpenVINO/LCM_Dreamshaper_v7-int8-ov` em `models/lcm-dreamshaper-v7-int8-ov/`.
+  - `FasterLivePortrait ONNX` (`warmshao/FasterLivePortrait`, `liveportrait_onnx/*.onnx`)
+    em `models/liveportrait-onnx/`, rodando `warping_spade.onnx` nativamente em
+    `onnxruntime` CPU sem precisar de `nvinfer.dll`.
+  - Pesos em `models/` gitignorados; manifesto SHA-256 em `models/manifesto-modelos.json`
+    e registro em `robots/nucleo/modelos.py`.
+- **Gerador 2D integral (`robots/gerador_neural_2d_local.py`)**:
+  - `Text2Image` (`62.01s`, GPU Intel Iris Xe, 6 passos, `512x768 -> 720x1280`):
+    `ciclo19/cena-integral-noite2-v20.png`.
+  - `Image2Image` (`41.65s`, GPU Intel Iris Xe, 6 passos, `strength=0.35`):
+    `ciclo19/cena-i2i-noite2-v20.png` (zero recorte/borda branca; requer base sem
+    sardas/barba porque LCM nao usa `negative_prompt`).
+- **Motor neural de video v20 (`robots/jhonatan_anime_offline_v20_neural.py`)**:
+  - Cena 2D integral limpa de sardas/barba rala -> `appearance_feature_extractor.onnx`
+    + `motion_extractor.onnx` -> animacao neural de cabeca (pitch/yaw/roll), piscar
+    (`stitching_eye.onnx`) e boca sincronizada ao audio Miles (`stitching_lip.onnx`)
+    sintetizada por `warping_spade.onnx` (`512x512`) com fluxo optico denso `DIS`
+    entre keyframes neurais e recomposicao sem costura + legenda rodape limpa.
+  - **Evidencia `noite2`**: `ciclo19/exemplo-noite2-v20-neural.mp4` (`720x1280`, 24fps,
+    10.0s, 240 frames, 64 keyframes neurais, `1303.58s` total em CPU), contatos
+    `ciclo19/contato-frames-v20.jpg` e `ciclo19/contato-rosto-v20.jpg` conferidos
+    visualmente (boca e palpebras 100% neurais, zero recorte, zero boca desenhada).
+  - **Paridade `noite2` (regua oficial `paridade_frame_a_frame.py`)**:
+    - `v14` (ciclo13): media `46.55`, minima `41.57`, corr envelope `0.647`.
+    - `v20` neural (ciclo19): media **`49.26`** (+2.71), minima **`45.78`** (+4.21),
+      corr envelope **`0.776`** (+0.129), F0 `159.8` vs `160.9 Hz`, sincronia boca x audio
+      `0.695` (`lag = 0` frames).
+- **Limite honesto de hardware (`i5-1135G7 + Iris Xe + 15.75 GB RAM`)**:
+  - `warping_spade.onnx` em CPU leva `~6-14s` por keyframe (`~21.7 min` para 1 video de
+    10s com 64 keyframes neurais). Para rodar 240/240 frames neurais diretos nos 12 videos
+    em tempo de producao e treinar/ajustar LoRA/modelo de video condicionado no
+    `dataset-clone-exato` buscando **100% frame a frame**, e necessaria **GPU dedicada
+    com >= 8-16 GB VRAM**. Pelo criterio 100%/frame em todos os 12 videos: NAO atingido
+    ainda (`0/240` frames em 100%); base neural v20 pronta e reproduzivel.
+- **Comandos de reproducao em outra maquina**:
+  1. `python -m pip install -r requirements.txt` + `python -m pip install openvino openvino-genai openvino-tokenizers huggingface_hub`
+  2. `python tools/rhubarb/baixar_rhubarb.py`
+  3. `python robots/instalar_motor_neural_local.py`
+  4. `python robots/gerador_neural_2d_local.py --saida content/jhonatan-anime-offline/ciclo19/cena-integral-noite2-v20.png`
+  5. `python robots/jhonatan_anime_offline_v20_neural.py --roteiro content/jhonatan-anime-offline/ciclo18/roteiros/noite2.json --saida content/jhonatan-anime-offline/ciclo19/exemplo-noite2-v20-neural.mp4`

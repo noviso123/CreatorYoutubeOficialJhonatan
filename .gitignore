@@ -43,3 +43,8 @@ content/jhonatan-anime-offline/**/frames/
 content/jhonatan-anime-offline/**/frames-*/
 
 .venv/
+models/
+*.onnx
+*.safetensors
+*.bin
+*.xml
