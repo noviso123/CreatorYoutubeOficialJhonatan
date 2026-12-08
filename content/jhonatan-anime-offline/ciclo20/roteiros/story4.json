@@ -1,0 +1,44 @@
+{
+ "texto": "Agora dois ovinhos com queijo, do jeito que eu gosto. Simples, rápido e top.",
+ "audio": "content/jhonatan-anime-offline/ciclo20/voz/story4-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "faixa",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "perfil_cozinhando_v9",
+   "cenario": "cozinha_bancada_ovos",
+   "altura_frac": 1.05,
+   "topo_frac": 0.0,
+   "desloc_x": -0.04,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.12
+  },
+  {
+   "t": 4.0,
+   "pose": "selfie_braco_repouso",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.0,
+   "painel": "cozinha_seq_selfie",
+   "cenario": "cozinha_bancada_ovos",
+   "transicao": 0.12
+  },
+  {
+   "t": 8.0,
+   "pose": "selfie_braco_gesto",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.08,
+   "painel": "cozinha_seq_selfie",
+   "cenario": "cozinha_bancada_ovos"
+  }
+ ],
+ "alinhamento_visema": "content/jhonatan-anime-offline/ciclo20/voz/alinhamento-story4.json"
+}

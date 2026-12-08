@@ -92,7 +92,8 @@ def main() -> int:
     dest_dir = Path(__file__).resolve().parent
     bin_path = dest_dir / nome_bin
 
-    if bin_path.is_file() and not args.forcar:
+    res_dict = dest_dir / "res" / "sphinx" / "cmudict-en-us.dict"
+    if bin_path.is_file() and res_dict.is_file() and not args.forcar:
         print(f"Rhubarb já instalado: {bin_path}")
         return _verificar(bin_path)
 
@@ -122,10 +123,16 @@ def main() -> int:
                     file=sys.stderr,
                 )
                 return 1
-            # Extrai num diretório temporário e copia só o executável, para
-            # não deixar a estrutura interna do zip dentro de tools/rhubarb/.
             zf.extract(membros[0], td_path)
             shutil.copyfile(td_path / membros[0], bin_path)
+            # Extrai também `res/` (modelos PocketSphinx necessários ao `-r phonetic`)
+            for m in zf.namelist():
+                partes = m.split("/", 1)
+                if len(partes) == 2 and partes[1].startswith("res/") and not m.endswith("/"):
+                    out_f = dest_dir / partes[1]
+                    out_f.parent.mkdir(parents=True, exist_ok=True)
+                    with zf.open(m) as src, open(out_f, "wb") as dst:
+                        shutil.copyfileobj(src, dst)
     if platform.system() != "Windows":
         bin_path.chmod(0o755)
     print(f"Instalado: {bin_path}")

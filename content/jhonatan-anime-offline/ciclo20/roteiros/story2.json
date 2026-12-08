@@ -1,0 +1,56 @@
+{
+ "texto": "Primeira missão do dia: fazer meu café. Vou esquentar a água aqui rapidinho, galera.",
+ "audio": "content/jhonatan-anime-offline/ciclo20/voz/story2-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "faixa",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "corpo_inteiro_34",
+   "cenario": "cozinha_bancada_ovos",
+   "altura_frac": 0.95,
+   "topo_frac": 0.03,
+   "desloc_x": -0.28,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.08
+  },
+  {
+   "t": 1.5,
+   "pose": "perfil_cozinhando_v9",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.0,
+   "painel": "cozinha_seq_panela",
+   "cenario": "cozinha_bancada_ovos"
+  },
+  {
+   "t": 4.6,
+   "pose": "selfie_braco_gesto",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.0,
+   "painel": "cozinha_seq_selfie",
+   "cenario": "cozinha_bancada_ovos",
+   "transicao": 0.12
+  },
+  {
+   "t": 8.0,
+   "pose": "selfie_braco_repouso",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.08,
+   "painel": "cozinha_seq_selfie",
+   "cenario": "cozinha_bancada_ovos"
+  }
+ ],
+ "alinhamento_visema": "content/jhonatan-anime-offline/ciclo20/voz/alinhamento-story2.json"
+}

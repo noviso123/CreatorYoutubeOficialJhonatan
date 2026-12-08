@@ -222,3 +222,21 @@ amplificar silencio. Trava: exige ganho > +0.05 sem piorar desvio F0 > 1.0 pp.
   - Audios e alinhamentos em `content/jhonatan-anime-offline/ciclo18/voz/`, resumo
     completo em `resumo-voz-ciclo18.json`. Licenca XTTS CPML nao-comercial continua
     valendo; pelo criterio 100%/frame: NAO atingido ainda.
+
+## Ciclo20: recentragem F0 pós-EQ + prosódia 40 janelas + gate de pausas + Rhubarb fonético (07/12/2026)
+- `robots/voz_miles_ciclo20_360.py`:
+  - Corrige o gargalo do Ciclo 18 onde candidatos fortes (`story2`, `apresentacao`, `story3`, `story5`, `noite2`) eram bloqueados pela trava de F0 por causa do deslocamento espectral pós-EQ.
+  - Aplica bases múltiplas (`c18`, `dtw18`, `dtw14`, `dtw12`) com DTW voicing-aware (`MFCC + log-RMS + voicing*1.5`), contorno F0 em 40 janelas (`ffmpeg rubberband formant=preserved`, exceto `noite1`/`noite3`), EQ STFT 8-bandas F0-protegido (5-7 iterações), gate limpo em caudas de pausa (sem amplificar silêncio nem injetar ruído/música do original) e **recentragem final de F0 pós-EQ** (`noite1`/`noite3` só voltam ao F0 mediano pré-EQ do próprio clone, sem forçar 188/182 Hz).
+- **Resultado oficial `paridade_voz_frame_a_frame.py --ciclo ciclo20`**:
+  - Sanidade `story1` original vs ele mesmo: **`100.0`** (`240/240`).
+  - Conjunto médio (12 vídeos): **`46.14 -> 50.74`** (+4.60 vs Ciclo 18; +10.46 vs Ciclo 13 `40.28`).
+  - Timbre espectral médio: **`35.30 -> 48.09`** (+12.79 vs Ciclo 18; +29.90 vs Ciclo 13 `18.19`).
+  - Frames em 100% (todas as 5 dimensões no mesmo frame): **`340 -> 369 / 2880`**.
+  - **Adotados: 12/12 vídeos** (`story6` atingiu **`83.53`** conj / **`86.22`** timbre / **`135/240`** em 100%; `story3` `59.58`; `story1` `55.28`; `noite2` `51.73`; `noite3` `51.73`; `story5` `48.69`; `story2` `48.26`; `noite1` `46.63`; `orla` `43.05`; `story4` `42.44`; `treino` `40.07`; `apresentacao` `37.90`).
+- **Paridade labial `paridade_labial_frame_a_frame.py --ciclo ciclo20`**:
+  - Sanidade `story1`: **`100.0`** (`240/240`).
+  - Conjunto médio (12 vídeos): **`57.08 -> 59.89`** (+2.81 vs Ciclo 18; +3.90 vs Ciclo 13 `55.99`).
+  - Frames em 100%: **`469 -> 494 / 2880`** | Sincronia abertura x áudio recriado: **`0.779 -> 0.781`**.
+- **Avaliação fonética real Rhubarb (`-r phonetic`, 24 fps, `ciclo20/voz/paridade-rhubarb-ciclo20.json`)**:
+  - Média dos 12 vídeos (original vs clone): acerto exato por visema **`34.48%`** (`noite3` `57.50%`, `story6` `50.42%`), acerto aberto/fechado **`58.68%`** (`noite3` `76.25%`, `story1` `68.33%`), correlação de abertura Rhubarb **`0.292`** (`noite3` `0.611`, `story3` `0.480`, `story6` `0.452`). Nos vídeos com música/ruído alto no original (`orla`, `treino`, `apresentacao`), o Rhubarb do original reage ao fundo musical enquanto o clone permanece voz limpa.
+- Resumo completo e descartes registrados em `content/jhonatan-anime-offline/ciclo20/voz/resumo-voz-ciclo20.json`. Licença XTTS CPML não-comercial continua valendo; critério 100%/frame ainda não atingido.

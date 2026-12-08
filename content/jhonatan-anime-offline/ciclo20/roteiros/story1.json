@@ -1,0 +1,46 @@
+{
+ "texto": "Bom dia, galera! Acordei agora aqui em Vitória. Tá nublado, mas bora começar o dia. Lá ele!",
+ "audio": "content/jhonatan-anime-offline/ciclo20/voz/story1-envelope.wav",
+ "duracao": 10.0,
+ "legenda_estilo": "faixa",
+ "chaves": [
+  {
+   "t": 0,
+   "pose": "selfie_braco_gesto",
+   "painel": "story1_corpo2",
+   "cenario": "quarto_manha",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.0
+  },
+  {
+   "t": 2.0,
+   "pose": "selfie_braco_gesto",
+   "painel": "story1_acena2",
+   "cenario": "quarto_manha",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.02,
+   "transicao": 0.12
+  },
+  {
+   "t": 7.0,
+   "pose": "selfie_braco_gesto",
+   "painel": "story1_acena2",
+   "cenario": "quarto_manha",
+   "altura_frac": 0.95,
+   "topo_frac": 0.0,
+   "desloc_x": 0.0,
+   "fundo_x": 0.5,
+   "fundo_y": 0.35,
+   "fundo_zoom": 1.08
+  }
+ ],
+ "alinhamento_visema": "content/jhonatan-anime-offline/ciclo20/voz/alinhamento-story1.json"
+}

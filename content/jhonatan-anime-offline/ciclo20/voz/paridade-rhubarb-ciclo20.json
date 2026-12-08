@@ -1,0 +1,72 @@
+{
+ "ciclo": "ciclo20",
+ "fps": 24,
+ "total_frames_por_video": 240,
+ "media_12_videos": {
+  "acerto_exato_pct": 34.479,
+  "acerto_aberto_fechado_pct": 58.681,
+  "corr_abertura_rhubarb": 0.292
+ },
+ "videos": {
+  "noite1": {
+   "acerto_exato_pct": 27.92,
+   "acerto_aberto_fechado_pct": 53.75,
+   "corr_abertura_rhubarb": 0.189
+  },
+  "noite2": {
+   "acerto_exato_pct": 37.92,
+   "acerto_aberto_fechado_pct": 65.0,
+   "corr_abertura_rhubarb": 0.423
+  },
+  "noite3": {
+   "acerto_exato_pct": 57.5,
+   "acerto_aberto_fechado_pct": 76.25,
+   "corr_abertura_rhubarb": 0.611
+  },
+  "story1": {
+   "acerto_exato_pct": 35.83,
+   "acerto_aberto_fechado_pct": 68.33,
+   "corr_abertura_rhubarb": 0.408
+  },
+  "story2": {
+   "acerto_exato_pct": 18.33,
+   "acerto_aberto_fechado_pct": 51.67,
+   "corr_abertura_rhubarb": 0.201
+  },
+  "story3": {
+   "acerto_exato_pct": 32.92,
+   "acerto_aberto_fechado_pct": 58.75,
+   "corr_abertura_rhubarb": 0.48
+  },
+  "story4": {
+   "acerto_exato_pct": 25.83,
+   "acerto_aberto_fechado_pct": 42.08,
+   "corr_abertura_rhubarb": 0.223
+  },
+  "story5": {
+   "acerto_exato_pct": 46.25,
+   "acerto_aberto_fechado_pct": 66.25,
+   "corr_abertura_rhubarb": 0.374
+  },
+  "story6": {
+   "acerto_exato_pct": 50.42,
+   "acerto_aberto_fechado_pct": 62.92,
+   "corr_abertura_rhubarb": 0.452
+  },
+  "orla": {
+   "acerto_exato_pct": 19.17,
+   "acerto_aberto_fechado_pct": 50.42,
+   "corr_abertura_rhubarb": 0.067
+  },
+  "treino": {
+   "acerto_exato_pct": 33.33,
+   "acerto_aberto_fechado_pct": 53.33,
+   "corr_abertura_rhubarb": 0.053
+  },
+  "apresentacao": {
+   "acerto_exato_pct": 28.33,
+   "acerto_aberto_fechado_pct": 55.42,
+   "corr_abertura_rhubarb": 0.022
+  }
+ }
+}

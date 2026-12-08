@@ -48,3 +48,14 @@ models/
 *.safetensors
 *.bin
 *.xml
+
+
+# Recursos pesados do PocketSphinx usados pelo Rhubarb (baixados via baixar_rhubarb.py)
+tools/rhubarb/res/sphinx/cmudict-en-us.dict
+tools/rhubarb/res/sphinx/acoustic-model/means
+tools/rhubarb/res/sphinx/acoustic-model/variances
+tools/rhubarb/res/sphinx/acoustic-model/mdef
+tools/rhubarb/res/sphinx/acoustic-model/mixture_weights
+tools/rhubarb/res/sphinx/acoustic-model/feature_transform
+tools/rhubarb/res/sphinx/acoustic-model/transition_matrices
+content/jhonatan-anime-offline/**/rhubarb_cache/

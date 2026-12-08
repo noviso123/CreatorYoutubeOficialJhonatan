@@ -673,3 +673,19 @@ Fora disso, nao evoluiu; nota agregada que esconda distancia e inadequada.
   3. `python robots/instalar_motor_neural_local.py`
   4. `python robots/gerador_neural_2d_local.py --saida content/jhonatan-anime-offline/ciclo19/cena-integral-noite2-v20.png`
   5. `python robots/jhonatan_anime_offline_v20_neural.py --roteiro content/jhonatan-anime-offline/ciclo18/roteiros/noite2.json --saida content/jhonatan-anime-offline/ciclo19/exemplo-noite2-v20-neural.mp4`
+
+## Ciclo20 (parte 1): voz/labial 12/12 + Rhubarb completo + dicionário neural 2D + motor v21 (07/12/2026)
+- **Benchmark GPU DirectML (`onnxruntime-directml 1.24.4` na Intel Iris Xe)**:
+  - Testado `DmlExecutionProvider` em `warping_spade.onnx`: falhou na inicialização de operadores 3D/GridSample (`MLOperatorAuthorImpl.cpp` erro `0x80004005`) após `74.64s`, caindo em fallback para CPU (`19.35 s/frame` vs `~6-14s` no `onnxruntime 1.32.0`). Revertido para `onnxruntime==1.32.0` (`CPUExecutionProvider`).
+- **Correção reproduzível do Rhubarb Lip Sync v1.14.0 no Windows**:
+  - `tools/rhubarb/baixar_rhubarb.py`: agora também extrai a pasta `res/` (modelos acústicos/dicionário PocketSphinx exigidos pelo `-r phonetic`; arquivos pesados ignorados no `.gitignore`).
+  - `robots/rhubarb_lipsync.py`: passa `-o <arquivo_temp.json>` ao `rhubarb.exe` (no v1.14.0 no Windows, `--quiet` suprimia a saída JSON no `stdout`).
+- **Voz & Labial Ciclo 20 (`robots/voz_miles_ciclo20_360.py`)**:
+  - **12/12 vídeos adotados**: voz **`46.14 -> 50.74`** (timbre **`35.30 -> 48.09`**, frames100 **`340 -> 369/2880`**); labial **`57.08 -> 59.89`** (frames100 **`469 -> 494/2880`**, sinc **`0.781`**); Rhubarb fonético medido nos 12 (`34.48%` exato / `58.68%` aberto-fechado / `0.292` corr). Ver detalhes em `docs/voz-miles-offline.md`.
+- **Dicionário Neural de Visemas & Calibração 2D (`robots/treinar_dicionario_visemas_neural.py`)**:
+  - Decodificador SCRFD real em `retinaface_det_static.onnx`: **`143/144`** (`99.3%`) detecções corretas nos 12 vídeos.
+  - Extraídos vetores 3D de expressão/pose via `motion_extractor.onnx` agrupados por fonema Rhubarb (`A..H, X`) nos 12 vídeos aprovados (ZERO pixels copiados) -> `ciclo20/dicionario-visemas-neural.json`, descobrindo automaticamente `kps_boca = [0, 4, 5, 15, 17, 19, 20]`.
+  - **REGRA ANTI-ERRO (calibração `ciclo20/calibracao-stitching-lip-2d.jpg`)**: no `stitching_lip.onnx`, valores negativos no 2º eixo (`d1 < 0`) borram/apagam o traço dos lábios. Manter `d1 = 0` para abertura nítida vertical (`d0 = -0.78` a `+0.78`) e `d1` positivo moderado (`+0.55..+0.62`) para vogais arredondadas `E`/`F` ("O"/"U").
+- **Motor Neural `v21` (`robots/jhonatan_anime_offline_v21_neural.py`)**:
+  - Corrige degrau `ab < 0.07` e pulo de sílabas do `v20` usando Rhubarb fonético direto no áudio final + envelope RMS contínuo (ataque `0.88`, release `0.68`, fechado nítido em `A/X`), articulação 2D `stitching_lip` + `delta_exp` dos 12 vídeos, limpeza de buço via kps5 SCRFD, recorte automático de moldura fina de painéis, múltiplas cenas com crossfade suave, keyframes neurais adaptativos (centros de visemas + fechamentos `A/X` + picos + piscadas) e medição de sincronia visual real nos pixels da boca (`corr_visual_boca_audio`).
+  - Renderização de validação `noite2` e benchmark multi-vídeo seguem em execução após este push.

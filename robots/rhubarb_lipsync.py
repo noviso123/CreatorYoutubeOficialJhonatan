@@ -22,6 +22,7 @@ from pathlib import Path
 import shutil
 import subprocess
 import sys
+import tempfile
 import wave
 
 import numpy as np
@@ -197,17 +198,23 @@ def analisar_fonemas_wav(
                 raise RuntimeError(RHUBARB_MSG_AUSENTE)
         else:
             try:
-                res = subprocess.run(
-                    [str(exe), "-f", "json", "-r", "phonetic", "--quiet", str(wp)],
-                    capture_output=True,
-                    text=True,
-                    timeout=30,
-                    check=True,
-                )
-                data = json.loads(res.stdout)
+                with tempfile.NamedTemporaryFile(suffix=".json", delete=False) as tf:
+                    tmp_out = Path(tf.name)
+                try:
+                    subprocess.run(
+                        [str(exe), "-f", "json", "-r", "phonetic", "--quiet", "-o", str(tmp_out), str(wp)],
+                        capture_output=True,
+                        text=True,
+                        timeout=30,
+                        check=True,
+                    )
+                    raw_out = tmp_out.read_text(encoding="utf-8")
+                finally:
+                    tmp_out.unlink(missing_ok=True)
+                data = json.loads(raw_out)
                 cues = data.get("mouthCues", [])
                 try:
-                    json_path.write_text(res.stdout, encoding="utf-8")
+                    json_path.write_text(raw_out, encoding="utf-8")
                 except Exception:
                     pass
             except Exception as e:
